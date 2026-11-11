@@ -204,11 +204,6 @@
   {%- endif %}
 
   <section class="hey-sec hey-end">
-    <h2 class="hey-h2">Have a good walk!</h2>
-    <div class="hey-cloud">
-      {%- for m in homeMenu or [] %}<a href="{{ m.href }}">{{ m.label }}</a>{% endfor %}
-      {%- for m in (homeMore and homeMore.items) or [] %}<a href="{{ m.href }}">{{ m.label }}</a>{% endfor %}
-    </div>
     <p class="hey-p">Need help? Email <a href="mailto:hello@quickler.co">hello@quickler.co</a> or see <a href="/pages/help/index.html">Support</a>.</p>
   </section>
 </div>

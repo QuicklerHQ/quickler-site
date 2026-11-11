@@ -868,3 +868,8 @@ html.aw-lb-on { overflow: hidden; }
   .fv-row, .fv-row:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .fv-row:nth-of-type(even) .fv-text, .fv-row:nth-of-type(even) .fv-media { order: 0; }
 }
+
+/* Homepage founder letter: straight, single sheet (small-edits preview) */
+.hey-paper { transform: none; }
+.hey-paper::before, .hey-paper::after { content: none; }
+.hey-paper { box-shadow: 0 6px 20px rgba(12,23,52,0.08); }
