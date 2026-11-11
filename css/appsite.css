@@ -903,3 +903,4 @@ body.app-home .hs-faq .hey-faq-row:last-child { border-bottom: 0; }
   body.app-home .hs-steps { gap: 16px; }
 }
 html body.app-home footer { background: #fff !important; background-image: none !important; border-top: 1px solid #e6e9f2; }
+body.app-home .hs-quotes:has(> :only-child) { grid-template-columns: 1fr; text-align: center; max-width: 420px; margin-left: auto; margin-right: auto; }
