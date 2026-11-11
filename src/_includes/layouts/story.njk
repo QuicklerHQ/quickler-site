@@ -125,92 +125,59 @@
 {%- for ap in articlePanels or [] %}{% if ap.kind == 'lede' %}{% set _ledePanel = ap %}{% elif ap.kind == 'takeaways' %}{% set _todo = ap %}{% elif ap.kind == 'faq' %}{% set _faq = ap %}{% endif %}{% endfor %}
 
 {%- if _mode == 'home' %}
-{#- ── THE HOME PAGE, HEY's page as it is (Philip 5 Nov 2026 12:09: "lean more
-    towards HEY"; 12:10 "i like that paper like letter format"): a white hero
-    card on a warm grey page with a gradient headline, one gradient button and
-    the video in a gradient frame; speech-bubble quotes; each feature a
-    gradient headline and a few lines; "And there's so much more" with the
-    letter on a stack of paper; a coloured band; a cloud of every page. -#}
-<div class="hey">
-  <div class="hey-hero">
-    {%- if heroQuotes %}<div class="hey-quotes">{% for q in heroQuotes %}<div class="hey-quote">“{{ q }}”</div>{% endfor %}</div>{% endif %}
-    <h1 class="hey-h1">{{ hero.heading | safe }}</h1>
-    {%- if hero.sub %}<p class="hey-sub">{{ hero.sub | safe }}</p>{% endif %}
-    {%- if hero.lede %}<p class="hey-lede">{{ hero.lede | safe }}</p>{% endif %}
+{#- ── THE HOME PAGE, simple (Philip 11 Nov 2026, from customer feedback: too
+    playful, too much scrolling, too like HEY). Leads with Graeme Clark's
+    figure. Hero, proof, three steps with one real embedded app window, price,
+    FAQs. Styles: body.app-home .hs in css/appsite.css. -#}
+<div class="hs">
+  <section class="hs-hero">
+    <h1 class="hs-h1">{{ hero.heading }}</h1>
+    {%- if hero.sub %}<p class="hs-sub">{{ hero.sub }}</p>{% endif %}
     {%- set a0 = (hero.actions or [])[0] %}{% if a0 %}<a class="hey-btn" href="{{ a0.href }}">{{ a0.label }}</a>{% endif %}
-    <div class="hey-note">No card, no contract. Cancel any time.</div>
-    {%- if homeVideo %}
-    {#- HEY's frame (Philip 5 Nov 2026 12:45): a still from the video itself
-        (the real app, Philip 12:52) under a colour wash, with one white "See how Quickler works" pill; pressing it
-        swaps the picture for the video. -#}
-    <div class="hey-frame hey-frame-mock" id="hey-watch-frame">
-      <picture><source srcset="/assets/photos/video/walkthrough-frame.webp?v=3" type="image/webp"><img class="hey-watch-still" src="/assets/photos/video/walkthrough-frame.jpg?v=3" alt="" width="1280" height="720" loading="lazy"></picture>
-      <button type="button" class="hey-watch" onclick="var f=document.getElementById('hey-watch-frame');f.classList.add('hey-frame-playing');f.innerHTML='<div class=&quot;hey-watch-video qp-wrap{% if homeVideo.portrait %} hey-watch-portrait{% endif %}&quot;>{% if homeVideo.src %}<video src=&quot;{{ homeVideo.src }}&quot; poster=&quot;{{ homeVideo.poster }}&quot; autoplay playsinline preload=&quot;auto&quot;></video>{% else %}<iframe src=&quot;https://www.youtube-nocookie.com/embed/{{ homeVideo.video }}?autoplay=1&amp;rel=0&amp;playsinline=1&quot; title=&quot;See how Quickler works&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture; fullscreen&quot; allowfullscreen></iframe>{% endif %}</div>';window.qPlayer&&qPlayer(f.querySelector('.hey-watch-video'));"><svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg> See how Quickler works</button>
-    </div>
-    {%- endif %}
-  </div>
+    <div class="hs-note">No card, no contract. Cancel any time.</div>
+  </section>
 
-  {%- if wall %}
-  <section class="hey-sec">
-    <h2 class="hey-h2-plain">{{ wall.heading | safe }}</h2>
-    {%- if wall.sub %}<p class="hey-wall-sub">{{ wall.sub }}</p>{% endif %}
-    <div class="hey-bubbles">
-    {%- for q in wall.items %}
-      <div class="hey-bubble">
-        <div class="hey-bubble-who">{% if q.face %}<img src="{{ q.face }}" alt="" width="28" height="28">{% endif %}<b>{{ q.who }}</b></div>
-        {%- if q.quote %}<p class="hey-bubble-quote">{{ q.quote }}</p>{% endif %}
-        {%- if q.text %}<p>{% if q.big %}<b>{{ q.big }}.</b> {% endif %}{{ q.text }}</p>{% endif %}
-      </div>
+  {%- if proof %}
+  <section class="hs-sec hs-proof">
+    <p class="hs-big">{{ proof.big }}</p>
+    <p class="hs-proof-text">{{ proof.text }}</p>
+    <p class="hs-who">{{ proof.who }}</p>
+    <div class="hs-quotes">
+    {%- for q in proof.others %}
+      <figure class="hs-quote"><blockquote>{{ q.quote }}</blockquote><figcaption>{{ q.who }}</figcaption></figure>
     {%- endfor %}
     </div>
   </section>
   {%- endif %}
 
-  {%- for f in homeFeatures or [] %}
-  <section class="hey-sec{% if f.window %} aw-sec{% endif %}">
-    <h2 class="hey-h2">{{ f.title }}</h2>
-    <p class="hey-p">{{ f.text | safe }}</p>
-    {%- if f.window %}{{ appWin(f.window) }}
-    {%- elif f.image %}<div class="hey-shot hey-shot-phone"><picture><source srcset="{{ f.image }}.webp" type="image/webp"><img src="{{ f.image }}.jpg" alt="{{ f.title }} in Quickler" loading="lazy"></picture></div>{% endif %}
-    {%- if f.href %}<p class="hey-p"><a href="{{ f.href }}">{{ f.more or 'More about this' }}</a></p>{% endif %}
+  {%- if homeSteps %}
+  <section class="hs-sec hs-how">
+    <h2 class="hs-h2">{{ homeSteps.heading }}</h2>
+    <ol class="hs-steps">
+    {%- for st in homeSteps.items %}
+      <li><b>{{ st.title }}</b><span>{{ st.text }}</span></li>
+    {%- endfor %}
+    </ol>
+    {%- if homeSteps.window %}<div class="hs-win">{{ appWin(homeSteps.window) }}</div>{% endif %}
   </section>
-  {%- endfor %}
+  {%- endif %}
 
-  <section class="hey-sec">
-    <h2 class="hey-h2-plain">And there's so much more.</h2>
-    {%- if letter %}
-    <div class="hey-paper">
-      <div class="hey-paper-body">{{ letter.html | safe }}</div>
-      {%- if letter.signature %}<img class="hey-sig" src="{{ letter.signature }}" alt="{{ letter.name }}" width="190" height="84">{% endif %}
-      <div class="hey-paper-who">{% if letter.photo %}<img src="{{ letter.photo }}" alt="" width="44" height="44">{% endif %}<div><b>{{ letter.name }}, <a href="mailto:{{ letter.email }}">{{ letter.email }}</a></b><br><i>{{ letter.role }}</i></div></div>
-    </div>
-    {%- endif %}
-  </section>
-
-  {%- if homeEnd %}
-  <section class="hey-band">
-    <h2 class="hey-band-h">{{ homeEnd.heading }}</h2>
-    {%- if homeEnd.sub %}<p class="hey-band-sub">{{ homeEnd.sub }}</p>{% endif %}
-    <a class="hey-btn" href="{{ homeEnd.href }}">{{ homeEnd.label }}</a>
-    {%- if homeEnd.note %}<div class="hey-note hey-note-light">{{ homeEnd.note }}</div>{% endif %}
+  {%- if homePrice %}
+  <section class="hs-sec hs-price">
+    <h2 class="hs-h2">{{ homePrice.heading }}</h2>
+    <p class="hs-price-big">{{ homePrice.big }}</p>
+    <p class="hs-price-text">{{ homePrice.text }}</p>
+    <a class="hey-btn" href="{{ homePrice.href }}">{{ homePrice.label }}</a>
+    <div class="hs-note">{{ homePrice.note }}</div>
   </section>
   {%- endif %}
 
   {%- if homeFaq %}
-  <section class="hey-sec hey-faq">
-    <h2 class="hey-h2-plain">{{ homeFaq.heading }}</h2>
+  <section class="hs-sec hs-faq">
+    <h2 class="hs-h2">{{ homeFaq.heading }}</h2>
     {%- for q in homeFaq.items %}<div class="hey-faq-row"><h3>{{ q.q }}</h3><p>{{ q.a | safe }}</p></div>{% endfor %}
   </section>
   {%- endif %}
-
-  <section class="hey-sec hey-end">
-    <h2 class="hey-h2">Have a good walk!</h2>
-    <div class="hey-cloud">
-      {%- for m in homeMenu or [] %}<a href="{{ m.href }}">{{ m.label }}</a>{% endfor %}
-      {%- for m in (homeMore and homeMore.items) or [] %}<a href="{{ m.href }}">{{ m.label }}</a>{% endfor %}
-    </div>
-    <p class="hey-p">Need help? Email <a href="mailto:hello@quickler.co">hello@quickler.co</a> or see <a href="/pages/help/index.html">Support</a>.</p>
-  </section>
 </div>
 
 {%- elif _mode == 'heypage' %}
@@ -573,7 +540,7 @@
 {%- if copyForAi %}
 <script src="/js/copy-for-ai.js" defer></script>
 {%- endif %}
-{%- if homeFeatures %}
+{%- if homeFeatures or homeWindow %}
 {{ photoData() }}
 <script src="/js/app-windows.js?v={{ site.version }}" defer></script>
 {%- endif %}
