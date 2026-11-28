@@ -23,9 +23,8 @@ module.exports = {
       const c = d.c;
       const tb = transcriptPage().find((b) => b.heading === c.heading && b.html);
       const words = tb ? tb.html : (c.transcript ? "<p>" + esc(c.transcript) + "</p>" : "");
-      const out = [{ type: "raw", heading: "Watch", open: true, html: c.html }];
-      if (words) out.push({ type: "raw", heading: "What he says", open: true, html: '<div class="site-words">' + words + "</div>" });
-      out.push({ type: "cta", heading: "All of Graeme's videos", text: "", open: true, actions: [{ label: "All of Graeme's videos", href: "/graeme/" }] });
+      const out = [];
+      if (words) out.push({ type: "raw", heading: "", open: true, html: '<div class="site-words">' + words + "</div>" });
       return out;
     },
     headExtra: (d) => {
