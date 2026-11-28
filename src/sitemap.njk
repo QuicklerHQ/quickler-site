@@ -31,6 +31,14 @@ eleventyExcludeFromCollections: true
     <priority>0.6</priority>
   </url>
 {%- endfor %}
+{%- for c in graemeClips %}
+  <url>
+    <loc>https://quickler.co/graeme/{{ c.slug }}/</loc>
+    <lastmod>{{ c.uploadDate }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+{%- endfor %}
 {%- for cont in continentList %}
   <url>
     <loc>https://quickler.co/pages/continent-{{ cont.slug }}.html</loc>

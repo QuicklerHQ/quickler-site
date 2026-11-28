@@ -25,6 +25,7 @@ module.exports = {
       const words = tb ? tb.html : (c.transcript ? "<p>" + esc(c.transcript) + "</p>" : "");
       const out = [{ type: "raw", heading: "Watch", open: true, html: c.html }];
       if (words) out.push({ type: "raw", heading: "What he says", open: true, html: '<div class="site-words">' + words + "</div>" });
+      out.push({ type: "cta", heading: "All of Graeme's videos", text: "", open: true, actions: [{ label: "All of Graeme's videos", href: "/graeme/" }] });
       return out;
     },
     headExtra: (d) => {

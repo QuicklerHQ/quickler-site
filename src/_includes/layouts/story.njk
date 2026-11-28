@@ -224,7 +224,8 @@
   </div>
   {%- for b in blocks or [] %}
     {%- if b.type == "raw" %}
-  <section class="flat-sec" id="{{ b.heading | striptags | slugify }}"><h2>{{ b.heading | safe }}</h2>{{ b.html | priceTokens | statTokens | safe }}</section>
+  {%- set _clipSlug = '' %}{% if permalink == '/graeme/index.html' %}{% for _gc in graemeClips %}{% if _gc.heading == b.heading %}{% set _clipSlug = _gc.slug %}{% endif %}{% endfor %}{% endif %}
+  <section class="flat-sec" id="{{ b.heading | striptags | slugify }}"><h2>{% if _clipSlug %}<a href="/graeme/{{ _clipSlug }}/">{{ b.heading | safe }}</a>{% else %}{{ b.heading | safe }}{% endif %}</h2>{{ b.html | priceTokens | statTokens | safe }}</section>
     {%- elif b.type == "cta" %}
   <div class="flat-end">{% for a in b.actions %}<a class="btn-round-add" href="{{ a.href }}">{{ a.label }}</a>{% endfor %}</div>
     {%- endif %}
