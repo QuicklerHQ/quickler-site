@@ -1,6 +1,6 @@
 {
  "source": "UptimeRobot, checked every 5 minutes",
- "updated": 1795730821,
+ "updated": 1795946821,
  "parts": [
   {
    "name": "The app and report links",
@@ -44,7 +44,7 @@
     },
     {
      "label": "3 months",
-     "pct": "99.98"
+     "pct": "99.99"
     }
    ]
   }
