@@ -307,6 +307,26 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("pages/custom.html");
   eleventyConfig.addPassthroughCopy("pages/dpa.html");
 
+  // Video structured data hygiene (30 Nov 2026, Search Console "No video indexed"):
+  // Google wants uploadDate as full ISO 8601 with a timezone, so a bare YYYY-MM-DD
+  // is completed here for every page. The /graeme/ list and transcript pages hold
+  // many films and no watch page of their own; their VideoObjects are dropped so
+  // each film is described once, on its own /graeme/<slug>/ page.
+  eleventyConfig.addTransform("videoLdHygiene", function (content) {
+    const out = this.page && this.page.outputPath;
+    if (!out || !out.endsWith(".html")) return content;
+    let c = content.replace(/("uploadDate"\s*:\s*")(\d{4}-\d\d-\d\d)(")/g, "$1$2T09:00:00+00:00$3");
+    if (/_site\/graeme\/(index|transcript\/index)\.html$/.test(out)) {
+      c = c.replace(/<script type="application\/ld\+json">[^<]*"VideoObject"[^<]*<\/script>/g, "");
+    }
+    return c;
+  });
+  eleventyConfig.addFilter("isoSeconds", (d) => {
+    const m = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?$/.exec(d || "");
+    return m ? Math.round((+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0)) : 0;
+  });
+  eleventyConfig.addFilter("clip", (t, n) => (t.length > n ? t.slice(0, n - 1).trimEnd() + "\u2026" : t));
+
   return {
     dir: {
       input: "src",

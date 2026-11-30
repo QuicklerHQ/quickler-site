@@ -24,29 +24,28 @@
   "@type": "VideoObject",
   "name": v.title,
   "description": v.description,
-  "thumbnailUrl": [site.domain + v.poster],
+  "thumbnailUrl": [v.poster if v.poster.startsWith("http") else site.domain + v.poster],
   "uploadDate": v.uploadDate,
   "duration": v.duration,
-  "contentUrl": site.domain + v.video,
+  "contentUrl": v.video if v.video.startsWith("http") else site.domain + v.video,
   "embedUrl": site.domain + v.page,
   "transcript": v.transcript | join("\n\n")
 } %}
 <script type="application/ld+json">{{ ld | dump | safe }}</script>
 <div class="card fx-page">
   <h1 class="site-home-h2" style="font-size:2rem">{{ v.feature.heading }}</h1>
+  <div class="fx-video">{{ videoPlayer(v.video, v.poster, v.title, v.slug) }}</div>
   {%- for p in v.feature.intro %}
   <p class="site-words">{{ p | safe }}</p>
   {%- if loop.first and v.slug in ["your-sentences", "usual-answers", "forgot-something", "build-your-own-check", "coshh-assessments", "your-own-layout"] %}
   <p><a href="{{ site.signupUrl }}" class="btn btn-primary">Start free trial</a></p>
   {%- endif %}
   {%- endfor %}
-  <div class="fx-video">{{ videoPlayer(v.video, v.poster, v.title, v.slug) }}</div>
   {%- if v.shorts %}
   <h2 class="site-home-h2 fx-h2">Short clips</h2>
   {%- for s in v.shorts %}
   <h3 class="site-home-h2" style="font-size:1.05rem;margin-top:18px">{{ s.title }}</h3>
   <div class="qp-wrap qp-upright" data-qp><video src="{{ s.video }}" poster="{{ s.poster }}" preload="none" playsinline controls aria-label="{{ v.title }}: {{ s.title }}"></video></div>
-  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "VideoObject", "name": v.title + ": " + s.title, "description": s.description, "thumbnailUrl": [s.poster], "uploadDate": s.uploadDate, "duration": s.duration, "contentUrl": s.video, "embedUrl": site.domain + v.page} | dump | safe }}</script>
   {%- endfor %}
   {%- endif %}
   <h2 class="site-home-h2 fx-h2">Transcript</h2>

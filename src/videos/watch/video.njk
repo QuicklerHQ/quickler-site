@@ -21,21 +21,21 @@
   "@type": "VideoObject",
   "name": v.title,
   "description": v.description,
-  "thumbnailUrl": [site.domain + v.poster],
+  "thumbnailUrl": [v.poster if v.poster.startsWith("http") else site.domain + v.poster],
   "uploadDate": v.uploadDate,
   "duration": v.duration,
-  "contentUrl": site.domain + v.video,
+  "contentUrl": v.video if v.video.startsWith("http") else site.domain + v.video,
   "embedUrl": site.domain + "/videos/" + v.slug + "/",
   "transcript": v.transcript | join("\n\n")
 } %}
 <script type="application/ld+json">{{ ld | dump | safe }}</script>
 <div class="card">
   <h1 class="site-home-h2" style="font-size:2rem">{{ v.title }}</h1>
+  <div class="fx-video">{{ videoPlayer(v.video, v.poster, v.title, v.slug) }}</div>
   <p class="site-words">{{ v.summary }}</p>
   {%- if v.more %}
   <p class="site-words">{{ v.more }}</p>
   {%- endif %}
-  <div class="fx-video">{{ videoPlayer(v.video, v.poster, v.title, v.slug) }}</div>
   <h2 class="site-home-h2" style="font-size:1.2rem;margin-top:24px">Chapters</h2>
   <ul>
   {%- for c in v.chapters %}
