@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Response>
-  <Dial timeout="20" action="https://quickler.co/twiml/dundee-voicemail.xml" method="GET">+447946608293</Dial>
+  <Dial timeout="20" record="record-from-answer-dual" trim="trim-silence" action="https://quickler.co/twiml/dundee-voicemail.xml" method="GET">+447946608293</Dial>
 </Response>
