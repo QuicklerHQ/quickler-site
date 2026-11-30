@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Response>
-  <Dial timeout="20" action="https://quickler.co/twiml/dundee-voicemail.xml" method="GET">+447946608293</Dial>
+  <Gather numDigits="1" timeout="6" action="https://quickler.co/twiml/dundee-connect.xml" method="GET">
+    <Say voice="Polly.Amy" language="en-GB">Thanks for calling Quickler. Press 1 to be put through.</Say>
+  </Gather>
+  <Hangup/>
 </Response>
