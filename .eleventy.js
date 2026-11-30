@@ -55,6 +55,7 @@ module.exports = function (eleventyConfig) {
     // though they are not formally noindexed.
     const skipSlug = new Set([
       "demo", "custom", "process", "process-detail", "products", "about-detail",
+      "about-old",
     ]);
     return api.getAll()
       .filter((p) => {
