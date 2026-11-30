@@ -1,0 +1,104 @@
+{#- The prod Record page's own markup, copied from what https://app.quickler.co/demo renders
+    (quickler-dashboard src/templates/workflow/_record_head.html and _submission_module.html,
+    30 Nov 2026, Philip: "just copy the code"). Only the words change; its styles are
+    /appui/record.css, a straight copy. App-only controls (share, download, Copy, edit) are
+    left out because they do nothing here. -#}
+
+{% macro head(check, day, time, who) -%}
+    <div class="sh-head">
+      <div class="sh-meta">
+        <h1 class="meta sh-line" style="margin:0;font:inherit;"><span class="sh-l-name">{{ check }}</span><span class="sh-l-sep"> &middot; </span><span class="sh-l-row"><span class="sh-l-when"><span class="sh-w-day">{{ day }}</span>{% if time %}<span class="sh-w-sep">, </span><span class="sh-w-time">{{ time }}</span>{% endif %}</span><span class="sh-l-sep"> &middot; </span><span class="sh-l-who">{{ who }}</span></span></h1>
+      </div>
+    </div>
+{%- endmacro %}
+
+{% macro titleCard(title, sub, locationHtml) -%}
+    <div class="card" style="margin-bottom:14px;">
+      <div style="display:flex;align-items:stretch;gap:16px;flex-wrap:wrap;">
+        <div style="flex:1 1 55%;min-width:180px;">
+          <div{% if locationHtml %} style="padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--line,#e2e6ef);"{% endif %}>
+<div class="sm-rt-wrap" data-url="">
+  <div class="sm-rt-view" style="display:flex;align-items:center;gap:8px;min-width:0;">
+    <span style="min-width:0;line-height:1.25;overflow-wrap:anywhere;"><span class="sm-rt-text" style="font-weight:700;font-size:1.3rem;line-height:1.25;color:var(--ink,#0d1a3a);min-width:0;overflow-wrap:anywhere;">{{ title }}</span><span class="sm-rt-shared" style="display:block;font-weight:600;font-size:0.95rem;color:var(--ink-soft,#6b7280);">{{ sub | safe }}</span></span>
+  </div>
+</div>
+          </div>
+          {%- if locationHtml %}
+          <div style="font-size:0.78rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:var(--ink-soft,#6b7280);margin-bottom:6px;">Location</div>
+<div style="display:flex;align-items:stretch;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+<div style="flex:0 1 auto;min-width:0;">
+{{ locationHtml | safe }}
+</div>
+</div>
+          {%- endif %}
+        </div>
+      </div>
+    </div>
+{%- endmacro %}
+
+{#- items: list of HTML strings. An item that is one link is the app's own link row; an item with
+    words and links is the same row with the links inside it. -#}
+{% macro todo(items) -%}
+  <div class="card sm-score-card" style="margin-bottom:14px;">
+    <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+      <div class="sm-score-verdict" style="flex:1;min-width:0;">
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <h2 style="font-size:1.35rem;margin:0;font-weight:700;color:#b91c1c;">&#9888; To do list</h2>
+        </div>
+      </div>
+      <div class="sm-score-tiles" style="display:flex;gap:10px;flex-shrink:0;align-items:stretch;">
+        <div class="sm-score-tile" style="display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6px 12px;border-radius:10px;border:1.5px solid #b91c1c;">
+          <div style="font-size:1.05rem;font-weight:700;line-height:1;color:#b91c1c;">{{ items | length }}</div>
+        </div>
+      </div>
+    </div>
+    <div class="sm-todo-body" style="display:block;margin-top:16px;padding-top:14px;border-top:1px solid rgba(185,28,28,0.18);">
+      <div class="sm-issues-list">
+        {%- for it in items %}
+        <div class="sm-issue-row">
+        {%- if it.href %}
+        <a class="sm-issue-item" href="{{ it.href }}"{% if it.ext %} target="_blank" rel="noopener"{% endif %}>
+          <span class="sm-issue-label">{{ it.html | safe }}</span>
+        </a>
+        {%- else %}
+        <div class="sm-issue-item" style="cursor:default;">
+          <span class="sm-issue-label">{{ it.html | safe }}</span>
+        </div>
+        {%- endif %}
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+{%- endmacro %}
+
+{#- rows: [{ q, a, note }] ; a and note are the answer's words (HTML allowed: links, line breaks
+    as real new lines, which the app's pre-wrap keeps). -#}
+{% macro answers(rows) -%}
+  <div class="card">
+    <div class="sm-answers-scroll">
+    <table class="sm-answers" style="width:100%;border-collapse:collapse;font-size:0.9rem;table-layout:fixed;">
+      <colgroup>
+        <col style="width:40%;"><col style="width:60%;">
+      </colgroup>
+      <tbody>
+        {%- for r in rows %}
+          <tr{% if r.id %} id="{{ r.id }}"{% endif %} class="sm-answer-row" style="border-bottom:1px solid rgba(0,0,0,0.06);">
+            <td class="sm-d0" colspan="2" style="padding:8px 8px 8px 8px;vertical-align:top;">
+              <div class="sm-answer-q" style="display:flex;align-items:baseline;gap:10px;color:var(--ink,#0d1a3a);font-size:0.92rem;font-weight:500;opacity:1.0;">
+                <h2 style="flex:1 1 auto;min-width:0;margin:0;font:inherit;">{{ r.q | safe }}</h2>
+              </div>
+              <div class="sm-answer-v" style="margin-top:2px;max-width:80%;margin-left:auto;overflow-wrap:anywhere;color:var(--ink-soft,#6b7280);font-size:0.85rem;text-align:right;">
+              <div class="sm-longval sm-prose-answer" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;white-space:pre-wrap;">{{ r.a | safe }}</div>
+              {%- if r.note %}
+              <div class="sm-longval sm-note-text" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;white-space:pre-wrap;">{{ r.note | safe }}</div>
+              {%- endif %}
+              </div>
+            </td>
+          </tr>
+        {%- endfor %}
+      </tbody>
+    </table>
+    </div>
+  </div>
+{%- endmacro %}

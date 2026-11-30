@@ -1,33 +1,64 @@
 ---json
 {
-  "layout": "layouts/story.njk",
+  "layout": "layouts/record.njk",
   "permalink": "/reliable/index.html",
-  "appMode": "record",
-  "recordQA": "How we keep it running",
-  "hero": {
-    "eyebrow": "Reliable",
-    "heading": "Small. Reliable. Here to stay.",
-    "lede": "Quickler is a small company. We are honest about that. Here is what we do so your reports are there when you need them.",
-    "actions": [ { "label": "Try Quickler free for 14 days", "href": "https://app.quickler.co/signup" }, { "label": "Email Philip", "href": "mailto:philipross@quickler.co" } ]
+  "rec": {
+    "check": "Reliable",
+    "day": "Quickler Ltd",
+    "who": "Philip Ross",
+    "title": "Small. Reliable. Here to stay.",
+    "sub": "Quickler is a small company. We are honest about that. Here is what we do so your reports are there when you need them.",
+    "todo": [
+      {
+        "html": "<a href=\"https://app.quickler.co/signup\">Try Quickler free for 14 days</a>."
+      },
+      {
+        "html": "Questions? <a href=\"mailto:philipross@quickler.co\">Email Philip</a>."
+      }
+    ],
+    "rows": [
+      {
+        "q": "Who are you dealing with?",
+        "a": "A real company",
+        "note": "Quickler Ltd is registered in Scotland, company number SC882439, and registered with the Information Commission (formerly the ICO), ZC124993. It is run by its founder, Philip Ross. Email him and he reads it."
+      },
+      {
+        "q": "Who owns Quickler?",
+        "a": "We do",
+        "note": "Quickler is entirely bootstrapped. No investors, no debt, and nearly profitable. Nobody can tell us to sell up or cut corners."
+      },
+      {
+        "q": "Am I locked in?",
+        "a": "No",
+        "note": "You pay monthly. There is no annual contract. If you leave, you can download every Record first, and we delete our copy."
+      },
+      {
+        "q": "Where does my data live?",
+        "a": "Finland, EU",
+        "note": "Quickler runs on Hetzner servers in Finland. Every service we use is named in our <a href=\"/pages/privacy.html\">privacy policy</a>."
+      },
+      {
+        "q": "What if a server fails?",
+        "a": "Backed up",
+        "note": "The database is copied to separate storage about every 60 seconds, so we can put it back to any minute in the last 7 days. A locked copy is kept every month for 12 months, and nobody can change or delete it. Photos and voice notes are copied every night."
+      },
+      {
+        "q": "Who is watching it?",
+        "a": "Always on",
+        "note": "The app is checked every 5 minutes, the security certificates every hour, and errors are reported as they happen. If something breaks, we get an alert straight away."
+      },
+      {
+        "q": "What if I lose signal on site?",
+        "a": "Nothing lost",
+        "note": "What happens when you're on a plane and send a few messages in the air? It's just the same with Quickler: when you get signal back, it all happens at once."
+      },
+      {
+        "q": "How big are you?",
+        "a": "Small",
+        "note": "[[stat:records]] Records and over [[stat:messages]] WhatsApp messages so far. We are small, and we are starting here."
+      }
+    ]
   },
-  "blocks": [
-    { "type": "prose", "heading": "Who are you dealing with?", "answer": "A real company",
-      "html": "<p>Quickler Ltd is registered in Scotland, company number SC882439, and registered with the Information Commission (formerly the ICO), ZC124993. It is run by its founder, Philip Ross. Email him and he reads it.</p>" },
-    { "type": "prose", "heading": "Who owns Quickler?", "answer": "We do",
-      "html": "<p>Quickler is entirely bootstrapped. No investors, no debt, and nearly profitable. Nobody can tell us to sell up or cut corners.</p>" },
-    { "type": "prose", "heading": "Am I locked in?", "answer": "No",
-      "html": "<p>You pay monthly. There is no annual contract. If you leave, you can download every Record first, and we delete our copy.</p>" },
-    { "type": "prose", "heading": "Where does my data live?", "answer": "Finland, EU",
-      "html": "<p>Quickler runs on Hetzner servers in Finland. Every service we use is named in our <a href=\"/pages/privacy.html\">privacy policy</a>.</p>" },
-    { "type": "prose", "heading": "What if a server fails?", "answer": "Backed up",
-      "html": "<p>The database is copied to separate storage about every 60 seconds, so we can put it back to any minute in the last 7 days. A locked copy is kept every month for 12 months, and nobody can change or delete it. Photos and voice notes are copied every night.</p>" },
-    { "type": "prose", "heading": "Who is watching it?", "answer": "Always on",
-      "html": "<p>The app is checked every 5 minutes, the security certificates every hour, and errors are reported as they happen. If something breaks, we get an alert straight away.</p>" },
-    { "type": "prose", "heading": "What if I lose signal on site?", "answer": "Nothing lost",
-      "html": "<p>What happens when you're on a plane and send a few messages in the air? It's just the same with Quickler: when you get signal back, it all happens at once.</p>" },
-    { "type": "prose", "heading": "How big are you?", "answer": "Small",
-      "html": "<p>[[stat:records]] Records and over [[stat:messages]] WhatsApp messages so far. We are small, and we are starting here.</p>" }
-  ],
   "seo": {
     "title": "Reliable | Quickler",
     "description": "How Quickler keeps your reports safe and running: EU servers, backups every minute, monitoring, monthly billing with no lock-in, and a founder you can email.",
@@ -36,3 +67,14 @@
   }
 }
 ---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{%- set rows = [] %}{% for r in rec.rows %}{% set rows = (rows.push({ q: r.q, a: r.a, note: (r.note | statTokens) }), rows) %}{% endfor %}
+{{ head(rec.check, rec.day, "", rec.who) }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard(rec.title, rec.sub) }}
+
+{{ todo(rec.todo) }}
+
+{{ answers(rows) }}
+</div>

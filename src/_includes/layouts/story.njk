@@ -444,29 +444,7 @@
   </div>
   {%- endif %}
 
-  {%- if recordQA and blocks and blocks | length %}
-  {#- Info page as a filled-in Record (Philip 30 Nov 2026): every block is one question row of the Record, the
-      heading as the question and the words as the answer, all open. Same markup as the guide rows below. -#}
-  <div class="card">
-    <div class="sm-answers-scroll">
-    <details class="sm-section-group" open>
-      <summary class="site-sec-head"><span class="sm-group-label">{{ recordQA }}</span></summary>
-      <table class="sm-normal-tab" style="width:100%;border-collapse:collapse;font-size:0.9rem;table-layout:fixed;"><tbody>
-      {%- for b in blocks %}{% if b.type != 'cta' %}
-        <tr class="sm-answer-row" style="border-bottom:1px solid rgba(0,0,0,0.06);">
-          <td class="sm-d1" style="padding:8px 32px 8px 32px;vertical-align:top;">
-            <div class="sm-answer-q" style="display:flex;align-items:baseline;gap:10px;color:var(--ink,#0d1a3a);font-size:0.85rem;font-weight:500;opacity:0.95;"><h3 class="site-q">{{ (b.heading or b.eyebrow or 'More') | safe }}</h3></div>
-            <div class="sm-answer-v" style="margin-top:2px;overflow-wrap:anywhere;color:var(--ink-soft,#6b7280);font-size:0.85rem;">
-              <div class="sm-longval sm-prose-answer site-answer" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;">{% if b.answer %}<p><strong>{{ b.answer }}</strong></p>{% endif %}{{ blockBody(b, site.domain) }}</div>
-            </div>
-          </td>
-        </tr>
-      {%- endif %}{% endfor %}
-      </tbody></table>
-    </details>
-    </div>
-  </div>
-  {%- elif blocks and blocks | length %}
+  {%- if blocks and blocks | length %}
   <div class="card">
   {%- for b in blocks %}
     <details class="sm-section-group" open>

@@ -1,26 +1,7 @@
 ---json
 {
-  "layout": "layouts/story.njk",
+  "layout": "layouts/record.njk",
   "permalink": "/pages/help/getting-started.html",
-  "bodyClass": "page-story",
-  "hero": {
-    "eyebrow": "How to sign up",
-    "heading": "From signup to first report.",
-    "lede": "Try it on your own next walk. Sign up, build a Check, add your own number, and get your first report. Your team can come later.",
-    "actions": [
-      {
-        "label": "Message us",
-        "href": "/pages/help/#contact-form-section",
-        "style": "btn-primary"
-      },
-      {
-        "label": "All guides",
-        "href": "/pages/help/",
-        "style": "btn-secondary"
-      }
-    ]
-  },
-  "seoBody": "",
   "seo": {
     "title": "Help: Getting started | Quickler",
     "description": "How to sign up to Quickler, name your firm, build your first Check, add a person and get your first report.",
@@ -35,21 +16,24 @@
     "hasMetaTitle": false,
     "lang": "en",
     "jsonld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"TechArticle\",\n  \"headline\": \"Getting started with Quickler\",\n  \"description\": \"How to sign up to Quickler, name your firm, build your first Check, add a person and get your first report.\",\n  \"url\": \"https://quickler.co/pages/help/getting-started.html\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Philip Ross\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Quickler Ltd\"\n  }\n}"
-  },
-  "scripts": [
-    "/js/analytics-events.js"
-  ],
-  "articlePanels": [
-    {
-      "kind": "takeaways",
-      "heading": "To do list",
-      "html": "<ul><li><strong>Sign up with your mobile number.</strong> Go to app.quickler.co/signup and enter your mobile number. Quickler messages it on WhatsApp. Then add your email and a password of at least 10 characters.</li><li><strong>Name your firm.</strong> Set your trading name. It goes on every report.</li><li><strong>Build a Check.</strong> A Check is a set of questions and the report they make. Start with 4 to 6 questions. Job reference, place, photos, Faults, sign-off.</li><li><strong>Try it on your own phone.</strong> Click Add on Contacts and enter your own name and mobile number. You get a hello in WhatsApp. When you reply, send yourself the Check. Walk round, say done, and Quickler writes a web report and emails it to you.</li></ul>"
-    },
-    {
-      "kind": "default",
-      "heading": "Your first week",
-      "html": "<h3>Start small. Then grow.</h3><p>Day 1: sign up, build one Check, add your own number. Days 2 and 3: run it on your next real walk. Fix the questions from the PDF. Once you like it, add your team. That step is optional and can wait as long as you like.</p>"
-    }
-  ]
+  }
 }
 ---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("How to sign up", "Quickler guide", "", "Philip Ross") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("From signup to first report", "Try it on your own next walk. Your team can come later.") }}
+
+{{ todo([
+  { html: 'Sign up with your mobile number at <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler messages it on WhatsApp. Then add your email and a password of at least 10 characters.' },
+  { html: 'Name your firm. Set your trading name. It goes on every report.' },
+  { html: 'Build a Check. A Check is a set of questions and the report they make. Start with 4 to 6 questions: job reference, place, photos, Faults, sign-off.' },
+  { html: 'Try it on your own phone. Click Add on Contacts and enter your own name and mobile number. You get a hello in WhatsApp. When you reply, send yourself the Check. Walk round, say done, and Quickler writes a web report and emails it to you.' }
+]) }}
+
+{{ answers([
+  { q: "Your first week", a: "Start small. Then grow.", note: "Day 1: sign up, build one Check, add your own number.\nDays 2 and 3: run it on your next real walk. Fix the questions from the PDF.\nOnce you like it, add your team. That step is optional and can wait as long as you like." },
+  { q: "Stuck?", a: '<a href="/pages/help/#contact-form-section">Message us</a>, or see <a href="/pages/help/">all guides</a>.' }
+]) }}
+</div>

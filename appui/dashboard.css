@@ -84,15 +84,20 @@
      "Company name": closed it reads "Edit company name", open it is grey. */
   .settings-firm-title { overflow-wrap: anywhere; }
   .settings-firm-name[data-blank="1"] { text-transform: lowercase; }
-  .wfo-group-head[aria-expanded="true"] .settings-firm-edit { display: none; }
-  .wfo-group-head[aria-expanded="true"] .settings-firm-name[data-blank="1"] { text-transform: none; color: var(--ink-soft); font-weight: 400; }
+  .wfo-group-head[data-open="true"] .settings-firm-edit { display: none; }
+  .wfo-group-head[data-open="true"] .settings-firm-name[data-blank="1"] { text-transform: none; color: var(--ink-soft); font-weight: 400; }
   .settings-firm-name .wf-title-pen { display: none; }
-  .wfo-group-head[aria-expanded="true"] .settings-firm-name .wf-title-pen { display: inline-block; }
+  .wfo-group-head[data-open="true"] .settings-firm-name .wf-title-pen { display: inline-block; }
+  /* Open, the name is the pink box on a click: the pink cue on hover, as the
+     Record page's editable words (record_look.css .q-label:hover). */
+  .wfo-group-head[data-open="true"] .settings-firm-name { cursor: text; outline: 1.5px solid transparent; outline-offset: 3px; border-radius: 3px; }
+  .wfo-group-head[data-open="true"] .settings-firm-name:hover { outline-color: rgba(244, 63, 140, 0.45); }
   .settings-firm-title input.wf-name-input { width: min(100%, 320px); }
-  /* Sign out: a normal button at the bottom right, not a full-width card. */
+  /* Sign out: a quiet text link at the bottom right, not a button (Philip 23 Nov 2026: "we should fix that"; restyle only, same control and click-twice behaviour). */
   .settings-signout { display: flex; justify-content: flex-end; margin: 28px 0 0; }   /* lower down (Philip 2 Nov 2026: "move this lower down") */
-  .settings-signout .btn-round-add { padding: 6px 16px; }
-  .settings-signout .btn-round-add.signout-armed { color: #1d4ed8; background: rgba(29,78,216,0.10); border-color: rgba(29,78,216,0.35); }
+  .settings-signout .signout-quiet { font-size: 0.85rem; font-weight: 400; color: var(--text-muted, #6b7280); text-decoration: none; background: none; border: 0; padding: 4px 2px; cursor: pointer; }
+  .settings-signout .signout-quiet:hover { color: var(--heading); text-decoration: underline; }
+  .settings-signout .signout-quiet.signout-armed { color: #1d4ed8; text-decoration: underline; }
   .settings-tile { padding: 18px 22px; margin-bottom: 14px; box-sizing: border-box; width: 100%; }
   .settings-tile-label { font-size: 1rem; font-weight: 700; color: var(--heading); margin: 0 0 8px; }
   .settings-tile-link {
@@ -154,7 +159,7 @@
   .wf-card.wf-expanded .wf-title-pen { display: inline-block; }
   .wf-title-pen:hover, .wf-title-pen:focus { opacity: 1; }
   .wf-title-row:focus { outline: none; }
-  .wf-title-row:focus-visible { outline: 2px solid var(--accent, #2f6bff); outline-offset: 2px; border-radius: 6px; }
+  .wf-title-row:focus-visible { outline: 2px solid var(--ink, #0d1a3a); outline-offset: 2px; border-radius: 6px; }
   input.wf-name-input[type="text"], input.wf-name-input[type="text"]:focus {
     font: inherit; font-weight: 700; font-size: 1.2rem; color: var(--heading);
     width: 100%; min-width: 0; box-sizing: border-box; height: auto; margin: 0; user-select: text;
@@ -163,20 +168,35 @@
   /* The name and its activity line stack, and together take the space the
      name alone used to (Philip 2026-09-24). */
   .wf-name-block { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
-  .wf-name-co { font-weight: 700; }
-  .wf-name-kind { font-weight: 500; }
   /* Small and faded, in its own proportions (lab 29 Oct 2026: it showed as
      a squashed blue bar). Both sides auto under a max box keep the image's
      own shape in every browser, without leaning on object-fit; it never
      stretches to the row or shrinks out of shape. */
-  .wf-tile-logo { display: block; flex: 0 0 auto; align-self: center; height: auto; width: auto;
+  .wf-tile-logo { display: block; flex: 0 1 auto; align-self: center; height: auto; width: auto;
     max-height: 30px; max-width: 90px; min-width: 0; object-fit: contain; opacity: 0.85; border: 0; }
   /* The logo's slot at the start of the line, only on a Check that has a
      logo; a Check with none starts its name at the edge as normal (Philip
      31 Oct 2026: "surely if there is no logo then it should just go
      normal?"). */
-  .wf-tile-logo-slot { display: none; }
-  .wf-tile-logo-slot:has(.wf-tile-logo) { display: flex; align-items: center; flex: 0 0 auto; align-self: center; }
+  /* Every title starts at the same x (Philip 13 Nov 2026, redone in CSS alone
+     24 Nov: "whatever image pushes the word the most over, they all line up to
+     that"). .wf-list is a two-column grid, logo column | the rest; the column is
+     as wide as the widest slot among the Checks shown (a hidden Check does not
+     count), and each tile's card and title row take both columns through
+     subgrid. The slot is drawn empty on a Check with no logo, so it lines up too.
+     Logos sit at the left of the column and keep their own size. */
+  .wf-list { display: grid; grid-template-columns: max-content minmax(0, 1fr); }
+  .wf-list > .wf-card { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; }
+  .wf-list > .wf-card > * { grid-column: 1 / -1; }
+  .wf-list > .wf-card > .wf-title-row { display: grid; grid-template-columns: subgrid; gap: 0; align-items: center; }
+  .wf-tile-logo-slot { grid-column: 1; display: flex; align-items: center; justify-content: center; min-width: 0; overflow: hidden; }
+  /* 26 Nov 2026 (Philip: "make workflow images auto centre in the space they have available so they all look good"): each logo is centred both ways in the shared logo column, own proportions, never stretched. */
+  .wf-tile-logo-slot > .wf-tile-logo { margin: auto; }
+  .wf-tile-logo-slot:has(.wf-tile-logo) { margin-right: 10px; }
+  /* 25 Nov 2026: a Check with no logo starts at the left margin; only logo Checks share the column. */
+  .wf-list > .wf-card > .wf-title-row:not(:has(.wf-tile-logo)) > .wf-tile-logo-slot { display: none; }
+  .wf-list > .wf-card > .wf-title-row:not(:has(.wf-tile-logo)) > .wf-title-rest { grid-column: 1 / -1; }
+  .wf-title-rest { grid-column: 2; min-width: 0; display: flex; align-items: center; gap: 10px; }
   /* WHEN, LEFT OF THE CHEVRON (Philip 31 Oct 23:03): Today / Yesterday /
      weekday / date on the title's line, just before the chevron, level with
      both, small and soft grey. In the row's flow, so a long title gives way
@@ -190,6 +210,16 @@
      closed tile keeps its height and the freed space splits above and below. */
   .wf-name-block { justify-content: center; min-height: 45px; }
   .wf-name-block .wf-name { flex: 0 0 auto; }
+  .wf-name-block .wf-name { min-width: 0; overflow-wrap: break-word; }
+  /* Phone width (14 Nov 2026): the column is capped so a wide logo cannot squeeze
+     the title into a letter-by-letter column; logos scale down inside it. Wider
+     screens keep the shared line-up. */
+  @media (max-width: 600px) {
+    /* 96px = 64px of logo + the card's 22px left padding + the 10px gap, since the
+       subgrid's first column also carries the card's padding. */
+    .wf-list { grid-template-columns: fit-content(96px) minmax(0, 1fr); }
+    .wf-tile-logo-slot > .wf-tile-logo { max-width: 100%; }
+  }
   .wf-activity-faults { color: #b91c1c; font-weight: 600; }
   .wf-expand-chevron { opacity: 0.45; transition: transform 0.2s; flex-shrink: 0; }
   .wf-card.wf-expanded .wf-expand-chevron { transform: rotate(180deg); }
@@ -622,10 +652,10 @@
      viewport; an explicit top offset gives the same breathing room as the
      sides. */
   .modal-dialog {
-    border: none; border-radius: 20px; padding: 0; max-width: 660px; width: 94vw;
+    border: none; border-radius: 20px; padding: 0; max-width: 660px; width: calc(94 * var(--vw, 1vw));
     box-shadow: 0 8px 48px rgba(13,26,58,0.2);
     position: fixed; inset: 0; margin: auto;
-    max-height: calc(100vh - 96px);
+    max-height: calc(calc(100 * var(--vh, 1vh)) - 96px);
     height: fit-content; background: var(--surface-card);
   }
   .modal-dialog::backdrop { background: rgba(0,0,0,0.36); }
@@ -650,7 +680,7 @@
   /* THE SCHEDULE WINDOW FITS THE SCREEN (click-through 3 Nov 2026, 1440 x 900:
      Save was half cut off). It scrolls inside itself and Save stays in view
      at the foot of the window. */
-  #sched-modal { max-height: calc(100vh - 32px); overflow-y: auto; }
+  #sched-modal { max-height: calc(calc(100 * var(--vh, 1vh)) - 32px); overflow-y: auto; }
   #sched-modal .modal-box { padding-bottom: 0; }
   #sched-modal .modal-btn-row {
     position: sticky; bottom: 0; z-index: 2; margin-top: 12px; padding: 12px 0 20px;
@@ -1033,12 +1063,13 @@
     .wf-settings-row { grid-template-columns: 1fr; gap: 6px; }
     .wf-settings-col { align-items: flex-start; text-align: left; padding: 6px 0; }
     .wf-bottom-bar { flex-wrap: wrap; gap: 8px; }
-    .wf-title-row { flex-wrap: wrap; gap: 6px; }
+    .wf-title-rest { flex-wrap: wrap; gap: 6px; }
+    .wf-tile-logo-slot:has(.wf-tile-logo) { margin-right: 6px; }
     .wf-name, input.wf-name-input[type="text"], input.wf-name-input[type="text"]:focus { font-size: 1.05rem; }
     /* Phone width: the title may take two lines, the 42px the name and the
        line under it used to share. */
     .wf-name-block { min-height: 42px; }
-    .wf-name-block .wf-name { flex: 0 0 auto; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+    .wf-name-block .wf-name { flex: 0 0 auto; }
     .wf-action-group { flex-wrap: wrap; }
     /* Dashboard sidebar stacks below main content (already handled at 720px but reinforce) */
     .dash-main { grid-template-columns: 1fr; }
@@ -1093,7 +1124,7 @@
          Uniform so every control reaches a comfortable, consistent tap size.
          Padding proportional (em), so it tracks the label. Fluid clamp keeps it
          scaling gently with the viewport rather than a hard jump. */
-      font-size: clamp(0.9rem, 0.82rem + 0.4vw, 1.05rem) !important;
+      font-size: clamp(0.9rem, 0.82rem + calc(0.4 * var(--vw, 1vw)), 1.05rem) !important;
       padding-block: 0.55em !important;
       padding-inline: 0.95em !important;
       white-space: nowrap;          /* a button label never wraps mid-word */
@@ -1412,11 +1443,11 @@
     #edit-firm-modal.modal-dialog {
       /* Sit in the UPPER THIRD of the screen so the on-screen keyboard (which
          rises from the bottom) never covers the popup or its inputs. Top offset
-         ~8vh puts the dialog comfortably in the top third rather than jammed to
+         ~calc(8 * var(--vh, 1vh)) puts the dialog comfortably in the top third rather than jammed to
          the very edge. */
-      inset: 8vh 0 auto 0;
-      margin: max(8vh, env(safe-area-inset-top, 0px)) auto 0;
-      max-height: 78vh;
+      inset: calc(8 * var(--vh, 1vh)) 0 auto 0;
+      margin: max(calc(8 * var(--vh, 1vh)), env(safe-area-inset-top, 0px)) auto 0;
+      max-height: calc(78 * var(--vh, 1vh));
       overflow-y: auto;
     }
 
@@ -1524,3 +1555,52 @@
 /* Inside the Settings Billing tile the Billing page's cards take the tile's
    full width, not the page's 640px (lab look, 2 Nov 2026). */
 #billing-body .wf-card { max-width: none !important; }
+
+/* A client account's tile on Home (Philip 23 Nov 2026: "white writing on a
+   black background", inverted from the Check tiles). Same tile, same opening;
+   only the colours turn over. dashboard/_client_tiles.html. */
+.wf-card.wf-client-card { background: #111318; border-color: #111318; color: #fff; }
+.wf-card.wf-client-card:hover { box-shadow: 0 4px 18px rgba(13,26,58,0.22); }
+.wf-card.wf-client-card .wf-name,
+.wf-card.wf-client-card .q-label { color: #fff; }
+.wf-card.wf-client-card .wf-activity { color: #fff; }
+.wf-card.wf-client-card .wf-meta { color: rgba(255,255,255,0.72); }
+.wf-card.wf-client-card .wf-expand-chevron,
+.wf-card.wf-client-card .wf-chevron { color: #fff; opacity: 0.8; }
+.wf-card.wf-client-card .wf-title-pen { color: #fff; }
+.wf-card.wf-client-card.wf-expanded .wf-name[data-rename-url]:hover { background: rgba(255,255,255,0.10); }
+.wf-card.wf-client-card .wf-chevron-btn:hover { background: rgba(255,255,255,0.14); }
+.wf-card.wf-client-card .wf-questions { border-top-color: rgba(255,255,255,0.22); }
+.wf-card.wf-client-card .q-row { border-bottom-color: rgba(255,255,255,0.14); }
+.wf-card.wf-client-card .wf-bottom-bar .wf-action-group { background: rgba(255,255,255,0.14); }
+.wf-card.wf-client-card .wf-bottom-bar .wf-action-btn { color: #fff; text-decoration: none; }
+.wf-card.wf-client-card .wf-bottom-bar .wf-action-btn:hover,
+.wf-card.wf-client-card .wf-bottom-bar .wf-action-btn:focus-visible { color: #111318; background: #fff; }
+.wf-client-list .wf-card:last-child { margin-bottom: 0; }
+[data-theme="dark"] .wf-card.wf-client-card { border-color: rgba(255,255,255,0.3); }
+
+/* Client logos on the black tiles (Philip 25 Nov 2026): the Check tiles' logo
+   slot, on a small white backing so dark logos show. Inside .wf-list the block
+   is a subgrid, so only tiles with logos share the logo column; no logo, the
+   name starts at the left margin. */
+.wf-client-list { display: grid; grid-template-columns: max-content minmax(0, 1fr); }
+.wf-list > .wf-client-list { grid-column: 1 / -1; grid-template-columns: subgrid; }
+.wf-client-list > .wf-card { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; }
+.wf-client-list > .wf-card > * { grid-column: 1 / -1; }
+.wf-client-list > .wf-card > .wf-title-row { display: grid; grid-template-columns: subgrid; gap: 0; align-items: center; }
+.wf-client-list > .wf-card > .wf-title-row:not(:has(.wf-tile-logo)) > .wf-tile-logo-slot { display: none; }
+.wf-client-list > .wf-card > .wf-title-row:not(:has(.wf-tile-logo)) > .wf-title-rest { grid-column: 1 / -1; }
+.wf-tile-logo.wf-client-logo { background: #fff; border-radius: 6px; padding: 3px; opacity: 1; box-sizing: border-box; }
+@media (max-width: 600px) { .wf-client-list { grid-template-columns: fit-content(96px) minmax(0, 1fr); } }
+
+/* Phone width (25 Nov 2026): a Check title beside a logo wraps between words only.
+   The when-word gives way first (time over date, two short lines) so the title keeps
+   the room; break-word stays as the last resort for one word longer than the column. */
+@media (max-width: 600px) {
+  .wf-title-rest .wf-name-block { flex: 1 1 0; }
+  .wf-title-rest .wf-name { word-break: normal; overflow-wrap: break-word; hyphens: manual; }
+  .wf-title-rest .wf-activity { white-space: normal; flex: 0 0 5.4em; min-width: 5.4em; line-height: 1.25; }
+}
+@media (max-width: 360px) {
+  .wf-list, .wf-client-list { grid-template-columns: fit-content(70px) minmax(0, 1fr); }
+}

@@ -1,0 +1,23 @@
+{#- A site page drawn as a real Quickler Record: the prod Record page's own markup
+    (partials/record.njk) and styles (/appui/record.css, copied from app.quickler.co/demo),
+    inside the site's nav, live banner and footer. Same section and shell as the app's page. -#}
+{%- set appUi = true %}
+{%- set headExtra = '<link rel="stylesheet" href="/appui/record.css?v=' + site.version + '">' %}
+<!DOCTYPE html>
+<html lang="en">
+{% include "partials/head.njk" %}
+<body class="page-app">
+{% include "partials/nav.njk" %}
+<main id="main-content">
+<section class="app-section" style="padding-top:28px;">
+  <div class="shell sm-shell-720">
+  {% include "partials/live-banner.njk" %}
+{{ content | safe }}
+  </div>
+</section>
+</main>
+{% include "partials/footer.njk" %}
+<script src="/js/open-hash.js?v={{ site.version }}" defer></script>
+<script src="/js/analytics-events.js" defer></script>
+</body>
+</html>

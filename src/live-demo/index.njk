@@ -1,6 +1,6 @@
 ---json
 {
-  "layout": "layouts/believe.njk",
+  "layout": "layouts/record.njk",
   "permalink": "/live-demo/index.html",
   "seo": {
     "title": "Live demo every Thursday 12:30 | Quickler",
@@ -10,82 +10,25 @@
   }
 }
 ---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
 {%- set gcal = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Quickler+live+demo&dates=20261203T123000/20261203T125000&ctz=Europe/London&details=" + ("A live demo of Quickler: a real site walk by voice notes and photos on WhatsApp, then the finished report. 10 minutes demo, 10 minutes questions. Join on Google Meet: " + liveDemo.meet) | urlencode + "&location=" + liveDemo.meet | urlencode + "&recur=" + ("RRULE:FREQ=WEEKLY;BYDAY=TH\nEXDATE;TZID=Europe/London:20261224T123000,20261231T123000,20271224T123000,20271231T123000") | urlencode %}
-<div class="site-rec-meta">
-    <div>Live demo</div>
-    <div>Quickler guide · Quickler Ltd</div>
-  </div>
+{{ head("Live demo", "Every Thursday", "12:30", "Philip Ross") }}
 
-  <div class="card site-rec-title" id="top">
-    <h1 class="site-h site-rec-h1">Quickler live demo</h1>
-    <div class="site-rec-ref">Every Thursday, 12:30 to 12:50 UK time. Free. On Google Meet, nothing to install.</div>
-  </div>
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Quickler live demo", "12:30 to 12:50 UK time. Free.", '<a href="' + liveDemo.meet + '" target="_blank" rel="noopener" style="display:block;font-size:0.9rem;font-weight:600;line-height:1.35;color:var(--ink,#0d1a3a);text-decoration:none;">Online<br>Google Meet<br>Nothing to install</a>') }}
 
-  <div class="card site-todo">
-    <div class="site-todo-head"><span class="site-todo-title">To do list</span></div>
-    <div class="sm-issues-list">
-    <div class="site-todo-body"><ul>
-      <li>Add it to your calendar: <a href="{{ gcal }}" target="_blank" rel="noopener">Google Calendar</a> or the <a href="/assets/quickler-live-demo.ics">.ics file</a> for Outlook and Apple.</li>
-      <li>At 12:30 on Thursday, open the Meet link: <a href="{{ liveDemo.meet }}" target="_blank" rel="noopener">Join on Google Meet</a>.</li>
-      <li>Bring a question, or a report you would like to see done this way.</li>
-    </ul></div>
-    </div>
-  </div>
+{{ todo([
+  { html: 'Add it to your calendar: <a href="' + gcal + '" target="_blank" rel="noopener">Google Calendar</a>, or the <a href="/assets/quickler-live-demo.ics">.ics file</a> for Outlook and Apple.' },
+  { html: 'At 12:30 on Thursday, open the Meet link: <a href="' + liveDemo.meet + '" target="_blank" rel="noopener">join on Google Meet</a>.' },
+  { html: 'Bring a question, or a report you would like to see done this way.' }
+]) }}
 
-  <div class="card">
-    <div class="sm-answers-scroll">
-    <details class="sm-section-group" open>
-      <summary class="site-sec-head"><span class="sm-group-label">Questions</span></summary>
-      <table class="sm-normal-tab" style="width:100%;border-collapse:collapse;font-size:0.9rem;table-layout:fixed;"><tbody>
-        <tr class="sm-answer-row" style="border-bottom:1px solid rgba(0,0,0,0.06);">
-          <td class="sm-d1" style="padding:8px 32px 8px 32px;vertical-align:top;">
-            <div class="sm-answer-q" style="display:flex;align-items:baseline;gap:10px;color:var(--ink,#0d1a3a);font-size:0.85rem;font-weight:500;opacity:0.95;"><h3 class="site-q">What is it?</h3></div>
-            <div class="sm-answer-v" style="margin-top:2px;overflow-wrap:anywhere;color:var(--ink-soft,#6b7280);font-size:0.85rem;">
-              <div class="sm-longval sm-prose-answer site-answer" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;"><p>A short live demo of Quickler. You see a real site walk done by voice notes and photos on WhatsApp, then the finished report in the firm's own format.</p></div>
-            </div>
-          </td>
-        </tr>
-        <tr class="sm-answer-row" style="border-bottom:1px solid rgba(0,0,0,0.06);">
-          <td class="sm-d1" style="padding:8px 32px 8px 32px;vertical-align:top;">
-            <div class="sm-answer-q" style="display:flex;align-items:baseline;gap:10px;color:var(--ink,#0d1a3a);font-size:0.85rem;font-weight:500;opacity:0.95;"><h3 class="site-q">When is the next one?</h3></div>
-            <div class="sm-answer-v" style="margin-top:2px;overflow-wrap:anywhere;color:var(--ink-soft,#6b7280);font-size:0.85rem;">
-              <div class="sm-longval sm-prose-answer site-answer" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;"><p><strong data-demo-long>{{ liveDemo.long }}</strong>, 12:30 to 12:50 UK time. It runs every Thursday, except 24 and 31 December.</p></div>
-            </div>
-          </td>
-        </tr>
-        <tr class="sm-answer-row" style="border-bottom:1px solid rgba(0,0,0,0.06);">
-          <td class="sm-d1" style="padding:8px 32px 8px 32px;vertical-align:top;">
-            <div class="sm-answer-q" style="display:flex;align-items:baseline;gap:10px;color:var(--ink,#0d1a3a);font-size:0.85rem;font-weight:500;opacity:0.95;"><h3 class="site-q">Who is it for?</h3></div>
-            <div class="sm-answer-v" style="margin-top:2px;overflow-wrap:anywhere;color:var(--ink-soft,#6b7280);font-size:0.85rem;">
-              <div class="sm-longval sm-prose-answer site-answer" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;"><p>Health and safety consultants, fire risk assessors, and anyone who writes inspection reports.</p></div>
-            </div>
-          </td>
-        </tr>
-        <tr class="sm-answer-row" style="border-bottom:1px solid rgba(0,0,0,0.06);">
-          <td class="sm-d1" style="padding:8px 32px 8px 32px;vertical-align:top;">
-            <div class="sm-answer-q" style="display:flex;align-items:baseline;gap:10px;color:var(--ink,#0d1a3a);font-size:0.85rem;font-weight:500;opacity:0.95;"><h3 class="site-q">What will I see?</h3></div>
-            <div class="sm-answer-v" style="margin-top:2px;overflow-wrap:anywhere;color:var(--ink-soft,#6b7280);font-size:0.85rem;">
-              <div class="sm-longval sm-prose-answer site-answer" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;"><ul><li>A real site walk, done by voice notes and photos on WhatsApp.</li><li>The finished report, in the firm's own format.</li></ul><p>10 minutes of demo, then 10 minutes for your questions.</p></div>
-            </div>
-          </td>
-        </tr>
-        <tr class="sm-answer-row" style="border-bottom:1px solid rgba(0,0,0,0.06);">
-          <td class="sm-d1" style="padding:8px 32px 8px 32px;vertical-align:top;">
-            <div class="sm-answer-q" style="display:flex;align-items:baseline;gap:10px;color:var(--ink,#0d1a3a);font-size:0.85rem;font-weight:500;opacity:0.95;"><h3 class="site-q">Do I need to install anything?</h3></div>
-            <div class="sm-answer-v" style="margin-top:2px;overflow-wrap:anywhere;color:var(--ink-soft,#6b7280);font-size:0.85rem;">
-              <div class="sm-longval sm-prose-answer site-answer" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;"><p>No. Guests join from the link in a browser. <a href="{{ liveDemo.meet }}" target="_blank" rel="noopener">Join on Google Meet</a>.</p></div>
-            </div>
-          </td>
-        </tr>
-        <tr class="sm-answer-row" style="border-bottom:1px solid rgba(0,0,0,0.06);">
-          <td class="sm-d1" style="padding:8px 32px 8px 32px;vertical-align:top;">
-            <div class="sm-answer-q" style="display:flex;align-items:baseline;gap:10px;color:var(--ink,#0d1a3a);font-size:0.85rem;font-weight:500;opacity:0.95;"><h3 class="site-q">Can't make Thursday?</h3></div>
-            <div class="sm-answer-v" style="margin-top:2px;overflow-wrap:anywhere;color:var(--ink-soft,#6b7280);font-size:0.85rem;">
-              <div class="sm-longval sm-prose-answer site-answer" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;"><p>Email <a href="mailto:hello@quickler.co">hello@quickler.co</a> or ring <a href="{{ liveDemo.tel }}">{{ liveDemo.phone }}</a> and we will find a time. Or <a href="https://app.quickler.co/signup">try Quickler free for 14 days</a>.</p></div>
-            </div>
-          </td>
-        </tr>
-      </tbody></table>
-    </details>
-    </div>
-  </div>
+{{ answers([
+  { q: "What is it?", a: "A short live demo of Quickler. You see a real site walk done by voice notes and photos on WhatsApp, then the finished report in the firm's own format." },
+  { q: "When is the next one?", a: '<span data-demo-long>' + liveDemo.long + '</span>, 12:30 to 12:50 UK time. It runs every Thursday, except 24 and 31 December.' },
+  { q: "Who is it for?", a: "Health and safety consultants, fire risk assessors, and anyone who writes inspection reports." },
+  { q: "What will I see?", a: "A real site walk, done by voice notes and photos on WhatsApp.\nThe finished report, in the firm's own format.\n10 minutes of demo, then 10 minutes for your questions." },
+  { q: "Do I need to install anything?", a: 'No. Guests join from the link in a browser: <a href="' + liveDemo.meet + '" target="_blank" rel="noopener">join on Google Meet</a>.' },
+  { q: "Can't make Thursday?", a: 'Email <a href="mailto:hello@quickler.co">hello@quickler.co</a> or ring <a href="' + liveDemo.tel + '">' + liveDemo.phone + '</a> and we will find a time. Or <a href="https://app.quickler.co/signup">try Quickler free for 14 days</a>.' }
+]) }}
+</div>
