@@ -300,6 +300,7 @@ module.exports = function (eleventyConfig) {
   // Static directories served verbatim (not module pages).
   eleventyConfig.addPassthroughCopy("print");
   eleventyConfig.addPassthroughCopy("docs");
+  eleventyConfig.addPassthroughCopy("twiml");
 
   // Redirect stub pages (meta-refresh, no nav/footer) - copy verbatim.
   eleventyConfig.addPassthroughCopy("pages/contact.html");

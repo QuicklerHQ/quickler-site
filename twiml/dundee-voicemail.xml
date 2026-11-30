@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Say language="en-GB">Thank you for calling Quickler. We cannot take your call right now. Please leave your name, number and message after the tone, or email hello at quickler dot co.</Say>
+  <Record maxLength="120" playBeep="true" timeout="5" finishOnKey="#" />
+  <Say language="en-GB">Thank you. Goodbye.</Say>
+</Response>
