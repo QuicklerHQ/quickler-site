@@ -456,7 +456,7 @@
   {%- set _a %}<ul>{% for r in relatedLinks %}<li><a href="{{ r.href }}">{{ r.label }}</a>{% if r.blurb %}: {{ r.blurb }}{% endif %}</li>{% endfor %}</ul>{% endset %}
   {%- set groups = (groups.push({ label: 'Related guides', id: 'related-guides', rows: [{ q: '', a: _a }] }), groups) %}
 {%- endif %}
-<style>.sm-share .sm-longval>:first-child{margin-top:0}.sm-share .sm-longval>:last-child{margin-bottom:0}</style>
+<style>.sm-share .sm-longval thead,.sm-share .sm-longval thead tr,.sm-share .sm-longval thead th{display:block;width:auto;text-align:left;padding:1px 0}.sm-share .sm-longval thead th{font-weight:700}.sm-share .sm-longval>:first-child{margin-top:0}.sm-share .sm-longval>:last-child{margin-bottom:0}</style>
 {{ recHead(sh.check or hero.eyebrow or 'Quickler guide', sh.day or 'Quickler guide', sh.time or '', sh.who or 'Philip Ross', 'div') }}
 
 <div class="sm-submission sm-share sd-skin sd-red" id="top" style="margin-bottom:20px;">
