@@ -4,7 +4,6 @@
    inline <style> blocks in page order). Copied 30 Nov 2026 for the site's
    Record pages (Philip: "just copy the code"). Do not edit: copy again. */
 
-
   .sh-head { display: grid; grid-template-columns: minmax(0, 1fr) auto;
              column-gap: 10px; row-gap: 4px; align-items: center; margin-bottom: 20px;
              /* A little more room under the top bar (Philip 2026-09-28). */
