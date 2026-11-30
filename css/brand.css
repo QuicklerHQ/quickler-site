@@ -135,7 +135,16 @@ body.app-home footer, body.app-heypage footer { background: #fdf0f7 !important; 
 .aw-live { display: block; width: 100%; height: min(680px, 78vh); border: 0; background: #fff; }
 /* The live window lets the page scroll past it; hold Ctrl (or double tap on a
    phone) to use it, as with the other windows. */
-.aw-live-wrap { position: relative; }
+.aw-live-wrap { position: relative; height: min(680px, 78vh); background: #f3f5fa; overflow: hidden; }
+/* Calm placeholder of the same size while the real page loads: a soft shimmer,
+   then the page fades in once it has loaded and settled (no jump, no white flash). */
+.aw-live-wrap::before { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(100deg, #f3f5fa 30%, #e9edf6 50%, #f3f5fa 70%); background-size: 200% 100%; animation: awShimmer 1.6s linear infinite; }
+.aw-live-wrap.is-ready::before { animation: none; opacity: 0; transition: opacity .3s ease; }
+@keyframes awShimmer { from { background-position: 100% 0; } to { background-position: -100% 0; } }
+.aw-live-wrap .aw-live { position: relative; z-index: 1; opacity: 0; transition: opacity .35s ease; }
+.aw-live-wrap.is-ready .aw-live { opacity: 1; }
+.aw-live-wrap.is-failed .aw-live { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .aw-live-wrap::before { animation: none; } .aw-live-wrap .aw-live { transition: none; } }
 .aw-live-wrap .aw-live { pointer-events: none; }
 .aw-live-wrap.is-on .aw-live, html.aw-ctrl .aw-live-wrap .aw-live { pointer-events: auto; }
 .aw-live-wrap:hover .aw-hover-hint { opacity: 1; }

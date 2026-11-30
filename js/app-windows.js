@@ -362,10 +362,23 @@ document.addEventListener("click", function (e) {
    ahead), so a phone does not fetch three apps at once. Same live iframes. */
 (function () {
   var fs = document.querySelectorAll("iframe.aw-live[data-src]");
-  function load(f) { f.src = f.getAttribute("data-src"); f.removeAttribute("data-src"); }
+  /* The window stays hidden (a shimmer of the same size shows) until the page has
+     loaded and had a moment to place itself, then fades in. */
+  function load(f) {
+    var w = f.parentNode, done = false;
+    function ready() {
+      if (done) return; done = true;
+      setTimeout(function () {
+        w.classList.add("is-ready");
+      }, 350);
+    }
+    f.addEventListener("load", ready);
+    setTimeout(function () { if (!done) { done = true; w.classList.add("is-ready"); } }, 8000);
+    f.src = f.getAttribute("data-src"); f.removeAttribute("data-src");
+  }
   if (!("IntersectionObserver" in window)) { fs.forEach(load); return; }
   var io = new IntersectionObserver(function (es) {
     es.forEach(function (en) { if (en.isIntersecting) { io.unobserve(en.target); load(en.target); } });
-  }, { rootMargin: "300px 0px" });
+  }, { rootMargin: "600px 0px" });
   fs.forEach(function (f) { io.observe(f); });
 })();
