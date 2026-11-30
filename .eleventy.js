@@ -180,6 +180,16 @@ module.exports = function (eleventyConfig) {
   // becomes a question, the words under it its answer; words before the
   // first <h3> are one row with no question (Philip 5 Nov 2026: the site is
   // drawn as the app's Record).
+  // Share-mode answers: the Record's text style keeps line breaks, so drop the whitespace around
+  // block tags and turn the remaining newlines into spaces (no words change).
+  eleventyConfig.addFilter("tightHtml", (html) => {
+    const B = "(?:p|ul|ol|li|div|h[1-6]|table|thead|tbody|tr|td|th|blockquote|details|summary|section)";
+    return String(html == null ? "" : html)
+      .replace(new RegExp("\\s+(</?" + B + "\\b[^>]*>)", "gi"), "$1")
+      .replace(new RegExp("(</?" + B + "\\b[^>]*>)\\s+", "gi"), "$1")
+      .replace(/\s*\n\s*/g, " ").trim();
+  });
+  eleventyConfig.addFilter("tightRows", (groups) => groups.map((g) => Object.assign({}, g, { rows: g.rows.map((r) => Object.assign({}, r, { a: r.a == null ? r.a : eleventyConfig.getFilter("tightHtml")(r.a), note: r.note ? eleventyConfig.getFilter("tightHtml")(r.note) : r.note })) })));
   eleventyConfig.addFilter("qaRows", (html) => {
     const s = String(html || "");
     // <h3 data-short="..."> carries the blunt answer shown small at the right
