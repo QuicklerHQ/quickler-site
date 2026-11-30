@@ -4,22 +4,22 @@
     /appui/record.css, a straight copy. App-only controls (share, download, Copy, edit) are
     left out because they do nothing here. -#}
 
-{% macro head(check, day, time, who) -%}
+{% macro head(check, day, time, who, tag="h1") -%}
     <div class="sh-head">
       <div class="sh-meta">
-        <h1 class="meta sh-line" style="margin:0;font:inherit;"><span class="sh-l-name">{{ check }}</span><span class="sh-l-sep"> &middot; </span><span class="sh-l-row"><span class="sh-l-when"><span class="sh-w-day">{{ day }}</span>{% if time %}<span class="sh-w-sep">, </span><span class="sh-w-time">{{ time }}</span>{% endif %}</span><span class="sh-l-sep"> &middot; </span><span class="sh-l-who">{{ who }}</span></span></h1>
+        <{{ tag }} class="meta sh-line" style="margin:0;font:inherit;"><span class="sh-l-name">{{ check }}</span><span class="sh-l-sep"> &middot; </span><span class="sh-l-row"><span class="sh-l-when"><span class="sh-w-day">{{ day }}</span>{% if time %}<span class="sh-w-sep">, </span><span class="sh-w-time">{{ time }}</span>{% endif %}</span><span class="sh-l-sep"> &middot; </span><span class="sh-l-who">{{ who }}</span></span></{{ tag }}>
       </div>
     </div>
 {%- endmacro %}
 
-{% macro titleCard(title, sub, locationHtml) -%}
+{% macro titleCard(title, sub, locationHtml, titleTag="span") -%}
     <div class="card" style="margin-bottom:14px;">
       <div style="display:flex;align-items:stretch;gap:16px;flex-wrap:wrap;">
         <div style="flex:1 1 55%;min-width:180px;">
           <div{% if locationHtml %} style="padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--line,#e2e6ef);"{% endif %}>
 <div class="sm-rt-wrap" data-url="">
   <div class="sm-rt-view" style="display:flex;align-items:center;gap:8px;min-width:0;">
-    <span style="min-width:0;line-height:1.25;overflow-wrap:anywhere;"><span class="sm-rt-text" style="font-weight:700;font-size:1.3rem;line-height:1.25;color:var(--ink,#0d1a3a);min-width:0;overflow-wrap:anywhere;">{{ title }}</span><span class="sm-rt-shared" style="display:block;font-weight:600;font-size:0.95rem;color:var(--ink-soft,#6b7280);">{{ sub | safe }}</span></span>
+    <span style="min-width:0;line-height:1.25;overflow-wrap:anywhere;"><{{ titleTag }} class="sm-rt-text" style="{% if titleTag != 'span' %}display:inline;margin:0;{% endif %}font-weight:700;font-size:1.3rem;line-height:1.25;color:var(--ink,#0d1a3a);min-width:0;overflow-wrap:anywhere;">{{ title | safe }}</{{ titleTag }}><span class="sm-rt-shared" style="display:block;font-weight:600;font-size:0.95rem;color:var(--ink-soft,#6b7280);">{{ sub | safe }}</span></span>
   </div>
 </div>
           </div>
@@ -97,6 +97,61 @@
             </td>
           </tr>
         {%- endfor %}
+      </tbody>
+    </table>
+    </div>
+  </div>
+{%- endmacro %}
+
+
+{#- groups: [{ label, id, rows: [{ q, a, note, id }] }]. The Record's sections as the shared page
+    draws them (_submission_module.html: a sm-section-group per top-level parent, its questions
+    one level in, sm-normal-tab). For article pages: the section label is the page's h2 and each
+    question its h3, so headings stay real headings for search. A row with no q is words only. -#}
+{% macro sections(groups) -%}
+  <div class="card">
+    <div class="sm-answers-scroll">
+    <table class="sm-answers" style="width:100%;border-collapse:collapse;font-size:0.9rem;table-layout:fixed;">
+      <colgroup>
+        <col style="width:40%;"><col style="width:60%;">
+      </colgroup>
+      <tbody>
+      {%- for g in groups %}
+        <tr style="border-bottom:1px solid rgba(0,0,0,0.06);">
+          <td colspan="2" style="padding:0;">
+            <details class="sm-section-group" open style="width:100%;"{% if g.id %} id="{{ g.id }}"{% endif %}>
+              <summary role="group" style="padding:8px 8px;cursor:default;display:flex;align-items:center;gap:8px;list-style:none;font-size:0.92rem;flex-wrap:wrap;">
+                <span class="sm-group-label" style="flex:1 1 0;min-width:0;font-size:calc(0.92rem + 1pt);color:var(--ink,#0d1a3a);font-weight:500;box-sizing:border-box;padding-right:12px;"><h2 style="margin:0;font:inherit;">{{ g.label | safe }}</h2></span>
+                <span class="sm-group-status" style="flex:0 0 auto;margin-left:auto;display:flex;align-items:center;justify-content:flex-end;"></span>
+              </summary>
+              <table class="sm-normal-tab" style="width:100%;border-collapse:collapse;font-size:0.9rem;table-layout:fixed;">
+                <colgroup>
+                  <col style="width:40%;"><col style="width:60%;">
+                </colgroup>
+                <tbody>
+                {%- for r in g.rows %}
+                  <tr{% if r.id %} id="{{ r.id }}"{% endif %} class="sm-answer-row" style="border-bottom:1px solid rgba(0,0,0,0.06);">
+                    <td class="sm-d1" colspan="2" style="padding:8px 32px 8px 32px;vertical-align:top;">
+                      {%- if r.q %}
+                      <div class="sm-answer-q" style="display:flex;align-items:baseline;gap:10px;color:var(--ink,#0d1a3a);font-size:0.85rem;font-weight:500;opacity:0.95;">
+                        <h3 style="flex:1 1 auto;min-width:0;margin:0;font:inherit;">{{ r.q | safe }}</h3>
+                      </div>
+                      {%- endif %}
+                      <div class="sm-answer-v" style="margin-top:2px;max-width:80%;margin-left:auto;overflow-wrap:anywhere;color:var(--ink-soft,#6b7280);font-size:0.85rem;text-align:right;">
+                      <div class="sm-longval sm-prose-answer" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;white-space:pre-wrap;">{{ r.a | safe }}</div>
+                      {%- if r.note %}
+                      <div class="sm-longval sm-note-text" style="margin-top:4px;width:var(--ans-w, 89.75%);margin-left:auto;font-size:var(--note-size);color:var(--ink-soft);line-height:var(--note-line);text-align:left;white-space:pre-wrap;">{{ r.note | safe }}</div>
+                      {%- endif %}
+                      </div>
+                    </td>
+                  </tr>
+                {%- endfor %}
+                </tbody>
+              </table>
+            </details>
+          </td>
+        </tr>
+      {%- endfor %}
       </tbody>
     </table>
     </div>

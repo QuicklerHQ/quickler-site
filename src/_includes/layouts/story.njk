@@ -28,6 +28,7 @@
 {%- else %}{% set _mode = 'checks' %}{% endif %}
 {%- if _mode == 'checks' or _mode == 'settings' %}{% set _mode = 'heypage' %}{% endif %}
 {%- if flat %}{% set _mode = 'flat' %}{% endif %}
+{%- if _mode == 'share' %}{% set headExtra = '<link rel="stylesheet" href="/appui/record.css?v=' + site.version + '">' %}{% endif %}
 {%- set _chev %}<svg class="wf-expand-chevron" width="16" height="10" viewBox="0 0 12 7" fill="none" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>{% endset %}
 
 {%- macro actionGroup(actions, domain) %}
@@ -120,7 +121,7 @@
 {% include "partials/nav.njk" %}
 <main id="main-content">
 <section class="app-section" style="padding-top:28px;">
-  <div class="shell-wide{% if _mode != 'checks' %} rec-shell{% endif %}">
+  <div class="{% if _mode == 'share' %}shell sm-shell-720{% else %}shell-wide{% if _mode != 'checks' %} rec-shell{% endif %}{% endif %}">
 {% if page.url == "/" %}{% include "partials/live-banner.njk" %}{% endif %}
 {%- set _lead = hero.lede %}
 {%- set _ledePanel = false %}{% set _todo = false %}{% set _faq = false %}
@@ -413,6 +414,59 @@
   {%- endif %}
 </div>
 
+{%- elif _mode == 'share' %}
+{#- ── AN ARTICLE AS A SHARED RECORD (Philip 30 Nov 2026 15:17: "most of the article
+    pages might actually be better in that shareable format"). Drawn with the prod
+    Record page's own markup (partials/record.njk) and styles (/appui/record.css),
+    the same as /live-demo/ and /reliable/. Every word of the guide stays: the hero
+    is the title card and the first section, blocks are rows, each article panel a
+    question row in its section (grouped by its eyebrow), the FAQ a section of
+    questions, related guides a last row. Front matter `share` sets the meta line,
+    the one-line subtitle, an optional To do list and the row questions. -#}
+{%- from "partials/record.njk" import head as recHead, titleCard as recTitle, todo as recTodo, sections as recSections %}
+{%- set sh = share or {} %}
+{%- set _links = [] %}{% for a in hero.actions or [] %}{% set _links = (_links.push('<a href="' + a.href + '">' + a.label + '</a>'), _links) %}{% endfor %}
+{%- set _heroNote = (_links | join(' · ')) %}{% if hero.actionNote %}{% set _heroNote = _heroNote + ('<br>' if _heroNote else '') + hero.actionNote %}{% endif %}
+{%- set groups = [] %}
+{%- set _r = [] %}
+{%- if hero.lede %}{% set _r = (_r.push({ q: sh.ledeQ or 'The answer', a: hero.lede | priceTokens, note: _heroNote }), _r) %}{% endif %}
+{%- if _ledePanel and (_ledePanel.html | striptags | trim) != (hero.lede | striptags | trim) %}{% set _r = (_r.push({ q: sh.introQ or 'About this guide', a: _ledePanel.html | priceTokens }), _r) %}{% endif %}
+{%- if _todo %}{% set _r = (_r.push({ q: sh.takeawaysQ or _todo.heading or 'The short version', a: _todo.html | priceTokens }), _r) %}{% endif %}
+{%- if _r | length %}{% set groups = (groups.push({ label: sh.introLabel or 'In short', id: 'in-short', rows: _r }), groups) %}{% endif %}
+{%- set _r = [] %}
+{%- for b in blocks or [] %}{% if not (loop.index0 in (sh.skipBlocks or [])) %}
+  {%- set _a %}{% if b.type == 'prose' %}{{ (b.html or b.text) | priceTokens | statTokens | safe }}{% elif b.type == 'split' %}{{ b.text | priceTokens | safe }}{% elif b.type == 'steps' %}{% if b.text %}{{ b.text | priceTokens | safe }}{% endif %}<ol>{% for it in b.items %}<li><strong>{{ it.title | safe }}</strong><br>{{ it.text | priceTokens | safe }}</li>{% endfor %}</ol>{% elif b.type == 'cards' %}{% if b.text %}{{ b.text | priceTokens | safe }}{% endif %}<ul>{% for it in b.items %}<li>{% if it.kicker %}{{ it.kicker }}: {% endif %}<strong>{% if it.href %}<a href="{{ it.href }}">{{ it.title | safe }}</a>{% else %}{{ it.title | safe }}{% endif %}</strong><br>{{ it.text | priceTokens | safe }}</li>{% endfor %}</ul>{% elif b.type == 'tags' %}{% if b.text %}{{ b.text | priceTokens | safe }}<br>{% endif %}{% for it in b.items %}{% if it.href %}<a href="{{ it.href }}">{{ it.label }}</a>{% else %}{{ it.label }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}{% elif b.type == 'cta' %}{{ b.text | priceTokens | safe }}{% elif b.type == 'raw' %}{{ b.html | priceTokens | statTokens | safe }}{% elif b.type == 'video' and b.video %}{% if b.text %}{{ b.text | priceTokens | safe }}{% endif %}<div class="story-video-embed yt-lite{% if b.portrait %} portrait{% endif %}" data-yt="{{ b.video }}" role="button" tabindex="0" aria-label="Play the Quickler walkthrough video"><img class="yt-lite-thumb" src="https://i.ytimg.com/vi/{{ b.video }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><button type="button" class="yt-lite-play" aria-label="Play video"><svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path fill="#f00" d="M66.5 7.7a8 8 0 0 0-5.6-5.7C56 .6 34 .6 34 .6S12 .6 7.1 2a8 8 0 0 0-5.6 5.7A83 83 0 0 0 0 24a83 83 0 0 0 1.5 16.3 8 8 0 0 0 5.6 5.7C12 47.4 34 47.4 34 47.4s22 0 26.9-1.4a8 8 0 0 0 5.6-5.7A83 83 0 0 0 68 24a83 83 0 0 0-1.5-16.3z"/><path fill="#fff" d="M27 34l18-10-18-10z"/></svg></button></div>{% endif %}{% endset %}
+  {%- set _n = '' %}{% if b.type == 'cta' %}{% set _bl = [] %}{% for a in b.actions or [] %}{% set _bl = (_bl.push('<a href="' + a.href + '">' + a.label + '</a>'), _bl) %}{% endfor %}{% set _n = _bl | join(' · ') %}{% endif %}
+  {%- set _r = (_r.push({ q: b.heading or b.videoName or b.eyebrow, a: _a, note: _n, id: (b.heading or b.videoName or b.eyebrow or 'more') | striptags | slugify }), _r) %}
+{%- endif %}{% endfor %}
+{%- if _r | length %}{% set groups = (groups.push({ label: sh.blocksLabel or 'At a glance', id: 'at-a-glance', rows: _r }), groups) %}{% endif %}
+{%- for ap in articlePanels or [] %}
+  {%- if ap.kind != 'lede' and ap.kind != 'takeaways' and ap.kind != 'faq' and not ((ap.heading or '') in (sh.skipPanels or [])) %}
+  {%- set _lab = ap.eyebrow or sh.panelsLabel or 'The guide' %}
+  {%- set _last = groups | last %}
+  {%- if not (_last and _last.panel and _last.label == _lab) %}{% set groups = (groups.push({ label: _lab, id: _lab | striptags | slugify, rows: [], panel: true }), groups) %}{% endif %}
+  {%- set _x = (groups | last).rows.push({ q: ap.heading, a: ap.html | priceTokens, id: 'part-' + loop.index }) %}
+  {%- endif %}
+{%- endfor %}
+{%- if _faq %}
+  {%- set _r = [] %}{% for r in _faq.html | priceTokens | qaRows %}{% set _r = (_r.push({ q: r.q, a: r.a, id: (r.q | striptags | slugify) if r.q else '' }), _r) %}{% endfor %}
+  {%- set groups = (groups.push({ label: _faq.heading or 'Questions, answered', id: 'questions', rows: _r }), groups) %}
+{%- endif %}
+{%- if relatedLinks and relatedLinks | length %}
+  {%- set _a %}<ul>{% for r in relatedLinks %}<li><a href="{{ r.href }}">{{ r.label }}</a>{% if r.blurb %}: {{ r.blurb }}{% endif %}</li>{% endfor %}</ul>{% endset %}
+  {%- set groups = (groups.push({ label: 'Related guides', id: 'related-guides', rows: [{ q: '', a: _a }] }), groups) %}
+{%- endif %}
+{{ recHead(sh.check or hero.eyebrow or 'Quickler guide', sh.day or 'Quickler guide', sh.time or '', sh.who or 'Philip Ross', 'div') }}
+
+<div class="sm-submission sm-share sd-skin sd-red" id="top" style="margin-bottom:20px;">
+{{ recTitle(hero.heading, sh.sub or '', sh.locationHtml or '', 'h1') }}
+{%- if sh.todo and sh.todo | length %}
+
+{{ recTodo(sh.todo) }}
+{%- endif %}
+
+{{ recSections(groups) }}
+</div>
 {%- else %}
 {#- ── A GUIDE: a Record (templates/workflow/submission_detail.html). -#}
 <div class="site-record">
