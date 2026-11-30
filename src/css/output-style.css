@@ -1,0 +1,22 @@
+/* Output style: a page that looks like a filled-in Quickler report (Philip 30 Nov 2026).
+   Reusable: wrap the page in <div class="qo">; title .qo-title, facts line .qo-meta, a To do list .qo-todo (ol),
+   and each question as .qo-q (bold line) followed by .qo-a (answer, indented, always open). No accordions.
+   Used by /live-demo/ and meant for /reliable/. */
+.qo { max-width: 760px; margin: 0 auto; padding: 8px 4px 24px; color: #0c1734; font-size: 1rem; line-height: 1.55; }
+.qo-title { margin: 6px 0 4px; font-size: 2rem; line-height: 1.15; font-weight: 700; color: #0c1734; }
+.qo-meta { margin: 0 0 18px; padding-bottom: 14px; border-bottom: 2px solid #12296f; color: #4a5a80; font-size: 0.92rem; }
+.qo-todo { margin: 0 0 26px; padding: 14px 16px 6px; border: 1px solid rgba(185,28,28,0.25); border-radius: 14px; background: #fff6f6; }
+.qo-todo-title { margin: 0 0 6px; font-size: 1.15rem; font-weight: 700; color: #b91c1c; }
+.qo-todo ol { list-style: none; counter-reset: qo; margin: 0; padding: 0; }
+.qo-todo li { counter-increment: qo; position: relative; padding: 10px 4px 10px 34px; border-bottom: 1px solid rgba(185,28,28,0.14); color: #7f1d1d; font-size: 0.98rem; }
+.qo-todo li:last-child { border-bottom: none; }
+.qo-todo li::before { content: counter(qo) "."; position: absolute; left: 4px; font-weight: 700; color: #b91c1c; }
+.qo-todo a { color: #991b1b; font-weight: 600; }
+.qo-q { margin: 22px 0 4px; font-size: 1.1rem; font-weight: 700; color: #0c1734; line-height: 1.3; }
+.qo-a { margin: 0 0 6px 1.1rem; padding-left: 14px; border-left: 3px solid #d7e0f8; color: #213055; }
+.qo-a p { margin: 0 0 8px; }
+.qo-a ul { margin: 0 0 8px; padding-left: 1.1em; }
+.qo-a li { margin: 3px 0; }
+.qo-a a, .qo-meta a { color: #1a52d0; font-weight: 600; text-underline-offset: 2px; }
+@media (max-width: 560px) { .qo-title { font-size: 1.6rem; } .qo-a { margin-left: 0.5rem; padding-left: 10px; } }
+@media print { .qo-todo { break-inside: avoid; } .qo-q { break-after: avoid; } }

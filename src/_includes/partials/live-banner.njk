@@ -1,0 +1,5 @@
+{#- One static line above the hero (Philip 30 Nov 2026). Works without JavaScript (UK time only); js/live-demo.js fills the date and, when the visitor's time zone is not UK, their own time. Height is reserved so nothing shifts. -#}
+<div class="qb" role="region" aria-label="Live demo">
+  <p class="qb-line"><a href="/live-demo/">Live demo every Thursday at 12:30 UK time<span data-demo-yours></span>. Next: <span data-demo-short>{{ liveDemo.short }}</span>.</a> <span class="qb-alt">Time doesn't suit? <a href="mailto:hello@quickler.co">Email hello@quickler.co</a></span></p>
+</div>
+<script src="/js/live-demo.js?v={{ site.version }}" defer></script>

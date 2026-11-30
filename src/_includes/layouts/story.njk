@@ -121,6 +121,7 @@
 <main id="main-content">
 <section class="app-section" style="padding-top:28px;">
   <div class="shell-wide{% if _mode != 'checks' %} rec-shell{% endif %}">
+{% include "partials/live-banner.njk" %}
 {%- set _lead = hero.lede %}
 {%- set _ledePanel = false %}{% set _todo = false %}{% set _faq = false %}
 {%- for ap in articlePanels or [] %}{% if ap.kind == 'lede' %}{% set _ledePanel = ap %}{% elif ap.kind == 'takeaways' %}{% set _todo = ap %}{% elif ap.kind == 'faq' %}{% set _faq = ap %}{% endif %}{% endfor %}

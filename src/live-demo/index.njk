@@ -1,0 +1,50 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/live-demo/index.html",
+  "seo": {
+    "title": "Live demo every Thursday 12:30 | Quickler",
+    "description": "Join a free 20 minute live demo of Quickler every Thursday at 12:30 UK time: a real site walk by voice notes and photos on WhatsApp, then the finished report.",
+    "canonical": "https://quickler.co/live-demo/",
+    "lang": "en"
+  }
+}
+---
+{%- set gcal = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Quickler+live+demo&dates=20261203T123000/20261203T125000&ctz=Europe/London&details=" + ("A live demo of Quickler: a real site walk by voice notes and photos on WhatsApp, then the finished report. 10 minutes demo, 10 minutes questions. Join on Google Meet: " + liveDemo.meet) | urlencode + "&location=" + liveDemo.meet | urlencode + "&recur=" + ("RRULE:FREQ=WEEKLY;BYDAY=TH\nEXDATE;TZID=Europe/London:20261224T123000,20261231T123000,20271224T123000,20271231T123000") | urlencode %}
+<div class="qo">
+  <h1 class="qo-title">Quickler live demo</h1>
+  <p class="qo-meta">Every Thursday, 12:30 to 12:50 UK time &middot; Free &middot; On Google Meet, nothing to install</p>
+
+  <div class="qo-todo">
+    <p class="qo-todo-title">To do</p>
+    <ol>
+      <li>Add it to your calendar: <a href="{{ gcal }}" target="_blank" rel="noopener">Google Calendar</a> or the <a href="/assets/quickler-live-demo.ics">.ics file</a> for Outlook and Apple.</li>
+      <li>At 12:30 on Thursday, open the Meet link: <a href="{{ liveDemo.meet }}" target="_blank" rel="noopener">Join on Google Meet</a>.</li>
+      <li>Bring a question, or a report you would like to see done this way.</li>
+    </ol>
+  </div>
+
+  <h2 class="qo-q">What is it?</h2>
+  <div class="qo-a"><p>A short live demo of Quickler. You see a real site walk done by voice notes and photos on WhatsApp, then the finished report in the firm's own format.</p></div>
+
+  <h2 class="qo-q">When is the next one?</h2>
+  <div class="qo-a"><p><strong data-demo-long>{{ liveDemo.long }}</strong>, 12:30 to 12:50 UK time. It runs every Thursday, except 24 and 31 December.</p></div>
+
+  <h2 class="qo-q">Who is it for?</h2>
+  <div class="qo-a"><p>Health and safety consultants, fire risk assessors, and anyone who writes inspection reports.</p></div>
+
+  <h2 class="qo-q">What will I see?</h2>
+  <div class="qo-a">
+    <ul>
+      <li>A real site walk, done by voice notes and photos on WhatsApp.</li>
+      <li>The finished report, in the firm's own format.</li>
+    </ul>
+    <p>10 minutes of demo, then 10 minutes for your questions.</p>
+  </div>
+
+  <h2 class="qo-q">Do I need to install anything?</h2>
+  <div class="qo-a"><p>No. Guests join from the link in a browser. <a href="{{ liveDemo.meet }}" target="_blank" rel="noopener">Join on Google Meet</a>.</p></div>
+
+  <h2 class="qo-q">Can't make Thursday?</h2>
+  <div class="qo-a"><p>Email <a href="mailto:hello@quickler.co">hello@quickler.co</a> or ring <a href="{{ liveDemo.tel }}">{{ liveDemo.phone }}</a> and we will find a time. Or <a href="https://app.quickler.co/signup">try Quickler free for 14 days</a>.</p></div>
+</div>
