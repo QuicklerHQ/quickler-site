@@ -200,10 +200,10 @@ Philip Ross is the founder of Quickler Ltd. Background: BEng Electrical and Mech
 
 - Homepage: https://quickler.co/
 - What is Quickler: https://quickler.co/pages/what-is-quickler.html
-- FAQ: https://quickler.co/pages/faq.html
+- FAQ: https://quickler.co/pages/help/faq.html
 - Use cases and pricing: https://quickler.co/pages/services.html
-- Van safety checks: https://quickler.co/pages/van-safety-checks.html
-- Site inspections: https://quickler.co/pages/site-inspections.html
+- Van safety checks: https://quickler.co/pages/van-safety-check-template.html
+- Site inspections: https://quickler.co/pages/site-safety-inspection-uk.html
 - Compliance certificates: https://quickler.co/pages/compliance-certificates.html
 - About: https://quickler.co/pages/about.html
 - Contact: https://quickler.co/pages/contact.html

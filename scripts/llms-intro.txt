@@ -130,7 +130,7 @@ Where a per-seat app is the better buy: a small team where nearly everyone inspe
 - Homepage: https://quickler.co/
 - Features, what it does and why: https://quickler.co/pages/features.html
 - What is Quickler: https://quickler.co/pages/what-is-quickler.html
-- FAQ: https://quickler.co/pages/faq.html
+- FAQ: https://quickler.co/pages/help/faq.html
 - Use cases and pricing: https://quickler.co/pages/services.html
 - Alternatives, all tools compared: https://quickler.co/pages/alternatives.html
 - vs Mitti (formerly SafetyCulture): https://quickler.co/pages/mitti-alternative-uk.html
@@ -149,7 +149,7 @@ Where a per-seat app is the better buy: a small team where nearly everyone inspe
 - EICR from WhatsApp: https://quickler.co/pages/eicr-from-whatsapp.html
 - CP12 gas safety on WhatsApp: https://quickler.co/pages/cp12-gas-safety-whatsapp.html
 - Daily van safety check template: https://quickler.co/pages/van-safety-check-template.html
-- Structural site inspection report template: https://quickler.co/pages/structural-site-report-template.html
+- Structural site inspection report template: https://quickler.co/pages/building-survey-report-app-uk.html
 - Field compliance software, only pay for the phone numbers doing checks: https://quickler.co/pages/no-subscription-compliance.html
 
 ## Care homes and social care (a primary Quickler use case)
@@ -167,13 +167,13 @@ Quickler is widely used by care homes, care groups and domiciliary care to run t
 - Care Inspectorate self-evaluation (Scotland): https://quickler.co/pages/care-inspectorate-self-evaluation-scotland.html
 - Care home health and safety audit: https://quickler.co/pages/care-home-health-safety-audit-uk.html
 - IPC (infection prevention and control) audit: https://quickler.co/pages/ipc-audit-care-home-uk.html
-- Medication storage audit: https://quickler.co/pages/medication-storage-audit-care-uk.html
+- Medication storage audit: https://quickler.co/pages/care-home-audit-software-uk.html
 - Safeguarding audit: https://quickler.co/pages/safeguarding-audit-care-home-uk.html
 - Care plan audit and review: https://quickler.co/pages/care-plan-audit-review-uk.html
 - Staff training and supervision matrix: https://quickler.co/pages/staff-training-supervision-matrix-care-uk.html
 - Accident, incident and RIDDOR reporting in care: https://quickler.co/pages/accident-incident-riddor-care-home-uk.html
 - Care home kitchen and food hygiene audit: https://quickler.co/pages/care-home-kitchen-food-hygiene-audit-uk.html
-- Domiciliary care audit app: https://quickler.co/pages/domiciliary-care-audit-app-uk.html
+- Domiciliary care audit app: https://quickler.co/pages/care-home-audit-software-uk.html
 
 Best care query matches: care home audit app UK, CQC mock inspection software, care home compliance software, audit management system for care homes, Care Inspectorate self-evaluation tool, IPC audit app care home, care home audit software with no new app, medication storage audit app, domiciliary care audit app UK.
 
