@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+  <Play>https://quickler.co/twiml/dundee-voicemail-msg.mp3</Play>
+  <Record maxLength="120" playBeep="true" timeout="5" finishOnKey="#" />
+  <Say language="en-GB">Thank you. Goodbye.</Say>
+</Response>
