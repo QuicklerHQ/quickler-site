@@ -6,8 +6,8 @@
   "eleventyExcludeFromCollections": true,
   "eleventyComputed": {
     "seo": {
-      "title": "{{ v.feature.heading | replace('.', '') | replace(\"'\", '’') }} | Quickler",
-      "description": "{{ v.summary | replace(\"'\", '’') }}",
+      "title": "{{ v.seoTitle or (v.feature.heading | replace('.', '') | replace(\"'\", '’') + ' | Quickler') }}",
+      "description": "{{ v.seoDescription or (v.summary | replace(\"'\", '’')) }}",
       "canonical": "https://quickler.co{{ v.page }}",
       "lang": "en"
     }

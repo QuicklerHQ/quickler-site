@@ -1776,6 +1776,8 @@
   {
     "slug": "send-location-telegram",
     "page": "/features/send-location-telegram/",
+    "seoTitle": "How to Send Your Location on Telegram (47s Video)",
+    "seoDescription": "How to send your location on Telegram: paperclip, Location, send. Switch the map to Satellite to pin an exact spot. Works with Quickler, no new app.",
     "title": "Quickler: send your location on Telegram",
     "summary": "On Telegram, press the paperclip, choose Location and send where you are or pick another place. Switch the map to Satellite to choose a very specific spot.",
     "description": "How to send your location to Quickler on Telegram. It is very similar to WhatsApp: press the paperclip, then select Location from the bar underneath. Send your current location or choose another place. On Telegram you can also change the base map to Satellite to pick a very specific spot, such as an allotment, then send the selected location.",
