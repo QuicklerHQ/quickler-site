@@ -11,7 +11,7 @@
 <main id="main-content">
 <section class="app-section" style="padding-top:28px;">
   <div class="shell sm-shell-720">
-  {% include "partials/live-banner.njk" %}
+  {% if page.url == "/" %}{% include "partials/live-banner.njk" %}{% endif %}
 {{ content | safe }}
   </div>
 </section>
