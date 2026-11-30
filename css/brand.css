@@ -132,7 +132,7 @@ body.app-home footer, body.app-heypage footer { background: #fdf0f7 !important; 
 /* Phone: the before/after arrow sits centred between the two (Philip 5 Nov 2026 16:24). */
 @media (max-width: 760px) { .aw-ba2-arrow { justify-self: center !important; align-self: center !important; margin: 0 auto !important; } }
 /* The live prod demo page inside a window (Philip 5 Nov 2026 16:43). */
-.aw-live { display: block; width: 100%; height: min(680px, 78vh); border: 0; background: #fff; }
+.aw-live { display: block; width: 100%; height: min(680px, 78vh); min-height: min(680px, 78vh); border: 0; background: #fff; }
 /* The live window lets the page scroll past it; hold Ctrl (or double tap on a
    phone) to use it, as with the other windows. */
 .aw-live-wrap { position: relative; height: min(680px, 78vh); background: #f3f5fa; overflow: hidden; }
