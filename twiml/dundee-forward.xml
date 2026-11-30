@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Response>
   <Gather numDigits="1" timeout="6" action="https://quickler.co/twiml/dundee-connect.xml" method="GET">
-    <Say voice="Polly.Amy" language="en-GB">Thanks for calling Quickler. Press 1 to be put through.</Say>
+    <Play>https://quickler.co/twiml/dundee-greeting.mp3</Play>
   </Gather>
   <Hangup/>
 </Response>
