@@ -1,4 +1,4 @@
-/* Every Graeme Clark clip on /graeme/, read from that page's own front matter,
+/* Every Graeme Clark video, read from graemeClipsSource.json (moved out of /graeme/, which shows only a few, 1 Dec 2026),
  * so a clip added there gets its own page at /graeme/<slug>/ with no second list
  * (Philip 28 Nov 2026). The slug is the clip's video file name without the
  * "graeme-" start and the "-720" / "-v3" ends. */
@@ -6,11 +6,10 @@ const fs = require("fs");
 const path = require("path");
 
 module.exports = () => {
-  const raw = fs.readFileSync(path.join(__dirname, "../graeme/index.njk"), "utf8");
-  const page = JSON.parse(raw.replace(/^---json\s*/, "").replace(/\n---\s*$/, ""));
-  const ld = JSON.parse(page.headExtra.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])["@graph"];
+  const src = JSON.parse(fs.readFileSync(path.join(__dirname, "graemeClipsSource.json"), "utf8"));
+  const ld = src.graph;
   const strip = (s) => s.replace(/<[^>]+>/g, "");
-  return page.blocks
+  return src.blocks
     .filter((b) => b.type === "raw" && /<video /.test(b.html || ""))
     .map((b) => {
       const video = b.html.match(/<video src="([^"]+)"/)[1];
