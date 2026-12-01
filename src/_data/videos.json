@@ -424,6 +424,7 @@
     "slug": "download-formats",
     "page": "/features/download-formats/",
     "title": "Quickler: download a report as PDF, Word, Excel, CSV or a web page",
+    "watchTitle": "Quickler: download a report as PDF, Word, Excel or CSV",
     "summary": "Anyone receiving a report can download it as a PDF, Word document, Excel file, CSV or web page, and you can download all your own Records at any time.",
     "description": "Many people receiving a report still want to keep the files for their own records. Quickler lets them download it as a PDF, a Word document, an Excel file, a CSV or a web page. You can also download all of your own records at any time.",
     "video": "https://videos.quickler.co/feature-download-formats.mp4?v=1",

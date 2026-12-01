@@ -7,7 +7,7 @@
   "eleventyComputed": {
     "headExtra": "<link rel=\"preconnect\" href=\"https://videos.quickler.co\"><link rel=\"preload\" as=\"image\" href=\"{{ v.poster }}\">",
     "seo": {
-      "title": "{{ v.title }} | Quickler",
+      "title": "{{ v.title }}{{ '' if (v.title) | length > 49 else ' | Quickler' }}",
       "description": "{{ v.summary | replace(\"'\", '’') }}",
       "canonical": "https://quickler.co/videos/{{ v.slug }}/",
       "lang": "en"

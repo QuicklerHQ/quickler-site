@@ -11,6 +11,15 @@ const transcriptPage = () => {
 };
 const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+/* Search titles stay within about 60 characters (Ahrefs, 1 Dec 2026): when the
+ * quote title is too long, lead with the clip's own name (from its slug). */
+const clipTitle = (c, title) => {
+  const full = title + " | Quickler";
+  if (full.length <= 60) return full;
+  const name = c.slug.replace(/-/g, " ").replace(/\bwhatsapp\b/g, "WhatsApp").replace(/\bcoshh\b/g, "COSHH");
+  return name.charAt(0).toUpperCase() + name.slice(1) + " | Graeme Clark, Ethos Safety";
+};
+
 module.exports = {
   eleventyComputed: {
     hero: (d) => ({
@@ -51,7 +60,7 @@ module.exports = {
       const title = "Graeme Clark, Ethos Safety: " + c.heading;
       const desc = c.quote ? "“" + c.quote + "” " + c.description : c.description;
       return {
-        title: title + " | Quickler",
+        title: clipTitle(c, title),
         description: desc,
         canonical: "https://quickler.co/graeme/" + c.slug + "/",
         hasMetaTitle: true,
