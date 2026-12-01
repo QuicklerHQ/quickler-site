@@ -1,0 +1,28 @@
+---json
+{
+  "pagination": { "data": "shortLetters", "size": 1, "alias": "s" },
+  "permalink": "/graeme/{{ s }}/index.html",
+  "eleventyExcludeFromCollections": true,
+  "robots": "noindex"
+}
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quickler</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://quickler.co/graeme/">
+<noscript><meta http-equiv="refresh" content="0; url=/graeme/"></noscript>
+<script>
+(function () {
+  try {
+    if (navigator.sendBeacon) navigator.sendBeacon('https://t.quickler.co/c', new Blob([JSON.stringify({ t: 'social', c: '{{ s }}', p: '/graeme/{{ s }}/' })], { type: 'text/plain' }));
+  } catch (e) {}
+  location.replace('/graeme/');
+})();
+</script>
+</head>
+<body></body>
+</html>
