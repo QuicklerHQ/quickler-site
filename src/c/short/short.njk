@@ -1,7 +1,7 @@
 ---json
 {
   "pagination": { "data": "emailCodes", "size": 1, "alias": "s" },
-  "permalink": "/c/{{ s }}/index.html",
+  "permalink": "/c/{{ s.code }}/index.html",
   "eleventyExcludeFromCollections": true,
   "robots": "noindex"
 }
@@ -25,13 +25,13 @@
 <meta name="twitter:card" content="summary">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://quickler.co/">
-<noscript><meta http-equiv="refresh" content="0; url=/"></noscript>
+<noscript><meta http-equiv="refresh" content="0; url={{ s.to }}"></noscript>
 <script>
 (function () {
   try {
-    if (navigator.sendBeacon) navigator.sendBeacon('https://t.quickler.co/c', new Blob([JSON.stringify({ t: 'email', c: '{{ s }}', p: '/c/{{ s }}/' })], { type: 'text/plain' }));
+    if (navigator.sendBeacon) navigator.sendBeacon('https://t.quickler.co/c', new Blob([JSON.stringify({ t: 'email', c: '{{ s.code }}', p: '/c/{{ s.code }}/' })], { type: 'text/plain' }));
   } catch (e) {}
-  location.replace('/');
+  location.replace('{{ s.to }}');
 })();
 </script>
 </head>
