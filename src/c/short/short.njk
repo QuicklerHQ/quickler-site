@@ -1,0 +1,39 @@
+---json
+{
+  "pagination": { "data": "emailCodes", "size": 1, "alias": "s" },
+  "permalink": "/c/{{ s }}/index.html",
+  "eleventyExcludeFromCollections": true,
+  "robots": "noindex"
+}
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quickler | Visual inspections, finally fixed</title>
+<meta name="description" content="Visual inspections, finally fixed. For H&amp;S consultants and inspectors: talk on WhatsApp and your report is written for you. One took 14 minutes.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Quickler">
+<meta property="og:url" content="https://quickler.co/">
+<meta property="og:title" content="Quickler">
+<meta property="og:description" content="Visual inspections, finally fixed. For H&amp;S consultants, inspectors and in-house H&amp;S teams.">
+<meta property="og:image" content="https://quickler.co/assets/ad-images/logo-gradient-1x1.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Quickler">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://quickler.co/">
+<noscript><meta http-equiv="refresh" content="0; url=/"></noscript>
+<script>
+(function () {
+  try {
+    if (navigator.sendBeacon) navigator.sendBeacon('https://t.quickler.co/c', new Blob([JSON.stringify({ t: 'email', c: '{{ s }}', p: '/c/{{ s }}/' })], { type: 'text/plain' }));
+  } catch (e) {}
+  location.replace('/');
+})();
+</script>
+</head>
+<body></body>
+</html>
