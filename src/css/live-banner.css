@@ -1,5 +1,5 @@
 /* Live demo banner (Philip 30 Nov 2026): one static line, height reserved so nothing shifts. */
-.qb { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 40px; margin: 0 0 14px; padding: 8px 16px; border-radius: 999px;
+.qb { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 40px; margin: -36px 0 14px; padding: 8px 16px; border-radius: 999px;
   background: linear-gradient(90deg, #12296f, #4b2fb8); color: #ffffff; font-size: 0.9rem; line-height: 1.35; }
 .qb-line { margin: 0; color: #ffffff; }
 .qb a { color: #ffffff; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
