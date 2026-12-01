@@ -291,7 +291,7 @@
   <div class="card hey-panel" id="wf-section-card">
     <div class="wf-section-head hey-panel-head">
       <div class="dash-section-title">{{ _ptitle }}</div>
-      <a class="btn-round-add btn-round-add-primary" href="{{ _pbtn.href }}">{{ _pbtn.label }}</a>
+      {%- if panelButton != false %}<a class="btn-round-add btn-round-add-primary" href="{{ _pbtn.href }}">{{ _pbtn.label }}</a>{% endif %}
     </div>
     {%- if panelInclude %}{% include panelInclude %}{% endif %}
     {%- for b in blocks or [] %}
