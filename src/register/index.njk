@@ -1,0 +1,33 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/register/index.html",
+  "bodyClass": "page-story",
+  "eleventyExcludeFromCollections": true,
+  "hero": {
+    "eyebrow": "Register interest",
+    "heading": "Register your interest in Quickler",
+    "lede": "Tell us who you are and what you inspect, and we will be in touch."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "Your details",
+      "open": true,
+      "html": "<div class=\"contact-clean\" id=\"register-section\"><form id=\"register-form\" class=\"contact-clean-form\" action=\"https://formspree.io/f/mjknoeqd\" method=\"POST\"><input type=\"hidden\" name=\"topic\" value=\"Register interest\"><input type=\"hidden\" name=\"_subject\" value=\"Register interest: quickler.co/register\"><label class=\"ccf-label\" for=\"reg-name\">Name</label><input id=\"reg-name\" type=\"text\" name=\"name\" autocomplete=\"name\" required><label class=\"ccf-label\" for=\"reg-email\">Email</label><input id=\"reg-email\" type=\"email\" name=\"email\" autocomplete=\"email\" inputmode=\"email\" required><label class=\"ccf-label\" for=\"reg-firm\">Firm</label><input id=\"reg-firm\" type=\"text\" name=\"firm\" autocomplete=\"organization\" required><label class=\"ccf-label\" for=\"reg-phone\">Phone <span class=\"ccf-opt\">(optional)</span></label><input id=\"reg-phone\" type=\"tel\" name=\"phone\" autocomplete=\"tel\" inputmode=\"tel\"><label class=\"ccf-label\" for=\"reg-inspect\">What you inspect</label><input id=\"reg-inspect\" type=\"text\" name=\"what_you_inspect\" required><button type=\"submit\" class=\"btn btn-primary\">Register interest</button><p id=\"register-error\" class=\"story-text\" role=\"alert\" hidden>That did not send. Please try again.</p></form><p id=\"register-thanks\" class=\"story-text story-text-centre\" role=\"status\" hidden>Thank you. Your interest is registered, and Philip will be in touch personally.</p></div>"
+    }
+  ],
+  "scripts": [
+    "/js/register-form.js"
+  ],
+  "seo": {
+    "title": "Register interest | Quickler",
+    "description": "Register your interest in Quickler.",
+    "canonical": "https://quickler.co/register/",
+    "robots": "noindex, nofollow",
+    "hasMetaTitle": true
+  },
+  "panelButton": false,
+  "panelTitle": "Register interest"
+}
+---
