@@ -1,16 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Response>
-  <Gather numDigits="1" timeout="10" action="https://quickler-dundee-9080-live.twil.io/dundee-connect" method="GET">
-    <Play>https://quickler.co/twiml/dundee-greeting.mp3</Play>
-  </Gather>
-  <Gather numDigits="1" timeout="10" action="https://quickler-dundee-9080-live.twil.io/dundee-connect" method="GET">
-    <Play>https://quickler.co/twiml/dundee-greeting.mp3</Play>
-  </Gather>
-  <Gather numDigits="1" timeout="10" action="https://quickler-dundee-9080-live.twil.io/dundee-connect" method="GET">
-    <Play>https://quickler.co/twiml/dundee-greeting.mp3</Play>
-  </Gather>
-  <Gather numDigits="1" timeout="10" action="https://quickler-dundee-9080-live.twil.io/dundee-connect" method="GET">
-    <Play>https://quickler.co/twiml/dundee-greeting.mp3</Play>
-  </Gather>
-  <Hangup/>
+  <Redirect method="GET">https://quickler-dundee-9080-live.twil.io/dundee-connect</Redirect>
 </Response>
