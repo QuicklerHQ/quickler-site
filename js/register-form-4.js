@@ -16,6 +16,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var key = ['name', 'email', 'firm', 'phone', 'what_you_inspect'].map(function (k) { return (fd.get(k) || '').trim(); }).join('|');
     if (key === partialSent) return;                    // same details already saved
     partialSent = key;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { fd.delete('email'); fd.set('email_as_typed', email); }  // Formspree refuses a half-typed email
     fd.set('topic', 'Register interest (incomplete)');
     fd.set('_subject', 'Register interest (INCOMPLETE): quickler.co/register');
     fetch(form.action, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } }).catch(function () {});
@@ -39,6 +40,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var key = ['name', 'email', 'firm', 'phone', 'what_you_inspect'].map(function (k) { return (fd.get(k) || '').trim(); }).join('|');
     if (key === partialSent) return;
     partialSent = key;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { fd.delete('email'); fd.set('email_as_typed', email); }  // Formspree refuses a half-typed email
     fd.set('topic', 'Register interest (abandoned)');
     fd.set('_subject', 'Register interest (ABANDONED): quickler.co/register');
     try { navigator.sendBeacon(form.action, fd); } catch (x) {}
