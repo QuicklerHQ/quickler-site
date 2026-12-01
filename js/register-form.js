@@ -27,3 +27,13 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   });
 });
+
+// The "What you inspect" box grows with the text, so nothing scrolls out of sight (Philip 1 Dec 2026 14:40).
+(function () {
+  var ta = document.getElementById('reg-inspect');
+  if (!ta) return;
+  var grow = function () { ta.style.height = 'auto'; ta.style.height = ta.scrollHeight + 'px'; };
+  ta.addEventListener('input', grow);
+  window.addEventListener('resize', grow);
+  grow();
+})();
