@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Response>
+  <Say voice="Polly.Amy" language="en-GB">Welcome to Quickler. Calls may be recorded.</Say>
   <Redirect method="GET">https://quickler-dundee-9080-live.twil.io/dundee-connect</Redirect>
 </Response>
