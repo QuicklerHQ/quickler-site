@@ -1,13 +1,13 @@
 {#- The prod Record page's own markup, copied from what https://app.quickler.co/demo renders
     (quickler-dashboard src/templates/workflow/_record_head.html and _submission_module.html,
-    30 Nov 2026, Philip: "just copy the code"). Only the words change; its styles are
+    30 Nov 2026, Philip: "just copy the code"; who part follows dashboard 03ea4e79, by_line or engineer_name). Only the words change; its styles are
     /appui/record.css, a straight copy. App-only controls (share, download, Copy, edit) are
     left out because they do nothing here. -#}
 
 {% macro head(check, day, time, who, tag="h1") -%}
     <div class="sh-head">
       <div class="sh-meta">
-        <{{ tag }} class="meta sh-line" style="margin:0;font:inherit;"><span class="sh-l-name">{{ check }}</span><span class="sh-l-sep"> &middot; </span><span class="sh-l-row"><span class="sh-l-when"><span class="sh-w-day">{{ day }}</span>{% if time %}<span class="sh-w-sep">, </span><span class="sh-w-time">{{ time }}</span>{% endif %}</span><span class="sh-l-sep"> &middot; </span><span class="sh-l-who">{{ who }}</span></span></{{ tag }}>
+        <{{ tag }} class="meta sh-line" style="margin:0;font:inherit;"><span class="sh-l-name">{{ check }}</span><span class="sh-l-sep"> &middot; </span><span class="sh-l-row"><span class="sh-l-when"><span class="sh-w-day">{{ day }}</span>{% if time %}<span class="sh-w-sep">, </span><span class="sh-w-time">{{ time }}</span>{% endif %}</span>{% if who %}<span class="sh-l-sep"> &middot; </span><span class="sh-l-who">{{ who }}</span>{% endif %}</span></{{ tag }}>
       </div>
     </div>
 {%- endmacro %}
