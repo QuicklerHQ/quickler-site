@@ -157,7 +157,9 @@
   "slug": "haccp-checklist-app-uk",
   "name": "Kitchen HACCP daily log",
   "sections": [
-   "What to log and when"
+   "What to log and when",
+   "Allergen check: the lines to walk",
+   "Gas in the kitchen: the lines to walk"
   ]
  },
  {
@@ -208,7 +210,8 @@
   "slug": "cqc-compliance-audit-checklist-uk",
   "name": "CQC mock inspection audit",
   "sections": [
-   "A CQC mock inspection checklist to print"
+   "A CQC mock inspection checklist to print",
+   "Regulations 12 and 15: audit items to walk"
   ]
  },
  {
@@ -361,14 +364,17 @@
   "slug": "workplace-health-safety-checklist-uk",
   "name": "Workplace health and safety walk",
   "sections": [
-   "A workplace health and safety checklist to walk"
+   "A workplace health and safety checklist to walk",
+   "Slips and trips: lines to add to the floor walk"
   ]
  },
  {
   "slug": "fire-safety-checklist-business-uk",
   "name": "Fire safety checklist for business",
   "sections": [
-   "A fire safety checklist for your premises"
+   "A fire safety checklist for your premises",
+   "Scotland: the lines to walk",
+   "Northern Ireland: the lines to walk"
   ]
  },
  {
@@ -452,7 +458,8 @@
   "slug": "waste-duty-of-care-audit-uk",
   "name": "Waste transfer note audit",
   "sections": [
-   "Waste transfer note: the lines to walk"
+   "Waste transfer note: the lines to walk",
+   "Hazardous waste in England: the register lines to walk"
   ]
  },
  {
@@ -460,6 +467,14 @@
   "name": "Playground inspection record",
   "sections": [
    "Playground inspection record: the lines to walk"
+  ]
+ },
+ {
+  "slug": "care-home-kitchen-food-hygiene-audit-uk",
+  "name": "Care home kitchen safety walk",
+  "sections": [
+   "Kitchen gas: the lines to walk",
+   "Allergen information: the lines to walk"
   ]
  }
 ]
