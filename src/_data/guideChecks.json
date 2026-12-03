@@ -476,5 +476,19 @@
    "Kitchen gas: the lines to walk",
    "Allergen information: the lines to walk"
   ]
+ },
+ {
+  "slug": "staff-training-supervision-matrix-care-uk",
+  "name": "Supervision matrix check",
+  "sections": [
+   "A supervision matrix checklist"
+  ]
+ },
+ {
+  "slug": "manager-walk-round-paperwork-uk",
+  "name": "Manager walk-round",
+  "sections": [
+   "The manager walk-round checklist"
+  ]
  }
 ]

@@ -59,6 +59,7 @@ const clusters = {
       ["accident-incident-riddor-care-home-uk", "RIDDOR in care"],
       ["care-plan-audit-review-uk", "Care plan audit"],
       ["staff-training-supervision-matrix-care-uk", "Training & supervision matrix"],
+      ["manager-walk-round-paperwork-uk", "Manager walk-round paperwork"],
       ["ipc-audit-care-home-uk", "IPC audit"],
       ["care-home-kitchen-food-hygiene-audit-uk", "Kitchen food hygiene audit"],
       ["hiqa-compliance-software-ireland", "HIQA compliance (Ireland)"],
