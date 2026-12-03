@@ -75,6 +75,8 @@ const clusters = {
       ["near-miss-reporting-construction-uk", "Near-miss reporting"],
       ["h-and-s-site-walkround-checklist-uk", "H&S site walkround"],
       ["how-to-write-site-inspection-report-uk", "Writing a site report"],
+      ["excavation-inspection-checklist-uk", "Excavation inspection"],
+      ["ladder-inspection-checklist-uk", "Ladder inspection"],
     ],
   },
   survey: {
@@ -127,6 +129,7 @@ const clusters = {
       ["rigging-inspection-report-uk", "Rigging inspection"],
       ["permit-to-work-system-app-uk", "Permit to work"],
       ["confined-space-entry-log-app-uk", "Confined space log"],
+      ["racking-inspection-checklist-uk", "Racking inspection"],
     ],
   },
   quarry: {
@@ -273,6 +276,8 @@ const clusters = {
       ["facilities-management-inspection-software-uk", "Facilities management"],
       ["voice-notes-site-reports-uk", "Voice-note reporting"],
       ["uk-compliance-inspection-frequency-guide", "Inspection frequency guide"],
+      ["hse-inspection-checklist-uk", "HSE inspection checklist"],
+      ["dse-workstation-assessment-checklist-uk", "DSE workstation assessment"],
     ],
   },
 };
