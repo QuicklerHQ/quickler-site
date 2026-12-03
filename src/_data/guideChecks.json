@@ -315,5 +315,40 @@
   "sections": [
    "Record the drill that matters"
   ]
+ },
+ {
+  "slug": "hse-inspection-checklist-uk",
+  "name": "HSE inspection",
+  "sections": [
+   "An HSE inspection checklist for a small business"
+  ]
+ },
+ {
+  "slug": "ladder-inspection-checklist-uk",
+  "name": "Ladder inspection",
+  "sections": [
+   "A ladder inspection checklist"
+  ]
+ },
+ {
+  "slug": "excavation-inspection-checklist-uk",
+  "name": "Excavation inspection",
+  "sections": [
+   "An excavation inspection checklist"
+  ]
+ },
+ {
+  "slug": "racking-inspection-checklist-uk",
+  "name": "Racking inspection",
+  "sections": [
+   "A weekly racking inspection checklist"
+  ]
+ },
+ {
+  "slug": "dse-workstation-assessment-checklist-uk",
+  "name": "DSE workstation assessment",
+  "sections": [
+   "A DSE workstation assessment checklist"
+  ]
  }
 ]

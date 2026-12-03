@@ -28,6 +28,10 @@
 {%- else %}{% set _mode = 'checks' %}{% endif %}
 {%- if _mode == 'checks' or _mode == 'settings' %}{% set _mode = 'heypage' %}{% endif %}
 {%- if flat %}{% set _mode = 'flat' %}{% endif %}
+{#- "Try this Check now" (Philip 3 Dec 2026 17:23): on a guide with a ready-made Check, a sign-up button at the top and bottom, only while guideSignupLive is true. -#}
+{%- set _tcSlug = '' %}{% for g in guideChecks %}{% if g.slug == page.fileSlug %}{% set _tcSlug = g.slug %}{% endif %}{% endfor %}
+{%- set _tcShow = guideSignupLive and _tcSlug %}
+{%- macro tryCheck(slug) %}<div class="site-try-check" style="text-align:center;margin:16px 0;"><a class="btn-round-add btn-round-add-primary" href="https://app.quickler.co/signup?check={{ slug }}">Try this Check now</a></div>{% endmacro %}
 {%- if _mode == 'share' %}{% set headExtra = '<link rel="stylesheet" href="/appui/record.css?v=' + site.version + '">' %}{% endif %}
 {%- set _chev %}<svg class="wf-expand-chevron" width="16" height="10" viewBox="0 0 12 7" fill="none" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>{% endset %}
 
@@ -461,12 +465,24 @@
 
 <div class="sm-submission sm-share sd-skin sd-red" id="top" style="margin-bottom:20px;">
 {{ recTitle(hero.heading, sh.sub or '', sh.locationHtml or '', 'h1') }}
+{%- if _tcShow %}
+{{ tryCheck(_tcSlug) }}
+{%- endif %}
 {%- if sh.todo and sh.todo | length %}
 
 {{ recTodo(sh.todo) }}
 {%- endif %}
 
+{%- if _tcShow %}
+{%- set _main = [] %}{% set _relG = [] %}{% for g in groups %}{% if g.id == 'related-guides' %}{% set _relG = (_relG.push(g), _relG) %}{% else %}{% set _main = (_main.push(g), _main) %}{% endif %}{% endfor %}
+{{ recSections(_main | tightRows) }}
+{{ tryCheck(_tcSlug) }}
+{%- if _relG | length %}
+{{ recSections(_relG | tightRows) }}
+{%- endif %}
+{%- else %}
 {{ recSections(groups | tightRows) }}
+{%- endif %}
 </div>
 {%- else %}
 {#- ── A GUIDE: a Record (templates/workflow/submission_detail.html). -#}
@@ -489,6 +505,7 @@
     {{ actionGroup(hero.actions, site.domain) }}
     {%- if hero.actionNote %}<div class="wf-meta site-note">{{ hero.actionNote }}</div>{% endif %}
   </div>
+  {%- if _tcShow %}{{ tryCheck(_tcSlug) }}{% endif %}
 
   {%- if _todo %}
   <div class="card site-todo">
@@ -547,6 +564,7 @@
   </div>
   {%- endif %}
 
+  {%- if _tcShow %}{{ tryCheck(_tcSlug) }}{% endif %}
   {%- if relatedLinks and relatedLinks | length %}
   <div class="card">
     <div class="site-sec-head"><span class="sm-group-label">Related guides</span></div>
