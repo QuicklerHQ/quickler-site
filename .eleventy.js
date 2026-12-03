@@ -70,6 +70,8 @@ module.exports = function (eleventyConfig) {
         // explicitly in the sitemap template from their data, because getAll()
         // collapses each paginated template to a single entry. Skip them here.
         if (/\/pages\/(country-hub|continent)-/.test(url)) return false;
+        // News item pages are emitted from src/_data/news.json in sitemap.njk (pagination collapses them here).
+        if (/^\/news\/\d{4}-/.test(url)) return false;
         return true;
       })
       .map((p) => {
@@ -87,6 +89,33 @@ module.exports = function (eleventyConfig) {
       })
       .sort((a, b) => a.loc.localeCompare(b.loc));
   });
+
+  // News (3 Dec 2026): newest first, with a url and month groups for the index; JSON-LD and RSS helpers.
+  const _NEWS_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  const _newsAll = () => JSON.parse(require("fs").readFileSync(__dirname + "/src/_data/news.json", "utf8"))
+    .map((n) => { const [y, m, d] = n.date.split("-").map(Number); return Object.assign({}, n, { url: "/news/" + n.id + "/", dateText: d + " " + _NEWS_MONTHS[m - 1] + " " + y, monthLabel: _NEWS_MONTHS[m - 1] + " " + y }); })
+    .sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+  eleventyConfig.addGlobalData("newsAll", _newsAll);
+  eleventyConfig.addGlobalData("newsMonths", () => {
+    const groups = [];
+    for (const n of _newsAll()) { let g = groups[groups.length - 1]; if (!g || g.label !== n.monthLabel) { g = { label: n.monthLabel, items: [] }; groups.push(g); } g.items.push(n); }
+    return groups;
+  });
+  eleventyConfig.addFilter("newsJsonLd", (n) => {
+    const org = { "@type": "Organization", name: "Quickler", url: "https://quickler.co/" };
+    const url = "https://quickler.co" + n.url;
+    const text = n.body.join(" ").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&");
+    return JSON.stringify({ "@context": "https://schema.org", "@graph": [
+      { "@type": "NewsArticle", headline: n.title, description: n.summary, datePublished: n.date, dateModified: n.modified || n.date,
+        author: org, publisher: Object.assign({}, org, { logo: { "@type": "ImageObject", url: "https://quickler.co/assets/icons/apple-touch-icon.png" } }),
+        mainEntityOfPage: { "@type": "WebPage", "@id": url }, image: "https://quickler.co/assets/og/default-v2.png", inLanguage: "en-GB", articleSection: n.kind, wordCount: text.split(/\s+/).length },
+      { "@type": "BreadcrumbList", itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Quickler", item: "https://quickler.co/" },
+        { "@type": "ListItem", position: 2, name: "News", item: "https://quickler.co/news/" },
+        { "@type": "ListItem", position: 3, name: n.title, item: url } ] } ] }, null, 1).replace(/<\//g, "<\\/");
+  });
+  eleventyConfig.addFilter("rfc822", (iso) => new Date(iso + "T09:00:00Z").toUTCString());
+  eleventyConfig.addFilter("xmlEsc", (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"));
 
   // ISO date (YYYY-MM-DD) for sitemap <lastmod>.
   eleventyConfig.addFilter("ukTime", (secs) => new Date(secs * 1000).toLocaleString("en-GB", { timeZone: "Europe/London", day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" }).replace(" at ", ", "));

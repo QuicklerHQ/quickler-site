@@ -1,0 +1,26 @@
+---
+pagination:
+  data: newsAll
+  size: 1
+  alias: item
+layout: layouts/believe.njk
+permalink: "/news/{{ item.id }}/index.html"
+eleventyExcludeFromCollections: false
+eleventyComputed:
+  seo:
+    title: "{{ item.title }} | Quickler news"
+    description: "{{ item.summary }}"
+    canonical: "https://quickler.co/news/{{ item.id }}/"
+    ogType: "article"
+    feed: "/news/feed.xml"
+    lang: "en"
+    jsonld: "{{ item | newsJsonLd | safe }}"
+---
+<div class="card">
+  <p class="site-words" style="margin:0"><time datetime="{{ item.date }}">{{ item.dateText }}</time></p>
+  <h1 class="site-home-h2" style="font-size:2rem">{{ item.title }}</h1>
+  {%- for p in item.body %}
+  <p class="site-words">{{ p | safe }}</p>
+  {%- endfor %}
+  <p class="site-words">Quickler. More in the <a href="/news/">news archive</a>.</p>
+</div>

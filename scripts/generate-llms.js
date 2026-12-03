@@ -115,6 +115,17 @@ function checksSection(pages) {
   return n ? out : "";
 }
 
+// News (3 Dec 2026): dated items from src/_data/news.json, newest first, listed near the top of llms.txt.
+function newsSection() {
+  let list = [];
+  try { list = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "src", "_data", "news.json"), "utf8")); } catch (e) { return ""; }
+  if (!list.length) return "";
+  list.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+  let out = "## News\n\nDated news from Quickler, newest first, from March 2026. Every item is true and dated; feed: " + ORIGIN + "/news/feed.xml. Index: " + ORIGIN + "/news/\n\n";
+  for (const n of list) out += `- ${n.date}: [${dash(n.title)}](${ORIGIN}/news/${n.id}/): ${dash(n.summary)}\n`;
+  return out;
+}
+
 module.exports = function generate(site, scriptsDir) {
   const sm = fs.readFileSync(path.join(site, "sitemap.xml"), "utf8");
   const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
@@ -132,7 +143,7 @@ module.exports = function generate(site, scriptsDir) {
     const g = seg === "" ? "Home" : seg === "pages" ? "Pages" : seg.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
     (groups[g] = groups[g] || []).push(p);
   }
-  const cs = checksSection(pages);
+  const cs = checksSection(pages) + (newsSection() ? "\n" + newsSection() : "");
   const ci = intro.indexOf("\n## ");
   const introWith = cs ? intro.slice(0, ci) + "\n" + cs + intro.slice(ci) : intro;
   let out = introWith + "\n## All pages\n\nEvery public page on quickler.co, generated at build time from the sitemap.\n";

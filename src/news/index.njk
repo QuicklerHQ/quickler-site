@@ -1,0 +1,35 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/news/index.html",
+  "seo": {
+    "title": "News | Quickler",
+    "description": "Dated, true news from Quickler: launches, new guides, law changes, films and the events we go to, newest first, back to March 2026.",
+    "canonical": "https://quickler.co/news/",
+    "feed": "/news/feed.xml",
+    "lang": "en"
+  }
+}
+---
+{#- News (Philip 3 Dec 2026 20:06: "ok can we contracut a news archive scince march maybe?"). Items live in
+    src/_data/news.json. News is the story around a change; the line-by-line product changelog stays on /new/. -#}
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">News.</h1>
+  <p class="site-words">What has happened at Quickler, newest first. For the line-by-line list of product changes, see <a href="/new/">What's new</a>. Items from before December 2026 were written up on 3 December 2026 from our own records, and every date is the date it happened.</p>
+</div>
+{%- for m in newsMonths %}
+<div class="wf-card wf-expanded" style="margin-bottom:14px">
+  <div class="wf-title-row">
+    <span class="wf-name-block"><h2 class="wf-name site-h">{{ m.label }}</h2></span>
+  </div>
+  <div class="wf-body">
+    {%- for n in m.items %}
+    <div style="padding:10px 0;{% if not loop.first %}border-top:1px solid #d6d9e6{% endif %}">
+      <p class="site-words" style="margin:0;font-size:.85rem"><time datetime="{{ n.date }}">{{ n.dateText }}</time></p>
+      <p class="site-words" style="margin:2px 0 0"><strong><a href="{{ n.url }}">{{ n.title }}</a></strong></p>
+      <p class="site-words" style="margin:4px 0 0">{{ n.summary }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</div>
+{%- endfor %}

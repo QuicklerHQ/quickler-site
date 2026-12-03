@@ -1,0 +1,24 @@
+---
+permalink: /news/feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Quickler news</title>
+  <link>https://quickler.co/news/</link>
+  <atom:link href="https://quickler.co/news/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Dated, true news from Quickler: launches, new guides, law changes, films and events.</description>
+  <language>en-gb</language>
+{%- for n in newsAll %}
+  <item>
+    <title>{{ n.title | xmlEsc }}</title>
+    <link>https://quickler.co{{ n.url }}</link>
+    <guid isPermaLink="true">https://quickler.co{{ n.url }}</guid>
+    <pubDate>{{ n.date | rfc822 }}</pubDate>
+    <author>hello@quickler.co (Quickler)</author>
+    <description>{{ n.summary | xmlEsc }}</description>
+  </item>
+{%- endfor %}
+</channel>
+</rss>

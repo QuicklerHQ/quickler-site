@@ -34,6 +34,14 @@ eleventyExcludeFromCollections: true
     <priority>0.6</priority>
   </url>
 {%- endfor %}
+{%- for n in newsAll %}
+  <url>
+    <loc>https://quickler.co{{ n.url }}</loc>
+    <lastmod>{{ n.modified or n.date }}</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+{%- endfor %}
 {%- for v in videos %}
   <url>
     <loc>https://quickler.co{{ v.page or ('/videos/' + v.slug + '/') }}</loc>
