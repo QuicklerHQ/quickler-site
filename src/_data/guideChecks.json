@@ -17,7 +17,8 @@
   "slug": "fire-door-inspection-checklist-uk",
   "name": "Fire door inspection",
   "sections": [
-   "Run this on every door."
+   "Run this on every door.",
+   "Blocks of flats: the 2022 Regulations walk"
   ]
  },
  {
@@ -57,7 +58,8 @@
   "name": "Construction site inspection and scaffold report",
   "sections": [
    "What a general site report covers",
-   "What a scaffold report must contain"
+   "What a scaffold report must contain",
+   "CDM site record: the lines to walk"
   ]
  },
  {
@@ -78,14 +80,16 @@
   "slug": "machine-safety-inspection-checklist-uk",
   "name": "Machine guarding inspection (PUWER)",
   "sections": [
-   "What a guarding inspection covers"
+   "What a guarding inspection covers",
+   "PUWER inspection record: the lines to walk"
   ]
  },
  {
   "slug": "property-maintenance-inspection-report-uk",
   "name": "Property maintenance inspection",
   "sections": [
-   "The checklist"
+   "The checklist",
+   "Alarm record: the lines to walk"
   ]
  },
  {
