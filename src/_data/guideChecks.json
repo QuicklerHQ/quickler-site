@@ -412,5 +412,54 @@
   "sections": [
    "A school caretaker daily checklist"
   ]
+ },
+ {
+  "slug": "asbestos-management-check-schools-uk",
+  "name": "Asbestos condition walk",
+  "sections": [
+   "Asbestos condition walk: the lines to walk"
+  ]
+ },
+ {
+  "slug": "lone-worker-check-in-software-uk",
+  "name": "Lone working check",
+  "sections": [
+   "Lone working: the lines to walk"
+  ]
+ },
+ {
+  "slug": "confined-space-entry-log-app-uk",
+  "name": "Confined space entry",
+  "sections": [
+   "Confined space entry: the lines to walk"
+  ]
+ },
+ {
+  "slug": "factory-audit-software-uk",
+  "name": "Safe isolation audit",
+  "sections": [
+   "Safe isolation: the lines to walk"
+  ]
+ },
+ {
+  "slug": "eicr-rental-property-uk",
+  "name": "EICR for a rented home",
+  "sections": [
+   "EICR for a rented home: the lines to walk"
+  ]
+ },
+ {
+  "slug": "waste-duty-of-care-audit-uk",
+  "name": "Waste transfer note audit",
+  "sections": [
+   "Waste transfer note: the lines to walk"
+  ]
+ },
+ {
+  "slug": "playground-equipment-inspection-uk",
+  "name": "Playground inspection record",
+  "sections": [
+   "Playground inspection record: the lines to walk"
+  ]
  }
 ]
