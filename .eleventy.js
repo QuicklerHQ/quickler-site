@@ -263,6 +263,22 @@ module.exports = function (eleventyConfig) {
     });
   });
 
+  // BreadcrumbList fallback for guide pages whose own seo.jsonld lacks one
+  // (Home > this page). Name is the page title up to its first colon.
+  eleventyConfig.addFilter("breadcrumbSchema", (seo) => {
+    if (!seo || !seo.canonical || !seo.title) return "";
+    const name = _plain(seo.title).split(":")[0].trim();
+    if (!name) return "";
+    return JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://quickler.co/" },
+        { "@type": "ListItem", position: 2, name, item: seo.canonical },
+      ],
+    });
+  });
+
   // HowTo schema for the guides that have a Check (src/_data/guideChecks.json).
   // Steps come only from the page's own checklist panels: table rows, list items,
   // or "<strong>Lead.</strong> text" paragraphs. No totalTime: pages do not state one.

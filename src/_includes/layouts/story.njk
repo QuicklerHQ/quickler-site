@@ -587,7 +587,8 @@
     on every story page (site identity for Google's knowledge panel and AI
     crawlers). FAQPage is emitted only when an articlePanels FAQ block exists
     (parsed from its <h3>/<p> pairs) -> FAQ rich results. Article is emitted for
-    guide pages (those with articlePanels) -> Article rich results. A page can
+    guide pages (those with articlePanels) -> Article rich results, plus a
+    Home > page BreadcrumbList and the HowTo when seo.jsonld lacks them. A page can
     still override with its own seo.jsonld in the head. -#}
 <script type="application/ld+json">
 {
@@ -670,7 +671,7 @@
 </script>
 {%- endif %}
 {%- set _gc = false %}{% for g in guideChecks %}{% if g.slug == page.fileSlug %}{% set _gc = g %}{% endif %}{% endfor %}
-{%- if _gc %}{% set howToLd = articlePanels | howToSchema(_gc) %}{% if howToLd %}
+{%- if _gc and not (seo.jsonld and '"HowTo"' in seo.jsonld) %}{% set howToLd = articlePanels | howToSchema(_gc) %}{% if howToLd %}
 <script type="application/ld+json">
 {{ howToLd | safe }}
 </script>
@@ -679,6 +680,12 @@
 {%- if articleLd and not (seo.jsonld and 'Article' in seo.jsonld) %}
 <script type="application/ld+json">
 {{ articleLd | safe }}
+</script>
+{%- endif %}
+{%- set crumbLd = seo | breadcrumbSchema %}
+{%- if crumbLd and not (seo.jsonld and 'BreadcrumbList' in seo.jsonld) %}
+<script type="application/ld+json">
+{{ crumbLd | safe }}
 </script>
 {%- endif %}
 {%- endif %}
