@@ -64,6 +64,7 @@ const clusters = {
       ["hiqa-compliance-software-ireland", "HIQA compliance (Ireland)"],
       ["care-inspectorate-wales-compliance-software", "CIW compliance (Wales)"],
       ["rqia-compliance-software-northern-ireland", "RQIA compliance (NI)"],
+      ["cqc-mock-inspection-small-care-home-uk", "CQC mock for a small home"],
     ],
   },
   construction: {
@@ -150,6 +151,7 @@ const clusters = {
       ["asbestos-management-check-schools-uk", "School asbestos check"],
       ["legionella-water-check-schools-uk", "School legionella check"],
       ["playground-equipment-inspection-uk", "Playground inspection"],
+      ["school-caretaker-daily-checks-uk", "Caretaker daily checks"],
     ],
   },
   telecoms: {
@@ -200,6 +202,7 @@ const clusters = {
       ["fire-door-inspection-checklist-uk", "Fire door inspection"],
       ["retail-fire-safety-check-uk", "Retail fire safety"],
       ["school-fire-safety-record-uk", "School fire safety"],
+      ["nursery-fire-drill-evacuation-log-uk", "Nursery fire drill log"],
     ],
   },
   alternatives: {
@@ -239,6 +242,7 @@ const clusters = {
       ["care-inspectorate-grades-explained-scotland", "Grades 1 to 6 explained"],
       ["care-inspectorate-annual-return-scotland", "Annual return"],
       ["care-inspectorate-complaints-notifications-scotland", "Complaints and notifications"],
+      ["care-inspectorate-elc-inspection-checklist-scotland", "ELC inspection checklist"],
     ],
   },
   essays: {
