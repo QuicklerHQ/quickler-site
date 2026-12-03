@@ -1063,6 +1063,7 @@
 .sm-submission .sm-foot-row > * > button { justify-content:center; box-sizing:border-box; white-space:nowrap; }
 @media (max-width: 600px) {
   .sm-submission .sm-foot-row { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+  .sm-submission .sm-foot-gap { display:none; }
 }
 /* "Changes and time taken (n)" is wider than a half-width cell on a phone: it
    was nowrap with 16px side padding and ran past its box (lab HAVS Record
