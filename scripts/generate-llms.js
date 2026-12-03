@@ -80,6 +80,41 @@ function readPage(site, loc) {
   return { loc, title: dash(title), desc: dash(clean(d)), body: dash(body), md, mdUrl: ORIGIN + mdPath(loc) };
 }
 
+// "Inspection guides with a ready-made Check": data in src/_data/guideChecks.json (slug, name,
+// priority order). guideSignupLive.json is the one switch: when true, each guide also prints
+// "Start this Check: https://app.quickler.co/signup?check=SLUG". Keep false until that sign-up is on prod.
+// One plain sentence per guide: the Check's name and how many items the page's own checklist (its HowTo) has.
+function coversLine(loc, name) {
+  let h = "";
+  try { h = fs.readFileSync(fileFor(path.resolve("_site"), loc), "utf8"); } catch (e) { return ""; }
+  for (const m of h.matchAll(/<script type="application\/ld\+json">\s*([\s\S]*?)<\/script>/g)) {
+    let j; try { j = JSON.parse(m[1]); } catch (e) { continue; }
+    if (!j || j["@type"] !== "HowTo") continue;
+    const n = j.step.reduce((a, x) => a + (x["@type"] === "HowToSection" ? x.itemListElement.length : 1), 0);
+    return `The ${name} Check covers the ${n} items on this guide's checklist.`;
+  }
+  return `The ${name} Check follows the checklist on this guide.`;
+}
+function checksSection(pages) {
+  const root = path.join(__dirname, "..", "src", "_data");
+  let list = [], live = false;
+  try { list = JSON.parse(fs.readFileSync(path.join(root, "guideChecks.json"), "utf8")); } catch (e) { return ""; }
+  try { live = JSON.parse(fs.readFileSync(path.join(root, "guideSignupLive.json"), "utf8")) === true; } catch (e) {}
+  const by = new Map(pages.map((p) => [p.loc, p]));
+  let out = "## Inspection guides with a ready-made Check\n\nEach guide's Check can be started in Quickler; sign-up links per guide are listed here once available.\n\n";
+  let n = 0;
+  for (const g of list) {
+    const loc = `${ORIGIN}/pages/${g.slug}.html`;
+    const p = by.get(loc);
+    if (!p) continue;
+    n++;
+    const what = coversLine(loc, g.name);
+    out += `- ${g.name}: [${p.title.replace(/[\[\]]/g, "")}](${loc}). ${what}\n`;
+    if (live) out += `  Start this Check: https://app.quickler.co/signup?check=${g.slug}\n`;
+  }
+  return n ? out : "";
+}
+
 module.exports = function generate(site, scriptsDir) {
   const sm = fs.readFileSync(path.join(site, "sitemap.xml"), "utf8");
   const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
@@ -97,7 +132,10 @@ module.exports = function generate(site, scriptsDir) {
     const g = seg === "" ? "Home" : seg === "pages" ? "Pages" : seg.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
     (groups[g] = groups[g] || []).push(p);
   }
-  let out = intro + "\n## All pages\n\nEvery public page on quickler.co, generated at build time from the sitemap.\n";
+  const cs = checksSection(pages);
+  const ci = intro.indexOf("\n## ");
+  const introWith = cs ? intro.slice(0, ci) + "\n" + cs + intro.slice(ci) : intro;
+  let out = introWith + "\n## All pages\n\nEvery public page on quickler.co, generated at build time from the sitemap.\n";
   for (const g of Object.keys(groups).sort((a, b) => (a === "Pages") - (b === "Pages") || a.localeCompare(b))) {
     out += `\n### ${g}\n\n`;
     for (const p of groups[g].sort((a, b) => a.title.localeCompare(b.title))) {
@@ -113,7 +151,9 @@ module.exports = function generate(site, scriptsDir) {
     fs.writeFileSync(f, head + p.md + "\n");
   }
 
-  let full = fullIntro + "\n---\n\n# Every page\n\n";
+  const fi = fullIntro.indexOf("\n## ");
+  const fullWith = cs ? (fi < 0 ? fullIntro + "\n" + cs : fullIntro.slice(0, fi) + "\n" + cs + fullIntro.slice(fi)) : fullIntro;
+  let full = fullWith + "\n---\n\n# Every page\n\n";
   for (const p of pages) full += `## ${p.title}\n${p.loc}\n\n${p.body || p.desc}\n\n`;
   fs.writeFileSync(path.join(site, "llms-full.txt"), full);
   console.log(`[llms] ${pages.length} pages and .md copies, llms.txt ${out.length} chars, llms-full.txt ${full.length} chars`);

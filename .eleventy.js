@@ -263,6 +263,47 @@ module.exports = function (eleventyConfig) {
     });
   });
 
+  // HowTo schema for the guides that have a Check (src/_data/guideChecks.json).
+  // Steps come only from the page's own checklist panels: table rows, list items,
+  // or "<strong>Lead.</strong> text" paragraphs. No totalTime: pages do not state one.
+  eleventyConfig.addFilter("howToSchema", (panels, check) => {
+    if (!Array.isArray(panels) || !check || !Array.isArray(check.sections)) return "";
+    const cells = (row) => [...row.matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((m) => _plain(m[1])).filter((c) => c);
+    const stepsOf = (html) => {
+      const steps = [];
+      const tb = (html.match(/<tbody[\s\S]*?<\/tbody>/i) || [""])[0];
+      if (tb) {
+        for (const r of tb.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/gi)) {
+          const c = cells(r[1]);
+          if (c.length) steps.push({ "@type": "HowToStep", name: c[0], text: c.length > 1 ? c.slice(1).join(" ") : c[0] });
+        }
+        return steps;
+      }
+      for (const m of html.matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)) {
+        const t = _plain(m[1]);
+        if (t) steps.push({ "@type": "HowToStep", name: t, text: t });
+      }
+      if (steps.length) return steps;
+      for (const m of html.matchAll(/<p[^>]*>\s*<strong>([\s\S]*?)<\/strong>([\s\S]*?)<\/p>/gi)) {
+        const n = _plain(m[1]).replace(/[.:]+$/, ""), t = _plain(m[2]);
+        if (n && t) steps.push({ "@type": "HowToStep", name: n, text: t });
+      }
+      return steps;
+    };
+    const secs = [];
+    for (const h of check.sections) {
+      const p = panels.find((x) => x && x.html && _plain(x.heading || "") === _plain(h));
+      if (!p) continue;
+      const st = stepsOf(p.html);
+      if (st.length) secs.push({ name: _plain(h), steps: st });
+    }
+    if (!secs.length) return "";
+    const step = secs.length === 1
+      ? secs[0].steps
+      : secs.map((x) => ({ "@type": "HowToSection", name: x.name, itemListElement: x.steps }));
+    return JSON.stringify({ "@context": "https://schema.org", "@type": "HowTo", name: check.name, step });
+  });
+
   // Pass static assets straight through, unchanged.
   eleventyConfig.addPassthroughCopy({ "assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "css": "css" });

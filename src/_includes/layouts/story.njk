@@ -669,6 +669,12 @@
 {{ faqLd | safe }}
 </script>
 {%- endif %}
+{%- set _gc = false %}{% for g in guideChecks %}{% if g.slug == page.fileSlug %}{% set _gc = g %}{% endif %}{% endfor %}
+{%- if _gc %}{% set howToLd = articlePanels | howToSchema(_gc) %}{% if howToLd %}
+<script type="application/ld+json">
+{{ howToLd | safe }}
+</script>
+{%- endif %}{% endif %}
 {%- set articleLd = seo | articleSchema %}
 {%- if articleLd and not (seo.jsonld and 'Article' in seo.jsonld) %}
 <script type="application/ld+json">

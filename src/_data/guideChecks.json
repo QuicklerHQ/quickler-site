@@ -1,0 +1,319 @@
+[
+ {
+  "slug": "ofsted-early-years-mock-inspection-uk",
+  "name": "Ofsted early years mock inspection",
+  "sections": [
+   "An Ofsted early years inspection checklist"
+  ]
+ },
+ {
+  "slug": "h-and-s-site-walkround-checklist-uk",
+  "name": "Health and safety site walkround",
+  "sections": [
+   "Near misses and the full checklist"
+  ]
+ },
+ {
+  "slug": "fire-door-inspection-checklist-uk",
+  "name": "Fire door inspection",
+  "sections": [
+   "Run this on every door."
+  ]
+ },
+ {
+  "slug": "site-safety-inspection-uk",
+  "name": "Site safety inspection",
+  "sections": [
+   "Free site safety inspection checklist",
+   "What the report must include"
+  ]
+ },
+ {
+  "slug": "van-safety-check-template",
+  "name": "Daily van safety check",
+  "sections": [
+   "What a van safety check covers",
+   "What the driver checks",
+   "Body, load and cab"
+  ]
+ },
+ {
+  "slug": "dvsa-walkaround-check-free-template-uk",
+  "name": "DVSA walkaround check",
+  "sections": [
+   "The full walkaround check"
+  ]
+ },
+ {
+  "slug": "eicr-checklist-uk",
+  "name": "EICR visual inspection",
+  "sections": [
+   "What to check",
+   "Earthing, bonding and notices"
+  ]
+ },
+ {
+  "slug": "construction-site-inspection-report-uk",
+  "name": "Construction site inspection and scaffold report",
+  "sections": [
+   "What a general site report covers",
+   "What a scaffold report must contain"
+  ]
+ },
+ {
+  "slug": "banksman-and-plant-movement-daily-check-uk",
+  "name": "Banksman and plant movement daily check",
+  "sections": [
+   "Twelve items, Yes, No or N/A"
+  ]
+ },
+ {
+  "slug": "forklift-inspection-checklist-uk",
+  "name": "Forklift pre-use inspection",
+  "sections": [
+   "The pre-use check"
+  ]
+ },
+ {
+  "slug": "machine-safety-inspection-checklist-uk",
+  "name": "Machine guarding inspection (PUWER)",
+  "sections": [
+   "What a guarding inspection covers"
+  ]
+ },
+ {
+  "slug": "property-maintenance-inspection-report-uk",
+  "name": "Property maintenance inspection",
+  "sections": [
+   "The checklist"
+  ]
+ },
+ {
+  "slug": "retail-health-safety-inspection-uk",
+  "name": "Retail store health and safety walk",
+  "sections": [
+   "Slips, trips and fire exits",
+   "Stockroom, lifting and records"
+  ]
+ },
+ {
+  "slug": "hvac-commissioning-form-template-uk",
+  "name": "Heating system commissioning",
+  "sections": [
+   "Heating system commissioning checklist"
+  ]
+ },
+ {
+  "slug": "heat-pump-commissioning-checklist-uk",
+  "name": "Heat pump commissioning",
+  "sections": [
+   "The checks that go in the record"
+  ]
+ },
+ {
+  "slug": "plumbing-inspection-report-template-uk",
+  "name": "Plumbing inspection",
+  "sections": [
+   "Cover every system"
+  ]
+ },
+ {
+  "slug": "farm-machinery-inspection-checklist-uk",
+  "name": "Tractor pre-use check",
+  "sections": [
+   "A pre-use tractor check"
+  ]
+ },
+ {
+  "slug": "comms-room-inspection-checklist-uk",
+  "name": "Comms room inspection",
+  "sections": [
+   "UPS, feeds and battery life",
+   "Temperature, cooling and airflow",
+   "Tidy, labelled, nothing stored inside"
+  ]
+ },
+ {
+  "slug": "quarry-plant-inspection-checklist-uk",
+  "name": "Quarry plant inspection",
+  "sections": [
+   "Crushers, screens and conveyors",
+   "Excavators, loaders and dumpers"
+  ]
+ },
+ {
+  "slug": "slurry-store-inspection-uk",
+  "name": "Slurry store inspection",
+  "sections": [
+   "What the structural check covers"
+  ]
+ },
+ {
+  "slug": "haccp-checklist-app-uk",
+  "name": "Kitchen HACCP daily log",
+  "sections": [
+   "What to log and when"
+  ]
+ },
+ {
+  "slug": "facilities-management-inspection-software-uk",
+  "name": "Facilities management walkaround",
+  "sections": [
+   "What an FM walkaround covers"
+  ]
+ },
+ {
+  "slug": "construction-daily-report-app-uk",
+  "name": "Construction daily site log",
+  "sections": [
+   "What a daily log should contain"
+  ]
+ },
+ {
+  "slug": "cp12-report-template-uk",
+  "name": "CP12 gas safety record",
+  "sections": [
+   "The required fields under Regulation 36"
+  ]
+ },
+ {
+  "slug": "inspection-report-template-uk",
+  "name": "Generic inspection report",
+  "sections": [
+   "Six sections every report shares",
+   "The generic template"
+  ]
+ },
+ {
+  "slug": "how-to-write-site-inspection-report-uk",
+  "name": "Site inspection report",
+  "sections": [
+   "Site inspection report template"
+  ]
+ },
+ {
+  "slug": "cqc-mock-inspection-small-care-home-uk",
+  "name": "CQC mock inspection (small care home)",
+  "sections": [
+   "Five short walks"
+  ]
+ },
+ {
+  "slug": "cqc-compliance-audit-checklist-uk",
+  "name": "CQC mock inspection audit",
+  "sections": [
+   "A CQC mock inspection checklist to print"
+  ]
+ },
+ {
+  "slug": "care-home-audit-software-uk",
+  "name": "Care home audit walk",
+  "sections": [
+   "A care home audit walk to print"
+  ]
+ },
+ {
+  "slug": "ipc-audit-care-home-uk",
+  "name": "Care home infection prevention and control (IPC) audit",
+  "sections": [
+   "An IPC audit checklist to print"
+  ]
+ },
+ {
+  "slug": "care-inspectorate-mock-inspection-checklist-scotland",
+  "name": "Care Inspectorate mock inspection (Scotland)",
+  "sections": [
+   "The checklist, area by area"
+  ]
+ },
+ {
+  "slug": "care-inspectorate-self-evaluation-scotland",
+  "name": "Care Inspectorate self-evaluation walk (Scotland)",
+  "sections": [
+   "A checklist you can walk"
+  ]
+ },
+ {
+  "slug": "care-inspectorate-self-evaluation-template-scotland",
+  "name": "Care Inspectorate self-evaluation template (Scotland)",
+  "sections": [
+   "Care and support",
+   "Setting",
+   "Staff team",
+   "Leadership"
+  ]
+ },
+ {
+  "slug": "care-at-home-housing-support-audit-scotland",
+  "name": "Care at home and housing support audit (Scotland)",
+  "sections": [
+   "A community checklist"
+  ]
+ },
+ {
+  "slug": "ofsted-childminder-inspection-checklist-uk",
+  "name": "Ofsted childminder inspection",
+  "sections": [
+   "An Ofsted childminder inspection checklist"
+  ]
+ },
+ {
+  "slug": "nursery-self-evaluation-england",
+  "name": "Nursery self-evaluation (England, EYFS)",
+  "sections": [
+   "An EYFS self-evaluation checklist"
+  ]
+ },
+ {
+  "slug": "nursery-fire-drill-evacuation-log-uk",
+  "name": "Nursery fire drill log",
+  "sections": [
+   "What to record after each drill"
+  ]
+ },
+ {
+  "slug": "care-inspectorate-elc-inspection-checklist-scotland",
+  "name": "Early learning and childcare inspection (Scotland)",
+  "sections": [
+   "An early learning and childcare inspection checklist"
+  ]
+ },
+ {
+  "slug": "nursery-self-evaluation-scotland",
+  "name": "Nursery self-evaluation (Scotland)",
+  "sections": [
+   "An early learning and childcare self-evaluation checklist"
+  ]
+ },
+ {
+  "slug": "nursery-self-evaluation-template-scotland",
+  "name": "Nursery self-evaluation template (Scotland)",
+  "sections": [
+   "Care, play and learning",
+   "The setting",
+   "The staff team",
+   "Leadership"
+  ]
+ },
+ {
+  "slug": "school-health-safety-audit-uk",
+  "name": "School site safety walk",
+  "sections": [
+   "A school site safety walk checklist to print"
+  ]
+ },
+ {
+  "slug": "school-caretaker-daily-checks-uk",
+  "name": "School caretaker daily checks",
+  "sections": [
+   "A school caretaker daily checklist"
+  ]
+ },
+ {
+  "slug": "school-fire-safety-record-uk",
+  "name": "School fire drill record",
+  "sections": [
+   "Record the drill that matters"
+  ]
+ }
+]
