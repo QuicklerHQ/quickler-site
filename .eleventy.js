@@ -437,12 +437,33 @@ module.exports = function (eleventyConfig) {
     }
     return v;
   };
+  // The visible "Updated D Mon YYYY" line on a guide is the date readers see;
+  // the Article's dateModified follows it, so markup and page never disagree
+  // (Google asks for the two to match). Pages without that line keep theirs.
+  const _MONTHS = { Jan: "01", Feb: "02", Mar: "03", Apr: "04", May: "05", Jun: "06", Jul: "07", Aug: "08", Sep: "09", Oct: "10", Nov: "11", Dec: "12" };
+  const _setDates = (v, iso) => {
+    if (Array.isArray(v)) return v.forEach((x) => _setDates(x, iso));
+    if (!v || typeof v !== "object") return;
+    if (["Article", "TechArticle", "BlogPosting"].includes(v["@type"])) {
+      v.dateModified = iso;
+      if (v.datePublished && v.datePublished > iso) v.datePublished = iso;
+    }
+    if (v["@graph"]) _setDates(v["@graph"], iso);
+  };
   eleventyConfig.addTransform("orgLdLink", function (content) {
     const out = this.page && this.page.outputPath;
     if (!out || !out.endsWith(".html") || !content.includes("Quickler")) return content;
+    const vm = /class="sh-w-day">Updated (\d{1,2}) ([A-Z][a-z]{2})[a-z]* (\d{4})</.exec(content);
+    const iso = vm && _MONTHS[vm[2]] ? `${vm[3]}-${_MONTHS[vm[2]]}-${vm[1].padStart(2, "0")}` : "";
     return content.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (m, a, body, z) => {
-      if (!/"(author|publisher|creator|provider)"/.test(body)) return m;
-      try { return a + "\n" + JSON.stringify(_linkOrg(JSON.parse(body))) + "\n" + z; } catch (e) { return m; }
+      const hasOrg = /"(author|publisher|creator|provider)"/.test(body);
+      const hasArt = iso && /"(Article|TechArticle|BlogPosting)"/.test(body);
+      if (!hasOrg && !hasArt) return m;
+      try {
+        const d = _linkOrg(JSON.parse(body));
+        if (hasArt) _setDates(d, iso);
+        return a + "\n" + JSON.stringify(d) + "\n" + z;
+      } catch (e) { return m; }
     });
   });
   eleventyConfig.addFilter("isoSeconds", (d) => {
