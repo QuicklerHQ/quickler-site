@@ -612,43 +612,63 @@
 {
   "@context": "https://schema.org",
   "@type": "Organization",
+  "@id": "{{ site.domain }}/#organization",
   "name": "Quickler",
   "legalName": "{{ site.company }}",
-  "url": "{{ site.domain }}",
-  "logo": "{{ site.domain }}/assets/icons/apple-touch-icon.png?v=3",
+  "url": "{{ site.domain }}/",
+  "logo": {"@type": "ImageObject", "url": "{{ site.domain }}/assets/icons/apple-touch-icon.png?v=3"},
   "email": "{{ site.email }}",
   "telephone": "+44 1382 797 737",
   "description": "Quickler is an AI-first, WhatsApp-native platform for inspections, audits and compliance records. Any team builds its own Checks and the person on the job answers in WhatsApp by text, voice note or photo, producing a structured, timestamped report automatically. No new app to install and no login for the person on the job. Used by care homes, nurseries, schools, universities and estates, cleaning firms and field-services trades. UK-first.",
+  "foundingDate": "2026-03-16",
   "foundingLocation": {"@type": "Country", "name": "Scotland"},
-  "founder": {"@type": "Person", "@id": "https://quickler.co/#founder", "name": "Philip Ross", "jobTitle": "Founder and director, Quickler Ltd", "image": "https://quickler.co/assets/photos/founder-barn.jpg", "worksFor": {"@type": "Organization", "name": "Quickler Ltd", "url": "https://quickler.co/"}, "sameAs": ["https://www.linkedin.com/in/philipmross/"]},
-  "sameAs": ["{{ site.linkedin }}", "https://www.youtube.com/@quicklerHQ", "https://www.linkedin.com/company/quickler", "https://www.instagram.com/quicklerhq", "https://www.facebook.com/profile.php?id=61596960896781", "https://x.com/QuicklerHQ", "https://www.threads.com/@quicklerhq"]
+  "address": {"@type": "PostalAddress", "streetAddress": "5 South Charlotte Street", "addressLocality": "Edinburgh", "postalCode": "EH2 4AN", "addressCountry": "GB"},
+  "identifier": {"@type": "PropertyValue", "propertyID": "Companies House company number", "value": "{{ site.companyNo }}"},
+  "areaServed": {"@type": "Country", "name": "United Kingdom"},
+  "knowsAbout": ["Health and safety inspections", "Fire risk assessment", "COSHH assessment", "Care home compliance", "Nursery and early years inspection readiness", "School and estates condition checks", "Inspection reports", "WhatsApp reporting"],
+  "founder": {"@type": "Person", "@id": "https://quickler.co/#founder", "name": "Philip Ross", "jobTitle": "Founder and director, Quickler Ltd", "image": "https://quickler.co/assets/photos/founder-barn.jpg", "worksFor": {"@id": "{{ site.domain }}/#organization"}, "sameAs": ["https://www.linkedin.com/in/philipmross/"]},
+  "sameAs": ["{{ site.linkedin }}", "https://find-and-update.company-information.service.gov.uk/company/{{ site.companyNo }}", "https://www.youtube.com/@quicklerHQ", "https://www.instagram.com/quicklerhq", "https://www.facebook.com/profile.php?id=61596960896781", "https://x.com/QuicklerHQ", "https://www.threads.com/@quicklerhq"]
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
+  "@id": "{{ site.domain }}/#software",
   "name": "Quickler",
   "applicationCategory": "BusinessApplication",
   "applicationSubCategory": "AI report writing for inspections, audits and compliance",
   "operatingSystem": "WhatsApp (any device), web dashboard",
-  "url": "{{ site.domain }}",
+  "url": "{{ site.domain }}/",
   "description": "An AI-first, WhatsApp-native inspection, audit and compliance tool. Teams build their own Checks; the person on the job answers questions in WhatsApp by text, voice note or photo, and a structured report is produced automatically. No new app to install, no login for the person on the job. For care homes, nurseries, schools, universities and estates, cleaning firms and field-services trades.",
-  "offers": {
-    "@type": "Offer",
-    "price": "75",
-    "priceCurrency": "GBP",
-    "description": "Seventy-five pounds a month for each phone number on the account, after a 14-day free trial with everything unlocked and no card needed to start. Reports, the dashboard, sharing and downloads are free for everyone else."
-  },
-  "publisher": {"@type": "Organization", "name": "Quickler", "url": "{{ site.domain }}"}
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "75",
+      "priceCurrency": "GBP",
+      "url": "{{ site.domain }}/pages/pricing.html",
+      "description": "Seventy-five pounds a month for each phone number on the account, after a 14-day free trial with everything unlocked and no card needed to start. Reports, the dashboard, sharing and downloads are free for everyone else."
+    },
+    {
+      "@type": "Offer",
+      "price": "750",
+      "priceCurrency": "GBP",
+      "url": "{{ site.domain }}/pages/pricing.html",
+      "description": "Seven hundred and fifty pounds a year up front for each phone number (2 months free)."
+    }
+  ],
+  "publisher": {"@id": "{{ site.domain }}/#organization"}
 }
 </script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": "{{ site.domain }}/#website",
   "name": "Quickler",
-  "url": "{{ site.domain }}"
+  "url": "{{ site.domain }}/",
+  "inLanguage": "en-GB",
+  "publisher": {"@id": "{{ site.domain }}/#organization"}
 }
 </script>
 {#- VideoObject for every video block on the page. Without this Google reports
@@ -694,7 +714,7 @@
 {{ howToLd | safe }}
 </script>
 {%- endif %}{% endif %}
-{%- set articleLd = seo | articleSchema %}
+{%- set articleLd = seo | articleSchema(page.inputPath) %}
 {%- if articleLd and not (seo.jsonld and 'Article' in seo.jsonld) %}
 <script type="application/ld+json">
 {{ articleLd | safe }}

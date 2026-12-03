@@ -234,31 +234,61 @@ module.exports = function (eleventyConfig) {
   // Build a schema.org Article object for a guide page from its own SEO fields.
   // Marks the page as editorial content authored by Quickler, which helps it
   // qualify for Article rich results and signals authorship to AI crawlers.
-  eleventyConfig.addFilter("articleSchema", (seo) => {
+  // Honest freshness: the date of the last commit that touched the page's
+  // source file (git log; the deploy checks out full history). Before 3 Dec
+  // 2026 dateModified was the build date, so every deploy "refreshed" every
+  // page, which Google's guidance says not to do (Philip 3 Dec 2026 19:34).
+  // One git log pass at start-up: path -> [first commit date, last commit date].
+  let _gitMap = null;
+  const _gitDate = (inputPath, first) => {
+    if (!inputPath) return "";
+    if (!_gitMap) {
+      _gitMap = new Map();
+      try {
+        const out = require("child_process").execFileSync("git", ["log", "--format=@%cs", "--name-only", "--", "src"], { cwd: __dirname, encoding: "utf8", maxBuffer: 256 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"] });
+        let d = "";
+        for (const line of out.split("\n")) {
+          if (line.startsWith("@")) { d = line.slice(1); continue; }
+          if (!line) continue;
+          const e = _gitMap.get(line);
+          if (e) e[0] = d; else _gitMap.set(line, [d, d]); // log is newest first
+        }
+      } catch (e) {}
+    }
+    const e = _gitMap.get(inputPath.replace(/^\.\//, ""));
+    return e ? (first ? e[0] : e[1]) : "";
+  };
+
+  eleventyConfig.addFilter("articleSchema", (seo, inputPath) => {
     if (!seo || !seo.canonical || !seo.title) return "";
     // Freshness signals. datePublished from the page (seo.datePublished) when
-    // set, else a stable default; dateModified is the build date, so every
-    // rebuild/deploy refreshes it. AI engines and Google down-rank undated
-    // content, so an Article without these reads as possibly stale.
+    // set, else the date the source file was first committed; dateModified
+    // from the page when set, else the last commit to the source file. The
+    // build date is only a last resort (no git history available).
     const buildDate = new Date().toISOString().slice(0, 10);
-    const published = seo.datePublished || seo.dateModified || buildDate;
-    const modified = seo.dateModified || buildDate;
+    const lastCommit = _gitDate(inputPath, false);
+    const firstCommit = _gitDate(inputPath, true);
+    const modified = seo.dateModified || lastCommit || buildDate;
+    const published = seo.datePublished || firstCommit || modified;
+    // One Organization entity across the site: author and publisher point at
+    // the Organization node every page carries (@id .../#organization).
+    // Authors are credited to Quickler, not a person (Philip 3 Dec 2026 19:33).
+    const org = { "@type": "Organization", "@id": "https://quickler.co/#organization", name: "Quickler", url: "https://quickler.co/" };
     return JSON.stringify({
       "@context": "https://schema.org",
       "@type": "Article",
       headline: _plain(seo.title).slice(0, 110),
       description: _plain(seo.description),
-      datePublished: published,
+      datePublished: published > modified ? modified : published,
       dateModified: modified,
       mainEntityOfPage: { "@type": "WebPage", "@id": seo.canonical },
       url: seo.canonical,
-      author: { "@type": "Organization", name: "Quickler Ltd", url: "https://quickler.co" },
+      author: org,
       publisher: {
-        "@type": "Organization",
-        name: "Quickler",
-        url: "https://quickler.co",
+        ...org,
         logo: { "@type": "ImageObject", url: "https://quickler.co/assets/icons/apple-touch-icon.png" },
       },
+      isPartOf: { "@id": "https://quickler.co/#website" },
       inLanguage: "en-GB",
     });
   });
@@ -388,6 +418,32 @@ module.exports = function (eleventyConfig) {
       c = c.replace(/<script type="application\/ld\+json">[^<]*"VideoObject"[^<]*<\/script>/g, "");
     }
     return c;
+  });
+  // One Quickler entity (Philip 3 Dec 2026 19:34, AI search): any author,
+  // publisher or creator in a page's own JSON-LD that is the Organization
+  // "Quickler" or "Quickler Ltd" gets the site-wide @id, so search engines and
+  // AI crawlers join every guide to the same Organization node. Markup only;
+  // nothing visible changes. A block that does not parse is left as it was.
+  const _ORG_ID = "https://quickler.co/#organization";
+  const _linkOrg = (v) => {
+    if (Array.isArray(v)) return v.map(_linkOrg);
+    if (!v || typeof v !== "object") return v;
+    for (const k of Object.keys(v)) {
+      const x = v[k];
+      if (["author", "publisher", "creator", "provider"].includes(k) && x && typeof x === "object" && !Array.isArray(x)
+        && x["@type"] === "Organization" && /^Quickler( Ltd)?$/.test(x.name || "") && !x["@id"]) {
+        v[k] = { "@id": _ORG_ID, ...x };
+      } else v[k] = _linkOrg(x);
+    }
+    return v;
+  };
+  eleventyConfig.addTransform("orgLdLink", function (content) {
+    const out = this.page && this.page.outputPath;
+    if (!out || !out.endsWith(".html") || !content.includes("Quickler")) return content;
+    return content.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (m, a, body, z) => {
+      if (!/"(author|publisher|creator|provider)"/.test(body)) return m;
+      try { return a + "\n" + JSON.stringify(_linkOrg(JSON.parse(body))) + "\n" + z; } catch (e) { return m; }
+    });
   });
   eleventyConfig.addFilter("isoSeconds", (d) => {
     const m = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?$/.exec(d || "");
