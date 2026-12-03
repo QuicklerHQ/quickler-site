@@ -1,5 +1,5 @@
 {#- Head module. Per-page SEO comes from front-matter / data: seo.title, seo.description,
-seo.keywords (opt), seo.author (default Philip Ross), seo.canonical, seo.ogType (default website),
+seo.keywords (opt), seo.author (default Quickler), seo.canonical, seo.ogType (default website),
 seo.ogLocale (default en_GB), seo.twitterCard (default summary), seo.twitterTitle,
 seo.twitterDescription, seo.hreflang [{lang,href}], seo.jsonld (raw string, opt). Favicon set + font
 preload are identical on every page -> defined ONCE here. -#}
@@ -33,7 +33,7 @@ preload are identical on every page -> defined ONCE here. -#}
   <meta name="keywords" content="{{ seo.keywords }}">
   {%- endif %}
   {%- if seo.hasAuthor != false %}
-  <meta name="author" content="{{ seo.author or 'Philip Ross' }}">
+  <meta name="author" content="{{ seo.author or 'Quickler' }}">
   {%- endif %}
   <meta name="robots" content="{{ seo.robots or 'index, follow' }}">
   {%- if seo.hasOg != false %}

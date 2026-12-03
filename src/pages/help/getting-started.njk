@@ -15,12 +15,12 @@
     "ogType": "article",
     "hasMetaTitle": false,
     "lang": "en",
-    "jsonld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"TechArticle\",\n  \"headline\": \"Getting started with Quickler\",\n  \"description\": \"How to sign up to Quickler, name your firm, build your first Check, add a person and get your first report.\",\n  \"url\": \"https://quickler.co/pages/help/getting-started.html\",\n  \"author\": {\n    \"@type\": \"Person\",\n    \"name\": \"Philip Ross\"\n  },\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Quickler Ltd\"\n  }\n}"
+    "jsonld": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"TechArticle\",\n  \"headline\": \"Getting started with Quickler\",\n  \"description\": \"How to sign up to Quickler, name your firm, build your first Check, add a person and get your first report.\",\n  \"url\": \"https://quickler.co/pages/help/getting-started.html\",\n  \"author\": {\"@type\": \"Organization\", \"name\": \"Quickler\", \"url\": \"https://quickler.co/\"},\n  \"publisher\": {\n    \"@type\": \"Organization\",\n    \"name\": \"Quickler Ltd\"\n  }\n}"
   }
 }
 ---
 {%- from "partials/record.njk" import head, titleCard, todo, answers %}
-{{ head("How to sign up", "Quickler guide", "", "Philip Ross") }}
+{{ head("How to sign up", "Quickler guide", "", "Quickler") }}
 
 <div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
 {{ titleCard("From signup to first report", "Try it on your own next walk. Your team can come later.") }}
