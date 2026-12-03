@@ -195,6 +195,8 @@ const clusters = {
   fire: {
     label: "Fire safety",
     pages: [
+      ["fire-safety-checklist-business-uk", "Fire safety checklist"],
+      ["weekly-fire-alarm-test-log-uk", "Weekly fire alarm test log"],
       ["fire-door-inspection-checklist-uk", "Fire door inspection"],
       ["retail-fire-safety-check-uk", "Retail fire safety"],
       ["school-fire-safety-record-uk", "School fire safety"],
@@ -277,6 +279,7 @@ const clusters = {
       ["voice-notes-site-reports-uk", "Voice-note reporting"],
       ["uk-compliance-inspection-frequency-guide", "Inspection frequency guide"],
       ["hse-inspection-checklist-uk", "HSE inspection checklist"],
+      ["workplace-health-safety-checklist-uk", "Workplace H&S checklist"],
       ["dse-workstation-assessment-checklist-uk", "DSE workstation assessment"],
     ],
   },

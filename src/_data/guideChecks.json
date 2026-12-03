@@ -350,5 +350,26 @@
   "sections": [
    "A DSE workstation assessment checklist"
   ]
+ },
+ {
+  "slug": "workplace-health-safety-checklist-uk",
+  "name": "Workplace health and safety walk",
+  "sections": [
+   "A workplace health and safety checklist to walk"
+  ]
+ },
+ {
+  "slug": "fire-safety-checklist-business-uk",
+  "name": "Fire safety checklist for business",
+  "sections": [
+   "A fire safety checklist for your premises"
+  ]
+ },
+ {
+  "slug": "weekly-fire-alarm-test-log-uk",
+  "name": "Weekly fire alarm test",
+  "sections": [
+   "The weekly fire alarm test, line by line"
+  ]
  }
 ]
