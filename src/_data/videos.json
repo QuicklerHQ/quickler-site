@@ -2086,7 +2086,13 @@
         "Every Check has a Records page with everything it has ever collected. Filter by date, switch between By title and By user, open a title to see its history, and press Download all to get every Record in one zip, each in its own folder.",
         "Open a Record to add, turn, caption, copy or archive photos, see documents sent during the walk, and check the changes and time taken. Delete gives you about 10 seconds to press Undo, and a deleted Record is kept for 30 days."
       ],
-      "faq": []
+      "faq": [
+        ["Can I download every Record at once?", "<strong>Yes.</strong> Press Download all and choose a file type. Quickler packs every Record into one zip, each in its own folder."],
+        ["Can I see a site's whole history?", "<strong>Yes.</strong> Click a title to see every Record for it, one after another, or switch to By user to see who did what."],
+        ["Can I see who changed a Record?", "<strong>Yes.</strong> Press Changes and time taken. Every change sits under its question with who made it and when, and you see how long the walk and edits took."],
+        ["What if I delete a Record by mistake?", "<strong>Press Undo.</strong> You get about 10 seconds and the Record comes straight back. After that it is still kept for 30 days, so just ask us."],
+        ["What happens to a photo I archive?", "It leaves the Record and waits at the bottom of the page. You can bring it back with one click."]
+      ]
     }
   },
   {

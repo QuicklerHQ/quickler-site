@@ -12,6 +12,17 @@ eleventyExcludeFromCollections: true
     <priority>{{ p.priority }}</priority>
   </url>
 {%- endfor %}
+{#- The two hub pages that link every guide (/guides/ A to Z, /learn/) are
+    excluded from collections so they do not list themselves; list them here so
+    Google keeps recrawling them (3 Dec 2026, indexing check). -#}
+{%- for h in ['/guides/', '/learn/'] %}
+  <url>
+    <loc>https://quickler.co{{ h }}</loc>
+    <lastmod>{{ page.date | isoDate }}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+{%- endfor %}
 {#- Country-hub pages are pagination-generated, which getAll() collapses to a
     single entry. Emit them directly from the countries data so all 22 are
     listed. -#}
