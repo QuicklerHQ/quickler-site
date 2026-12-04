@@ -488,5 +488,13 @@
    "Extra checks for your type of truck",
    "Then start it and test the controls"
   ]
+ },
+ {
+  "slug": "osha-300-log-300a-301-us",
+  "name": "OSHA 300 Log case record",
+  "sections": [
+   "How to decide if a case goes on the Log",
+   "The annual summary, certified and posted"
+  ]
  }
 ]
