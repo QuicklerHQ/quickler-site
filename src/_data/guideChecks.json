@@ -540,5 +540,14 @@
    "The four things a SWMS must say",
    "Five steps to write a SWMS"
   ]
+ },
+ {
+  "slug": "whs-risk-assessment-risk-register-au",
+  "name": "WHS risk assessment and risk register",
+  "sections": [
+   "Step 1: identify hazards",
+   "Step 2: assess the risks",
+   "Step 3: control the risks, in order"
+  ]
  }
 ]
