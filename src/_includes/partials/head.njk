@@ -76,7 +76,7 @@ preload are identical on every page -> defined ONCE here. -#}
   {%- if seo.feed %}
   <link rel="alternate" type="application/rss+xml" title="Quickler news" href="{{ seo.feed }}">
   {%- endif %}
-  {%- for alt in seo.hreflang %}
+  {%- for alt in (seo.hreflang if (seo.hreflang | length) else (page.url | hreflangs)) %}
   <link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.href }}">
   {%- endfor %}
   {%- if seo.jsonld %}

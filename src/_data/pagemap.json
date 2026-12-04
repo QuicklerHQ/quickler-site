@@ -1,0 +1,219 @@
+{
+ "features": {
+  "en": "/pages/features.html",
+  "es": "/es/funciones-de-quickler/",
+  "it": "/it/funzionalita/",
+  "pt": "/pt/funcionalidades-quickler/",
+  "fr": "/fr/fonctionnalites-quickler/"
+ },
+ "pricing": {
+  "en": "/pages/pricing.html",
+  "es": "/es/precios-de-quickler/",
+  "it": "/it/prezzi/",
+  "pt": "/pt/precos-quickler/",
+  "fr": "/fr/tarifs-quickler/"
+ },
+ "how-it-works": {
+  "en": "/pages/how-it-works.html",
+  "es": "/es/como-funciona-quickler/",
+  "it": "/it/come-funziona/",
+  "pt": "/pt/como-o-quickler-funciona/",
+  "fr": "/fr/comment-fonctionne-quickler/"
+ },
+ "demo": {
+  "en": "/pages/demo.html",
+  "es": "/es/pruebe-quickler/",
+  "it": "/it/prova-quickler/",
+  "pt": "/pt/experimente-o-quickler/",
+  "fr": "/fr/essayer-quickler/"
+ },
+ "any-phone": {
+  "en": "/pages/any-phone.html",
+  "es": "/es/funciona-en-cualquier-telefono/",
+  "it": "/it/funziona-su-qualsiasi-telefono/",
+  "pt": "/pt/funciona-em-qualquer-celular/",
+  "fr": "/fr/fonctionne-sur-tout-telephone/"
+ },
+ "customers": {
+  "en": "/pages/customers.html",
+  "es": "/es/clientes-de-quickler/",
+  "it": "/it/clienti-quickler/",
+  "pt": "/pt/clientes-quickler/",
+  "fr": "/fr/clients-quickler/"
+ },
+ "alternatives": {
+  "en": "/pages/alternatives.html",
+  "es": "/es/quickler-frente-a-otras-herramientas/",
+  "it": "/it/quickler-contro-altri-strumenti-dove-tornano-le-ore/",
+  "pt": "/pt/quickler-vs-outras-ferramentas-onde-as-horas-voltam/",
+  "fr": "/fr/quickler-contre-autres-outils/"
+ },
+ "before-and-after": {
+  "en": "/pages/before-and-after.html",
+  "es": "/es/antes-y-despues-de-quickler/",
+  "it": "/it/prima-e-dopo-quickler/",
+  "pt": "/pt/antes-e-depois-do-quickler/",
+  "fr": "/fr/avant-et-apres-quickler/"
+ },
+ "faq": {
+  "en": "/pages/help/faq.html",
+  "es": "/es/ayuda-preguntas-frecuentes/",
+  "it": "/it/assistenza-domande-frequenti/",
+  "pt": "/pt/ajuda-perguntas-frequentes/",
+  "fr": "/fr/aide-faq/"
+ },
+ "telegram": {
+  "en": "/features/telegram/",
+  "es": "/es/telegram/",
+  "it": "/it/telegram/",
+  "pt": "/pt/telegram/",
+  "fr": "/fr/telegram-aussi/"
+ },
+ "about": {
+  "en": "/pages/about.html",
+  "es": "/es/sobre-quickler/",
+  "it": "/it/chi-siamo/",
+  "pt": "/pt/sobre-o-quickler/",
+  "fr": "/fr/a-propos-de-quickler/"
+ },
+ "feature-client-accounts": {
+  "en": "/pages/feature-client-accounts.html",
+  "es": "/es/cuentas-de-cliente-para-socios/",
+  "it": "/it/account-cliente-per-partner-e-rivenditori/",
+  "pt": "/pt/contas-de-clientes-para-parceiros-e-revendedores/",
+  "fr": "/fr/comptes-clients-partenaires-revendeurs/"
+ },
+ "feature-coshh-from-safety-data-sheet": {
+  "en": "/pages/feature-coshh-from-safety-data-sheet.html",
+  "es": "/es/registro-coshh-desde-ficha-de-seguridad/",
+  "it": "/it/record-coshh-da-una-scheda-di-sicurezza/",
+  "pt": "/pt/registro-coshh-a-partir-de-uma-ficha-de-dados-de-seguranca/",
+  "fr": "/fr/fiche-coshh-depuis-fiche-donnees-securite/"
+ },
+ "feature-downloads": {
+  "en": "/pages/feature-downloads.html",
+  "es": "/es/descargas-pdf-word-excel-csv/",
+  "it": "/it/scarica-i-record-in-pdf-word-excel-e-csv/",
+  "pt": "/pt/baixe-registros-em-pdf-word-excel-e-csv/",
+  "fr": "/fr/telecharger-fiches-pdf-word-excel-csv/"
+ },
+ "feature-edit-the-record-page": {
+  "en": "/pages/feature-edit-the-record-page.html",
+  "es": "/es/editar-un-registro-de-inspeccion/",
+  "it": "/it/modifica-un-record-nella-riga-foto-tra-le-parole/",
+  "pt": "/pt/editar-um-registro-de-inspecao-na-linha-fotos-nas-palavras/",
+  "fr": "/fr/modifier-fiche-inspection-dans-la-ligne/"
+ },
+ "feature-fault-and-to-do-list": {
+  "en": "/pages/feature-fault-and-to-do-list.html",
+  "es": "/es/defectos-y-lista-de-tareas/",
+  "it": "/it/difetti-ed-elenco-attivita-da-un-record/",
+  "pt": "/pt/falhas-e-lista-de-tarefas-de-um-registro-de-inspecao/",
+  "fr": "/fr/anomalies-et-liste-de-taches/"
+ },
+ "feature-formal-reports": {
+  "en": "/pages/feature-formal-reports.html",
+  "es": "/es/informes-formales-desde-whatsapp/",
+  "it": "/it/rapporti-formali-dai-controlli-whatsapp/",
+  "pt": "/pt/relatorios-formais-a-partir-de-verificacoes-no-whatsapp/",
+  "fr": "/fr/rapports-formels-controles-whatsapp/"
+ },
+ "feature-learns-from-your-edits": {
+  "en": "/pages/feature-learns-from-your-edits.html",
+  "es": "/es/como-aprende-de-sus-cambios/",
+  "it": "/it/come-quickler-impara-le-risposte-abituali/",
+  "pt": "/pt/como-o-quickler-aprende-respostas-habituais/",
+  "fr": "/fr/quickler-apprend-reponses-habituelles/"
+ },
+ "feature-manager-approval": {
+  "en": "/pages/feature-manager-approval.html",
+  "es": "/es/aprobacion-del-responsable/",
+  "it": "/it/approvazione-del-responsabile-per-i-record/",
+  "pt": "/pt/aprovacao-do-gestor-para-registros-de-inspecao/",
+  "fr": "/fr/validation-responsable-fiches-inspection/"
+ },
+ "feature-our-format": {
+  "en": "/pages/feature-our-format.html",
+  "es": "/es/formato-estandar-de-informe/",
+  "it": "/it/formato-di-rapporto-standard-di-quickler-pdf-e-word/",
+  "pt": "/pt/formato-de-relatorio-padrao-do-quickler-pdf-e-word/",
+  "fr": "/fr/format-standard-rapport-quickler/"
+ },
+ "feature-passkey-sign-in-and-data-privacy": {
+  "en": "/pages/feature-passkey-sign-in-and-data-privacy.html",
+  "es": "/es/clave-de-acceso-y-privacidad/",
+  "it": "/it/accesso-con-passkey-e-privacy-dei-dati/",
+  "pt": "/pt/login-com-passkey-e-privacidade-dos-dados/",
+  "fr": "/fr/cle-acces-et-confidentialite-donnees/"
+ },
+ "feature-photos-placed-automatically": {
+  "en": "/pages/feature-photos-placed-automatically.html",
+  "es": "/es/fotos-colocadas-automaticamente/",
+  "it": "/it/foto-collocate-automaticamente-sulla-domanda-giusta/",
+  "pt": "/pt/fotos-colocadas-automaticamente-na-pergunta-certa/",
+  "fr": "/fr/photos-placees-automatiquement-bonne-question/"
+ },
+ "feature-pricing-per-phone-number": {
+  "en": "/pages/feature-pricing-per-phone-number.html",
+  "es": "/es/precio-por-numero-de-telefono/",
+  "it": "/it/prezzo-per-numero-di-telefono-controlli-illimitati/",
+  "pt": "/pt/preco-por-numero-de-telefone-verificacoes-ilimitadas/",
+  "fr": "/fr/tarifs-quickler-par-numero-telephone/"
+ },
+ "feature-reopen-a-filed-record": {
+  "en": "/pages/feature-reopen-a-filed-record.html",
+  "es": "/es/reabrir-un-registro-archivado/",
+  "it": "/it/riaprire-un-record-di-ispezione-archiviato/",
+  "pt": "/pt/reabrir-um-registro-de-inspecao-arquivado/",
+  "fr": "/fr/rouvrir-fiche-inspection-classee/"
+ },
+ "feature-schedules-send-now-chasing": {
+  "en": "/pages/feature-schedules-send-now-chasing.html",
+  "es": "/es/calendarios-enviar-ahora-recordatorios/",
+  "it": "/it/controlli-programmati-invia-ora-e-promemoria/",
+  "pt": "/pt/verificacoes-agendadas-enviar-agora-e-lembretes/",
+  "fr": "/fr/controles-programmes-envoi-immediat-rappels/"
+ },
+ "feature-scoring-and-grades": {
+  "en": "/pages/feature-scoring-and-grades.html",
+  "es": "/es/puntuacion-y-calificaciones/",
+  "it": "/it/punteggi-e-voti-nei-record-di-ispezione/",
+  "pt": "/pt/pontuacao-e-notas-em-registros-de-inspecao/",
+  "fr": "/fr/notes-et-niveaux-fiches-inspection/"
+ },
+ "feature-several-checks-and-people": {
+  "en": "/pages/feature-several-checks-and-people.html",
+  "es": "/es/varias-revisiones-y-personas/",
+  "it": "/it/piu-controlli-e-piu-persone/",
+  "pt": "/pt/varias-verificacoes-e-pessoas/",
+  "fr": "/fr/plusieurs-controles-plusieurs-personnes/"
+ },
+ "feature-shareable-link": {
+  "en": "/pages/feature-shareable-link.html",
+  "es": "/es/enlace-para-compartir-sin-acceso/",
+  "it": "/it/link-condivisibile-del-rapporto-senza-accesso/",
+  "pt": "/pt/link-de-relatorio-para-compartilhar-sem-login/",
+  "fr": "/fr/lien-rapport-partageable-sans-connexion/"
+ },
+ "feature-sums-and-calculators": {
+  "en": "/pages/feature-sums-and-calculators.html",
+  "es": "/es/calculos-y-calculadoras/",
+  "it": "/it/calcoli-e-calcolatrici-nei-controlli/",
+  "pt": "/pt/contas-e-calculadoras-em-verificacoes-de-inspecao/",
+  "fr": "/fr/calculs-et-calculatrices-controles/"
+ },
+ "feature-usual-answers": {
+  "en": "/pages/feature-usual-answers.html",
+  "es": "/es/respuestas-habituales/",
+  "it": "/it/risposte-abituali-per-controlli-e-record/",
+  "pt": "/pt/respostas-habituais-para-verificacoes-e-registros/",
+  "fr": "/fr/reponses-habituelles-controles-fiches/"
+ },
+ "feature-your-own-format": {
+  "en": "/pages/feature-your-own-format.html",
+  "es": "/es/su-propio-formato/",
+  "it": "/it/il-vostro-formato/",
+  "pt": "/pt/seu-proprio-formato/",
+  "fr": "/fr/votre-propre-format-de-rapport/"
+ }
+}
