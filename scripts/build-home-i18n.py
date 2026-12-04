@@ -9,7 +9,7 @@ SRC = 'src/index.njk'
 raw = open(SRC).read()
 head, rest = raw.split('\n---\n', 1)
 en = json.loads(head[len('---json\n'):])
-LANGS = ['fr', 'de', 'it', 'es', 'pt']
+LANGS = ['fr', 'de', 'it', 'es', 'pt', 'nl', 'pl', 'ro', 'cs', 'sv', 'el', 'hu', 'da', 'fi', 'sk', 'bg', 'hr', 'lt', 'sl', 'lv', 'et', 'mt', 'ga']
 HREF = {'en-GB': 'https://quickler.co/', **{l: f'https://quickler.co/{l}/' for l in LANGS}, 'x-default': 'https://quickler.co/'}
 hreflang = [{'lang': k, 'href': v} for k, v in HREF.items()]
 

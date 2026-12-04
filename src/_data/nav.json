@@ -13,7 +13,7 @@
       "href": "/pages/help/faq.html"
     }
   ],
-  "phone": { "label": "01382 797 737", "href": "tel:+441382797737" },
+  "phone": { "label": "+44 1382 797 737", "href": "tel:+441382797737" },
   "login": {
     "label": "Sign in",
     "href": "https://app.quickler.co/login"

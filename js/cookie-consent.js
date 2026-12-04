@@ -174,7 +174,25 @@
         de: ["Cookies", "Analyse-Cookies erlauben, damit wir die Website verbessern können? Anonyme Nutzungsstatistiken werden in jedem Fall erfasst.", "Datenschutz", "Ja", "Nein"],
         it: ["Cookie", "Consentire i cookie di analisi per aiutarci a migliorare il sito? Statistiche d'uso anonime vengono comunque raccolte.", "Privacy", "Sì", "No"],
         es: ["Cookies", "¿Permitir las cookies de analítica para ayudarnos a mejorar el sitio? De todos modos se recogen estadísticas de uso anónimas.", "Privacidad", "Sí", "No"],
-        pt: ["Cookies", "Permitir cookies de análise para nos ajudar a melhorar o site? Estatísticas de uso anônimas são coletadas de qualquer forma.", "Privacidade", "Sim", "Não"]
+        pt: ["Cookies", "Permitir cookies de análise para nos ajudar a melhorar o site? Estatísticas de uso anônimas são coletadas de qualquer forma.", "Privacidade", "Sim", "Não"],
+        nl: ["Cookies", "Analytische cookies toestaan, zodat wij de site kunnen verbeteren? Anonieme gebruiksstatistieken worden in elk geval verzameld.", "Privacy", "Ja", "Nee"],
+        pl: ["Cookies", "Zezwolić na analityczne pliki cookie, aby pomóc nam ulepszać stronę? Anonimowe statystyki użycia są zbierane w każdym przypadku.", "Prywatność", "Tak", "Nie"],
+        ro: ["Cookie-uri", "Permiteți cookie-urile de analiză pentru a ne ajuta să îmbunătățim site-ul? Statisticile anonime de utilizare sunt colectate oricum.", "Confidențialitate", "Da", "Nu"],
+        cs: ["Cookies", "Povolit analytické cookies, abychom mohli web zlepšovat? Anonymní statistiky používání se sbírají v každém případě.", "Soukromí", "Ano", "Ne"],
+        sv: ["Cookies", "Tillåta analyscookies så att vi kan förbättra webbplatsen? Anonym användningsstatistik samlas in i vilket fall.", "Integritet", "Ja", "Nej"],
+        el: ["Cookies", "Να επιτραπούν τα cookies ανάλυσης για να μας βοηθήσουν να βελτιώσουμε τον ιστότοπο; Ανώνυμα στατιστικά χρήσης συλλέγονται σε κάθε περίπτωση.", "Απόρρητο", "Ναι", "Όχι"],
+        hu: ["Sütik", "Engedélyezi az elemző sütiket, hogy segítsen jobbá tenni az oldalt? Névtelen használati statisztikákat így is gyűjtünk.", "Adatvédelem", "Igen", "Nem"],
+        da: ["Cookies", "Tillad analysecookies, så vi kan forbedre siden? Anonym brugsstatistik indsamles under alle omstændigheder.", "Privatliv", "Ja", "Nej"],
+        fi: ["Evästeet", "Sallitaanko analytiikkaevästeet, jotta voimme parantaa sivustoa? Anonyymia käyttötilastoa kerätään joka tapauksessa.", "Tietosuoja", "Kyllä", "Ei"],
+        sk: ["Cookies", "Povoliť analytické cookies, aby sme mohli zlepšovať stránku? Anonymné štatistiky používania sa zbierajú v každom prípade.", "Súkromie", "Áno", "Nie"],
+        lt: ["Slapukai", "Leisti analitinius slapukus, kad padėtumėte mums tobulinti svetainę? Anoniminė naudojimo statistika renkama bet kuriuo atveju.", "Privatumas", "Taip", "Ne"],
+        sl: ["Piškotki", "Dovolite analitične piškotke, da nam pomagate izboljšati spletno mesto? Anonimna statistika uporabe se zbira v vsakem primeru.", "Zasebnost", "Da", "Ne"],
+        lv: ["Sīkdatnes", "Vai atļaut analītikas sīkdatnes, lai palīdzētu mums uzlabot vietni? Anonīma lietojuma statistika tiek vākta jebkurā gadījumā.", "Privātums", "Jā", "Nē"],
+        et: ["Küpsised", "Kas lubada analüütikaküpsised, et aidata meil saiti paremaks muuta? Anonüümset kasutusstatistikat kogutakse igal juhul.", "Privaatsus", "Jah", "Ei"],
+        mt: ["Cookies", "Nippermettu cookies analitiċi biex jgħinuna intejbu s-sit? Statistika anonima dwar l-użu tinġabar fi kwalunkwe każ.", "Privatezza", "Iva", "Le"],
+        ga: ["Fianáin", "An gceadaítear fianáin anailísíochta chun cabhrú linn an suíomh a fheabhsú? Bailítear staitisticí úsáide gan ainm ar aon nós.", "Príobháideacht", "Tá", "Níl"],
+        bg: ["Бисквитки", "Разрешавате ли бисквитки за анализ, за да ни помогнете да подобрим сайта? Анонимна статистика за използването се събира и в двата случая.", "Поверителност", "Да", "Не"],
+        hr: ["Kolačići", "Dopuštate li kolačiće za analitiku kako bismo poboljšali stranicu? Anonimna statistika korištenja prikuplja se u oba slučaja.", "Privatnost", "Da", "Ne"]
     };
 
     function openBanner() {

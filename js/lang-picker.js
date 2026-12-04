@@ -1,8 +1,8 @@
 /* Footer language picker (Philip 4 Dec 2026). Contract with the app:
    cookie qk_lang=xx (Domain .quickler.co), and every app.quickler.co link carries ?lang=xx
-   for a non-English choice. English = no cookie, no param. Translated homes: /fr/ /de/ /it/ /es/ /pt/. */
+   for a non-English choice. English = no cookie, no param. Translated homes: /fr/ /de/ /it/ /es/ /pt/ /nl/ /pl/ /ro/ /cs/ /sv/ /el/ /hu/ /da/ /fi/ /sk/ /bg/ /hr/ /lt/ /sl/ /lv/ /et/ /mt/ /ga/. */
 (function () {
-  var LANGS = ['en', 'fr', 'de', 'it', 'es', 'pt'];
+  var LANGS = ['en', 'fr', 'de', 'it', 'es', 'pt', 'nl', 'pl', 'ro', 'cs', 'sv', 'el', 'hu', 'da', 'fi', 'sk', 'bg', 'hr', 'lt', 'sl', 'lv', 'et', 'mt', 'ga'];
   var sel = document.querySelector('[data-lang-select]');
   function readCookie() {
     try { var m = document.cookie.match(/(?:^|;\s*)qk_lang=([a-z]{2})/); if (m) return m[1]; } catch (e) {}
@@ -18,7 +18,7 @@
     } catch (e) {}
     try { if (l === 'en') localStorage.removeItem('qk_lang'); else localStorage.setItem('qk_lang', l); } catch (e) {}
   }
-  var pm = location.pathname.match(/^\/(fr|de|it|es|pt)(?:\/|$)/);
+  var pm = location.pathname.match(/^\/(fr|de|it|es|pt|nl|pl|ro|cs|sv|el|hu|da|fi|sk|bg|hr|lt|sl|lv|et|mt|ga)(?:\/|$)/);
   var pageLang = pm ? pm[1] : (/^\/(?:index\.html)?$/.test(location.pathname) ? 'en' : '');
   function current() { var l = pageLang || readCookie(); return LANGS.indexOf(l) > -1 ? l : 'en'; }
   function tagLinks(l) {
