@@ -19,6 +19,7 @@ T['es'] = dict(
   desc='Cada persona del equipo puede usar WhatsApp o Telegram. No hay que instalar ninguna aplicación nueva. El Registro sale igual en las dos.',
   h1='WhatsApp o Telegram. Cada persona elige.',
   lede='Cada persona de la cuenta puede usar WhatsApp o Telegram. No hay ninguna aplicación nueva que instalar ni ningún acceso que recordar.',
+  take=['Cada persona de la cuenta puede usar WhatsApp o Telegram.', 'No hay ninguna aplicación nueva que instalar ni ningún acceso que recordar.', 'Las preguntas, las respuestas y el Registro son iguales en las dos.', 'Un mismo equipo puede mezclar las dos aplicaciones.', 'Quickler cuesta £75 al mes por cada número de teléfono, con 14 días de prueba gratis y sin tarjeta.'],
   panels=[
    ('Lo mismo en las dos aplicaciones', p('Use la que use, la experiencia es la misma: las preguntas llegan al chat y la persona responde con texto, notas de voz, fotos, documentos o una ubicación.', 'Un mismo equipo puede mezclar las dos. Los Registros salen iguales.', 'Funciona en iPhone y en Android, porque es la aplicación que ya está en el teléfono.')),
    ('El Registro y el precio', p('Use la aplicación que use cada persona, el Registro sale igual y la transcripción indica cuál se usó. Las fotos, las notas de voz, los documentos y las ubicaciones funcionan en las dos. Quickler cuesta £75 al mes por cada número de teléfono, con 14 días de prueba gratis y sin tarjeta.')),
@@ -71,6 +72,7 @@ T['it'] = dict(
   desc='Ogni persona del team può usare WhatsApp o Telegram. Nessuna nuova app da installare. Il Record esce uguale con entrambe.',
   h1='WhatsApp o Telegram. Ognuno sceglie.',
   lede='Ogni persona dell\'account può usare WhatsApp o Telegram. Non c\'è nessuna nuova app da installare e nessun accesso da ricordare.',
+  take=["Ogni persona dell'account può usare WhatsApp o Telegram.", "Non c'è nessuna nuova app da installare e nessun accesso da ricordare.", 'Domande, risposte e Record sono uguali con entrambe.', 'Un team può usare le due app insieme.', 'Quickler costa £75 al mese per ogni numero di telefono, con 14 giorni di prova gratis e senza carta.'],
   panels=[
    ('Lo stesso con entrambe le app', p('Qualunque app usi, l\'esperienza è la stessa: le domande arrivano nella chat e la persona risponde con testo, messaggi vocali, foto, documenti o una posizione.', 'Un team può usarle entrambe insieme. I Record escono uguali.', 'Funziona su iPhone e su Android, perché è l\'app che c\'è già sul telefono.')),
    ('Il Record e il prezzo', p('Qualunque app usi ciascuno, il Record esce uguale e la trascrizione indica quale è stata usata. Foto, messaggi vocali, documenti e posizioni funzionano con entrambe. Quickler costa £75 al mese per ogni numero di telefono, con 14 giorni di prova gratis e senza carta.')),
@@ -123,6 +125,7 @@ T['pt'] = dict(
   desc='Cada pessoa da equipe pode usar o WhatsApp ou o Telegram. Não precisa instalar nenhum aplicativo novo. O Registro sai igual nos dois.',
   h1='WhatsApp ou Telegram. Cada pessoa escolhe.',
   lede='Cada pessoa da conta pode usar o WhatsApp ou o Telegram. Não há nenhum aplicativo novo para instalar nem login para lembrar.',
+  take=['Cada pessoa da conta pode usar o WhatsApp ou o Telegram.', 'Não há nenhum aplicativo novo para instalar nem login para lembrar.', 'As perguntas, as respostas e o Registro são iguais nos dois.', 'Uma mesma equipe pode misturar os dois aplicativos.', 'O Quickler custa £75 por mês por número de telefone, com 14 dias de teste grátis e sem cartão.'],
   panels=[
    ('A mesma coisa nos dois aplicativos', p('Use o que usar, a experiência é a mesma: as perguntas chegam no chat e a pessoa responde com texto, áudios, fotos, documentos ou um pino de localização.', 'Uma mesma equipe pode misturar os dois. Os Registros saem iguais.', 'Funciona no iPhone e no Android, porque é o aplicativo que já está no celular.')),
    ('O Registro e o preço', p('Seja qual for o aplicativo de cada pessoa, o Registro sai igual e a transcrição mostra qual foi usado. Fotos, áudios, documentos e pinos de localização funcionam nos dois. O Quickler custa £75 por mês por número de telefone, com 14 dias de teste grátis e sem cartão.')),

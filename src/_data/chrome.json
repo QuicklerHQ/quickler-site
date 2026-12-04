@@ -56,7 +56,8 @@
   "Related Checks": "Contrôles associés",
   "Transcript": "Transcription",
   "IN SHORT": "EN BREF",
-  "Quickler guide": "Guide Quickler"
+  "Quickler guide": "Guide Quickler",
+  "To do list": "À faire"
  },
  "de": {
   "Skip to main content": "Zum Hauptinhalt springen",
@@ -115,7 +116,8 @@
   "Related Checks": "Ähnliche Prüfungen",
   "Transcript": "Verlauf",
   "IN SHORT": "KURZ GESAGT",
-  "Quickler guide": "Quickler-Anleitung"
+  "Quickler guide": "Quickler-Anleitung",
+  "To do list": "Zu erledigen"
  },
  "it": {
   "Skip to main content": "Vai al contenuto principale",
@@ -174,7 +176,8 @@
   "Related Checks": "Controlli correlati",
   "Transcript": "Trascrizione",
   "IN SHORT": "IN BREVE",
-  "Quickler guide": "Guida Quickler"
+  "Quickler guide": "Guida Quickler",
+  "To do list": "Da fare"
  },
  "es": {
   "Skip to main content": "Saltar al contenido principal",
@@ -233,7 +236,8 @@
   "Related Checks": "Revisiones relacionadas",
   "Transcript": "Transcripción",
   "IN SHORT": "EN BREVE",
-  "Quickler guide": "Guía de Quickler"
+  "Quickler guide": "Guía de Quickler",
+  "To do list": "Lista de tareas"
  },
  "pt": {
   "Skip to main content": "Pular para o conteúdo principal",
@@ -292,6 +296,7 @@
   "Related Checks": "Verificações relacionadas",
   "Transcript": "Transcrição",
   "IN SHORT": "EM RESUMO",
-  "Quickler guide": "Guia Quickler"
+  "Quickler guide": "Guia Quickler",
+  "To do list": "Lista de tarefas"
  }
 }
