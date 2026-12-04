@@ -429,13 +429,15 @@
     the one-line subtitle, an optional To do list and the row questions. -#}
 {%- from "partials/record.njk" import head as recHead, titleCard as recTitle, todo as recTodo, sections as recSections %}
 {%- set sh = share or {} %}
+{#- Every article opens with the To do list card as its TL;DR (Philip 4 Dec 2026 21:18): share.todo if set, else the takeaways panel's items. -#}
+{%- set _todoItems = [] %}{% if sh.todo and sh.todo | length %}{% set _todoItems = sh.todo %}{% elif _todo %}{% set _todoItems = (_todo.html | priceTokens | liItems) %}{% endif %}
 {%- set _links = [] %}{% for a in hero.actions or [] %}{% set _links = (_links.push('<a href="' + a.href + '">' + a.label + '</a>'), _links) %}{% endfor %}
 {%- set _heroNote = (_links | join(' · ')) %}{% if hero.actionNote %}{% set _heroNote = _heroNote + ('<br>' if _heroNote else '') + hero.actionNote %}{% endif %}
 {%- set groups = [] %}
 {%- set _r = [] %}
 {%- if hero.lede %}{% set _r = (_r.push({ q: sh.ledeQ or 'The answer', a: hero.lede | priceTokens, note: _heroNote }), _r) %}{% endif %}
 {%- if _ledePanel and (_ledePanel.html | striptags | trim) != (hero.lede | striptags | trim) %}{% set _r = (_r.push({ q: sh.introQ or 'About this guide', a: _ledePanel.html | priceTokens }), _r) %}{% endif %}
-{%- if _todo %}{% set _r = (_r.push({ q: sh.takeawaysQ or _todo.heading or 'The short version', a: _todo.html | priceTokens }), _r) %}{% endif %}
+{%- if _todo and not (_todoItems | length) %}{% set _r = (_r.push({ q: sh.takeawaysQ or _todo.heading or 'The short version', a: _todo.html | priceTokens }), _r) %}{% endif %}
 {%- if _r | length %}{% set groups = (groups.push({ label: sh.introLabel or 'In short', id: 'in-short', rows: _r }), groups) %}{% endif %}
 {%- set _r = [] %}
 {%- for b in blocks or [] %}{% if not (loop.index0 in (sh.skipBlocks or [])) %}
@@ -468,9 +470,9 @@
 {%- if _tcShow %}
 {{ tryCheck(_tcSlug) }}
 {%- endif %}
-{%- if sh.todo and sh.todo | length %}
+{%- if _todoItems | length %}
 
-{{ recTodo(sh.todo) }}
+{{ recTodo(_todoItems, 'To do list' | tr(seo.lang)) }}
 {%- endif %}
 
 {%- if _tcShow %}

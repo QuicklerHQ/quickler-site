@@ -38,12 +38,12 @@
 
 {#- items: list of HTML strings. An item that is one link is the app's own link row; an item with
     words and links is the same row with the links inside it. -#}
-{% macro todo(items) -%}
+{% macro todo(items, heading) -%}
   <div class="card sm-score-card" style="margin-bottom:14px;">
     <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
       <div class="sm-score-verdict" style="flex:1;min-width:0;">
         <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-          <h2 style="font-size:1.35rem;margin:0;font-weight:700;color:#b91c1c;">&#9888; To do list</h2>
+          <h2 style="font-size:1.35rem;margin:0;font-weight:700;color:#b91c1c;">&#9888; {{ heading or 'To do list' }}</h2>
         </div>
       </div>
       <div class="sm-score-tiles" style="display:flex;gap:10px;flex-shrink:0;align-items:stretch;">

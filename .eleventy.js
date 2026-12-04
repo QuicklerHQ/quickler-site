@@ -118,6 +118,8 @@ module.exports = function (eleventyConfig) {
   const chromeWords = require("./src/_data/chrome.json");
   const chromeLang = (l) => String(l || "en").slice(0, 2).toLowerCase();
   eleventyConfig.addFilter("tr", (s, lang) => ((chromeWords[chromeLang(lang)] || {})[s]) || s);
+  // The <li> items of a takeaways list, as To do list lines (4 Dec 2026).
+  eleventyConfig.addFilter("liItems", (html) => { const out = []; String(html || "").replace(/<li[^>]*>([\s\S]*?)<\/li>/gi, (m, h) => { out.push({ html: h.trim() }); return m; }); return out; });
   eleventyConfig.addFilter("homeOf", (lang) => (chromeWords[chromeLang(lang)] ? "/" + chromeLang(lang) + "/" : "/"));
   eleventyConfig.addFilter("rfc822", (iso) => new Date(iso + "T09:00:00Z").toUTCString());
   eleventyConfig.addFilter("xmlEsc", (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"));
