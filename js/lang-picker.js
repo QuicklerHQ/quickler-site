@@ -18,7 +18,7 @@
     } catch (e) {}
     try { if (l === 'en') localStorage.removeItem('qk_lang'); else localStorage.setItem('qk_lang', l); } catch (e) {}
   }
-  var pm = location.pathname.match(/^\/(fr|de|it|es|pt)\/?(?:index\.html)?$/);
+  var pm = location.pathname.match(/^\/(fr|de|it|es|pt)(?:\/|$)/);
   var pageLang = pm ? pm[1] : (/^\/(?:index\.html)?$/.test(location.pathname) ? 'en' : '');
   function current() { var l = pageLang || readCookie(); return LANGS.indexOf(l) > -1 ? l : 'en'; }
   function tagLinks(l) {
