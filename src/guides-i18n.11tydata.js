@@ -1,5 +1,5 @@
 const chrome = require("./_data/chrome.json");
-const locale = { es: "es_ES", it: "it_IT", pt: "pt_BR", fr: "fr_FR", de: "de_DE", nl: "nl_NL", pl: "pl_PL", ro: "ro_RO", cs: "cs_CZ", sv: "sv_SE", el: "el_GR", hu: "hu_HU", da: "da_DK", fi: "fi_FI", sk: "sk_SK", bg: "bg_BG", hr: "hr_HR", lt: "lt_LT", lv: "lv_LV", sl: "sl_SI", et: "et_EE", mt: "mt_MT", ga: "ga_IE" };
+const locale = { es: "es_ES", it: "it_IT", pt: "pt_PT", fr: "fr_FR", de: "de_DE", nl: "nl_NL", pl: "pl_PL", ro: "ro_RO", cs: "cs_CZ", sv: "sv_SE", el: "el_GR", hu: "hu_HU", da: "da_DK", fi: "fi_FI", sk: "sk_SK", bg: "bg_BG", hr: "hr_HR", lt: "lt_LT", lv: "lv_LV", sl: "sl_SI", et: "et_EE", mt: "mt_MT", ga: "ga_IE" };
 const word = (g) => chrome[g.lang]["Guides"];
 module.exports = {
   eleventyComputed: {
