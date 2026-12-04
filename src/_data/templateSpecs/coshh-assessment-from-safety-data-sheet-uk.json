@@ -1,0 +1,259 @@
+{
+ "slug": "coshh-assessment-from-safety-data-sheet-uk",
+ "name": "COSHH assessment from a safety data sheet",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "Control of Substances Hazardous to Health Regulations 2002, regulations 6, 7 and 12; HSE guidance",
+  "sources": [
+   "https://www.legislation.gov.uk/uksi/2002/2677/contents",
+   "https://www.legislation.gov.uk/uksi/2002/2677/regulation/6",
+   "https://www.hse.gov.uk/coshh/faq.htm",
+   "https://www.hse.gov.uk/coshh/basics/assessment.htm",
+   "https://www.hse.gov.uk/pubns/books/eh40.htm"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The product",
+   "questions": [
+    {
+     "label": "Product name and supplier",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the product label",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo or file of the safety data sheet",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Signal word on the label",
+     "type": "choice",
+     "options": [
+      "Danger",
+      "Warning",
+      "None shown"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hazards shown on the label or sheet (pictograms, H statements)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "How it is used here",
+   "questions": [
+    {
+     "label": "What is the product used for?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Where is it used (room, site, vehicle, confined space)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who uses it?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "About how much is used each time?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "How long is each use, and how often?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Which ways could it get into the body (breathing, skin, eyes, swallowing)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is anyone else near it (contractors, visitors, other staff)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Limits and controls",
+   "questions": [
+    {
+     "label": "Does the sheet give a workplace exposure limit?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Can the product be eliminated or replaced with a less hazardous one?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "What controls are actually in place (ventilation, extraction, closed process, safe system of work)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is PPE used, and is it only a last resort?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Which PPE is worn (gloves, eye protection, respirator, other)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the controls and PPE in use",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the product stored as the sheet says?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Emergencies",
+   "questions": [
+    {
+     "label": "First aid measures for this product",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Fire measures (suitable extinguishing media, anything to avoid)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Spill procedure and the kit to hand",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "How is the product and its waste disposed of?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Information, training and sign-off",
+   "questions": [
+    {
+     "label": "Have the people using it read this assessment and been trained?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is health surveillance needed for this product?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Name of the person who made this assessment",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of assessment",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of next review",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has anything changed (product, quantity, process, people) since the last assessment?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are significant findings recorded and available to safety representatives?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

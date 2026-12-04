@@ -1,0 +1,208 @@
+{
+ "slug": "ladder-inspection-checklist-uk",
+ "name": "Ladder inspection",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "HSE guidance on ladders and stepladders, working at height",
+  "sources": [
+   "https://www.hse.gov.uk/work-at-height/ladders/index.htm",
+   "https://www.hse.gov.uk/work-at-height/ladders/how-to-check-ladder-is-safe-before-use.htm",
+   "https://www.hse.gov.uk/work-at-height/ladders/inspecting-condition-of-ladders.htm",
+   "https://www.hse.gov.uk/pubns/indg401.htm"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The ladder",
+   "questions": [
+    {
+     "label": "Ladder number or label",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the ladder label",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Type of ladder",
+     "type": "choice",
+     "options": [
+      "Stepladder",
+      "Leaning ladder",
+      "Extension ladder",
+      "Other"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is this the start of the working day, or has something changed since the last check?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Pre-use check (by the user)",
+   "questions": [
+    {
+     "label": "Are the stiles free of bends, splits and damage?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo down the length of each stile",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the feet all present, not worn or damaged, and in contact with the ground?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the rungs free of bends, wear, missing or loose ones?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do the locking mechanism and fixings work, with locking bars fully engaged?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Stepladder only: is the platform free of splits and buckling?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Stepladder only: are the steps clean, not slippery, with fixings tight?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Result",
+   "questions": [
+    {
+     "label": "Is the ladder fit for use?",
+     "type": "choice",
+     "options": [
+      "Fit for use",
+      "Taken out of use"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Defect found, if any",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the defect",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who was told about the defect?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Where is the ladder now?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Detailed visual inspection (employer's)",
+   "questions": [
+    {
+     "label": "Date of the last detailed visual inspection of this ladder",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Interval set for this ladder and written down",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who did the last detailed inspection, and are they competent?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was it done following the manufacturer's instructions?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the stability devices and accessories inspected the same way?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the record of detailed inspections up to date?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is this ladder part of a scaffold, and was it inspected within the last seven days?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "slug": "legionella-water-check-schools-uk",
+ "name": "Legionella water checks in a school",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "COSHH Regulations 2002; HSE L8 (fourth edition, 2013) and HSG274 (second edition, March 2024)",
+  "sources": [
+   "https://www.hse.gov.uk/legionnaires/",
+   "https://www.hse.gov.uk/pubns/books/l8.htm",
+   "https://www.hse.gov.uk/pubns/books/hsg274.htm",
+   "https://www.legislation.gov.uk/uksi/2002/2677/contents"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Premises and scheme",
+   "questions": [
+    {
+     "label": "School or building name",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who is the duty holder for this site (local authority, governing body, academy trust, other)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there a current legionella risk assessment for the water system?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there a written scheme of routine checks, and is it to hand?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who is the competent person who set the schedule?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are records kept for at least two years, and monitoring records for at least five?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Hot water at sentinel outlets (monthly)",
+   "questions": [
+    {
+     "label": "Which sentinel outlet are you testing (room and tap)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hot water temperature after one minute running, in degrees Celsius",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the reading in the range your scheme sets?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the thermometer reading",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Little-used outlets and showers",
+   "questions": [
+    {
+     "label": "Which outlet or shower has not been used for seven days or more?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has it been flushed this week?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last flush",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are there thermostatic mixing valves, and are they on the checking schedule?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Holidays",
+   "questions": [
+    {
+     "label": "Is it before or after a school holiday (summer, Christmas, Easter)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is flushing planned for the holiday and for the first days back?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Faults and sign-off",
+   "questions": [
+    {
+     "label": "Free of outlets that are too cool, stagnant or not working?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Faults found, with the place of each",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Action taken or who will decide the fix",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Name of the person who did these checks",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of these checks",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

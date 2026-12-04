@@ -1,0 +1,271 @@
+{
+ "slug": "haccp-checklist-app-uk",
+ "name": "HACCP daily kitchen check",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "Regulation (EC) 852/2004 article 5 as it applies in the UK; Food Safety Act 1990 section 21; Food Information Regulations 2014; Gas Safety (Installation and Use) Regulations 1998 regulation 35",
+  "sources": [
+   "https://www.legislation.gov.uk/eur/2004/852/article/5",
+   "https://www.legislation.gov.uk/ukpga/1990/16/section/21",
+   "https://www.food.gov.uk/business-guidance/hazard-analysis-and-critical-control-point-haccp",
+   "https://www.gov.uk/food-hygiene-businesses/chilling-and-freezing",
+   "https://www.gov.uk/food-hygiene-businesses/cooking",
+   "https://www.gov.uk/government/publications/allergen-guidance-for-food-businesses/allergen-guidance-for-food-businesses",
+   "https://www.gov.uk/government/publications/safer-food-better-business-sfbb/safer-food-better-business-sfbb",
+   "https://www.hse.gov.uk/pubns/cais23.htm",
+   "https://www.legislation.gov.uk/uksi/1998/2451/regulation/35"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The business and the system",
+   "questions": [
+    {
+     "label": "Name of the kitchen or site",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there a written food safety system based on HACCP (or the Safer Food Better Business pack in England and Wales)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was it built with a competent person, and is it the current version?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has it been reviewed since any change of product, process or step?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is today's diary filled in as the checks are done, not later?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Fridges and freezers",
+   "questions": [
+    {
+     "label": "Which fridge or freezer are you checking?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Chilled food temperature in degrees Celsius",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the reading within the limit?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If out of limit, what was done (stock moved, recheck, repair booked)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the thermometer or display",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Cooking, hot holding and cooling",
+   "questions": [
+    {
+     "label": "Dish probed",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Core temperature of the cooked dish in degrees Celsius",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hot-held food temperature in degrees Celsius",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was cooked food that is not served hot cooled as fast as possible and chilled?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Allergens",
+   "questions": [
+    {
+     "label": "Is allergen information written down for every dish and up to date, including after a recipe or supplier change?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is allergen information available for every item containing any of the 14 allergens, on the menu, a notice or an information pack?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do staff answer allergen questions from the written information and not from memory?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Food prepacked for direct sale: is each labelled with the name of the food and a full ingredients list, allergens emphasised?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are ingredients kept in original or labelled containers, and allergen foods kept apart in closed labelled containers?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are utensils cleaned before each use and hands washed between dishes with and without an allergen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is cooking oil shared between gluten-free food and food such as battered fish?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date allergen training was last recorded for staff",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Gas in the kitchen",
+   "questions": [
+    {
+     "label": "Are appliances, pipework and flues free of damage, with no smell of gas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do the flame supervision devices work on every appliance?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does mechanical ventilation work, with the gas interlock in place and not bypassed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the notice up saying appliances must not be used without the ventilation running?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the ductwork above open-flame appliances cleaned regularly?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last gas inspection or service, and the engineer's Gas Safe number",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Corrective action and sign-off",
+   "questions": [
+    {
+     "label": "Anything found out of limit today?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "What was done, and by whom?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Name of the person who completed the diary",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

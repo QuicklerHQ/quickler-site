@@ -221,7 +221,7 @@
      "source": ""
     },
     {
-     "label": "Retraining needed?",
+     "label": "Is everyone following the procedure correctly, with no retraining needed?",
      "type": "yes_no",
      "options": [],
      "help": "",

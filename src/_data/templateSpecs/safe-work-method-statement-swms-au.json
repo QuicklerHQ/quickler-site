@@ -5,10 +5,11 @@
  "country": "AU",
  "kind": "check",
  "law": {
-  "name": "Model WHS Regulations regs 291 and 299 to 303 as in the Work Health and Safety Regulation 2011 (Qld); Victoria: OHS Regulations 2017 (WorkSafe Victoria",
+  "name": "Model WHS Regulations, regs 291 and 299 to 303, as in the Work Health and Safety Regulation 2011 (Qld). In Victoria: Occupational Health and Safety Regulations 2017, and the WorkSafe Victoria page on safe work method statements.",
   "sources": [
    "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2011-0240",
-   "https://www.worksafe.vic.gov.au/safe-work-method-statements-swms"
+   "https://www.worksafe.vic.gov.au/safe-work-method-statements-swms",
+   "https://www.legislation.vic.gov.au/in-force/statutory-rules/occupational-health-and-safety-regulations-2017"
   ]
  },
  "license": "Free to copy and adapt with credit and a link to https://quickler.co",
@@ -24,7 +25,14 @@
      "source": ""
     },
     {
-     "label": "Person conducting the business or undertaking and who is preparing the SWMS",
+     "label": "Person conducting the business or undertaking (PCBU)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who is preparing the SWMS",
      "type": "text",
      "options": [],
      "help": "",
@@ -38,19 +46,65 @@
      "source": ""
     },
     {
-     "label": "Which high risk construction work applies (reg 291)",
-     "type": "choice",
-     "options": [
-      "Fall of more than 2 m",
-      "Trench or shaft deeper than 1.5 m",
-      "Energised electrical services",
-      "Powered mobile plant area",
-      "Traffic corridor",
-      "Confined space",
-      "Asbestos",
-      "Demolition or temporary support",
-      "Other (describe)"
-     ],
+     "label": "Does the work include a fall of more than 2 m?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work include a trench or shaft deeper than 1.5 m?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work involve energised electrical services?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work take place in an area with powered mobile plant?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work take place in or near a traffic corridor?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work include a confined space?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work involve asbestos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work include demolition or temporary support of structures?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Any other high risk construction work (describe)",
+     "type": "text",
+     "options": [],
      "help": "",
      "source": ""
     }
@@ -201,7 +255,14 @@
      "source": ""
     },
     {
-     "label": "Notes and photos of any breach or change",
+     "label": "Notes on any breach or change",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of any breach or change",
      "type": "photo",
      "options": [],
      "help": "",

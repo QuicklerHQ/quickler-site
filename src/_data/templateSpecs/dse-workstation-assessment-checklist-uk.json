@@ -1,0 +1,252 @@
+{
+ "slug": "dse-workstation-assessment-checklist-uk",
+ "name": "DSE workstation assessment",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "Health and Safety (Display Screen Equipment) Regulations 1992, regulations 2 and 5; HSE INDG36 and CK1",
+  "sources": [
+   "https://www.legislation.gov.uk/uksi/1992/2792/contents",
+   "https://www.hse.gov.uk/msd/dse/assessment.htm",
+   "https://www.hse.gov.uk/pubns/ck1.htm",
+   "https://www.hse.gov.uk/pubns/indg36.htm",
+   "https://www.hse.gov.uk/msd/dse/home-working.htm"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The user and the workstation",
+   "questions": [
+    {
+     "label": "Name of the person at this workstation",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Where is the workstation?",
+     "type": "choice",
+     "options": [
+      "Office or workplace",
+      "Home, long term",
+      "Home and workplace split",
+      "Other"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does this person use a screen daily, as a significant part of their work, for an hour or more at a time?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Which equipment do they use (desktop, laptop, touch screen)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Why is this assessment being done?",
+     "type": "choice",
+     "options": [
+      "New workstation",
+      "New user",
+      "Change to workstation or use",
+      "User reports pain or discomfort",
+      "Review"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has the user had suitable training to assess themselves, if they are doing it themselves?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Keyboard and mouse",
+   "questions": [
+    {
+     "label": "Is there space in front of the keyboard to rest the hands?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the keyboard comfortable to type on?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the mouse close to the user, with the arm not stretched?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the desk from the user's seat",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Screen and glare",
+   "questions": [
+    {
+     "label": "Is the top of the screen about at eye height?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the screen image sharp and steady, with brightness adjusted?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are there bright reflections on the screen, or is the user facing a window or bright light?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the user side-on at the screen",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the screen as the user sees it",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Chair, desk and environment",
+   "questions": [
+    {
+     "label": "Does the chair adjust, with forearms about level and feet flat or on a footrest?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the chair and the user's posture",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are light, heat and noise comfortable, with room to move?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the software suit the task, and does the user know how to use it?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Laptop users: is there a docking station, or a separate keyboard, mouse and stand, for long spells?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the laptop set-up",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Breaks, eyes and actions",
+   "questions": [
+    {
+     "label": "Can the user break up long spells at the screen with breaks or changes of activity?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has the user been told they can have an eye and eyesight test on request?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the user have any pain or discomfort to report?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Problems found and changes agreed",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Name of the person who assessed this workstation",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of assessment",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has anything changed since the last assessment (user, equipment, layout)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

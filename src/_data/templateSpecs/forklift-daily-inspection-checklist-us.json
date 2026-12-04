@@ -55,7 +55,7 @@
    "title": "Truck off: look first",
    "questions": [
     {
-     "label": "Fluid leaks under or on the truck",
+     "label": "Free of fluid leaks under or on the truck?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -341,7 +341,7 @@
      "source": ""
     },
     {
-     "label": "Any unusual noise or vibration?",
+     "label": "Free of unusual noise or vibration?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -353,7 +353,7 @@
    "title": "Decision",
    "questions": [
     {
-     "label": "Condition found that adversely affects safety?",
+     "label": "Free of any condition that adversely affects safety?",
      "type": "yes_no",
      "options": [],
      "help": "",

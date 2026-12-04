@@ -1,0 +1,399 @@
+{
+ "slug": "evaluacion-de-riesgos-laborales-prl",
+ "name": "Ronda de evaluación de riesgos laborales",
+ "language": "es",
+ "country": "ES",
+ "kind": "check",
+ "law": {
+  "name": "Ley 31/1995 (artículos 3, 14, 16, 23, 33 y 36), Real Decreto 39/1997 (artículos 2 a 9 y 11) y Real Decreto Legislativo 5/2000 (artículos 12, 39 y 40)",
+  "sources": [
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292",
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1997-1853",
+   "https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Empresa y puesto que se evalúa",
+   "questions": [
+    {
+     "label": "Nombre de la empresa",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Centro de trabajo donde hace la ronda hoy",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Puesto de trabajo que está evaluando",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Número de trabajadores de la empresa",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿La empresa realiza alguna actividad del anexo I del Real Decreto 39/1997 (por ejemplo obras con riesgo de caída de altura, radiaciones ionizantes o agentes biológicos)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Número de trabajadores que ocupan este puesto",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Quién hace la evaluación y cómo se organiza la prevención",
+   "questions": [
+    {
+     "label": "¿Quién ha realizado esta evaluación?",
+     "type": "choice",
+     "options": [
+      "El propio empresario",
+      "Trabajador designado",
+      "Servicio de prevención propio",
+      "Servicio de prevención ajeno"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Puede enseñar la formación o acreditación de la persona que evalúa (nivel básico, intermedio o superior)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Si lo hace un servicio de prevención ajeno, ¿está acreditado por la administración laboral?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿La vigilancia de la salud está cubierta por una modalidad distinta de la asunción personal del empresario?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Existe un plan de prevención de riesgos laborales por escrito, aprobado por la dirección?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Información reunida antes de la ronda",
+   "questions": [
+    {
+     "label": "¿Se ha reunido información sobre la organización del trabajo, las materias primas y los equipos de este puesto?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Se ha tenido en cuenta lo que dicen los propios trabajadores del puesto?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Hay en este puesto alguna persona especialmente sensible por sus características personales o su estado biológico conocido?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Hay trabajadoras embarazadas o en período de lactancia en este puesto?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Riesgos del puesto (recorra el puesto y fotografíe)",
+   "questions": [
+    {
+     "label": "Riesgos que ve en el puesto, uno por uno",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Cuántos trabajadores están afectados por cada riesgo?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto de cada situación de riesgo",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Hay equipos de trabajo, escaleras o máquinas en este puesto que se deban revisar?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Se usan productos químicos? ¿Hay fichas de datos de seguridad a mano?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Se mueven cargas a mano en este puesto?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Se trabaja con pantallas de visualización?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Hay ruido o vibraciones que obliguen a medir?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Se entregan equipos de protección individual a los trabajadores de este puesto?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Hay señalización de seguridad donde hace falta?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Trabajan en el mismo centro otras empresas o autónomos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Valoración del riesgo",
+   "questions": [
+    {
+     "label": "¿Se ha valorado cada riesgo con un criterio objetivo que consta por escrito?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Se hizo alguna medición, análisis o ensayo?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Método o guía usada (norma UNE, guía del INSST u otro)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Resultado de la evaluación de cada riesgo",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Medidas y planificación de la actividad preventiva",
+   "questions": [
+    {
+     "label": "Medida preventiva para cada riesgo",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Plazo para ejecutar cada medida",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Responsable de cada medida",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Recursos humanos y materiales de cada medida, con coste si lo hay",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Las medidas están ordenadas por prioridad según la magnitud del riesgo y los trabajadores expuestos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Quedan integrados en la planificación los planes de emergencia, la vigilancia de la salud, la información y la formación?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Alguna medida la paga el trabajador?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Se hace seguimiento y se anota cuando vence el plazo de cada medida?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Consulta, información y formación",
+   "questions": [
+    {
+     "label": "¿Se consultó a los representantes de los trabajadores (o a los trabajadores si no los hay) sobre el procedimiento de evaluación?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Pudo acompañar un delegado de prevención en la ronda?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Los trabajadores del puesto han recibido información y formación sobre sus riesgos y las medidas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Revisión y registro",
+   "questions": [
+    {
+     "label": "¿Ha cambiado algo desde la última evaluación (producto, equipo, organización, una persona sensible)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿Ha habido daños para la salud o un accidente en este puesto desde la última evaluación?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Fecha de la última evaluación o revisión de este puesto",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Fecha de revisión acordada con los representantes de los trabajadores",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "¿La documentación (plan, evaluación, planificación, controles de salud, accidentes con más de un día de baja) está archivada y a disposición de la autoridad laboral?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Observaciones y fotos de lo pendiente",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto de la hoja de evaluación del puesto",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

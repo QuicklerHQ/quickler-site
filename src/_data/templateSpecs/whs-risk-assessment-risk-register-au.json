@@ -5,10 +5,13 @@
  "country": "AU",
  "kind": "check",
  "law": {
-  "name": "Model WHS Regulations regs 34 to 38 and WHS Act ss 17 to 19, 47 to 49 as in the Queensland texts and; Safe Work Australia model code of practice How to manage work health and safety risks; Victoria: OHS Act 2004 and OHS Regulations 2017",
+  "name": "Model WHS Regulations, regs 34 to 38, and WHS Act, ss 17 to 19 and 47 to 49, as in the Queensland texts. Safe Work Australia model code of practice: How to manage work health and safety risks. In Victoria: Occupational Health and Safety Act 2004 and Occupational Health and Safety Regulations 2017.",
   "sources": [
    "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2011-0240",
-   "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2011-018"
+   "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2011-018",
+   "https://www.safeworkaustralia.gov.au/law-and-regulation/codes-practice",
+   "https://www.legislation.vic.gov.au/in-force/acts/occupational-health-and-safety-act-2004",
+   "https://www.legislation.vic.gov.au/in-force/statutory-rules/occupational-health-and-safety-regulations-2017"
   ]
  },
  "license": "Free to copy and adapt with credit and a link to https://quickler.co",

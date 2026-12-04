@@ -18,7 +18,7 @@ const LANGS = {
     base: "/templates/", hreflang: "en", locale: "en_GB",
     guideUrl: (s) => `/pages/${s}.html`, guideFile: (s) => `src/pages/${s}.njk`,
     types: { yes_no: "Yes, No or N/A", text: "Text", number: "Number", choice: "Choose one", photo: "Photo" },
-    eyebrow: "Template · Checklists", day: "Updated 4 Dec 2026", ledeQ: "What it is", panelsLabel: "The questions",
+    intro: "In short", eyebrow: "Template · Checklists", day: "Updated 4 Dec 2026", ledeQ: "What it is", panelsLabel: "The questions",
     q: "Question", a: "Answer", w: "What to look for", src: "Source",
     title: (n) => `${n}: free template, with copy for AI`,
     desc: (n, q, s, c) => `The full ${n} template: ${q} questions in ${s} sections, with the answer type for each. Free to copy as a page, Markdown or JSON, with credit.`,
@@ -31,6 +31,8 @@ const LANGS = {
     guideLabel: (t) => t, guideBlurb: "The guide behind this template",
     indexLabel: "All templates", indexBlurb: "Every Quickler template in English",
     countries: { GB: "United Kingdom", US: "United States", AU: "Australia", SG: "Singapore" },
+    countriesIn: { GB: "the United Kingdom", US: "the United States", AU: "Australia", SG: "Singapore" },
+    qCount: (n) => `${n} question${n === 1 ? "" : "s"}`, tCount: (n) => `${n} template${n === 1 ? "" : "s"}`,
     idxTitle: "Free inspection and audit templates, with copies for AI | Quickler",
     idxDesc: (n) => `${n} free inspection, audit and risk assessment templates, question by question, each with a Markdown and a JSON copy to use or copy with credit.`,
     idxHeading: "Free inspection and audit templates.", idxEyebrow: "Templates",
@@ -42,7 +44,7 @@ const LANGS = {
     base: "/nl/sjablonen/", hreflang: "nl-nl", locale: "nl_NL",
     guideUrl: (s) => `/nl/${s}/`, guideFile: (s) => `src/nl/${s}.njk`,
     types: { yes_no: "Ja, Nee of N.v.t.", text: "Tekst", number: "Getal", choice: "Kies één", photo: "Foto" },
-    eyebrow: "Sjabloon · Arbo", day: "Bijgewerkt op 4 december 2026", ledeQ: "Wat het is", panelsLabel: "De vragen",
+    intro: "Kort samengevat", eyebrow: "Sjabloon · Arbo", day: "Bijgewerkt op 4 december 2026", ledeQ: "Wat het is", panelsLabel: "De vragen",
     q: "Vraag", a: "Antwoord", w: "Waar u op let", src: "Bron",
     title: (n) => `${n}: gratis sjabloon, met kopie voor AI`,
     desc: (n, q, s) => `Het volledige sjabloon ${n}: ${q} vragen in ${s} onderdelen, met bij elke vraag het antwoordtype. Gratis te kopiëren als pagina, Markdown of JSON, met bronvermelding.`,
@@ -55,6 +57,7 @@ const LANGS = {
     guideLabel: (t) => t, guideBlurb: "De gids bij dit sjabloon",
     indexLabel: "Alle sjablonen", indexBlurb: "Alle Quickler-sjablonen in het Nederlands",
     countries: { NL: "Nederland" },
+    qCount: (n) => `${n} ${n === 1 ? "vraag" : "vragen"}`, tCount: (n) => `${n} ${n === 1 ? "sjabloon" : "sjablonen"}`,
     idxTitle: "Gratis sjablonen voor inspecties en audits, met kopieën voor AI | Quickler",
     idxDesc: (n) => `${n} gratis sjablonen voor rondgangen en risicoanalyses, vraag voor vraag, elk met een Markdown- en een JSON-kopie.`,
     idxHeading: "Gratis sjablonen voor inspecties en audits.", idxEyebrow: "Sjablonen",
@@ -66,7 +69,7 @@ const LANGS = {
     base: "/es/plantillas/", hreflang: "es-es", locale: "es_ES",
     guideUrl: (s) => `/es/${s}/`, guideFile: (s) => `src/es/${s}.njk`,
     types: { yes_no: "Sí, No o N/A", text: "Texto", number: "Número", choice: "Elija una", photo: "Foto" },
-    eyebrow: "Plantilla · PRL", day: "Actualizado el 4 de diciembre de 2026", ledeQ: "Qué es", panelsLabel: "Las preguntas",
+    intro: "En resumen", eyebrow: "Plantilla · PRL", day: "Actualizado el 4 de diciembre de 2026", ledeQ: "Qué es", panelsLabel: "Las preguntas",
     q: "Pregunta", a: "Respuesta", w: "Qué contiene", src: "Fuente",
     title: (n) => `${n}: plantilla gratuita, con copia para IA`,
     desc: (n, q, s) => `La plantilla completa de ${n}: ${q} puntos en ${s} apartados, con el tipo de respuesta de cada uno. Gratis para copiar como página, Markdown o JSON, citando la fuente.`,
@@ -79,6 +82,7 @@ const LANGS = {
     guideLabel: (t) => t, guideBlurb: "La guía que acompaña a esta plantilla",
     indexLabel: "Todas las plantillas", indexBlurb: "Todas las plantillas de Quickler en español",
     countries: { ES: "España" },
+    qCount: (n) => `${n} ${n === 1 ? "punto" : "puntos"}`, tCount: (n) => `${n} ${n === 1 ? "plantilla" : "plantillas"}`,
     idxTitle: "Plantillas gratuitas de inspección y auditoría, con copias para IA | Quickler",
     idxDesc: (n) => `${n} plantillas gratuitas, punto por punto, cada una con copia en Markdown y en JSON.`,
     idxHeading: "Plantillas gratuitas de inspección y auditoría.", idxEyebrow: "Plantillas",
@@ -90,7 +94,7 @@ const LANGS = {
     base: "/it/modelli/", hreflang: "it-it", locale: "it_IT",
     guideUrl: (s) => `/it/${s}/`, guideFile: (s) => `src/it/${s}.njk`,
     types: { yes_no: "Sì, No o N/A", text: "Testo", number: "Numero", choice: "Scegli una", photo: "Foto" },
-    eyebrow: "Modello · Sicurezza", day: "Aggiornato il 4 dicembre 2026", ledeQ: "Che cos'è", panelsLabel: "Le voci",
+    intro: "In sintesi", eyebrow: "Modello · Sicurezza", day: "Aggiornato il 4 dicembre 2026", ledeQ: "Che cos'è", panelsLabel: "Le voci",
     q: "Voce", a: "Risposta", w: "Cosa contiene", src: "Fonte",
     title: (n) => `${n}: modello gratuito, con copia per l'IA`,
     desc: (n, q, s) => `Il modello completo per ${n}: ${q} voci in ${s} sezioni, con il tipo di risposta di ciascuna. Libero da copiare come pagina, Markdown o JSON, citando la fonte.`,
@@ -103,6 +107,7 @@ const LANGS = {
     guideLabel: (t) => t, guideBlurb: "La guida che accompagna questo modello",
     indexLabel: "Tutti i modelli", indexBlurb: "Tutti i modelli Quickler in italiano",
     countries: { IT: "Italia" },
+    qCount: (n) => `${n} ${n === 1 ? "voce" : "voci"}`, tCount: (n) => `${n} ${n === 1 ? "modello" : "modelli"}`,
     idxTitle: "Modelli gratuiti per ispezioni e audit, con copie per l'IA | Quickler",
     idxDesc: (n) => `${n} modelli gratuiti, voce per voce, ciascuno con copia in Markdown e JSON.`,
     idxHeading: "Modelli gratuiti per ispezioni e audit.", idxEyebrow: "Modelli",
@@ -130,7 +135,7 @@ function build() {
     const mdUrl = `${L.base}${spec.slug}.md`, jsonUrl = `${L.base}${spec.slug}.json`;
     const nQ = spec.sections.reduce((a, s) => a + s.questions.length, 0);
     const nS = spec.sections.length;
-    const country = L.countries[spec.country] || spec.country;
+    const country = (L.countriesIn || L.countries)[spec.country] || L.countries[spec.country] || spec.country;
     const hasHelp = spec.sections.some((s) => s.questions.some((q) => q.help));
     const hasSrc = spec.sections.some((s) => s.questions.some((q) => q.source));
     const typeText = (q) => L.types[q.type] + (q.type === "choice" && q.options.length ? ": " + q.options.join(" / ") : "");
@@ -157,9 +162,9 @@ function build() {
     const sectionPanels = spec.sections.map((s) => {
       const head = `<tr><th>${esc(L.q)}</th><th>${esc(L.a)}</th>${hasHelp ? `<th>${esc(L.w)}</th>` : ""}${hasSrc ? `<th>${esc(L.src)}</th>` : ""}</tr>`;
       const rows = s.questions.map((q) => `<tr><td>${esc(q.label)}</td><td>${esc(typeText(q))}</td>${hasHelp ? `<td>${esc(q.help)}</td>` : ""}${hasSrc ? `<td>${q.source ? esc(q.source) : ""}</td>` : ""}</tr>`).join("");
-      return { kind: "default", eyebrow: String(s.questions.length), heading: s.title, html: `<table><thead>${head}</thead><tbody>${rows}</tbody></table>` };
+      return { kind: "default", eyebrow: L.qCount(s.questions.length), heading: s.title, html: `<table><thead>${head}</thead><tbody>${rows}</tbody></table>` };
     });
-    const panels = [{ kind: "lede", html: `<p>${esc(L.lede(spec.name, nQ, nS, country))}</p>` }];
+    const panels = [];
     if (clean.rule) panels.push({ kind: "default", eyebrow: L.ruleEyebrow, heading: L.ruleHead,
       html: `<p>${esc(clean.rule.name)}</p>` + (clean.rule.sources.length ? `<ul>${clean.rule.sources.map((u) => `<li><a href="${esc(u)}" rel="noopener">${esc(u)}</a></li>`).join("")}</ul>` : "") });
     panels.push(...sectionPanels);
@@ -186,7 +191,7 @@ function build() {
     const hreflang = [{ lang: L.hreflang, href: ORIGIN + url }];
     if (spec.language === "en") hreflang.push({ lang: "x-default", href: ORIGIN + url });
     const fm = {
-      share: { check: L.eyebrow, day: L.day, sub: `${nQ} · ${L.idxSub}`, ledeQ: L.ledeQ, panelsLabel: L.panelsLabel },
+      share: { introLabel: L.intro, check: L.eyebrow, day: L.day, sub: `${L.qCount(nQ)} · ${L.idxSub}`, ledeQ: L.ledeQ, panelsLabel: L.panelsLabel },
       hero: { eyebrow: L.eyebrow, heading: L.heading(spec.name), lede: L.lede(spec.name, nQ, nS, country) },
       articlePanels: panels,
       relatedLinks: [
@@ -208,10 +213,10 @@ function build() {
     const items = byLang[lang].sort((a, b) => a.name.localeCompare(b.name, lang));
     const n = items.length;
     const countries = [...new Set(items.map((i) => i.country))];
-    const panels = [{ kind: "lede", html: `<p>${esc(L.idxLede(n))}</p>` }];
+    const panels = [];
     for (const c of countries) {
       const list = items.filter((i) => i.country === c);
-      panels.push({ kind: "default", eyebrow: String(list.length), heading: L.countries[c] || c,
+      panels.push({ kind: "default", eyebrow: L.tCount(list.length), heading: L.countries[c] || c,
         html: `<ul>${list.map((i) => `<li><a href="${i.url}">${esc(i.name)}</a>: ${esc(L.idxCount(i.nQ))}</li>`).join("")}</ul>` });
     }
     const catUrl = L.base + "catalogue.json";
@@ -227,7 +232,7 @@ function build() {
     const hreflang = [{ lang: L.hreflang, href: ORIGIN + L.base }];
     if (lang === "en") hreflang.push({ lang: "x-default", href: ORIGIN + L.base });
     out.indexes.push({ lang, url: L.base, fileUrl: L.base + "index.html", count: n, items, fm: {
-      share: { check: L.eyebrow.split(" · ")[0], day: L.day, sub: L.idxSub, ledeQ: L.ledeQ, panelsLabel: L.idxEyebrow },
+      share: { introLabel: L.intro, check: L.eyebrow.split(" · ")[0], day: L.day, sub: L.idxSub, ledeQ: L.ledeQ, panelsLabel: L.idxEyebrow },
       hero: { eyebrow: L.idxEyebrow, heading: L.idxHeading, lede: L.idxLede(n) },
       articlePanels: panels, relatedLinks: [],
       altLinks: `<link rel="alternate" type="application/json" href="${catUrl}">`,

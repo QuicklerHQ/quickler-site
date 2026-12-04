@@ -60,7 +60,7 @@
      "type": "choice",
      "options": [
       "Toetsing door arbodienst of arbodeskundige",
-      "Maximaal 40 uur per week (Checklist Gezondheidsrisico's)",
+      "Totaal niet meer dan 40 arbeidsuren per week",
       "Maximaal 25 werknemers met erkend branche-instrument"
      ],
      "help": "",
@@ -209,7 +209,7 @@
      "type": "choice",
      "options": [
       "Laag",
-      "Middel",
+      "Gemiddeld",
       "Hoog"
      ],
      "help": "",

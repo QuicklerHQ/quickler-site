@@ -1,0 +1,314 @@
+{
+ "slug": "cqc-compliance-audit-checklist-uk",
+ "name": "CQC mock inspection walk",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "Health and Social Care Act 2008 (Regulated Activities) Regulations 2014, regulations 12, 15 and 17; CQC assessment framework (England)",
+  "sources": [
+   "https://www.cqc.org.uk/guidance-regulation/providers/assessment/assessing-quality-and-performance",
+   "https://www.cqc.org.uk/guidance-providers/adult-social-care",
+   "https://www.cqc.org.uk/guidance-providers/notifications",
+   "https://www.legislation.gov.uk/uksi/2014/2936/contents",
+   "https://www.legislation.gov.uk/uksi/2014/2936/regulation/12",
+   "https://www.legislation.gov.uk/uksi/2014/2936/regulation/15",
+   "https://www.legislation.gov.uk/uksi/2014/2936/regulation/17"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The home and the walk",
+   "questions": [
+    {
+     "label": "Name of the home",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who is doing the walk? (Not the person who runs the home day to day)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Which part of the day is this walk (mealtime, medicines round, handover, other)?",
+     "type": "choice",
+     "options": [
+      "Mealtime",
+      "Medicines round",
+      "Handover",
+      "Other"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Which version of the CQC framework are you using?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Safe",
+   "questions": [
+    {
+     "label": "Are fire exits and fire doors clear and shut?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of each fire door",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are call bells within reach of each person, and how long did one take to be answered?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the medicines room locked and the trolley secured?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Fridge temperature reading in degrees Celsius",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the thermometer and the record sheet",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are hand gel and PPE where care happens?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are rooms, equipment and laundry visibly clean, and is the cleaning schedule signed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Free of wet floors, obstructions and unsafe areas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does equipment in use look safe and have its servicing date in range?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there enough equipment and medicines in stock for the people in the home?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do doors, windows and entrances stay secure, with visitors let in as the home intends?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "How many staff are on the floor now, and does that match the rota?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the rota",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Effective",
+   "questions": [
+    {
+     "label": "Are the training dates for the staff on shift in date?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the training record (not any person's file)",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "What food, drink and choices were offered at the mealtime, and who needed help?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is health professionals' advice visibly followed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Caring",
+   "questions": [
+    {
+     "label": "How did staff speak to people? What did you see and hear?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Were doors closed for personal care?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Were people offered choices?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Responsive",
+   "questions": [
+    {
+     "label": "Is each complaint in the log answered, with an outcome?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last complaints log entry",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the complaints log page",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do the activities reflect what people like? What did you see happen?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Well-led",
+   "questions": [
+    {
+     "label": "When were the last internal audits, and what was done about them?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last notification and who sent it",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Were notifications made when due?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Ask two staff who they would go to with a concern: what did they say?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Faults and actions",
+   "questions": [
+    {
+     "label": "Faults found, with the place",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Owner and date for each action",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date to run this walk again",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

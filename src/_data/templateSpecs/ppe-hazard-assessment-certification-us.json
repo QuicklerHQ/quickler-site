@@ -40,127 +40,66 @@
    ]
   },
   {
-   "title": "Hazard categories found",
+   "title": "Hazards in the workplace",
    "questions": [
     {
-     "label": "Impact",
+     "label": "Is there an impact hazard (sources of motion such as machinery, moving particles or collisions, or falling or dropped objects)?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Penetration",
+     "label": "Is there a penetration hazard (sharp objects that could pierce feet or cut hands)?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Compression (roll-over)",
+     "label": "Is there a compression hazard (rolling or pinching objects, roll-over)?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Chemical",
+     "label": "Is there a chemical hazard (chemical exposures)?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Heat",
+     "label": "Is there a heat hazard (sources of high temperature)?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Harmful dust",
+     "label": "Is there a harmful dust hazard (sources of harmful dust)?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Light (optical) radiation",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    }
-   ]
-  },
-  {
-   "title": "Sources observed",
-   "questions": [
-    {
-     "label": "Sources of motion (machinery, moving particles, collisions)",
+     "label": "Is there a light radiation hazard (welding, cutting, furnaces)?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Sources of high temperature",
+     "label": "Is there an electrical hazard?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Chemical exposures",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
-    {
-     "label": "Sources of harmful dust",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
-    {
-     "label": "Sources of light radiation (welding, cutting, furnaces)",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
-    {
-     "label": "Falling or dropped objects",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
-    {
-     "label": "Sharp objects that could pierce feet or cut hands",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
-    {
-     "label": "Rolling or pinching objects",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
-    {
-     "label": "Electrical hazards",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
-    {
-     "label": "Injury and accident data reviewed",
+     "label": "Has injury and accident data been reviewed?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -207,7 +146,7 @@
      "source": ""
     },
     {
-     "label": "Any defective or damaged PPE in use?",
+     "label": "Free of defective or damaged PPE in use?",
      "type": "yes_no",
      "options": [],
      "help": "",

@@ -1,6 +1,6 @@
 {
  "slug": "fire-extinguisher-monthly-annual-checks-us",
- "name": "Fire extinguisher monthly check",
+ "name": "Fire extinguisher monthly and annual checks",
  "language": "en",
  "country": "US",
  "kind": "check",
@@ -124,7 +124,7 @@
      "source": ""
     },
     {
-     "label": "Dry chemical stored pressure on a 12-year test: date last emptied and maintained",
+     "label": "Stored-pressure dry chemical extinguisher that needs a 12-year hydrostatic test: date it was last emptied and maintained (every 6 years)",
      "type": "text",
      "options": [],
      "help": "",

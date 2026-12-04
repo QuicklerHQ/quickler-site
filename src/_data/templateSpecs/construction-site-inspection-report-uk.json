@@ -1,0 +1,344 @@
+{
+ "slug": "construction-site-inspection-report-uk",
+ "name": "Construction site inspection",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "Construction (Design and Management) Regulations 2015; Work at Height Regulations 2005, regulation 12 and Schedule 7",
+  "sources": [
+   "https://www.legislation.gov.uk/uksi/2015/51/regulation/13",
+   "https://www.legislation.gov.uk/uksi/2015/51/regulation/12",
+   "https://www.legislation.gov.uk/uksi/2015/51/regulation/6",
+   "https://www.legislation.gov.uk/uksi/2005/735/regulation/12",
+   "https://www.legislation.gov.uk/uksi/2005/735/schedule/7",
+   "https://www.legislation.gov.uk/uksi/2015/51/schedule/2",
+   "https://www.legislation.gov.uk/ukpga/1974/37/section/22"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The site and the project",
+   "questions": [
+    {
+     "label": "Site name and address",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who is the principal contractor?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is this a notifiable project (over 30 working days with more than 20 workers at once, or over 500 person-days)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If notifiable, is the F10 notice displayed in the site office?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the principal designer and principal contractor appointed in writing, where there is more than one contractor?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the construction phase plan on site, and reviewed or updated since the last visit?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has a site induction been given to everyone who started since the last visit?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Access, site order and security",
+   "questions": [
+    {
+     "label": "Is the edge of the site signed or fenced where the risk needs it, and is anyone on site who should not be?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there safe access to and from every place of work?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the site in good order and reasonably clean?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are people and vehicles kept apart at the entrance and on routes?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of any hazard on access routes",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Welfare",
+   "questions": [
+    {
+     "label": "Toilets ventilated, lit, clean and orderly?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Washing facilities with hot and cold or warm water, soap and towels?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Drinking water supplied and cups provided?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Changing room and lockers where special clothing is worn?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Rest area with tables, seats with backs, and a way to boil water and eat meals?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Edge protection, plant, electrics, fire and PPE",
+   "questions": [
+    {
+     "label": "Are there barriers at openings, floor holes and roof edges?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is plant in good condition, with operator certificates and exclusion zones?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are temporary electrics, cables and RCDs in good order and in use?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are extinguishers, escape routes and hot work controls in place?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is PPE available and worn?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are waste and materials stored and routes kept clear?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are subcontractors following the plan and the principal contractor's directions?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do workers have a way to raise health and safety concerns and be consulted?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Excavations",
+   "questions": [
+    {
+     "label": "Is there a supported excavation on site?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was it inspected by a competent person at the start of the shift and after any event or fall of material?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was an excavation report written and passed on where the inspector was not satisfied?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Scaffold inspection (Work at Height Regulations 2005)",
+   "questions": [
+    {
+     "label": "Is there a scaffold or working platform from which a person could fall 2 metres or more?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date and time of the last inspection in this position",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has anything happened since (high wind, vehicle impact) that could affect it?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Name and position of the competent person who inspected it",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Where is the platform and what is it?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Anything that could risk health or safety, and the action taken",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Further action needed",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the report on site, and was a copy given within 24 hours?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the scaffold tag and the report",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Faults and the file",
+   "questions": [
+    {
+     "label": "Has new information for the health and safety file been passed to the principal designer?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Faults found, each with its photo",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Action, who is doing it and by when",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Name of the person who did this inspection",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

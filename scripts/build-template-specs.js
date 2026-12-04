@@ -36,7 +36,8 @@ function stepsOf(html) {
 }
 
 const LICENCE = "Free to copy and adapt with credit and a link to https://quickler.co";
-const write = (spec) => fs.writeFileSync(path.join(out, spec.slug + ".json"), JSON.stringify(spec, null, 1) + "\n");
+const fixes = require("./template-spec-fixes.js");
+const write = (spec) => fs.writeFileSync(path.join(out, spec.slug + ".json"), JSON.stringify(fixes(spec), null, 1) + "\n");
 const urlsIn = (s) => (String(s).match(/https?:\/\/[^\s;,)]+/g) || []).map((u) => u.replace(/[.]+$/, ""));
 
 // 1. Check specs

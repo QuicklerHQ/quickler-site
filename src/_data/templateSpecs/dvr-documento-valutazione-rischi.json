@@ -1,0 +1,337 @@
+{
+ "slug": "dvr-documento-valutazione-rischi",
+ "name": "Giro di controllo per il DVR",
+ "language": "it",
+ "country": "IT",
+ "kind": "check",
+ "law": {
+  "name": "D.Lgs. 81/2008, articoli 17, 18, 28, 29, 34, 35 e 55",
+  "sources": [
+   "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81~art17",
+   "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81~art28",
+   "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81~art29",
+   "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81~art35",
+   "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81~art55"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Azienda e unità produttiva",
+   "questions": [
+    {
+     "label": "Ragione sociale dell'azienda",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Unità produttiva dove fate il giro oggi",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Numero di lavoratori",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Mansione o reparto che state valutando",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Quanti lavoratori svolgono questa mansione?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Tutti i lavoratori hanno lo stesso tipo di contratto?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Chi ha fatto la valutazione",
+   "questions": [
+    {
+     "label": "Il datore di lavoro ha fatto personalmente la valutazione e firmato il DVR?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "È stato nominato un RSPP?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Chi è l'RSPP e ha l'attestato di formazione?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Se l'RSPP è il datore di lavoro, ha fatto il corso (da 16 a 48 ore) e informato l'RLS?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "È nominato il medico competente, dove la sorveglianza sanitaria è prevista?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Nel DVR sono indicati i nominativi di RSPP, RLS e medico competente che hanno partecipato?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Consultazione dell'RLS",
+   "questions": [
+    {
+     "label": "L'RLS è stato consultato prima della valutazione?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "L'RLS ha ricevuto copia del DVR quando l'ha chiesta?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Dopo l'ultimo aggiornamento del DVR l'RLS è stato informato subito?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Rischi della mansione (girate e fotografate)",
+   "questions": [
+    {
+     "label": "Quali rischi vedete in questa mansione, uno per uno?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto di ogni situazione di rischio",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Nella valutazione c'è lo stress lavoro-correlato?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Ci sono lavoratrici in gravidanza in questa mansione?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Sono state considerate le differenze di genere, di età e di provenienza da altri Paesi?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Si usano prodotti chimici? Le schede di sicurezza del fornitore sono a portata di mano?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Si lavora in quota o con scale e attrezzature di lavoro?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Si lavora nei locali di un'altra azienda o si danno lavori in appalto?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Il documento sui rischi da interferenze è presente e custodito in sede?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Ci sono mansioni che richiedono capacità professionale riconosciuta, esperienza specifica o addestramento?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Ci sono rischi dell'art. 223, rischi biologici, cancerogeni o amianto?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Misure, DPI e programma di miglioramento",
+   "questions": [
+    {
+     "label": "Quale misura di prevenzione e protezione è stata attuata per ogni rischio?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "I lavoratori di questa mansione hanno i DPI adatti, forniti dal datore di lavoro?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Programma delle misure di miglioramento: cosa si farà e entro quando?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Chi è il responsabile di ogni misura?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Le misure già programmate sono state fatte entro la scadenza?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "I lavoratori hanno ricevuto formazione sui rischi della mansione?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Il documento: data, forma e aggiornamento",
+   "questions": [
+    {
+     "label": "Il DVR ha data certa o la firma del datore di lavoro?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Data dell'ultimo DVR o dell'ultimo aggiornamento",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Il DVR contiene la relazione sulla valutazione con i criteri adottati?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Il DVR è stato rielaborato entro 30 giorni da modifiche significative, infortuni significativi o esiti della sorveglianza sanitaria?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Dall'ultimo DVR è cambiato il processo produttivo o l'organizzazione del lavoro?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "C'è stato un infortunio significativo dall'ultimo DVR?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Il DVR è custodito presso questa unità produttiva?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Se l'azienda ha più di 15 lavoratori, si è tenuta la riunione periodica nell'anno?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto della copertina o della pagina con la data del DVR",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}
