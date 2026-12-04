@@ -23,6 +23,15 @@ eleventyExcludeFromCollections: true
     <priority>0.8</priority>
   </url>
 {%- endfor %}
+{#- Template library pages are pagination-generated too (src/_data/templateLib.js). -#}
+{%- for u in templateLib.sitemap %}
+  <url>
+    <loc>https://quickler.co{{ u }}</loc>
+    <lastmod>{{ page.date | isoDate }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+{%- endfor %}
 {#- Country-hub pages are pagination-generated, which getAll() collapses to a
     single entry. Emit them directly from the countries data so all 22 are
     listed. -#}

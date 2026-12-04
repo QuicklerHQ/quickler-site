@@ -1,0 +1,290 @@
+{
+ "slug": "wsh-risk-assessment-risk-management-regulations-sg",
+ "name": "Singapore workplace risk assessment",
+ "language": "en",
+ "country": "SG",
+ "kind": "check",
+ "law": {
+  "name": "Workplace Safety and Health (Risk Management) Regulations (Rg 8), regs 2 to 8, current version in force from 1 January 2025,; MOM risk management page",
+  "sources": [
+   "https://sso.agc.gov.sg/SL/354A-RG8",
+   "https://www.mom.gov.sg/workplace-safety-and-health/safety-and-health-management-systems/risk-management"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Work and people",
+   "questions": [
+    {
+     "label": "Site or workplace assessed",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Work activity",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Routine or non-routine work",
+     "type": "choice",
+     "options": [
+      "Routine",
+      "Non-routine"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Assessor and team",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Step 1: identify hazards",
+   "questions": [
+    {
+     "label": "Hazard seen",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Type of hazard",
+     "type": "choice",
+     "options": [
+      "Physical",
+      "Chemical",
+      "Biological",
+      "Mechanical",
+      "Electrical",
+      "Ergonomic",
+      "Other (describe)"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Bodily injury or illness that could result",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who could be affected",
+     "type": "choice",
+     "options": [
+      "Employees",
+      "Contractors",
+      "Visitors",
+      "The public",
+      "Other (describe)"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the hazard",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Step 2: evaluate the risk",
+   "questions": [
+    {
+     "label": "Likelihood before controls",
+     "type": "choice",
+     "options": [
+      "Low",
+      "Medium",
+      "High"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Severity before controls",
+     "type": "choice",
+     "options": [
+      "Low",
+      "Medium",
+      "High"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Risk before controls",
+     "type": "choice",
+     "options": [
+      "Low",
+      "Medium",
+      "High"
+     ],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Step 3: eliminate or control",
+   "questions": [
+    {
+     "label": "Can the risk be eliminated by reasonably practicable steps?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Why or why not",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Substitution used",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Engineering control used",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Administrative control used (include any permit-to-work)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Personal protective equipment provided and used",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Safe work procedure, including emergency steps",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Roles and responsibilities for each measure",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the control in place",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Risk after controls",
+     "type": "choice",
+     "options": [
+      "Low",
+      "Medium",
+      "High"
+     ],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Inform and record",
+   "questions": [
+    {
+     "label": "People informed of the risk and measures",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date they were informed",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Record saved and kept for at least 3 years",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Review",
+   "questions": [
+    {
+     "label": "Date of last review",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has anyone been injured by this hazard since the last review?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Significant change in work practices or procedures since the last review?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Next review due (within 3 years)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

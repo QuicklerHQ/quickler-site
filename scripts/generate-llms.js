@@ -115,6 +115,26 @@ function checksSection(pages) {
   return n ? out : "";
 }
 
+// Template library (4 Dec 2026): src/_data/templateLib.js. One list per language, each template with its page,
+// Markdown and JSON copy. withCopies = llms-full.txt also carries every Markdown copy in full.
+const TPL_HEAD = { en: "Templates (English)", nl: "Sjablonen (Nederlands)", es: "Plantillas (Español)", it: "Modelli (Italiano)" };
+function templatesSection(withCopies) {
+  let lib;
+  try { lib = require(path.join(__dirname, "..", "src", "_data", "templateLib.js")); } catch (e) { return ""; }
+  if (!lib.templates.length) return "";
+  let out = "## Free templates to copy\n\nQuickler's inspection, audit and risk assessment templates, question by question, per language. Each has a page, a Markdown checklist and a JSON copy. Free to copy and adapt with credit and a link to https://quickler.co. Catalogue per language: "
+    + lib.indexes.map((i) => ORIGIN + i.url + "catalogue.json").join(", ") + "\n";
+  for (const ix of lib.indexes) {
+    out += `\n### ${TPL_HEAD[ix.lang] || ix.lang}\n\nIndex: ${ORIGIN}${ix.url}\n\n`;
+    for (const t of ix.items) out += `- [${dash(t.name)}](${ORIGIN}${t.url}): ${t.nQ} questions. Markdown: ${ORIGIN}${t.mdUrl} JSON: ${ORIGIN}${t.jsonUrl}\n`;
+  }
+  if (withCopies) {
+    out += "\n";
+    for (const f of lib.files) if (f.url.endsWith(".md")) out += `\n---\n\nTemplate copy: ${ORIGIN}${f.url}\n\n${dash(f.content)}\n`;
+  }
+  return out;
+}
+
 // News (3 Dec 2026): dated items from src/_data/news.json, newest first, listed near the top of llms.txt.
 function newsSection() {
   let list = [];
@@ -143,7 +163,9 @@ module.exports = function generate(site, scriptsDir) {
     const g = seg === "" ? "Home" : seg === "pages" ? "Pages" : seg.replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
     (groups[g] = groups[g] || []).push(p);
   }
-  const cs = checksSection(pages) + (newsSection() ? "\n" + newsSection() : "");
+  const tpl = templatesSection(false);
+  const cs = checksSection(pages) + (tpl ? "\n" + tpl : "") + (newsSection() ? "\n" + newsSection() : "");
+  const csFull = checksSection(pages) + (templatesSection(true) ? "\n" + templatesSection(true) : "") + (newsSection() ? "\n" + newsSection() : "");
   const ci = intro.indexOf("\n## ");
   const introWith = cs ? intro.slice(0, ci) + "\n" + cs + intro.slice(ci) : intro;
   let out = introWith + "\n## All pages\n\nEvery public page on quickler.co, generated at build time from the sitemap.\n";
@@ -163,7 +185,7 @@ module.exports = function generate(site, scriptsDir) {
   }
 
   const fi = fullIntro.indexOf("\n## ");
-  const fullWith = cs ? (fi < 0 ? fullIntro + "\n" + cs : fullIntro.slice(0, fi) + "\n" + cs + fullIntro.slice(fi)) : fullIntro;
+  const fullWith = csFull ? (fi < 0 ? fullIntro + "\n" + csFull : fullIntro.slice(0, fi) + "\n" + csFull + fullIntro.slice(fi)) : fullIntro;
   let full = fullWith + "\n---\n\n# Every page\n\n";
   for (const p of pages) full += `## ${p.title}\n${p.loc}\n\n${p.body || p.desc}\n\n`;
   fs.writeFileSync(path.join(site, "llms-full.txt"), full);

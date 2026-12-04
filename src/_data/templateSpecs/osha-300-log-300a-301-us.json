@@ -1,0 +1,243 @@
+{
+ "slug": "osha-300-log-300a-301-us",
+ "name": "OSHA 300 Log, 300A and 301 case record",
+ "language": "en",
+ "country": "US",
+ "kind": "check",
+ "law": {
+  "name": "29 CFR 1904.1, .4, .5, .6, .7, .29, .32, .33, .35, .39, .40, .41",
+  "sources": [
+   "https://www.ecfr.gov/current/part-1904",
+   "https://www.osha.gov/recordkeeping"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The case",
+   "questions": [
+    {
+     "label": "Employee name (write 'privacy case' for a privacy concern case)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Job title",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of injury or illness onset",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Where did it happen?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Describe the injury or illness in one or two lines",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photos of the place or the injury",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date you learned of the case",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Is it recordable?",
+   "questions": [
+    {
+     "label": "Did an event or exposure in the work environment cause or contribute to it (or significantly aggravate a pre-existing condition)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does a work-relatedness exception apply?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is it a new case?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Death?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Days away from work?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Restricted work or job transfer?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Medical treatment beyond first aid?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Loss of consciousness?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Significant injury or illness diagnosed by a professional (cancer, chronic irreversible disease, fractured or cracked bone, punctured eardrum)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is it a privacy concern case?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Days and outcome",
+   "questions": [
+    {
+     "label": "Calendar days away from work (start the day after; include weekends)",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Days of restricted work or transfer",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Most serious outcome",
+     "type": "choice",
+     "options": [
+      "Death",
+      "Days away from work",
+      "Job transfer or restriction",
+      "Other recordable case"
+     ],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Reportable to OSHA now?",
+   "questions": [
+    {
+     "label": "Work-related death (report within 8 hours)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "In-patient hospitalisation, amputation or loss of an eye (report within 24 hours)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Year end: the 300A",
+   "questions": [
+    {
+     "label": "Log reviewed for completeness and accuracy?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Column totals entered (zeros if no cases)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Annual average number of employees",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Total hours worked by all employees",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Certified by a company executive (name)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Posted by 1 February (until 30 April)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

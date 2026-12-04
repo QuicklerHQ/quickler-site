@@ -1,0 +1,9 @@
+---
+pagination:
+  data: templateLib.files
+  size: 1
+  alias: f
+permalink: "{{ f.url }}"
+eleventyExcludeFromCollections: true
+---
+{{ f.content | safe }}

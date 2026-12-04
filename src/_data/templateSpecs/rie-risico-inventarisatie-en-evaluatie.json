@@ -1,0 +1,406 @@
+{
+ "slug": "rie-risico-inventarisatie-en-evaluatie",
+ "name": "RI&E rondgang",
+ "language": "nl",
+ "country": "NL",
+ "kind": "check",
+ "law": {
+  "name": "Arbeidsomstandighedenwet (Arbowet), artikelen 5, 12, 13 en 14",
+  "sources": [
+   "https://wetten.overheid.nl/BWBR0010346/",
+   "https://puc.overheid.nl/mp-bundels/doc/PUC_36759_10/20250101/",
+   "https://www.rie.nl/over-rie/de-regels/",
+   "https://www.rie.nl/over-rie/toetsen/",
+   "https://ondernemersplein.overheid.nl/risico-inventarisatie-rie-opstellen-voor-uw-bedrijf/",
+   "https://zoek.officielebekendmakingen.nl/stcrt-2022-3848.html"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Bedrijfsgegevens en afbakening",
+   "questions": [
+    {
+     "label": "Naam van de werkgever",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Vestiging of werklocatie waar u nu de rondgang doet",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hoeveel werknemers heeft het bedrijf (in personen, inclusief stagiaires en uitzendkrachten)?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hoeveel arbeidsuren per week werken alle werknemers samen?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Heeft het bedrijf meer dan één vestiging, en is elke vestiging in de RI&E beschreven?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke toetsroute geldt?",
+     "type": "choice",
+     "options": [
+      "Toetsing door arbodienst of arbodeskundige",
+      "Maximaal 40 uur per week (Checklist Gezondheidsrisico's)",
+      "Maximaal 25 werknemers met erkend branche-instrument"
+     ],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Werkzaamheden en werkplekken",
+   "questions": [
+    {
+     "label": "Beschrijf de werkzaamheden op deze plek",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wordt hier gewerkt met voertuigen, bij klanten, op hoogte of thuis?",
+     "type": "choice",
+     "options": [
+      "Bij klanten",
+      "In voertuigen",
+      "Op hoogte",
+      "Thuis",
+      "Niets hiervan"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van de werkplek",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Gevaren en risico's",
+   "questions": [
+    {
+     "label": "Wordt gewerkt met gevaarlijke stoffen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er zwaar tillen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn er onregelmatige werktijden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er sprake van trillingen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er beeldschermwerk?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er warmte of straling?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er werkdruk of werkstress?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er agressie, discriminatie, seksuele intimidatie of pesten?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke andere gevaren ziet u op deze plek?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van het gevaar",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Bijzondere groepen",
+   "questions": [
+    {
+     "label": "Werken hier zwangere werknemers, uitzendkrachten, stagiaires of flexwerkers?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke extra risico's lopen zij?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Evaluatie",
+   "questions": [
+    {
+     "label": "Wie loopt gevaar?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hoe ernstig zijn de gevolgen?",
+     "type": "choice",
+     "options": [
+      "Laag",
+      "Middel",
+      "Hoog"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hoe vaak komt het voor?",
+     "type": "choice",
+     "options": [
+      "Zelden",
+      "Soms",
+      "Vaak"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke plaats krijgt het risico in de rangorde?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Toegang tot deskundige bijstand",
+   "questions": [
+    {
+     "label": "Weten medewerkers hoe ze een preventiemedewerker, deskundige of de arbodienst bereiken?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wie is de preventiemedewerker?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Plan van aanpak",
+   "questions": [
+    {
+     "label": "Maatregel",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Verantwoordelijke",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Termijn (datum)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Status",
+     "type": "choice",
+     "options": [
+      "Open",
+      "In uitvoering",
+      "Afgerond"
+     ],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Toetsing",
+   "questions": [
+    {
+     "label": "Is de RI&E getoetst?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Door wie en wanneer is hij getoetst, of waarom bent u vrijgesteld?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Naam en versie van het erkende branche-instrument",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is een kopie van het toetsadvies naar de OR, de PVT of de betrokken werknemers gegaan?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Gevaarlijke stoffen",
+   "questions": [
+    {
+     "label": "Is er een stoffenlijst met veiligheidsinformatiebladen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het stoffendeel van de RI&E aanwezig?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van het etiket of de opslag",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Ingeleend personeel",
+   "questions": [
+    {
+     "label": "Worden werknemers ingeleend of ingehuurd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is een kopie van de RI&E naar het bedrijf gestuurd dat de werknemers uitleent?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Inzage en overleg",
+   "questions": [
+    {
+     "label": "Kunnen alle werknemers de RI&E inzien?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de RI&E besproken met de OR of PVT, of met de betrokken werknemers (bij minder dan 10 werknemers)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Datum waarop de RI&E wordt herzien",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er een recente verandering (machine, verhuizing, ongeval, nieuwe stof) die aanleiding geeft om de RI&E aan te passen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

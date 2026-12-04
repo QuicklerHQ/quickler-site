@@ -1,0 +1,265 @@
+{
+ "slug": "whs-risk-assessment-risk-register-au",
+ "name": "WHS risk assessment and risk register",
+ "language": "en",
+ "country": "AU",
+ "kind": "check",
+ "law": {
+  "name": "Model WHS Regulations regs 34 to 38 and WHS Act ss 17 to 19, 47 to 49 as in the Queensland texts and; Safe Work Australia model code of practice How to manage work health and safety risks; Victoria: OHS Act 2004 and OHS Regulations 2017",
+  "sources": [
+   "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2011-0240",
+   "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2011-018"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Area and people",
+   "questions": [
+    {
+     "label": "Site or area assessed",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Task or activity",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Assessor",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Workers consulted on the walk",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Step 1: identify hazards",
+   "questions": [
+    {
+     "label": "Hazard seen",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "What harm could result",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who could be exposed",
+     "type": "choice",
+     "options": [
+      "Workers",
+      "Contractors",
+      "Visitors",
+      "The public",
+      "Other (describe)"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the hazard",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there an incident or near miss history for this hazard?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Step 2: assess the risks",
+   "questions": [
+    {
+     "label": "How likely is harm",
+     "type": "choice",
+     "options": [
+      "Rare",
+      "Unlikely",
+      "Possible",
+      "Likely",
+      "Almost certain"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "How serious could harm be",
+     "type": "choice",
+     "options": [
+      "Minor",
+      "Moderate",
+      "Major",
+      "Severe or fatal"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Risk rating before controls",
+     "type": "choice",
+     "options": [
+      "Low",
+      "Medium",
+      "High",
+      "Extreme"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does a specific rule require a written assessment for this hazard (for example a confined space)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Step 3: control the risks, in order",
+   "questions": [
+    {
+     "label": "Can the risk be eliminated?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Substitution considered or used",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Isolation considered or used",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Engineering controls considered or used",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Administrative controls (procedures, training, signs)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "PPE as the last control",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Risk rating after controls",
+     "type": "choice",
+     "options": [
+      "Low",
+      "Medium",
+      "High",
+      "Extreme"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Person responsible for the action",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Action due date",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Step 4: review",
+   "questions": [
+    {
+     "label": "Are the existing controls in place and working?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has anything changed since the last review (plant, method, layout, people)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has a new hazard appeared?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has an incident, or a worker or health and safety representative, raised a concern?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Next review date",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}
