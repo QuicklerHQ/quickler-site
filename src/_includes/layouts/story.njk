@@ -145,14 +145,14 @@
     {%- if hero.sub %}<p class="hey-sub">{{ hero.sub | safe }}</p>{% endif %}
     {%- if hero.lede %}<p class="hey-lede">{{ hero.lede | safe }}</p>{% endif %}
     {%- set a0 = (hero.actions or [])[0] %}{% if a0 %}<a class="hey-btn" href="{{ a0.href }}">{{ a0.label }}</a>{% endif %}
-    <div class="hey-note">No card, no contract. Cancel any time.</div>
+    <div class="hey-note">{{ ui.note or "No card, no contract. Cancel any time." }}</div>
     {%- if homeVideo %}
     {#- HEY's frame (Philip 5 Nov 2026 12:45): a still from the video itself
         (the real app, Philip 12:52) under a colour wash, with one white "See how Quickler works" pill; pressing it
         swaps the picture for the video. -#}
     <div class="hey-frame hey-frame-mock" id="hey-watch-frame">
       <picture><source srcset="/assets/photos/video/walkthrough-frame.webp?v=3" type="image/webp"><img class="hey-watch-still" src="/assets/photos/video/walkthrough-frame.jpg?v=3" alt="" width="1280" height="720" loading="lazy"></picture>
-      <button type="button" class="hey-watch" onclick="var f=document.getElementById('hey-watch-frame');f.classList.add('hey-frame-playing');f.innerHTML='<div class=&quot;hey-watch-video qp-wrap{% if homeVideo.portrait %} hey-watch-portrait{% endif %}&quot;>{% if homeVideo.src %}<video src=&quot;{{ homeVideo.src }}&quot; poster=&quot;{{ homeVideo.poster }}&quot; autoplay playsinline preload=&quot;auto&quot;><track kind=&quot;captions&quot; srclang=&quot;en&quot; label=&quot;English&quot; src=&quot;/captions/how-quickler-works.vtt&quot;></video>{% else %}<iframe src=&quot;https://www.youtube-nocookie.com/embed/{{ homeVideo.video }}?autoplay=1&amp;rel=0&amp;playsinline=1&quot; title=&quot;See how Quickler works&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture; fullscreen&quot; allowfullscreen></iframe>{% endif %}</div>';window.qPlayer&&qPlayer(f.querySelector('.hey-watch-video'));"><svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg> See how Quickler works</button>
+      <button type="button" class="hey-watch" onclick="var f=document.getElementById('hey-watch-frame');f.classList.add('hey-frame-playing');f.innerHTML='<div class=&quot;hey-watch-video qp-wrap{% if homeVideo.portrait %} hey-watch-portrait{% endif %}&quot;>{% if homeVideo.src %}<video src=&quot;{{ homeVideo.src }}&quot; poster=&quot;{{ homeVideo.poster }}&quot; autoplay playsinline preload=&quot;auto&quot;><track kind=&quot;captions&quot; srclang=&quot;en&quot; label=&quot;English&quot; src=&quot;/captions/how-quickler-works.vtt&quot;></video>{% else %}<iframe src=&quot;https://www.youtube-nocookie.com/embed/{{ homeVideo.video }}?autoplay=1&amp;rel=0&amp;playsinline=1&quot; title=&quot;See how Quickler works&quot; allow=&quot;autoplay; encrypted-media; picture-in-picture; fullscreen&quot; allowfullscreen></iframe>{% endif %}</div>';window.qPlayer&&qPlayer(f.querySelector('.hey-watch-video'));"><svg width="14" height="16" viewBox="0 0 14 16" aria-hidden="true"><path d="M0 0l14 8-14 8z" fill="currentColor"/></svg> {{ ui.watch or "See how Quickler works" }}</button>
     </div>
     {%- endif %}
   </div>
@@ -163,7 +163,7 @@
     {%- if wall.sub %}<p class="hey-wall-sub">{{ wall.sub }}</p>{% endif %}
     <div class="hey-bubbles">
     {%- for q in wall.items %}
-      {%- if q.href %}<a class="hey-bubble hey-bubble-link" href="{{ q.href }}" title="Read Graeme's story">{% else %}<div class="hey-bubble">{% endif %}
+      {%- if q.href %}<a class="hey-bubble hey-bubble-link" href="{{ q.href }}" title="{{ ui.graemeTitle or "Read Graeme's story" }}">{% else %}<div class="hey-bubble">{% endif %}
         <div class="hey-bubble-who">{% if q.face %}<img src="{{ q.face }}" alt="" width="28" height="28">{% endif %}{% if q.whoUrl %}<a href="{{ q.whoUrl }}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none"><b>{{ q.who }}</b></a>{% else %}<b>{{ q.who }}</b>{% endif %}</div>
         {%- if q.quote %}<p class="hey-bubble-quote">{% if q.bold %}{% set qp = q.quote.split(q.bold) %}{{ qp[0] }}<b>{{ q.bold }}</b>{{ qp[1] }}{% else %}{{ q.quote }}{% endif %}</p>{% endif %}
         {%- if q.text %}<p>{% if q.big %}<b>{{ q.big }}.</b> {% endif %}{{ q.text }}</p>{% endif %}
@@ -184,7 +184,7 @@
   {%- endfor %}
 
   <section class="hey-sec">
-    <h2 class="hey-h2-plain">And there's so much more.</h2>
+    <h2 class="hey-h2-plain">{{ ui.more or "And there's so much more." }}</h2>
     {%- if letter %}
     <div class="hey-paper">
       <div class="hey-paper-body">{{ letter.html | safe }}</div>
@@ -211,12 +211,12 @@
   {%- endif %}
 
   <section class="hey-sec hey-end">
-    <h2 class="hey-h2">Have a good walk!</h2>
+    <h2 class="hey-h2">{{ ui.walk or "Have a good walk!" }}</h2>
     <div class="hey-cloud">
       {%- for m in homeMenu or [] %}<a href="{{ m.href }}">{{ m.label }}</a>{% endfor %}
       {%- for m in (homeMore and homeMore.items) or [] %}<a href="{{ m.href }}">{{ m.label }}</a>{% endfor %}
     </div>
-    <p class="hey-p">Need help? Email <a href="mailto:hello@quickler.co">hello@quickler.co</a> or see <a href="/pages/help/">Support</a>.</p>
+    <p class="hey-p">{% if ui.help %}{{ ui.help | safe }}{% else %}Need help? Email <a href="mailto:hello@quickler.co">hello@quickler.co</a> or see <a href="/pages/help/">Support</a>.{% endif %}</p>
   </section>
 </div>
 
