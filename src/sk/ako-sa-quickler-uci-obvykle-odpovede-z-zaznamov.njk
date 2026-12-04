@@ -16,7 +16,7 @@
   "hero": {
     "eyebrow": "Funkcia",
     "heading": "Ako sa Quickler učí z vašich úprav.",
-    "lede": "Quickler sa učí Obvyklé odpovede z vašich uložených Záznamov, čítaných tak, ako vyzerajú po vašich úpravách. Keď sa rovnaká písomná odpoveď objaví v polovici alebo viac Záznamov Kontroly, stane sa Obvyklou odpoveďou tejto otázky. Máte vždy posledné slovo: vaše vlastné znenie vždy vyhrá a naučenú odpoveď môžete vymazať.",
+    "lede": "Quickler sa učí Obvyklé odpovede z vašich uložených Záznamov, čítaných tak, ako vyzerajú po vašich úpravách. Keď sa rovnaká písomná odpoveď objaví v polovici alebo viac Záznamov Checku, stane sa Obvyklou odpoveďou tejto otázky. Máte vždy posledné slovo: vaše vlastné znenie vždy vyhrá a naučenú odpoveď môžete vymazať.",
     "actions": [
       {
         "label": "Vyskúšajte ukážku",
@@ -42,12 +42,12 @@
   "articlePanels": [
     {
       "kind": "lede",
-      "html": "<p>Quickler sa učí Obvyklé odpovede z vašich uložených Záznamov, čítaných tak, ako vyzerajú po vašich úpravách. Keď sa rovnaká písomná odpoveď objaví v polovici alebo viac Záznamov Kontroly, stane sa Obvyklou odpoveďou tejto otázky. Máte vždy posledné slovo: vaše vlastné znenie vždy vyhrá a naučenú odpoveď môžete vymazať.</p>"
+      "html": "<p>Quickler sa učí Obvyklé odpovede z vašich uložených Záznamov, čítaných tak, ako vyzerajú po vašich úpravách. Keď sa rovnaká písomná odpoveď objaví v polovici alebo viac Záznamov Checku, stane sa Obvyklou odpoveďou tejto otázky. Máte vždy posledné slovo: vaše vlastné znenie vždy vyhrá a naučenú odpoveď môžete vymazať.</p>"
     },
     {
       "kind": "takeaways",
       "heading": "Stručná verzia",
-      "html": "<ul><li>Písomná otázka bez vašej vlastnej Obvyklej odpovede sa môže jednu naučiť z vašich Záznamov.</li><li>Odpoveď musí byť slovo od slova rovnaká v polovici alebo viac uložených Záznamov Kontroly, tak ako vyzerajú po vašich úpravách.</li><li>Dve rôzne odpovede s rovnakým počtom, každá s polovicou, nenaučia nič.</li><li>Ak sa odpovede prestanú zhodovať, otázka sa vráti do stavu bez nej.</li><li>Vaša vlastná Obvyklá odpoveď vždy vyhrá a vymazanie slov naučenej ju zastaví.</li></ul>"
+      "html": "<ul><li>Písomná otázka bez vašej vlastnej Obvyklej odpovede sa môže jednu naučiť z vašich Záznamov.</li><li>Odpoveď musí byť slovo od slova rovnaká v polovici alebo viac uložených Záznamov Checku, tak ako vyzerajú po vašich úpravách.</li><li>Dve rôzne odpovede s rovnakým počtom, každá s polovicou, nenaučia nič.</li><li>Ak sa odpovede prestanú zhodovať, otázka sa vráti do stavu bez nej.</li><li>Vaša vlastná Obvyklá odpoveď vždy vyhrá a vymazanie slov naučenej ju zastaví.</li></ul>"
     },
     {
       "kind": "default",
@@ -57,7 +57,7 @@
     {
       "kind": "default",
       "heading": "Pravidlá",
-      "html": "<ul><li>Odpoveď musí byť presne tými istými slovami (medzery a veľké písmená sa ignorujú) v polovici alebo viac uložených Záznamov Kontroly.</li><li>Ak sa Kontrola robí na mnohých miestach, každé miesto sa počíta raz, s najnovším Záznamom, takže jedno často navštevované miesto nemôže určiť odpoveď pre všetky.</li><li>Ak ste nastavili vlastnú Obvyklú odpoveď, nikdy sa nenahradí.</li><li>Ak sa Záznamy nezhodujú, nenaučí sa nič.</li></ul>"
+      "html": "<ul><li>Odpoveď musí byť presne tými istými slovami (medzery a veľké písmená sa ignorujú) v polovici alebo viac uložených Záznamov Checku.</li><li>Ak sa Check robí na mnohých miestach, každé miesto sa počíta raz, s najnovším Záznamom, takže jedno často navštevované miesto nemôže určiť odpoveď pre všetky.</li><li>Ak ste nastavili vlastnú Obvyklú odpoveď, nikdy sa nenahradí.</li><li>Ak sa Záznamy nezhodujú, nenaučí sa nič.</li></ul>"
     },
     {
       "kind": "default",
@@ -71,13 +71,13 @@
     },
     {
       "kind": "default",
-      "heading": "Opätovné prečítanie Kontroly",
-      "html": "<p>Ak už Kontrola má otázky, jej opätovné prečítanie z „Čo táto Kontrola pokrýva?“ ponechá každú otázku a len pridá nové. Otázky maže iba vy.</p>"
+      "heading": "Opätovné prečítanie Checku",
+      "html": "<p>Ak už Check má otázky, jeho opätovné prečítanie z „Čo táto kontrola pokrýva?“ ponechá každú otázku a len pridá nové. Otázky maže iba vy.</p>"
     },
     {
       "kind": "faq",
       "heading": "Otázky a odpovede",
-      "html": "<h3>Učí sa Quickler z mojich úprav?</h3><p>Áno, jedným konkrétnym spôsobom: písomná odpoveď, ktorá sa slovo od slova objaví v polovici alebo viac uložených Záznamov Kontroly, tak ako vyzerajú po vašich úpravách, sa stane Obvyklou odpoveďou tejto otázky.</p><h3>Môžem to zastaviť?</h3><p>Áno. Vaša vlastná Obvyklá odpoveď vždy vyhrá a vymazanie slov naučenej ju zastaví.</p><h3>Naučí sa miesto alebo meno?</h3><p>Nie. Neučí sa konkrétny obsah, ako je miesto, meno alebo výrobok.</p><h3>Súvisiace stránky</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Obvyklé odpovede</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Viacero Kontrol a viacero ľudí</a></li><li><a href=\"/pages/pricing.html\">Ceny</a></li><li><a href=\"/pages/help/faq.html\">Pomoc: časté otázky</a></li></ul>"
+      "html": "<h3>Učí sa Quickler z mojich úprav?</h3><p>Áno, jedným konkrétnym spôsobom: písomná odpoveď, ktorá sa slovo od slova objaví v polovici alebo viac uložených Záznamov Checku, tak ako vyzerajú po vašich úpravách, sa stane Obvyklou odpoveďou tejto otázky.</p><h3>Môžem to zastaviť?</h3><p>Áno. Vaša vlastná Obvyklá odpoveď vždy vyhrá a vymazanie slov naučenej ju zastaví.</p><h3>Naučí sa miesto alebo meno?</h3><p>Nie. Neučí sa konkrétny obsah, ako je miesto, meno alebo výrobok.</p><h3>Súvisiace stránky</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Obvyklé odpovede</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Viacero Checkov a viacero ľudí</a></li><li><a href=\"/pages/pricing.html\">Ceny</a></li><li><a href=\"/pages/help/faq.html\">Pomoc: časté otázky</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -86,7 +86,7 @@
       "href": "/pages/feature-usual-answers.html"
     },
     {
-      "label": "Viacero Kontrol a viacero ľudí",
+      "label": "Viacero Checkov a viacero ľudí",
       "href": "/pages/feature-several-checks-and-people.html"
     },
     {
@@ -96,7 +96,7 @@
   ],
   "seo": {
     "title": "Ako sa Quickler učí Obvyklé odpovede z vašich Záznamov",
-    "description": "Keď sa rovnaká písomná odpoveď objaví v polovici alebo viac Záznamov Kontroly, Quickler sa ju naučí ako Obvyklú odpoveď. Vaša vlastná voľba vždy vyhrá a môžete ju vymazať.",
+    "description": "Keď sa rovnaká písomná odpoveď objaví v polovici alebo viac Záznamov Checku, Quickler sa ju naučí ako Obvyklú odpoveď. Vaša vlastná voľba vždy vyhrá a môžete ju vymazať.",
     "canonical": "https://quickler.co/sk/ako-sa-quickler-uci-obvykle-odpovede-z-zaznamov/",
     "keywords": "",
     "hasAuthor": true,
