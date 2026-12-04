@@ -385,41 +385,6 @@
   ]
  },
  {
-  "slug": "ofsted-childminder-inspection-checklist-uk",
-  "name": "Ofsted childminder inspection",
-  "sections": [
-   "An Ofsted childminder inspection checklist"
-  ]
- },
- {
-  "slug": "care-inspectorate-elc-inspection-checklist-scotland",
-  "name": "Care Inspectorate ELC morning walk",
-  "sections": [
-   "An early learning and childcare inspection checklist"
-  ]
- },
- {
-  "slug": "cqc-mock-inspection-small-care-home-uk",
-  "name": "CQC mock inspection for a small care home",
-  "sections": [
-   "Five short walks"
-  ]
- },
- {
-  "slug": "nursery-fire-drill-evacuation-log-uk",
-  "name": "Nursery fire drill log",
-  "sections": [
-   "What to record after each drill"
-  ]
- },
- {
-  "slug": "school-caretaker-daily-checks-uk",
-  "name": "School caretaker daily checks",
-  "sections": [
-   "A school caretaker daily checklist"
-  ]
- },
- {
   "slug": "asbestos-management-check-schools-uk",
   "name": "Asbestos condition walk",
   "sections": [
@@ -489,6 +454,13 @@
   "name": "Manager walk-round",
   "sections": [
    "The manager walk-round checklist"
+  ]
+ },
+ {
+  "slug": "coshh-cleaning-firms-uk",
+  "name": "COSHH assessment for cleaning firms",
+  "sections": [
+   "What a cleaning firm holds"
   ]
  }
 ]

@@ -34,6 +34,7 @@
 </footer>
 {#- HEY's floating button, bottom right, once the page has scrolled (Philip 5 Nov 2026).
     It hides again at the very bottom of the page, so it never covers the footer's small print (Philip 9 Nov 2026). -#}
-<a class="hey-float" href="https://app.quickler.co/signup" aria-hidden="true" tabindex="-1">Try Quickler free</a>
+{%- set _floatSlug = "" %}{% for g in guideChecks %}{% if g.slug == page.fileSlug %}{% set _floatSlug = g.slug %}{% endif %}{% endfor %}
+<a class="hey-float" href="https://app.quickler.co/signup{% if _floatSlug %}?check={{ _floatSlug }}{% endif %}" aria-hidden="true" tabindex="-1">Try Quickler free</a>
 <script>(function(){var b=document.querySelector('.hey-float');if(!b)return;function f(){var d=document.documentElement,atEnd=window.innerHeight+window.scrollY>=d.scrollHeight-160;b.classList.toggle('hey-float-on',window.scrollY>240&&!atEnd)}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();</script>
 
