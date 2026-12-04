@@ -532,5 +532,13 @@
    "Right extinguisher, right distance",
    "The annual maintenance check"
   ]
+ },
+ {
+  "slug": "safe-work-method-statement-swms-au",
+  "name": "Safe work method statement (SWMS) review",
+  "sections": [
+   "The four things a SWMS must say",
+   "Five steps to write a SWMS"
+  ]
  }
 ]
