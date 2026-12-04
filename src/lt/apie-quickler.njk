@@ -1,0 +1,66 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/lt/apie-quickler/index.html",
+  "seo": {
+    "title": "Apie Quickler | Quickler",
+    "description": "Iš kur atsirado Quickler, kas už jo stovi ir kaip jis veikia.",
+    "canonical": "https://quickler.co/lt/apie-quickler/",
+    "lang": "lt",
+    "ogLocale": "lt_LT",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">Iš kur atėjome.</h1>
+  <p class="site-words">Aš esu Philip Ross. Quickler pradėjau 2026 m. kovą Dundee mieste.</p>
+  <p class="site-words">Mokiausi inžinerijos Strathclyde universitete ir stažavausi dirbtinio intelekto analitikos start-up įmonėje. Prieš Quickler kūriau nedideles automatizacijas verslams ir labdaros organizacijoms.</p>
+  <p class="site-words">Vis kartojosi tas pats. Žmonės sunkiąją darbo dalį objekte atlikdavo puikiai, o paskui valandas praleisdavo prie stalo, viską perrašinėdami. Painūs užrašai. Nuotraukos, kurias reikia surūšiuoti. Maketavimas. Objekte reikalingas Jūsų įgūdis. Stalas nereikalingas.</p>
+  <p class="site-words">Taigi sukūriau Quickler. Apeidami objektą kalbate per WhatsApp, o nuotraukas siunčiate, kai reikia. Quickler padeda kiekvieną dalyką į savo vietą Jūsų pačių maketu. Perskaitote, pakeičiate bet kurį žodį ir pasirašote.</p>
+  <p class="site-words">Nebus tobula. Kai pataisote, Jūs jį mokote, kaip naują kolegą.</p>
+  <p class="site-words">Jei užstrigtumėte, rašykite man adresu <a href="mailto:philipross@quickler.co">philipross@quickler.co</a>. Skaitau kiekvieną laišką.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Kaip dirbame ir kodėl.</h2>
+  <p class="site-words">Mes nieko neprigalvojame. Jei Jūs to nepasakėte, jo nėra ataskaitoje. Jei pasakėte, mes nieko nepamestame.</p>
+  <p class="site-words">Pasirašote Jūs, ne mes. Kiekvieną žodį galima pakeisti. Jūsų ataskaita išlaiko Jūsų maketą, ne mūsų.</p>
+  <p class="site-words">Jokios programėlės diegti nereikia. Jei reikia mokymų, jis praleidžiamas. Todėl viskas veikia jūsų telefone jau esančiame WhatsApp arba Telegram.</p>
+  <p class="site-words">Mažus pakeitimus darome dažnai ir kiekvieną užrašome puslapyje <a href="/new/">Naujienos</a>.</p>
+  <p class="site-words">Devynis principus rasite <a href="/believe/">principų puslapyje</a>.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Mūsų istorija iki šiol.</h2>
+  {%- set tl = [
+    { d: "2025 m. gegužė", t: "Baigiau Strathclyde universitetą, įgijau elektros ir mechanikos inžinerijos bakalauro (BEng) laipsnį. Paskui dirbau Dijuno, dirbtinio intelekto analitikos start-up įmonėje, ir kurį laiką konsultavau." },
+    { d: "2026 m. kovo 6 d.", t: "Pirmoji šios svetainės versija paskelbta, pervadinta iš ankstesnio mano konsultacijų prekės ženklo Lochross. Čia prasideda Quickler." },
+    { d: "2026 m. kovo 9 d.", t: "Pirmasis paties produkto kodas." },
+    { d: "2026 m. kovo 16 d.", t: "Quickler Ltd įregistruota Companies House (SC882439)." },
+    { d: "2026 m. balandžio 10 d.", t: "Pirmasis valdymo skydelio kodas, kuriame matote ir pasirašote savo Įrašus." },
+    { d: "2026 m. balandžio 15 d.", t: "Užregistruota Information Commission (anksčiau ICO), ZC124993." },
+    { d: "2026 m. rugpjūčio 25 d.", t: "Žmonės vienoje vietoje: visi, kurie už Jus fiksuoja, tvarkomi viename puslapyje." },
+    { d: "2026 m. rugsėjo 17 d.", t: "Ilgos balso žinutės veikia, o Įrašų sąrašas tampa paprastesnis." },
+    { d: "2026 m. rugsėjo 24 d.", t: "Jūsų Patikra gali turėti Jūsų pačių logotipą." },
+    { d: "2026 m. spalio 5 d.", t: "PDF failai tampa gulsčio formato, mažesni, su nuotraukomis plytelėmis." },
+    { d: "2026 m. spalio 21 d.", t: "Įprasti atsakymai: klausimas gali užsipildyti taip, kaip dažniausiai atsakote." },
+    { d: "2026 m. spalio 28 d.", t: "Viena paprasta kaina: £75 per mėnesį už telefono numerį, o visiems kitiems valdymo skydelio paskyros nemokamos." },
+    { d: "2026 m. lapkričio 3 d.", t: "Ištrinto Įrašo atkūrimas ir visų Jūsų duomenų atsisiuntimas." },
+    { d: "2026 m. lapkričio 5 d.", t: "Viešas būsenos puslapis rodo, ar Quickler veikia." }
+  ] %}
+  {%- for e in tl %}
+  <p class="site-words"><b>{{ e.d }}.</b> {{ e.t }}</p>
+  {%- endfor %}
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Faktai.</h2>
+  <p class="site-words">Įmonė: Quickler Ltd, įregistruota Škotijoje, įmonės numeris SC882439, įsteigta 2026 m. kovo 16 d.</p>
+  <p class="site-words">Information Commission registracija: ZC124993.</p>
+  <p class="site-words">Kaina: £75 per mėnesį už telefono numerį. 14 dienų nemokamas bandomasis laikotarpis, pradėti kortelės nereikia.</p>
+  <p class="site-words">Kur saugomi Jūsų duomenys: Hetzner serveriuose Suomijoje, ES. Automatiškai ištrinami praėjus trims metams nuo paskutinio veiksmo su Įrašu.</p>
+  <p class="site-words">Išmatuota pagal vieno kliento ataskaitas: ataskaitos rašymas sutrumpėjo nuo 1 ar 2 valandų iki 12 ar 22 minučių.</p>
+  <p class="site-words">El. paštas: <a href="mailto:hello@quickler.co">hello@quickler.co</a></p>
+</div>

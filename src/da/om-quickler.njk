@@ -1,0 +1,66 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/da/om-quickler/index.html",
+  "seo": {
+    "title": "Om Quickler | Quickler",
+    "description": "Hvor Quickler kom fra, hvem der står bag, og hvordan det virker.",
+    "canonical": "https://quickler.co/da/om-quickler/",
+    "lang": "da",
+    "ogLocale": "da_DK",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">Hvor vi kommer fra.</h1>
+  <p class="site-words">Jeg hedder Philip Ross. Jeg startede Quickler i Dundee i marts 2026.</p>
+  <p class="site-words">Jeg er uddannet ingeniør fra Strathclyde og var i praktik hos en AI-analysevirksomhed i opstartsfasen. Før Quickler byggede jeg små automatiseringer til virksomheder og velgørende organisationer.</p>
+  <p class="site-words">Det samme blev ved med at vise sig. Folk klarede den svære del af jobbet godt, på stedet, og mistede så timer ved skrivebordet med at skrive det ned. Rodede noter. Fotos, der skulle sorteres. Formatering. Det er på stedet, at Deres dygtighed er nødvendig. Det er den ikke ved skrivebordet.</p>
+  <p class="site-words">Så jeg byggede Quickler. De taler på WhatsApp, mens De går runden, og sender fotos, når De har brug for det. Quickler lægger hver ting det rigtige sted, i Deres eget layout. De læser det, ændrer ethvert ord og underskriver.</p>
+  <p class="site-words">Det bliver ikke perfekt. Når De retter det, lærer De det noget, ligesom en ny kollega.</p>
+  <p class="site-words">Hvis De går i stå, så skriv til mig på <a href="mailto:philipross@quickler.co">philipross@quickler.co</a>. Jeg læser dem alle.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Sådan arbejder vi, og hvorfor.</h2>
+  <p class="site-words">Vi finder ikke på noget. Hvis De ikke siger det, står det ikke i rapporten. Hvis De siger det, mister vi det ikke.</p>
+  <p class="site-words">De underskriver, ikke os. Hvert ord kan ændres. Deres rapport beholder Deres layout, ikke vores.</p>
+  <p class="site-words">Ingen app at installere. Hvis det kræver oplæring, bliver det sprunget over. Derfor kører det på den WhatsApp, der allerede er på Deres telefon, eller på Telegram.</p>
+  <p class="site-words">Vi udgiver ofte små ændringer og skriver hver enkelt ned under <a href="/new/">Nyheder</a>.</p>
+  <p class="site-words">De ni principper står på <a href="/believe/">principsiden</a>.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Historien indtil nu.</h2>
+  {%- set tl = [
+    { d: "Maj 2025", t: "Dimitterede med en BEng i elektro- og maskinteknik fra University of Strathclyde. Derefter arbejdede jeg hos Dijuno, en AI-analysevirksomhed i opstartsfasen, og lavede en tid konsulentarbejde." },
+    { d: "6. marts 2026", t: "Den første version af dette websted går online, omdøbt fra mit tidligere konsulentmærke, Lochross. Quickler starter her." },
+    { d: "9. marts 2026", t: "Den første kode til selve produktet." },
+    { d: "16. marts 2026", t: "Quickler Ltd bliver stiftet hos Companies House (SC882439)." },
+    { d: "10. april 2026", t: "Den første kode til kontrolpanelet, hvor De ser og underskriver Deres registreringer." },
+    { d: "15. april 2026", t: "Registreret hos Information Commission (tidligere ICO), ZC124993." },
+    { d: "25. august 2026", t: "Personer ét sted: alle, der registrerer for Dem, styres på én side." },
+    { d: "17. september 2026", t: "Lange talebeskeder virker, og listen over registreringer bliver enklere." },
+    { d: "24. september 2026", t: "Deres kontrol kan bære Deres eget logo." },
+    { d: "5. oktober 2026", t: "PDF-filer bliver liggende, mindre, med fotos som fliser." },
+    { d: "21. oktober 2026", t: "Sædvanlige svar: et spørgsmål kan udfylde sig selv på den måde, De plejer at svare." },
+    { d: "28. oktober 2026", t: "Én enkel pris: £75 om måneden pr. telefonnummer, med gratis konti til kontrolpanelet for alle andre." },
+    { d: "3. november 2026", t: "Fortryd for en slettet registrering og en download af alle Deres data." },
+    { d: "5. november 2026", t: "En offentlig statusside viser, om Quickler kører." }
+  ] %}
+  {%- for e in tl %}
+  <p class="site-words"><b>{{ e.d }}.</b> {{ e.t }}</p>
+  {%- endfor %}
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Fakta.</h2>
+  <p class="site-words">Virksomhed: Quickler Ltd, registreret i Skotland, virksomhedsnummer SC882439, stiftet 16. marts 2026.</p>
+  <p class="site-words">Registrering hos Information Commission: ZC124993.</p>
+  <p class="site-words">Pris: £75 om måneden pr. telefonnummer. 14 dages gratis prøveperiode, intet kort kræves for at komme i gang.</p>
+  <p class="site-words">Hvor Deres data ligger: Hetzner-servere i Finland, i EU. Slettes automatisk tre år efter den sidste aktivitet på en registrering.</p>
+  <p class="site-words">Målt på én kundes rapporter: skrivearbejdet gik fra 1 til 2 timer til 12 til 22 minutter.</p>
+  <p class="site-words">E-mail: <a href="mailto:hello@quickler.co">hello@quickler.co</a></p>
+</div>

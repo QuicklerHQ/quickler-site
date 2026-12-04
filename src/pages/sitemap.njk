@@ -26,7 +26,7 @@
   <div class="story-inner" style="max-width:900px;text-align:left;">
     <h2 class="story-h2" style="text-align:left;">All pages</h2>
     <ul class="sitemap-list" style="columns:2;column-gap:48px;list-style:none;padding:0;line-height:1.9;">
-      {%- for p in collections.sitemapPages %}{% if not p.indexHidden %}
+      {%- for p in collections.sitemapPages %}{% if not p.indexHidden and not p.lang %}
       <li style="break-inside:avoid;"><a href="{{ p.loc | replace('https://quickler.co', '') }}">{{ p.loc | replace('https://quickler.co/pages/', '') | replace('https://quickler.co/', 'Home') | replace('.html', '') | replace('-', ' ') }}</a></li>{% endif %}
       {%- endfor %}
       {%- for c in countries %}

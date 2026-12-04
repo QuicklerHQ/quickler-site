@@ -85,7 +85,7 @@ module.exports = function (eleventyConfig) {
         // Guide pages carry their git last-modified date (src/pages/pages.11tydata.json),
         // so IndexNow sees a lastmod change when a page is edited (18 Nov 2026).
         const date = p.url.startsWith("/pages/") ? p.date : null;
-        return { loc: url, priority, date, indexHidden: !!p.data.indexHidden };
+        return { loc: url, priority, date, indexHidden: !!p.data.indexHidden, lang: /^\/[a-z]{2}\//.test(p.url) };
       })
       .sort((a, b) => a.loc.localeCompare(b.loc));
   });
