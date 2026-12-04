@@ -20,3 +20,4 @@ def base(slug, **kw):
         tg='/nl/', tgLabel='WhatsApp of Telegram', day='Bijgewerkt op 4 december 2026', inshort='Kort samengevat', guide='De volledige gids',
         faqlabel='Veelgestelde vragen', ledeQ='Het antwoord', introQ='Over deze pagina', takeQ='Te doen')
     d['more'] = more(slug); d.update(kw); return d
+RIEL = a(RIE, 'de gids over de RI&E').replace(' rel="noopener"', '')
