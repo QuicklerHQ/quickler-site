@@ -412,7 +412,7 @@
   "lv": "/lv/trukumi-un-daramo-darbu-saraksts-no-ieraksta/",
   "sl": "/sl/pomanjkljivosti-in-seznam-opravil/",
   "et": "/et/puudused-ja-ulesannete-nimekiri-kirjest/",
-  "mt": "/mt/nuqqasijiet-u-lista-tal-hidma-minn-rekord-ta-spezzjoni/",
+  "mt": "/mt/difetti-u-lista-biex-issir-minn-rekord-ta-spezzjoni/",
   "ga": "/ga/lochtanna-agus-liosta-le-deanamh-o-thaifead-cigireachta/"
  },
  "feature-formal-reports": {
@@ -438,7 +438,7 @@
   "lv": "/lv/oficialas-atskaites-no-whatsapp-pardbaudem/",
   "sl": "/sl/uradna-porocila-iz-whatsapp/",
   "et": "/et/ametlikud-aruanded-whatsappi-kontrollidest/",
-  "mt": "/mt/rapporti-formali-minn-kontrolli-ta-whatsapp/",
+  "mt": "/mt/rapporti-formali-minn-checks-ta-whatsapp/",
   "ga": "/ga/tuarascalacha-foirmiula-o-sheicealacha-whatsapp/"
  },
  "feature-learns-from-your-edits": {
@@ -594,7 +594,7 @@
   "lv": "/lv/quickler-cenas-par-talruna-numuru-neierobezotas-pardbaudes/",
   "sl": "/sl/cene-na-telefonsko-stevilko/",
   "et": "/et/quickleri-hinnad-telefoninumbri-kohta/",
-  "mt": "/mt/prezzijiet-ghal-kull-numru-tat-telefon-kontrolli-bla-limitu/",
+  "mt": "/mt/prezzijiet-ghal-kull-numru-tat-telefon-checks-bla-limitu/",
   "ga": "/ga/praghsanna-quickler-in-aghaidh-an-uimhir-ghuthain/"
  },
  "feature-reopen-a-filed-record": {
@@ -646,7 +646,7 @@
   "lv": "/lv/ieplanotas-pardbaudes-sutit-tulit-un-atgadinajumi/",
   "sl": "/sl/urniki-poslji-zdaj-opomniki/",
   "et": "/et/ajastatud-kontrollid-saada-kohe-meeldetuletused/",
-  "mt": "/mt/kontrolli-skedati-ibghat-issa-u-tfakkiriet/",
+  "mt": "/mt/checks-skedati-ibghat-issa-u-tfakkiriet/",
   "ga": "/ga/seiceala-sceidealaithe-seol-anois-agus-meabhruchain/"
  },
  "feature-scoring-and-grades": {
@@ -750,7 +750,7 @@
   "lv": "/lv/aprekini-un-kalkulatori-pardbaudes/",
   "sl": "/sl/izracuni-in-kalkulatorji/",
   "et": "/et/arvutused-ja-kalkulaatorid-ulevaatuse-kontrollides/",
-  "mt": "/mt/kalkoli-u-kalkulaturi-f-kontrolli-ta-spezzjoni/",
+  "mt": "/mt/kalkoli-u-kalkulaturi-f-checks-ta-spezzjoni/",
   "ga": "/ga/suimeanna-agus-aireamhain-i-seiceala-cigireachta/"
  },
  "feature-usual-answers": {
@@ -776,7 +776,7 @@
   "lv": "/lv/parastas-atbildes-pardbaudem-un-ierakstiem/",
   "sl": "/sl/obicajni-odgovori/",
   "et": "/et/tavavastused-kontrollidele-ja-kirjetele/",
-  "mt": "/mt/twegibiet-tas-soltu-ghal-kontrolli-u-rekords/",
+  "mt": "/mt/twegibiet-tas-soltu-ghal-checks-u-rekords/",
   "ga": "/ga/gnathfhreagrai-do-sheiceala-agus-do-thaifid/"
  },
  "feature-your-own-format": {
