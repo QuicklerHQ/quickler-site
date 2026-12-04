@@ -348,7 +348,7 @@
     {%- endif %}{% endfor %}
   </div>
   {%- if seoBody and not (_srows | length) %}
-  <details class="wf-card site-drop hey-more"><summary class="wf-title-row"><span class="wf-name-block"><span class="wf-name">More detail</span></span><svg class="wf-expand-chevron" width="16" height="10" viewBox="0 0 12 7" fill="none" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary><div class="wf-body site-drop-body"><div class="site-words">{{ seoBody | priceTokens | safe }}</div></div></details>
+  <details class="wf-card site-drop hey-more"><summary class="wf-title-row"><span class="wf-name-block"><span class="wf-name">{{ 'More detail' | tr(seo.lang) }}</span></span><svg class="wf-expand-chevron" width="16" height="10" viewBox="0 0 12 7" fill="none" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></summary><div class="wf-body site-drop-body"><div class="site-words">{{ seoBody | priceTokens | safe }}</div></div></details>
   {%- endif %}
 </div>
 {%- elif _mode == 'checks' %}
@@ -412,7 +412,7 @@
   {%- endfor %}
   {%- if seoBody %}
   <div class="wfo-group site-group" style="margin-bottom:14px;">
-    <div class="wfo-group-head wfo-group-head--fixed" aria-expanded="true"><h2 class="wfo-group-title site-h">More detail</h2></div>
+    <div class="wfo-group-head wfo-group-head--fixed" aria-expanded="true"><h2 class="wfo-group-title site-h">{{ 'More detail' | tr(seo.lang) }}</h2></div>
     <div class="wfo-group-body"><div class="site-words">{{ seoBody | priceTokens | safe }}</div></div>
   </div>
   {%- endif %}
@@ -589,7 +589,7 @@
 {%- endif %}
 
 {%- if seoBody and not articlePanels and _mode == 'checks' %}
-<div class="card site-more"><div class="site-sec-head"><span class="sm-group-label">More detail</span></div><div class="site-words">{{ seoBody | priceTokens | safe }}</div></div>
+<div class="card site-more"><div class="site-sec-head"><span class="sm-group-label">{{ 'More detail' | tr(seo.lang) }}</span></div><div class="site-words">{{ seoBody | priceTokens | safe }}</div></div>
 {%- endif %}
 
 {%- if content %}

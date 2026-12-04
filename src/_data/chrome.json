@@ -57,7 +57,13 @@
     "Transcript": "Transcription",
     "IN SHORT": "EN BREF",
     "Quickler guide": "Guide Quickler",
-    "To do list": "À faire"
+    "To do list": "À faire",
+    "The answer": "La réponse",
+    "About this guide": "À propos de ce guide",
+    "In short": "En bref",
+    "At a glance": "En un coup d'œil",
+    "The guide": "Le guide",
+    "More detail": "Plus de détails"
   },
   "de": {
     "Skip to main content": "Zum Hauptinhalt springen",
@@ -117,7 +123,13 @@
     "Transcript": "Verlauf",
     "IN SHORT": "KURZ GESAGT",
     "Quickler guide": "Quickler-Anleitung",
-    "To do list": "Zu erledigen"
+    "To do list": "Zu erledigen",
+    "The answer": "Die Antwort",
+    "About this guide": "Zu diesem Leitfaden",
+    "In short": "Kurz gesagt",
+    "At a glance": "Auf einen Blick",
+    "The guide": "Der Leitfaden",
+    "More detail": "Mehr Details"
   },
   "it": {
     "Skip to main content": "Vai al contenuto principale",
@@ -177,7 +189,13 @@
     "Transcript": "Trascrizione",
     "IN SHORT": "IN BREVE",
     "Quickler guide": "Guida Quickler",
-    "To do list": "Da fare"
+    "To do list": "Da fare",
+    "The answer": "La risposta",
+    "About this guide": "Su questa guida",
+    "In short": "In breve",
+    "At a glance": "A colpo d'occhio",
+    "The guide": "La guida",
+    "More detail": "Più dettagli"
   },
   "es": {
     "Skip to main content": "Saltar al contenido principal",
@@ -237,7 +255,13 @@
     "Transcript": "Transcripción",
     "IN SHORT": "EN BREVE",
     "Quickler guide": "Guía de Quickler",
-    "To do list": "Lista de tareas"
+    "To do list": "Lista de tareas",
+    "The answer": "La respuesta",
+    "About this guide": "Sobre esta guía",
+    "In short": "En resumen",
+    "At a glance": "De un vistazo",
+    "The guide": "La guía",
+    "More detail": "Más detalle"
   },
   "pt": {
     "Skip to main content": "Pular para o conteúdo principal",
@@ -297,7 +321,13 @@
     "Transcript": "Transcrição",
     "IN SHORT": "EM RESUMO",
     "Quickler guide": "Guia Quickler",
-    "To do list": "Lista de tarefas"
+    "To do list": "Lista de tarefas",
+    "The answer": "A resposta",
+    "About this guide": "Sobre este guia",
+    "In short": "Em resumo",
+    "At a glance": "Num relance",
+    "The guide": "O guia",
+    "More detail": "Mais detalhes"
   },
   "nl": {
     "Skip to main content": "Ga naar de hoofdinhoud",
@@ -357,7 +387,13 @@
     "Transcript": "Transcriptie",
     "IN SHORT": "IN HET KORT",
     "Quickler guide": "Quickler-gids",
-    "To do list": "Te doen"
+    "To do list": "Te doen",
+    "The answer": "Het antwoord",
+    "About this guide": "Over deze gids",
+    "In short": "Kort gezegd",
+    "At a glance": "In één oogopslag",
+    "The guide": "De gids",
+    "More detail": "Meer details"
   },
   "pl": {
     "Skip to main content": "Przejdź do głównej treści",
@@ -417,7 +453,13 @@
     "Transcript": "Transkrypcja",
     "IN SHORT": "W SKRÓCIE",
     "Quickler guide": "Poradnik Quickler",
-    "To do list": "Lista zadań"
+    "To do list": "Lista zadań",
+    "The answer": "Odpowiedź",
+    "About this guide": "O tym przewodniku",
+    "In short": "W skrócie",
+    "At a glance": "W pigułce",
+    "The guide": "Przewodnik",
+    "More detail": "Więcej szczegółów"
   },
   "ro": {
     "Skip to main content": "Treceți la conținutul principal",
@@ -477,7 +519,13 @@
     "Transcript": "Transcriere",
     "IN SHORT": "PE SCURT",
     "Quickler guide": "Ghid Quickler",
-    "To do list": "Listă de sarcini"
+    "To do list": "Listă de sarcini",
+    "The answer": "Răspunsul",
+    "About this guide": "Despre acest ghid",
+    "In short": "Pe scurt",
+    "At a glance": "Dintr-o privire",
+    "The guide": "Ghidul",
+    "More detail": "Mai multe detalii"
   },
   "cs": {
     "Skip to main content": "Přeskočit na hlavní obsah",
@@ -537,7 +585,13 @@
     "Transcript": "Přepis",
     "IN SHORT": "STRUČNĚ",
     "Quickler guide": "Průvodce Quickler",
-    "To do list": "Seznam úkolů"
+    "To do list": "Seznam úkolů",
+    "The answer": "Odpověď",
+    "About this guide": "O tomto průvodci",
+    "In short": "Ve zkratce",
+    "At a glance": "Na první pohled",
+    "The guide": "Průvodce",
+    "More detail": "Více podrobností"
   },
   "sv": {
     "Skip to main content": "Hoppa till huvudinnehållet",
@@ -597,7 +651,13 @@
     "Transcript": "Utskrift",
     "IN SHORT": "I KORTHET",
     "Quickler guide": "Quickler-guide",
-    "To do list": "Att-göra-lista"
+    "To do list": "Att-göra-lista",
+    "The answer": "Svaret",
+    "About this guide": "Om den här guiden",
+    "In short": "Kort sagt",
+    "At a glance": "I korthet",
+    "The guide": "Guiden",
+    "More detail": "Mer information"
   },
   "el": {
     "Skip to main content": "Μετάβαση στο κύριο περιεχόμενο",
@@ -657,7 +717,13 @@
     "Transcript": "Απομαγνητοφώνηση",
     "IN SHORT": "ΣΕ ΣΥΝΤΟΜΙΑ",
     "Quickler guide": "Οδηγός Quickler",
-    "To do list": "Λίστα εργασιών"
+    "To do list": "Λίστα εργασιών",
+    "The answer": "Η απάντηση",
+    "About this guide": "Σχετικά με αυτόν τον οδηγό",
+    "In short": "Εν συντομία",
+    "At a glance": "Με μια ματιά",
+    "The guide": "Ο οδηγός",
+    "More detail": "Περισσότερες λεπτομέρειες"
   },
   "hu": {
     "Skip to main content": "Ugrás a fő tartalomra",
@@ -717,7 +783,13 @@
     "Transcript": "Átirat",
     "IN SHORT": "RÖVIDEN",
     "Quickler guide": "Quickler-útmutató",
-    "To do list": "Teendőlista"
+    "To do list": "Teendőlista",
+    "The answer": "A válasz",
+    "About this guide": "Erről az útmutatóról",
+    "In short": "Röviden",
+    "At a glance": "Egy pillantásra",
+    "The guide": "Az útmutató",
+    "More detail": "További részletek"
   },
   "da": {
     "Skip to main content": "Gå til hovedindholdet",
@@ -777,7 +849,13 @@
     "Transcript": "Udskrift",
     "IN SHORT": "KORT SAGT",
     "Quickler guide": "Quickler-guide",
-    "To do list": "Huskeliste"
+    "To do list": "Huskeliste",
+    "The answer": "Svaret",
+    "About this guide": "Om denne guide",
+    "In short": "Kort sagt",
+    "At a glance": "Med et blik",
+    "The guide": "Guiden",
+    "More detail": "Flere detaljer"
   },
   "fi": {
     "Skip to main content": "Siirry pääsisältöön",
@@ -837,7 +915,13 @@
     "Transcript": "Litterointi",
     "IN SHORT": "LYHYESTI",
     "Quickler guide": "Quickler-opas",
-    "To do list": "Tehtävälista"
+    "To do list": "Tehtävälista",
+    "The answer": "Vastaus",
+    "About this guide": "Tietoa tästä oppaasta",
+    "In short": "Lyhyesti",
+    "At a glance": "Yhdellä silmäyksellä",
+    "The guide": "Opas",
+    "More detail": "Lisätietoja"
   },
   "sk": {
     "Skip to main content": "Preskočiť na hlavný obsah",
@@ -897,7 +981,13 @@
     "Transcript": "Prepis",
     "IN SHORT": "V SKRATKE",
     "Quickler guide": "Príručka Quickler",
-    "To do list": "Zoznam úloh"
+    "To do list": "Zoznam úloh",
+    "The answer": "Odpoveď",
+    "About this guide": "O tomto sprievodcovi",
+    "In short": "V skratke",
+    "At a glance": "Na prvý pohľad",
+    "The guide": "Sprievodca",
+    "More detail": "Viac podrobností"
   },
   "lt": {
     "Skip to main content": "Pereiti prie pagrindinio turinio",
@@ -957,7 +1047,13 @@
     "Transcript": "Nuorašas",
     "IN SHORT": "TRUMPAI",
     "Quickler guide": "Quickler vadovas",
-    "To do list": "Darbų sąrašas"
+    "To do list": "Darbų sąrašas",
+    "The answer": "Atsakymas",
+    "About this guide": "Apie šį vadovą",
+    "In short": "Trumpai",
+    "At a glance": "Iš pirmo žvilgsnio",
+    "The guide": "Vadovas",
+    "More detail": "Daugiau informacijos"
   },
   "sl": {
     "Skip to main content": "Preskoči na glavno vsebino",
@@ -1017,7 +1113,13 @@
     "Transcript": "Prepis",
     "IN SHORT": "NA KRATKO",
     "Quickler guide": "Vodnik Quickler",
-    "To do list": "Seznam opravil"
+    "To do list": "Seznam opravil",
+    "The answer": "Odgovor",
+    "About this guide": "O tem vodniku",
+    "In short": "Na kratko",
+    "At a glance": "Na prvi pogled",
+    "The guide": "Vodnik",
+    "More detail": "Več podrobnosti"
   },
   "lv": {
     "Skip to main content": "Pāriet uz galveno saturu",
@@ -1077,7 +1179,13 @@
     "Transcript": "Pārraksts",
     "IN SHORT": "ĪSUMĀ",
     "Quickler guide": "Quickler pamācība",
-    "To do list": "Darāmo darbu saraksts"
+    "To do list": "Darāmo darbu saraksts",
+    "The answer": "Atbilde",
+    "About this guide": "Par šo ceļvedi",
+    "In short": "Īsumā",
+    "At a glance": "Ar acu uzmetienu",
+    "The guide": "Ceļvedis",
+    "More detail": "Sīkāka informācija"
   },
   "et": {
     "Skip to main content": "Liigu põhisisu juurde",
@@ -1137,7 +1245,13 @@
     "Transcript": "Transkriptsioon",
     "IN SHORT": "LÜHIDALT",
     "Quickler guide": "Quickleri juhend",
-    "To do list": "Tegevuste nimekiri"
+    "To do list": "Tegevuste nimekiri",
+    "The answer": "Vastus",
+    "About this guide": "Sellest juhendist",
+    "In short": "Lühidalt",
+    "At a glance": "Ühe pilguga",
+    "The guide": "Juhend",
+    "More detail": "Rohkem üksikasju"
   },
   "mt": {
     "Skip to main content": "Aqbeż għall-kontenut ewlieni",
@@ -1197,7 +1311,13 @@
     "Transcript": "Traskrizzjoni",
     "IN SHORT": "FIL-QOSOR",
     "Quickler guide": "Gwida ta' Quickler",
-    "To do list": "Lista ta' affarijiet x'jsiru"
+    "To do list": "Lista ta' affarijiet x'jsiru",
+    "The answer": "It-tweġiba",
+    "About this guide": "Dwar din il-gwida",
+    "In short": "Fil-qosor",
+    "At a glance": "Ħarsa ħafifa",
+    "The guide": "Il-gwida",
+    "More detail": "Aktar dettalji"
   },
   "ga": {
     "Skip to main content": "Léim go dtí an príomhábhar",
@@ -1257,7 +1377,13 @@
     "Transcript": "Tras-scríbhinn",
     "IN SHORT": "GO TAPA",
     "Quickler guide": "Treoir Quickler",
-    "To do list": "Liosta le déanamh"
+    "To do list": "Liosta le déanamh",
+    "The answer": "An freagra",
+    "About this guide": "Faoin treoir seo",
+    "In short": "Go achomair",
+    "At a glance": "Ar aon amharc",
+    "The guide": "An treoir",
+    "More detail": "Tuilleadh sonraí"
   },
   "bg": {
     "Skip to main content": "Към основното съдържание",
@@ -1317,7 +1443,13 @@
     "Transcript": "Препис",
     "IN SHORT": "НАКРАТКО",
     "Quickler guide": "Ръководство на Quickler",
-    "To do list": "Списък със задачи"
+    "To do list": "Списък със задачи",
+    "The answer": "Отговорът",
+    "About this guide": "За това ръководство",
+    "In short": "Накратко",
+    "At a glance": "С един поглед",
+    "The guide": "Ръководството",
+    "More detail": "Повече подробности"
   },
   "hr": {
     "Skip to main content": "Preskoči na glavni sadržaj",
@@ -1377,6 +1509,12 @@
     "Transcript": "Prijepis",
     "IN SHORT": "UKRATKO",
     "Quickler guide": "Quickler vodič",
-    "To do list": "Popis zadataka"
+    "To do list": "Popis zadataka",
+    "The answer": "Odgovor",
+    "About this guide": "O ovom vodiču",
+    "In short": "Ukratko",
+    "At a glance": "Na prvi pogled",
+    "The guide": "Vodič",
+    "More detail": "Više pojedinosti"
   }
 }

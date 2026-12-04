@@ -508,6 +508,12 @@ module.exports = function (eleventyConfig) {
   });
   eleventyConfig.addFilter("clip", (t, n) => (t.length > n ? t.slice(0, n - 1).trimEnd() + "\u2026" : t));
 
+  // Language sites (Philip 4 Dec 2026): lurl, hreflang alternates from the page map, no link from a language page to English.
+  const i18nLinks = require("./scripts/i18n-links.js");
+  eleventyConfig.addFilter("lurl", i18nLinks.lurl);
+  eleventyConfig.addFilter("hreflangs", i18nLinks.hreflangs);
+  eleventyConfig.addTransform("langLinks", i18nLinks.transform);
+
   return {
     dir: {
       input: "src",
