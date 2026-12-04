@@ -391,7 +391,7 @@
  },
  "feature-fault-and-to-do-list": {
   "en": "/pages/feature-fault-and-to-do-list.html",
-  "es": "/es/defectos-y-lista-de-tareas/",
+  "es": "/es/fallos-y-lista-por-hacer/",
   "it": "/it/difetti-ed-elenco-attivita-da-un-record/",
   "pt": "/pt/falhas-e-lista-de-tarefas-de-um-registro-de-inspecao/",
   "fr": "/fr/anomalies-et-liste-de-taches/",
