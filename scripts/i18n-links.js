@@ -3,6 +3,32 @@
  * The language picker in the footer is the only way out. */
 const map = require("../src/_data/pagemap.json");
 const chrome = require("../src/_data/chrome.json");
+const fs = require("fs"), path = require("path");
+// Per-language guides index (the footer's "Guides" link, Philip 4 Dec 2026): a language gets one as soon as it has a local guide,
+// i.e. a page under src/<lang>/ with articlePanels that is not one of the core pages in the map. Found by scanning front matter,
+// so a new guide appears in its language's index with no other edit.
+const GUIDES_SLUG = { es: "guias", it: "guide", pt: "guias", fr: "guides", de: "leitfaeden", nl: "gidsen", pl: "poradniki", ro: "ghiduri", cs: "pruvodci", sv: "guider", el: "odigoi", hu: "utmutatok", da: "guider", fi: "oppaat", sk: "sprievodcovia", bg: "rakovodstva", hr: "vodici", lt: "vadovai", lv: "celvedi", sl: "vodniki", et: "juhendid", mt: "gwidi", ga: "treoracha" };
+const coreUrls = new Set(); for (const v of Object.values(map)) for (const u of Object.values(v)) coreUrls.add(u);
+function localGuides() {
+  const out = [];
+  for (const l of Object.keys(GUIDES_SLUG)) {
+    const dir = path.join(__dirname, "..", "src", l); if (!fs.existsSync(dir)) continue;
+    const items = [];
+    for (const f of fs.readdirSync(dir).filter((n) => n.endsWith(".njk")).sort()) {
+      let fm; try { const raw = fs.readFileSync(path.join(dir, f), "utf8"); fm = JSON.parse(raw.split("\n---\n")[0].replace(/^---json\n/, "")); } catch (e) { continue; }
+      if (!fm.articlePanels || fm.indexHidden || !fm.permalink) continue;
+      const url = fm.permalink.replace(/index\.html$/, "");
+      if (coreUrls.has(url) || url === "/" + l + "/" + GUIDES_SLUG[l] + "/") continue;
+      const seo = fm.seo || {};
+      items.push({ href: url, title: String(seo.title || (fm.hero && fm.hero.heading) || f).split(" | ")[0], text: seo.description || "" });
+    }
+    if (items.length) out.push({ lang: l, slug: GUIDES_SLUG[l], items });
+  }
+  return out;
+}
+const guideIdx = localGuides();
+if (!map.guides) map.guides = { en: "/pages/guides.html" };
+for (const g of guideIdx) map.guides[g.lang] = "/" + g.lang + "/" + g.slug + "/";
 const rev = {}; // any url -> key
 for (const [key, v] of Object.entries(map)) for (const u of Object.values(v)) rev[u] = key;
 const ASSET = /^\/(assets|css|js|appui|print|twiml|captions|videos-files)\//;
@@ -33,4 +59,4 @@ function transform(content, outputPath) {
   const l = m[1];
   return content.replace(/(<a\b[^>]*?\bhref=")(\/[^"]*)(")/g, (all, a, h, z) => a + lurl(h, l) + z);
 }
-module.exports = { lurl, hreflangs, transform };
+module.exports = { lurl, hreflangs, transform, guideIdx };
