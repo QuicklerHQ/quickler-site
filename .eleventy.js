@@ -114,6 +114,11 @@ module.exports = function (eleventyConfig) {
         { "@type": "ListItem", position: 2, name: "News", item: "https://quickler.co/news/" },
         { "@type": "ListItem", position: 3, name: n.title, item: url } ] } ] }, null, 1).replace(/<\//g, "<\\/");
   });
+  // Shared header/footer words by page language (4 Dec 2026). English and unknown languages return the string as written.
+  const chromeWords = require("./src/_data/chrome.json");
+  const chromeLang = (l) => String(l || "en").slice(0, 2).toLowerCase();
+  eleventyConfig.addFilter("tr", (s, lang) => ((chromeWords[chromeLang(lang)] || {})[s]) || s);
+  eleventyConfig.addFilter("homeOf", (lang) => (chromeWords[chromeLang(lang)] ? "/" + chromeLang(lang) + "/" : "/"));
   eleventyConfig.addFilter("rfc822", (iso) => new Date(iso + "T09:00:00Z").toUTCString());
   eleventyConfig.addFilter("xmlEsc", (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"));
 

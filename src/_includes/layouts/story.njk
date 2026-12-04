@@ -458,7 +458,7 @@
 {%- endif %}
 {%- if relatedLinks and relatedLinks | length %}
   {%- set _a %}<ul>{% for r in relatedLinks %}<li><a href="{{ r.href }}">{{ r.label }}</a>{% if r.blurb %}: {{ r.blurb }}{% endif %}</li>{% endfor %}</ul>{% endset %}
-  {%- set groups = (groups.push({ label: 'Related guides', id: 'related-guides', rows: [{ q: '', a: _a }] }), groups) %}
+  {%- set groups = (groups.push({ label: ('Related guides' | tr(seo.lang)), id: 'related-guides', rows: [{ q: '', a: _a }] }), groups) %}
 {%- endif %}
 <style>.sm-share .sm-longval table{display:table!important;width:100%!important;border-collapse:collapse;table-layout:auto}.sm-share .sm-longval table thead{display:table-header-group!important}.sm-share .sm-longval table tbody{display:table-row-group!important;width:auto!important}.sm-share .sm-longval table tr{display:table-row!important;width:auto!important}.sm-share .sm-longval table tr th,.sm-share .sm-longval table tr td{display:table-cell!important;width:auto!important;text-align:left;vertical-align:top;padding:6px 8px 6px 0;border-bottom:1px solid rgba(127,127,127,.25)}.sm-share .sm-longval table tr th{font-weight:700}.sm-share .sm-longval table tr th,.sm-share .sm-longval table tr td{word-break:normal;overflow-wrap:normal;hyphens:none}@media (max-width:640px){.sm-share .sm-answer-v:has(.sm-longval table){margin-left:0!important;width:0!important;min-width:100%;max-width:none!important}.sm-share .sm-longval:has(table){width:0!important;min-width:100%;overflow-x:auto}.sm-share .sm-longval table{font-size:.86em}.sm-share .sm-longval table tr th,.sm-share .sm-longval table tr td{padding:5px 5px 5px 0}}.sm-share .sm-longval>:first-child{margin-top:0}.sm-share .sm-longval>:last-child{margin-bottom:0}</style>
 {{ recHead(sh.check or hero.eyebrow or 'Quickler guide', sh.day or 'Quickler guide', sh.time or '', sh.who or 'Quickler', 'div') }}
@@ -567,7 +567,7 @@
   {%- if _tcShow %}{{ tryCheck(_tcSlug) }}{% endif %}
   {%- if relatedLinks and relatedLinks | length %}
   <div class="card">
-    <div class="site-sec-head"><span class="sm-group-label">Related guides</span></div>
+    <div class="site-sec-head"><span class="sm-group-label">{{ "Related guides" | tr(seo.lang) | safe }}</span></div>
     <div class="site-tiles">
     {%- for r in relatedLinks %}<a class="rec-tile site-tile" href="{{ r.href }}"><span class="row-main"><span class="row-title">{{ r.label }}</span>{% if r.blurb %}<span class="row-meta site-tile-words">{{ r.blurb }}</span>{% endif %}</span></a>{% endfor %}
     </div>
@@ -579,7 +579,7 @@
 {%- set rel = relatedClusters[page.fileSlug] %}
 {%- if rel and not hideRelated %}
 <div class="card">
-  <div class="site-sec-head"><span class="sm-group-label">Related Checks</span><span class="site-group-label">{{ rel.label }}</span></div>
+  <div class="site-sec-head"><span class="sm-group-label">{{ "Related Checks" | tr(seo.lang) | safe }}</span><span class="site-group-label">{{ rel.label }}</span></div>
   <div class="site-tiles">
   {%- for it in rel.related %}<a class="rec-tile site-tile" href="{{ it.href }}"><span class="row-main"><span class="row-title">{{ it.title }}</span></span></a>{% endfor %}
   </div>
