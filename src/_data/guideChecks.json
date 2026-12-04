@@ -479,5 +479,14 @@
    "Ingeleend personeel",
    "Inzage en overleg"
   ]
+ },
+ {
+  "slug": "forklift-daily-inspection-checklist-us",
+  "name": "Forklift daily inspection",
+  "sections": [
+   "Look first, with the truck off",
+   "Extra checks for your type of truck",
+   "Then start it and test the controls"
+  ]
  }
 ]
