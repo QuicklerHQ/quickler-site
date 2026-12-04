@@ -505,5 +505,32 @@
    "Step 2: sources to look for",
    "Step 6: the written certification"
   ]
+ },
+ {
+  "slug": "lockout-tagout-periodic-inspection-us",
+  "name": "Lockout/tagout periodic inspection",
+  "sections": [
+   "Step 2: check the devices",
+   "Step 3: check the sequence of application",
+   "Step 7: the written certification"
+  ]
+ },
+ {
+  "slug": "scaffold-inspection-competent-person-us",
+  "name": "Scaffold inspection",
+  "sections": [
+   "Look first: base and structure",
+   "Then the platform and access",
+   "Fall and falling object protection"
+  ]
+ },
+ {
+  "slug": "fire-extinguisher-monthly-annual-checks-us",
+  "name": "Fire extinguisher monthly check",
+  "sections": [
+   "What to look at each month",
+   "Right extinguisher, right distance",
+   "The annual maintenance check"
+  ]
  }
 ]
