@@ -167,21 +167,32 @@
         if (existing) existing.remove();
     }
 
+    // Banner words by page language (4 Dec 2026); English is the fallback.
+    const BANNER_WORDS = {
+        en: ["Cookies", "Allow analytics cookies to help us improve the site? Anonymous usage stats are collected either way.", "Privacy", "Yes", "No"],
+        fr: ["Cookies", "Autoriser les cookies d'analyse pour nous aider à améliorer le site ? Des statistiques d'usage anonymes sont collectées dans tous les cas.", "Confidentialité", "Oui", "Non"],
+        de: ["Cookies", "Analyse-Cookies erlauben, damit wir die Website verbessern können? Anonyme Nutzungsstatistiken werden in jedem Fall erfasst.", "Datenschutz", "Ja", "Nein"],
+        it: ["Cookie", "Consentire i cookie di analisi per aiutarci a migliorare il sito? Statistiche d'uso anonime vengono comunque raccolte.", "Privacy", "Sì", "No"],
+        es: ["Cookies", "¿Permitir las cookies de analítica para ayudarnos a mejorar el sitio? De todos modos se recogen estadísticas de uso anónimas.", "Privacidad", "Sí", "No"],
+        pt: ["Cookies", "Permitir cookies de análise para nos ajudar a melhorar o site? Estatísticas de uso anônimas são coletadas de qualquer forma.", "Privacidade", "Sim", "Não"]
+    };
+
     function openBanner() {
         removeBanner();
+        const bw = BANNER_WORDS[(document.documentElement.lang || "en").slice(0, 2).toLowerCase()] || BANNER_WORDS.en;
 
         const banner = document.createElement("div");
         banner.id = BANNER_ID;
         banner.className = "cookie-banner";
         banner.setAttribute("role", "region");
-        banner.setAttribute("aria-label", "Cookies");
+        banner.setAttribute("aria-label", bw[0]);
         banner.innerHTML = `
             <p class="cookie-banner-copy">
-                Allow analytics cookies to help us improve the site? Anonymous usage stats are collected either way. <a href="/pages/privacy.html">Privacy</a>.
+                ${bw[1]} <a href="/pages/privacy.html">${bw[2]}</a>.
             </p>
             <div class="cookie-banner-actions">
-                <button type="button" class="cookie-button cookie-button-accept" data-cookie-action="accept">Yes</button>
-                <button type="button" class="cookie-button cookie-button-decline" data-cookie-action="decline">No</button>
+                <button type="button" class="cookie-button cookie-button-accept" data-cookie-action="accept">${bw[3]}</button>
+                <button type="button" class="cookie-button cookie-button-decline" data-cookie-action="decline">${bw[4]}</button>
             </div>
         `;
 
