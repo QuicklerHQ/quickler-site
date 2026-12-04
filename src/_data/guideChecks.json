@@ -496,5 +496,14 @@
    "How to decide if a case goes on the Log",
    "The annual summary, certified and posted"
   ]
+ },
+ {
+  "slug": "ppe-hazard-assessment-certification-us",
+  "name": "PPE hazard assessment",
+  "sections": [
+   "Step 1: survey the workplace",
+   "Step 2: sources to look for",
+   "Step 6: the written certification"
+  ]
  }
 ]
