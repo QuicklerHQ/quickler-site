@@ -1,0 +1,124 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "appMode": "share",
+  "share": {
+    "check": "Ominaisuus",
+    "day": "Päivitetty 4.12.2026",
+    "ledeQ": "Vastaus",
+    "introQ": "Tietoa tästä oppaasta",
+    "introLabel": "Lyhyesti",
+    "blocksLabel": "Yhdellä silmäyksellä",
+    "panelsLabel": "Opas"
+  },
+  "permalink": "/fi/laskut-ja-laskimet-tarkastus-checkeissa/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Ominaisuus",
+    "heading": "Laskut ja laskimet: koodilla lasketut luvut.",
+    "lede": "Check voi laskea lukuja puolestasi, kuten tarkastuspäivän vuoden päähän, summan, prosenttiosuuden tai luokan, kuten altistusluokan käsikäyttöisen tärinän (HAVS) Checkissä. Lasku lasketaan tavallisella koodilla, ei mallin arvaamana, ja se lasketaan uudelleen, kun muokkaat solua.",
+    "actions": [
+      {
+        "label": "Kokeile esittelyä",
+        "href": "/pages/demo.html",
+        "style": "btn-primary"
+      },
+      {
+        "label": "Katso hinnat",
+        "href": "/pages/pricing.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 päivän ilmainen kokeilu. Aloittaminen ei vaadi korttia. Ei sopimussidontaa, voit lopettaa milloin haluat."
+  },
+  "blocks": [
+    {
+      "type": "prose",
+      "eyebrow": "Lyhyesti",
+      "heading": "Laskut ja laskimet: koodilla lasketut luvut.",
+      "text": "Checkillä voi olla laskuja omien kysymystensä pohjalta: päivämääriä, summia, keskiarvoja, prosenttiosuuksia ja luokkia."
+    }
+  ],
+  "articlePanels": [
+    {
+      "kind": "lede",
+      "html": "<p>Check voi laskea lukuja puolestasi, kuten tarkastuspäivän vuoden päähän, summan, prosenttiosuuden tai luokan, kuten altistusluokan käsikäyttöisen tärinän (HAVS) Checkissä. Lasku lasketaan tavallisella koodilla, ei mallin arvaamana, ja se lasketaan uudelleen, kun muokkaat solua.</p>"
+    },
+    {
+      "kind": "takeaways",
+      "heading": "Lyhyt versio",
+      "html": "<ul><li>Checkillä voi olla laskuja omien kysymystensä pohjalta: päivämääriä, summia, keskiarvoja, prosenttiosuuksia ja luokkia.</li><li>Voit kirjoittaa laskun sanoin, kuten ”0.5 kertaa Massa kertaa Nopeuden neliö”.</li><li>Koodi tarkistaa kaavan ja laskee sen; mikään malli ei laske laskua.</li><li>Muokkaa taulukon solua Kirjaus-sivulla, niin luvut lasketaan uudelleen.</li><li>HAVS-Check listaa yhden rivin työkalua kohden ja käyttää laskua kokonaispisteisiinsä ja luokkaansa.</li></ul>"
+    },
+    {
+      "kind": "default",
+      "heading": "Mitä lasku osaa",
+      "html": "<p>Lasku voi lisätä päivämäärään päiviä, kuukausia tai vuosia, joten tarkastuspäivä on vuoden päässä. Se osaa laskea päivien määrän kahden päivämäärän välillä, summata, laskea keskiarvon, ottaa prosenttiosuuden, pyöristää ja antaa luokan sanat, kuten matalan, keskitason tai korkean luokan. Se voi jättää tyhjät rivit pois summasta, joten ylimääräisillä riveillä ei ole väliä.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Laskun kirjoittaminen sanoin",
+      "html": "<p>Kirjoita lasku niin kuin sanoisit sen ääneen, nimeten Checkin omat kysymykset. Malli kirjoittaa sen kaavaksi näiden kysymysten päälle. Koodi sitten säilyttää vain kaavan, jossa on laskun tarvitsemat merkit ja kyseisen Checkin kysymykset. Malli ei koskaan laske vastausta.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Luvun muokkaus",
+      "html": "<p>Muuta taulukon solua Kirjaus-sivulla, niin siitä riippuvat laskut lasketaan uudelleen, sivulla ja jokaisessa latauksessa. Katso <a href=\"/pages/feature-edit-the-record-page.html\">Kirjaus-sivun muokkaus</a>.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "HAVS ja altistus",
+      "html": "<p>Käsikäyttöisen tärinän (HAVS) Checkissä on yksi rivi työkalua kohden, ja se laskee kokonaispisteensä ja luokkansa laskulla.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Miksi koodi",
+      "html": "<p>Turvallisuuskirjauksen luvun on oltava oikein. Koska lasku on tavallista koodia, samat vastaukset antavat aina saman luvun.</p>"
+    },
+    {
+      "kind": "faq",
+      "heading": "Kysymyksiä ja vastauksia",
+      "html": "<h3>Osaako Quickler laskea summan tai päivämäärän?</h3><p>Kyllä. Checkillä voi olla laskuja, kuten tarkastuspäivä vuoden päässä, summat, keskiarvot, prosenttiosuudet ja luokat.</p><h3>Voinko kirjoittaa laskun sanoin?</h3><p>Kyllä. Kirjoita se niin kuin sanoisit sen ääneen. Se muutetaan kaavaksi Checkin omien kysymysten päälle ja koodi tarkistaa sen.</p><h3>Laskeeko tekoälymalli laskut?</h3><p>Ei. Malli voi auttaa kirjoittamaan kaavan; koodi laskee luvun.</p><h3>Mitä tapahtuu, jos muokkaan solua?</h3><p>Siitä riippuvat luvut lasketaan uudelleen.</p><h3>Onko Quicklerillä HAVS-Checkiä?</h3><p>Kyllä. Se kirjaa yhden rivin työkalua kohden ja laskee kokonaispisteet ja luokan laskulla.</p><h3>Aiheeseen liittyvät sivut</h3><ul><li><a href=\"/pages/feature-edit-the-record-page.html\">Kirjaus-sivun muokkaus</a></li><li><a href=\"/pages/feature-scoring-and-grades.html\">Pisteytys ja arvosanat</a></li><li><a href=\"/pages/feature-fault-and-to-do-list.html\">Puutteet ja Tehtävälista</a></li><li><a href=\"/pages/feature-downloads.html\">Lataukset</a></li><li><a href=\"/pages/pricing.html\">Hinnat</a></li><li><a href=\"/pages/help/faq.html\">Ohje: UKK</a></li></ul>"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Kirjaus-sivun muokkaus",
+      "href": "/pages/feature-edit-the-record-page.html"
+    },
+    {
+      "label": "Pisteytys ja arvosanat",
+      "href": "/pages/feature-scoring-and-grades.html"
+    },
+    {
+      "label": "Puutteet ja Tehtävälista",
+      "href": "/pages/feature-fault-and-to-do-list.html"
+    },
+    {
+      "label": "Lataukset",
+      "href": "/pages/feature-downloads.html"
+    },
+    {
+      "label": "Hinnat",
+      "href": "/pages/pricing.html"
+    }
+  ],
+  "seo": {
+    "title": "Laskut ja laskimet tarkastus-Checkeissä | Quickler",
+    "description": "Quicklerin Checkit voivat laskea päivämääriä, summia, prosenttiosuuksia ja luokkia, kuten HAVS-altistuspisteitä, tavallisella koodilla, joka laskee uudelleen, kun muokkaat solua.",
+    "canonical": "https://quickler.co/fi/laskut-ja-laskimet-tarkastus-checkeissa/",
+    "keywords": "",
+    "hasAuthor": true,
+    "hasTwitterDesc": false,
+    "hasTwitter": true,
+    "hasOg": true,
+    "ogType": "article",
+    "hasMetaTitle": true,
+    "lang": "fi",
+    "jsonld": "",
+    "ogLocale": "fi_FI"
+  },
+  "scripts": [
+    "/js/analytics-events.js"
+  ]
+}
+---

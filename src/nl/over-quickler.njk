@@ -1,0 +1,66 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/nl/over-quickler/index.html",
+  "seo": {
+    "title": "Over Quickler | Quickler",
+    "description": "Waar Quickler vandaan komt, wie erachter zit en hoe het werkt.",
+    "canonical": "https://quickler.co/nl/over-quickler/",
+    "lang": "nl",
+    "ogLocale": "nl_NL",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">Waar we vandaan komen.</h1>
+  <p class="site-words">Ik ben Philip Ross. Ik begon Quickler in maart 2026 in Dundee.</p>
+  <p class="site-words">Ik ben opgeleid als ingenieur aan Strathclyde en liep stage bij een AI-analysestartup. Vóór Quickler bouwde ik kleine automatiseringen voor bedrijven en goede doelen.</p>
+  <p class="site-words">Hetzelfde kwam steeds terug. Mensen deden het moeilijke deel van het werk goed, op locatie, en verloren dan uren aan het bureau met uittypen. Rommelige aantekeningen. Foto's om te sorteren. Opmaak. Op locatie is uw vakmanschap nodig. Aan het bureau niet.</p>
+  <p class="site-words">Dus bouwde ik Quickler. U praat in WhatsApp terwijl u uw ronde loopt en stuurt foto's wanneer dat nodig is. Quickler zet alles op zijn plek, in uw eigen opmaak. U leest het, wijzigt elk woord en ondertekent.</p>
+  <p class="site-words">Het wordt niet perfect. Als u het corrigeert, leert u het iets, zoals een nieuwe collega.</p>
+  <p class="site-words">Zit u vast, mail mij dan op <a href="mailto:philipross@quickler.co">philipross@quickler.co</a>. Ik lees ze allemaal.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Hoe we werken, en waarom.</h2>
+  <p class="site-words">Wij verzinnen niets. Zegt u het niet, dan staat het niet in het rapport. Zegt u het wel, dan raken we het niet kwijt.</p>
+  <p class="site-words">U ondertekent, niet wij. Elk woord kan worden gewijzigd. Uw rapport behoudt uw opmaak, niet de onze.</p>
+  <p class="site-words">Geen app om te installeren. Als er training voor nodig is, wordt het overgeslagen. Dus het draait in de WhatsApp die al op uw telefoon staat, of in Telegram.</p>
+  <p class="site-words">Wij leveren vaak kleine wijzigingen en schrijven elke op bij <a href="/new/">Wat is er nieuw</a>.</p>
+  <p class="site-words">De negen principes staan op de <a href="/believe/">principespagina</a>.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Het verhaal tot nu toe.</h2>
+  {%- set tl = [
+    { d: "mei 2025", t: "Afgestudeerd met een BEng in Elektrotechniek en Werktuigbouwkunde aan de University of Strathclyde. Daarna werkte ik bij Dijuno, een AI-analysestartup, en deed ik een tijd lang wat adviseurswerk." },
+    { d: "6 maart 2026", t: "De eerste versie van deze website gaat online, omgedoopt van mijn eerdere adviesmerk, Lochross. Hier begint Quickler." },
+    { d: "9 maart 2026", t: "De eerste code van het product zelf." },
+    { d: "16 maart 2026", t: "Quickler Ltd wordt opgericht bij Companies House (SC882439)." },
+    { d: "10 april 2026", t: "De eerste code van het dashboard, waar u uw Registraties ziet en ondertekent." },
+    { d: "15 april 2026", t: "Geregistreerd bij de Information Commission (voorheen de ICO), ZC124993." },
+    { d: "25 augustus 2026", t: "Mensen op één plek: iedereen die voor u vastlegt, beheerd op één pagina." },
+    { d: "17 september 2026", t: "Lange spraakberichten werken, en de lijst met Registraties wordt eenvoudiger." },
+    { d: "24 september 2026", t: "Uw Controle kan uw eigen logo dragen." },
+    { d: "5 oktober 2026", t: "PDF's worden liggend, kleiner, met foto's als tegels." },
+    { d: "21 oktober 2026", t: "Standaardantwoorden: een vraag kan zichzelf invullen zoals u gewoonlijk antwoordt." },
+    { d: "28 oktober 2026", t: "Eén eenvoudige prijs: £75 per maand per telefoonnummer, met gratis dashboardaccounts voor alle anderen." },
+    { d: "3 november 2026", t: "Ongedaan maken voor een verwijderde Registratie, en een download van al uw gegevens." },
+    { d: "5 november 2026", t: "Een openbare statuspagina laat zien of Quickler bereikbaar is." }
+  ] %}
+  {%- for e in tl %}
+  <p class="site-words"><b>{{ e.d }}.</b> {{ e.t }}</p>
+  {%- endfor %}
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">De feiten.</h2>
+  <p class="site-words">Bedrijf: Quickler Ltd, geregistreerd in Schotland, bedrijfsnummer SC882439, opgericht op 16 maart 2026.</p>
+  <p class="site-words">Registratie bij de Information Commission: ZC124993.</p>
+  <p class="site-words">Prijs: £75 per maand per telefoonnummer. 14 dagen gratis proberen, geen creditcard nodig om te beginnen.</p>
+  <p class="site-words">Waar uw gegevens staan: Hetzner-servers in Finland, in de EU. Automatisch verwijderd drie jaar na de laatste activiteit op een Registratie.</p>
+  <p class="site-words">Gemeten bij de rapporten van één klant: het uitschrijven ging van 1 tot 2 uur naar 12 tot 22 minuten.</p>
+  <p class="site-words">E-mail: <a href="mailto:hello@quickler.co">hello@quickler.co</a></p>
+</div>
