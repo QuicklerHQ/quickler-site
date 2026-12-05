@@ -1,0 +1,57 @@
+# Shared parts of the Italian law guides (5 Dec 2026). Each guide: scripts/country_guides_it_<key>.py exposing GUIDE.
+# Reviewed source notes: areas/website/country-notes/it-*.md, review log it-l1-review.md. Links on /it/ pages stay inside /it/
+# (official sources outside quickler.co are fine).
+from country_guides_texts import ul, p, a
+def ol(items, start=1): return (f'<ol start="{start}">' if start != 1 else '<ol>') + ''.join(f'<li>{i}</li>' for i in items) + '</ol>'
+def il(href, label): return f'<a href="{href}">{label}</a>'  # internal link, no rel
+
+NRM = 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:'
+def nrm(urn, label): return a(NRM + urn, label)
+def d81(n, label=None): return nrm(f'stato:decreto.legislativo:2008-04-09;81~art{n}', label or f'art. {n} D.Lgs. 81/2008')
+
+# The live DVR guide plus the five law guides (slug -> link text). Cross-links use these only.
+GUIDES = {
+ 'dvr-documento-valutazione-rischi': 'DVR, documento di valutazione dei rischi',
+ 'verifica-impianti-messa-a-terra-dpr-462': 'Verifica degli impianti di messa a terra (D.P.R. 462/2001)',
+ 'verifiche-attrezzature-di-lavoro-art-71': 'Controlli e verifiche delle attrezzature di lavoro (art. 71)',
+ 'primo-soccorso-aziendale-dm-388': 'Primo soccorso aziendale (D.M. 388/2003)',
+ 'duvri-appalti-art-26': 'DUVRI e appalti (art. 26)',
+ 'formazione-sicurezza-lavoratori-art-37': 'Formazione dei lavoratori sulla sicurezza (art. 37)',
+}
+def gl(slug, label=None): return il(f'/it/{slug}/', label or GUIDES[slug])
+DVR = gl('dvr-documento-valutazione-rischi', 'la nostra guida al DVR')
+
+PRICE = '14 giorni gratis, nessuna carta necessaria. Poi £75 al mese per numero di telefono, oppure £750 all\'anno in anticipo (2 mesi gratis). Account dashboard gratuiti illimitati per tutti gli altri.'
+
+def more(me):
+    items = [il('/it/', 'Torna alla pagina iniziale di Quickler'), il('/it/guide/', 'Tutte le guide in italiano')]
+    items += [gl(s) for s in GUIDES if s != me]
+    return '<p>Altre guide in italiano:</p>' + ul(items)
+
+def base(slug, **kw):
+    d = dict(slug=slug, locale='it_IT', htmllang='it', home='/it/', homeLabel='Torna alla pagina iniziale di Quickler',
+        tg='/it/telegram/', tgLabel='WhatsApp o Telegram', day='Aggiornato il 5 dicembre 2026', eyebrow='Guida · Sicurezza sul lavoro',
+        inshort='In breve', guide='La guida completa', faqlabel='Domande frequenti', ledeQ='La risposta',
+        introQ='Su questa pagina', takeQ='Da fare', modified='2026-12-05', published='2026-12-05')
+    d['more'] = more(slug); d.update(kw); return d
+
+# Sanction amounts (checked by the gate, 5 Dec 2026, it-l1-review.md): the texts on Normattiva print base amounts. For violations
+# committed from 6 Oct 2023 the Ispettorato applies base +10% (L. 145/2018 art. 1 c. 445 lett. d n. 2), then the art. 306 c.4-bis ISTAT
+# revaluations 9,6% (2013), 1,9% (D.D. INL n. 12/2018) and 15,9% (D.D. n. 111 of 20 Sep 2023), rounding to the cent at each step:
+# INL nota prot. 724 of 30 Oct 2023 and prot. 1201 of 10 Nov 2023 (full table), both on ispettorato.gov.it. riv() reproduces that table.
+# Use RIVAL once in each sanctions panel and RIVAL_SHORT next to any base amount quoted elsewhere (FAQ, worked example).
+from decimal import Decimal as _D, ROUND_HALF_UP as _H
+def riv(x):
+    x = _D(x)
+    for f in ('1.096', '1.019', '1.10', '1.159'): x = (x * _D(f)).quantize(_D('0.01'), _H)
+    return x
+def eur(x):  # Italian format: 1.708,61
+    s = f'{_D(x):,.2f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
+    return s[:-3] if s.endswith(',00') else s
+INL724 = a('https://www.ispettorato.gov.it/files/2023/10/inlavoro.INL-DCVIG.REGISTRO-UFFICIALEU.0000724.30-10-2023.pdf', 'nota n. 724 del 30 ottobre 2023')
+INL1201 = a('https://www.ispettorato.gov.it/files/2023/11/inlavoro.INL-DCVIG.REGISTRO-UFFICIALEU.0001201.10-11-2023.pdf', 'nota n. 1201 del 10 novembre 2023')
+RIVAL = ('Attenzione: gli importi scritti nel decreto sono importi base, non quelli che pagate oggi. La legge di bilancio 2019 li ha aumentati del 10% e l\'' +
+         d81(306, 'art. 306, comma 4-bis') + ' li rivaluta ogni cinque anni secondo l\'indice ISTAT: 9,6% dal 2013, 1,9% dal 2018 e 15,9% con il decreto direttoriale n. 111 del 20 settembre 2023. '
+         'Per le violazioni commesse dal 6 ottobre 2023 l\'Ispettorato nazionale del lavoro applica gli importi rivalutati (' + INL724 + ' e ' + INL1201 +
+         '): in pratica circa il 42% in più. Per esempio, un\'ammenda base da 1.200 a 5.200 euro oggi va da ' + eur(riv(1200)) + ' a ' + eur(riv(5200)) + ' euro.')
+RIVAL_SHORT = 'importi base del decreto: quelli applicati oggi sono più alti di circa il 42%, vedete il capitolo sulle sanzioni'

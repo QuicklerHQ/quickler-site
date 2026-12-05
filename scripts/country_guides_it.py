@@ -6,6 +6,7 @@ def art(n): return f'https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decret
 def a(n, label=None): return f'<a href="{art(n)}" rel="noopener">{label or "art. "+str(n)}</a>'
 SRC = lambda *ns: 'Fonti: D.Lgs. 81/2008 su Normattiva, ' + ', '.join(a(n) for n in ns) + '.'
 
+from country_guides_it_common import more as _more
 IT = dict(
  slug='dvr-documento-valutazione-rischi', locale='it_IT', htmllang='it', home='/it/',
  homeLabel='Torna alla pagina iniziale di Quickler', tg='/it/telegram/', tgLabel='WhatsApp o Telegram',
@@ -142,4 +143,4 @@ IT = dict(
   ('Si può fare il giro di valutazione da WhatsApp o Telegram?', 'Con Quickler potete raccogliere il giro su WhatsApp o Telegram con vocali, testo e foto e ricevere il rapporto in PDF o Word nel vostro formato. La legge non impone un formato; la valutazione resta del datore di lavoro e non è delegabile.'),
   ('Quanto costa Quickler?', '14 giorni gratis senza carta, poi £75 per numero di telefono al mese, oppure £750 all\'anno in anticipo (2 mesi gratis). Senza contratto.'),
  ],
- more=None)
+ more=_more('dvr-documento-valutazione-rischi'))  # all Italian guides listed (5 Dec 2026)
