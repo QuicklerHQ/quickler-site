@@ -201,5 +201,5 @@ DAG = base('dagrapport-bouwplaats', eyebrow='Dagrapport · Bouw',
   ('Wat is een directievoerder?', 'De persoon die namens de opdrachtgever toezicht houdt op de uitvoering. Hij ontvangt vaak het dagrapport of een samenvatting daarvan. Wie het is en welke bevoegdheden hij heeft, staat in uw contract.'),
   ('Wat doe ik bij een ongeval op de bouwplaats?', 'Zorg eerst voor hulp en veiligheid. Een werkgever moet een ongeval met overlijden, blijvend letsel of ziekenhuisopname direct melden bij de Nederlandse Arbeidsinspectie. Noteer het feitelijk in het dagrapport. Zie Arboportaal voor de regels.'),
   ('Moet ik personeelsgegevens in het dagrapport zetten?', 'Alleen wat nodig is: wie er was en hoe lang. Gezondheids- en privégegevens horen er niet in.'),
-  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'),
+  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'),
  ])

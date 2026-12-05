@@ -195,5 +195,5 @@ VGM = base('vgm-veiligheidsrondgang-checklist', eyebrow='Checklist · VGM',
   ('Hoe begin ik met een veiligheidsrondgang?', 'Neem een korte checklist van tien tot vijftien punten, loop de eerste ronde samen met iemand die het werk kent, spreek een vast moment af en leg alles vast. Pas de lijst na vier rondes aan.'),
   ('Hoe lang duurt een veiligheidsrondgang?', 'Voor een kleine locatie twintig tot veertig minuten, voor een grote bouwplaats een uur of langer. Een dagelijkse blik van de voorman duurt vijf tot tien minuten.'),
   ('Hoe weet ik of mijn rondgang werkt?', 'Als de lijst met open acties kort blijft, dezelfde bevinding niet steeds terugkomt en mensen zelf punten melden. Houd het aantal nieuwe en afgesloten punten per ronde bij.'),
-  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'),
+  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'),
  ])

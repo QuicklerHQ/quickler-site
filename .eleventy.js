@@ -161,6 +161,23 @@ module.exports = function (eleventyConfig) {
       .join("");
   });
 
+  // ---- Local prices from the ONE setting (tools/price.js, src/_data/pricing.js) ----
+  // Templates and data carry [[price:month]], [[price:year]], [[price:month/10]]
+  // and so on; the transform below fills them for the language of each output
+  // (English in pounds, every other site in its local currency from the committed
+  // ECB rates). Also usable by hand: {{ "month" | price(_lg) }} or
+  // {% price "year", _lg %}. Never touches the network.
+  const _price = require("./tools/price.js");
+  eleventyConfig.addFilter("price", (expr, lg) => _price.price(expr, lg || "en"));
+  eleventyConfig.addShortcode("price", (expr, lg) => _price.price(expr, lg || "en"));
+  // Heading ids (slugify) keep the digits they always had, so anchors and links do not move:
+  // the price tokens are read as pounds before slugging.
+  const _slugBase = eleventyConfig.getFilter("slugify");
+  eleventyConfig.addFilter("slugify", (s, ...r) => _slugBase(_price.resolve(String(s == null ? "" : s), "en"), ...r));
+  eleventyConfig.addTransform("prices", function (content) {
+    return _price.resolve(content, _price.langFromUrl((this.page && this.page.url) || ""));
+  });
+
   // {{ someString | priceTokens }} resolves [[price:KEY]] placeholders against
   // the pricing data file. This is the ONLY way to keep pricing single-sourced
   // inside JSON front-matter (seoBody, block text, articlePanels HTML), because
@@ -169,16 +186,16 @@ module.exports = function (eleventyConfig) {
   // carries stable [[price:...]] tokens; this filter fills them at build time.
   // Add a new token by adding a key here that maps to a pricing.js value.
   const _PRICE_TOKENS = {
-    bundles: _pricing.bundleList,        // "£75 a month for each phone number on the account, after a 14-day free trial..."
+    bundles: _pricing.bundleList,        // "[[price:month]] a month for each phone number on the account, after a 14-day free trial..."
     sentence: _pricing.sentence,         // full dense pricing sentence
     short: _pricing.shortSentence,       // tight one-liner
     trial: _pricing.trialLine,           // "" (no trial; free tier replaces it)
     free: _pricing.freeTier.line,        // "14-day free trial. Everything is unlocked. No card needed to start."
     freeShort: _pricing.freeTier.shortLine, // "14-day free trial. No card needed to start."
     fairUse: _pricing.fairUse,           // fair-use clause backing every "unlimited" promise
-    minimum: _pricing.minimumLine,       // "There is a £75 minimum each month..."
-    minimumShort: _pricing.minimumShort, // "£75 a month minimum, then £75 per phone number above that."
-    perReport: _pricing.perReportLine,   // "£75 per phone number per month"
+    minimum: _pricing.minimumLine,       // "There is a [[price:month]] minimum each month..."
+    minimumShort: _pricing.minimumShort, // "[[price:month]] a month minimum, then [[price:month]] per phone number above that."
+    perReport: _pricing.perReportLine,   // "[[price:month]] per phone number per month"
     overflow: _pricing.overflowLine,     // "Big team? Talk to us."
   };
   eleventyConfig.addFilter("priceTokens", (str) =>
@@ -402,6 +419,26 @@ module.exports = function (eleventyConfig) {
   // generated from the built HTML so new pages are covered automatically.
   eleventyConfig.on("eleventy.after", async () => {
     require("./scripts/generate-llms.js")(require("path").resolve("_site"), require("path").resolve("scripts"));
+  });
+
+  // site.json is copied as-is; its prices and the [[price:..]] tokens in its text
+  // are filled from the one setting (tools/price.js), in pounds.
+  // Visitor-currency scripts (/js/price-XX.js): the swap for visitors whose time zone
+  // is in another country. Static HTML keeps the language's own currency.
+  eleventyConfig.on("eleventy.after", async () => {
+    _price.writeGeoScripts(require("path").join(__dirname, "_site", "js"));
+  });
+
+  eleventyConfig.on("eleventy.after", async () => {
+    const fs = require("fs");
+    const out = require("path").join(__dirname, "_site", "site.json");
+    if (!fs.existsSync(out)) return;
+    const j = JSON.parse(_price.resolve(fs.readFileSync(out, "utf8"), "en"));
+    if (j.pricing) {
+      j.pricing.monthly_per_phone_number = _price.setting.gbp_month;
+      j.pricing.annual_per_phone_number = _price.setting.gbp_year;
+    }
+    fs.writeFileSync(out, JSON.stringify(j, null, 2) + "\n");
   });
 
   eleventyConfig.on("eleventy.after", async () => {

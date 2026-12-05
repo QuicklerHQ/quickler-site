@@ -648,17 +648,17 @@
   "offers": [
     {
       "@type": "Offer",
-      "price": "75",
-      "priceCurrency": "GBP",
+      "price": "[[priceNum:month]]",
+      "priceCurrency": "[[priceCur]]",
       "url": "{{ site.domain }}/pages/pricing.html",
-      "description": "Seventy-five pounds a month for each phone number on the account, after a 14-day free trial with everything unlocked and no card needed to start. Reports, the dashboard, sharing and downloads are free for everyone else."
+      "description": "[[priceWords:month]] a month for each phone number on the account, after a 14-day free trial with everything unlocked and no card needed to start. Reports, the dashboard, sharing and downloads are free for everyone else."
     },
     {
       "@type": "Offer",
-      "price": "750",
-      "priceCurrency": "GBP",
+      "price": "[[priceNum:year]]",
+      "priceCurrency": "[[priceCur]]",
       "url": "{{ site.domain }}/pages/pricing.html",
-      "description": "Seven hundred and fifty pounds a year up front for each phone number (2 months free)."
+      "description": "[[priceWords:year]] a year up front for each phone number (2 months free)."
     }
   ],
   "publisher": {"@id": "{{ site.domain }}/#organization"}

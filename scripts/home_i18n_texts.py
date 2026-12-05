@@ -22,7 +22,7 @@ T["fr"] = dict(
     help='Besoin d\'aide ? Écrivez à <a href="mailto:hello@quickler.co">hello@quickler.co</a> ou consultez le <a href="/pages/help/">centre d\'aide</a>.',
     menu=[("Comment ça marche", "Du premier message au rapport signé"),
           ("Fonctionnalités", "Tout ce que fait Quickler"),
-          ("Tarifs et inscription", "14 jours gratuits, puis £75 par numéro de téléphone et par mois"),
+          ("Tarifs et inscription", "14 jours gratuits, puis [[price:month]] par numéro de téléphone et par mois"),
           ("Avant et après", "Votre visite sur site : c'est le jour et la nuit"),
           ("Changer d'outil", "Du papier, de Word ou de SafetyCulture"),
           ("Sécurité et données", "Où sont conservés vos rapports, et pendant combien de temps"),
@@ -59,10 +59,10 @@ T["fr"] = dict(
     faq=[("À qui s'adresse Quickler ?", "D'abord aux consultants en santé et sécurité, aux inspecteurs et aux responsables et conseillers santé et sécurité internes, y compris les évaluateurs du risque incendie. Il sert aussi aux maisons de retraite, aux crèches, aux écoles et aux services de gestion immobilière, aux entreprises de nettoyage et aux artisans."),
          ("Ai-je besoin d'une nouvelle appli ?", "Vous avez WhatsApp ? Pas besoin de nouvelle appli. Vous avez Telegram ? Pas besoin de nouvelle appli. Ni l'un ni l'autre ? Il est temps de rejoindre les plus de 3 milliards de personnes sur WhatsApp, ou les plus d'un milliard sur Telegram."),
          ("Quickler peut-il utiliser mon propre modèle de rapport ?", "Oui. Envoyez un rapport terminé en Word ou en PDF. Chaque nouveau rapport revient dans cette mise en page."),
-         ("Combien ça coûte ?", "14 jours gratuits, sans carte. Ensuite £75 par numéro de téléphone et par mois. Ou payez à l'année : £750 par an, réglés d'avance, pour chaque numéro de téléphone (2 mois offerts). Comptes de tableau de bord gratuits et illimités. Aucun contrat, résiliable à tout moment. Les comptes payants n'ont aucune limite."),
+         ("Combien ça coûte ?", "14 jours gratuits, sans carte. Ensuite [[price:month]] par numéro de téléphone et par mois. Ou payez à l'année : [[price:year]] par an, réglés d'avance, pour chaque numéro de téléphone (2 mois offerts). Comptes de tableau de bord gratuits et illimités. Aucun contrat, résiliable à tout moment. Les comptes payants n'ont aucune limite."),
          ("Dois-je encore signer le rapport ?", "Oui. Quickler le rédige. Vous le relisez, modifiez les mots que vous voulez, et le signez comme vous l'avez toujours fait.")],
     end=("Essayez-le lors de votre prochaine visite.", "14 jours gratuits, toutes fonctionnalités incluses. Aucune carte requise. Essayez d'abord vous-même, et ajoutez votre équipe plus tard.", "Essayez Quickler gratuitement pendant 14 jours",
-         "Ensuite £75 par numéro de téléphone et par mois. Ou payez à l'année : £750 par an, réglés d'avance, pour chaque numéro de téléphone (2 mois offerts). Aucun contrat, résiliable à tout moment."),
+         "Ensuite [[price:month]] par numéro de téléphone et par mois. Ou payez à l'année : [[price:year]] par an, réglés d'avance, pour chaque numéro de téléphone (2 mois offerts). Aucun contrat, résiliable à tout moment."),
 )
 
 T["de"] = dict(
@@ -82,7 +82,7 @@ T["de"] = dict(
     help='Hilfe nötig? Schreiben Sie an <a href="mailto:hello@quickler.co">hello@quickler.co</a> oder besuchen Sie das <a href="/pages/help/">Hilfezentrum</a>.',
     menu=[("So funktioniert es", "Von der ersten Nachricht bis zum unterschriebenen Bericht"),
           ("Funktionen", "Alles, was Quickler kann"),
-          ("Preise und Anmeldung", "14 Tage kostenlos, dann £75 pro Telefonnummer und Monat"),
+          ("Preise und Anmeldung", "14 Tage kostenlos, dann [[price:month]] pro Telefonnummer und Monat"),
           ("Vorher und nachher", "Ihr Vor-Ort-Termin: ein Unterschied wie Tag und Nacht"),
           ("Umsteigen", "Von Papier, Word oder SafetyCulture"),
           ("Sicherheit und Daten", "Wo Ihre Berichte gespeichert sind und wie lange"),
@@ -119,10 +119,10 @@ T["de"] = dict(
     faq=[("Für wen ist Quickler gedacht?", "Zuerst für Arbeitsschutzberater, Prüfer sowie interne Arbeitsschutzverantwortliche und -berater, einschließlich Brandschutzgutachter. Es wird auch von Pflegeheimen, Kitas, Schulen und Liegenschaften, Reinigungsfirmen und Handwerksbetrieben genutzt."),
          ("Brauche ich eine neue App?", "Haben Sie WhatsApp? Keine neue App nötig. Haben Sie Telegram? Keine neue App nötig. Keines von beiden? Dann wird es Zeit, sich den mehr als 3 Milliarden Menschen auf WhatsApp oder den mehr als 1 Milliarde auf Telegram anzuschließen."),
          ("Kann Quickler meine eigene Berichtsvorlage verwenden?", "Ja. Senden Sie einen fertigen Bericht als Word oder PDF. Jeder neue Bericht kommt in diesem Layout zurück."),
-         ("Was kostet es?", "14 Tage kostenlos, ohne Karte. Danach £75 pro Telefonnummer und Monat. Oder zahlen Sie jährlich: £750 pro Jahr im Voraus für jede Telefonnummer (2 Monate gratis). Beliebig viele kostenlose Dashboard-Konten. Kein Vertrag, jederzeit kündbar. Bezahlte Konten haben keine Limits."),
+         ("Was kostet es?", "14 Tage kostenlos, ohne Karte. Danach [[price:month]] pro Telefonnummer und Monat. Oder zahlen Sie jährlich: [[price:year]] pro Jahr im Voraus für jede Telefonnummer (2 Monate gratis). Beliebig viele kostenlose Dashboard-Konten. Kein Vertrag, jederzeit kündbar. Bezahlte Konten haben keine Limits."),
          ("Muss ich den Bericht noch unterschreiben?", "Ja. Quickler schreibt ihn. Sie lesen ihn, ändern jedes beliebige Wort und unterschreiben ihn wie gewohnt.")],
     end=("Probieren Sie es bei Ihrem nächsten Termin.", "14 Tage kostenlos, mit allen Funktionen. Keine Karte nötig. Testen Sie zuerst allein und holen Sie Ihr Team später dazu.", "Quickler 14 Tage kostenlos testen",
-         "Danach £75 pro Telefonnummer und Monat. Oder zahlen Sie jährlich: £750 pro Jahr im Voraus für jede Telefonnummer (2 Monate gratis). Kein Vertrag, jederzeit kündbar."),
+         "Danach [[price:month]] pro Telefonnummer und Monat. Oder zahlen Sie jährlich: [[price:year]] pro Jahr im Voraus für jede Telefonnummer (2 Monate gratis). Kein Vertrag, jederzeit kündbar."),
 )
 
 T["it"] = dict(
@@ -142,7 +142,7 @@ T["it"] = dict(
     help='Vi serve aiuto? Scrivete a <a href="mailto:hello@quickler.co">hello@quickler.co</a> oppure visitate il <a href="/pages/help/">Centro assistenza</a>.',
     menu=[("Come funziona", "Dal primo messaggio al rapporto firmato"),
           ("Funzionalità", "Tutto quello che fa Quickler"),
-          ("Prezzi e iscrizione", "14 giorni gratis, poi £75 per numero di telefono al mese"),
+          ("Prezzi e iscrizione", "14 giorni gratis, poi [[price:month]] per numero di telefono al mese"),
           ("Prima e dopo", "Il vostro sopralluogo: come il giorno e la notte"),
           ("Cambiare strumento", "Da carta, Word o SafetyCulture"),
           ("Sicurezza e dati", "Dove sono conservati i vostri rapporti e per quanto tempo"),
@@ -179,10 +179,10 @@ T["it"] = dict(
     faq=[("A chi si rivolge?", "Prima di tutto per consulenti di salute e sicurezza, ispettori e responsabili e consulenti interni di salute e sicurezza, compresi i valutatori del rischio incendio. Lo usano anche case di cura, asili nido, scuole e gestori di patrimoni immobiliari, imprese di pulizia e artigiani."),
          ("Mi serve una nuova app?", "Avete WhatsApp? Non serve nessuna nuova app. Avete Telegram? Non serve nessuna nuova app. Nessuno dei due? È ora di unirsi ai più di 3 miliardi di persone su WhatsApp, o ai più di 1 miliardo su Telegram."),
          ("Quickler può usare il mio modello di rapporto?", "Sì. Inviate un rapporto finito in Word o PDF. Ogni nuovo rapporto torna con quell'impaginazione."),
-         ("Quanto costa?", "14 giorni gratis, senza carta. Poi £75 per numero di telefono al mese. Oppure pagate all'anno: £750 all'anno in anticipo per ogni numero di telefono (2 mesi gratis). Account dashboard gratuiti illimitati. Nessun contratto, disdite quando volete. Gli account a pagamento non hanno limiti."),
+         ("Quanto costa?", "14 giorni gratis, senza carta. Poi [[price:month]] per numero di telefono al mese. Oppure pagate all'anno: [[price:year]] all'anno in anticipo per ogni numero di telefono (2 mesi gratis). Account dashboard gratuiti illimitati. Nessun contratto, disdite quando volete. Gli account a pagamento non hanno limiti."),
          ("Devo ancora firmare il rapporto?", "Sì. Quickler lo scrive. Voi lo leggete, cambiate le parole che volete e lo firmate come avete sempre fatto.")],
     end=("Provatelo al prossimo sopralluogo.", "14 giorni gratis, con tutte le funzioni attive. Nessuna carta necessaria. Provatelo prima da soli e aggiungete il vostro team più avanti.", "Provate Quickler gratis per 14 giorni",
-         "Poi £75 per numero di telefono al mese. Oppure pagate all'anno: £750 all'anno in anticipo per ogni numero di telefono (2 mesi gratis). Nessun contratto, disdite quando volete."),
+         "Poi [[price:month]] per numero di telefono al mese. Oppure pagate all'anno: [[price:year]] all'anno in anticipo per ogni numero di telefono (2 mesi gratis). Nessun contratto, disdite quando volete."),
 )
 
 T["es"] = dict(
@@ -202,7 +202,7 @@ T["es"] = dict(
     help='¿Necesita ayuda? Escriba a <a href="mailto:hello@quickler.co">hello@quickler.co</a> o visite el <a href="/pages/help/">Centro de ayuda</a>.',
     menu=[("Cómo funciona", "Del primer mensaje al informe firmado"),
           ("Funciones", "Todo lo que hace Quickler"),
-          ("Precios y registro", "14 días gratis, luego £75 por número de teléfono al mes"),
+          ("Precios y registro", "14 días gratis, luego [[price:month]] por número de teléfono al mes"),
           ("Antes y después", "Su visita, de la noche al día"),
           ("Cambiar de herramienta", "Del papel, Word o SafetyCulture"),
           ("Seguridad y datos", "Dónde se guardan sus informes y durante cuánto tiempo"),
@@ -239,10 +239,10 @@ T["es"] = dict(
     faq=[("¿A quién va dirigido?", "En primer lugar, a consultores de salud y seguridad, inspectores y responsables y asesores internos de salud y seguridad, incluidos los evaluadores del riesgo de incendio. También lo usan residencias, guarderías, colegios y gestores de inmuebles, empresas de limpieza y profesionales de oficios."),
          ("¿Necesito una aplicación nueva?", "¿Tiene WhatsApp? No hace falta ninguna aplicación nueva. ¿Tiene Telegram? No hace falta ninguna aplicación nueva. ¿Ninguna de las dos? Es hora de unirse a los más de 3000 millones de personas en WhatsApp, o a los más de 1000 millones en Telegram."),
          ("¿Puede usar mi propia plantilla de informe?", "Sí. Envíe un informe terminado en Word o PDF. Cada informe nuevo vuelve con ese formato."),
-         ("¿Cuánto cuesta?", "14 días gratis, sin tarjeta. Después, £75 por número de teléfono al mes. O pague al año: £750 al año por adelantado por cada número de teléfono (2 meses gratis). Cuentas de panel gratuitas e ilimitadas. Sin contrato, cancele cuando quiera. Las cuentas de pago no tienen límites."),
+         ("¿Cuánto cuesta?", "14 días gratis, sin tarjeta. Después, [[price:month]] por número de teléfono al mes. O pague al año: [[price:year]] al año por adelantado por cada número de teléfono (2 meses gratis). Cuentas de panel gratuitas e ilimitadas. Sin contrato, cancele cuando quiera. Las cuentas de pago no tienen límites."),
          ("¿Sigo firmando yo el informe?", "Sí. Quickler lo redacta. Usted lo lee, cambia las palabras que quiera y lo firma como siempre.")],
     end=("Pruébelo en su próxima visita.", "14 días gratis, con todo desbloqueado. No hace falta tarjeta. Pruébelo primero usted solo y añada a su equipo más tarde.", "Pruebe Quickler gratis durante 14 días",
-         "Después, £75 por número de teléfono al mes. O pague al año: £750 al año por adelantado por cada número de teléfono (2 meses gratis). Sin contrato, cancele cuando quiera."),
+         "Después, [[price:month]] por número de teléfono al mes. O pague al año: [[price:year]] al año por adelantado por cada número de teléfono (2 meses gratis). Sin contrato, cancele cuando quiera."),
 )
 
 T["pt"] = dict(
@@ -262,7 +262,7 @@ T["pt"] = dict(
     help='Precisa de ajuda? Escreva para <a href="mailto:hello@quickler.co">hello@quickler.co</a> ou consulte a <a href="/pages/help/">página de ajuda</a>.',
     menu=[("Como funciona", "Da primeira mensagem ao relatório assinado"),
           ("Funcionalidades", "Tudo o que o Quickler faz"),
-          ("Preços e inscrição", "14 dias grátis, depois £75 por número de telefone, por mês"),
+          ("Preços e inscrição", "14 dias grátis, depois [[price:month]] por número de telefone, por mês"),
           ("Antes e depois", "A sua visita, da água para o vinho"),
           ("Mudar para o Quickler", "A partir do papel, do Word ou do SafetyCulture"),
           ("Segurança e dados", "Onde ficam os seus relatórios e durante quanto tempo"),
@@ -299,10 +299,10 @@ T["pt"] = dict(
     faq=[("Para quem é?", "Em primeiro lugar, para consultores e inspetores de saúde e segurança e para responsáveis e técnicos internos de saúde e segurança, incluindo avaliadores de risco de incêndio. Também é usado em lares, creches, escolas e gestão de edifícios, empresas de limpeza e profissionais de obras e manutenção."),
          ("Preciso de uma aplicação nova?", "Tem WhatsApp? Não precisa de nenhuma aplicação nova. Tem Telegram? Não precisa de nenhuma aplicação nova. Não tem nenhum dos dois? Está na altura de se juntar aos mais de 3 mil milhões de pessoas no WhatsApp, ou aos mais de mil milhões no Telegram."),
          ("Pode usar o meu próprio modelo de relatório?", "Sim. Envie um relatório concluído em Word ou PDF. Cada novo relatório volta nesse formato."),
-         ("Quanto custa?", "14 dias grátis, sem cartão. Depois £75 por número de telefone, por mês. Ou pague por ano: £750 por ano, pagos adiantadamente, por cada número de telefone (2 meses grátis). Contas de painel gratuitas e ilimitadas. Sem contrato, cancele quando quiser. As contas pagas não têm limites."),
+         ("Quanto custa?", "14 dias grátis, sem cartão. Depois [[price:month]] por número de telefone, por mês. Ou pague por ano: [[price:year]] por ano, pagos adiantadamente, por cada número de telefone (2 meses grátis). Contas de painel gratuitas e ilimitadas. Sem contrato, cancele quando quiser. As contas pagas não têm limites."),
          ("Continuo a assinar o relatório?", "Sim. O Quickler redige-o. Depois, lê-o, altera as palavras que quiser e assina-o como sempre fez.")],
     end=("Experimente na sua próxima visita.", "14 dias grátis, com tudo desbloqueado. Não precisa de cartão. Experimente primeiro sozinho e junte a sua equipa mais tarde.", "Experimente o Quickler grátis durante 14 dias",
-         "Depois £75 por número de telefone, por mês. Ou pague por ano: £750 por ano, pagos adiantadamente, por cada número de telefone (2 meses grátis). Sem contrato, cancele quando quiser."),
+         "Depois [[price:month]] por número de telefone, por mês. Ou pague por ano: [[price:year]] por ano, pagos adiantadamente, por cada número de telefone (2 meses grátis). Sem contrato, cancele quando quiser."),
 )
 
 T["nl"] = dict(
@@ -322,7 +322,7 @@ T["nl"] = dict(
     help='Hulp nodig? Mail <a href="mailto:hello@quickler.co">hello@quickler.co</a> of bekijk de <a href="/pages/help/">hulppagina</a>.',
     menu=[("Hoe het werkt", "Van het eerste bericht tot het ondertekende rapport"),
           ("Functies", "Alles wat Quickler doet"),
-          ("Prijzen en aanmelden", "14 dagen gratis, daarna £75 per telefoonnummer per maand"),
+          ("Prijzen en aanmelden", "14 dagen gratis, daarna [[price:month]] per telefoonnummer per maand"),
           ("Voor en na", "Uw locatiebezoek: een wereld van verschil"),
           ("Overstappen", "Van papier, Word of SafetyCulture"),
           ("Beveiliging en gegevens", "Waar uw rapporten worden bewaard, en hoe lang"),
@@ -359,10 +359,10 @@ T["nl"] = dict(
     faq=[("Voor wie is Quickler?", "In de eerste plaats voor arbo- en veiligheidsadviseurs en inspecteurs, en voor interne arbomanagers en -adviseurs, waaronder brandrisicobeoordelaars. Het wordt ook gebruikt door zorginstellingen, kinderdagverblijven, scholen en vastgoedbeheerders, schoonmaakbedrijven en vakmensen."),
          ("Heb ik een nieuwe app nodig?", "Heeft u WhatsApp? Dan heeft u geen nieuwe app nodig. Heeft u Telegram? Dan heeft u geen nieuwe app nodig. Geen van beide? Dan wordt het tijd om u aan te sluiten bij de ruim 3 miljard mensen op WhatsApp, of de ruim 1 miljard op Telegram."),
          ("Kan Quickler mijn eigen rapportsjabloon gebruiken?", "Ja. Stuur een afgerond rapport in Word of PDF. Elk nieuw rapport komt terug in die opmaak."),
-         ("Wat kost het?", "14 dagen gratis, zonder creditcard. Daarna £75 per telefoonnummer per maand. Of betaal per jaar: £750 per jaar vooruit, per telefoonnummer (2 maanden gratis). Onbeperkt aantal gratis dashboardaccounts. Geen contract, altijd opzegbaar. Betaalde accounts hebben geen beperkingen."),
+         ("Wat kost het?", "14 dagen gratis, zonder creditcard. Daarna [[price:month]] per telefoonnummer per maand. Of betaal per jaar: [[price:year]] per jaar vooruit, per telefoonnummer (2 maanden gratis). Onbeperkt aantal gratis dashboardaccounts. Geen contract, altijd opzegbaar. Betaalde accounts hebben geen beperkingen."),
          ("Onderteken ik het rapport nog zelf?", "Ja. Quickler schrijft het uit. U leest het, past elk woord aan dat u wilt en ondertekent het zoals altijd.")],
     end=("Probeer het bij uw volgende locatiebezoek.", "14 dagen gratis, met alle functies. Geen creditcard nodig. Probeer het eerst zelf en voeg uw team later toe.", "Probeer Quickler 14 dagen gratis",
-         "Daarna £75 per telefoonnummer per maand. Of betaal per jaar: £750 per jaar vooruit, per telefoonnummer (2 maanden gratis). Geen contract, altijd opzegbaar."),
+         "Daarna [[price:month]] per telefoonnummer per maand. Of betaal per jaar: [[price:year]] per jaar vooruit, per telefoonnummer (2 maanden gratis). Geen contract, altijd opzegbaar."),
 )
 
 T["pl"] = dict(
@@ -382,7 +382,7 @@ T["pl"] = dict(
     help='Potrzebujesz pomocy? Napisz na <a href="mailto:hello@quickler.co">hello@quickler.co</a> lub zajrzyj do <a href="/pages/help/">centrum pomocy</a>.',
     menu=[("Jak to działa", "Od pierwszej wiadomości do podpisanego raportu"),
           ("Funkcje", "Wszystko, co robi Quickler"),
-          ("Cennik i rejestracja", "14 dni za darmo, potem £75 miesięcznie za numer telefonu"),
+          ("Cennik i rejestracja", "14 dni za darmo, potem [[price:month]] miesięcznie za numer telefonu"),
           ("Przed i po", "Twoja wizyta na miejscu: niebo a ziemia"),
           ("Przejście na Quickler", "Z papieru, Worda lub SafetyCulture"),
           ("Bezpieczeństwo i dane", "Gdzie przechowujemy Twoje raporty i jak długo"),
@@ -419,10 +419,10 @@ T["pl"] = dict(
     faq=[("Dla kogo jest Quickler?", "Przede wszystkim dla konsultantów i inspektorów BHP oraz wewnętrznych specjalistów i kierowników BHP, w tym osób oceniających ryzyko pożarowe. Korzystają z niego także domy opieki, żłobki, szkoły i zarządcy nieruchomości, firmy sprzątające i fachowcy."),
          ("Czy potrzebuję nowej aplikacji?", "Masz WhatsApp? Nie potrzebujesz nowej aplikacji. Masz Telegram? Nie potrzebujesz nowej aplikacji. Nie masz żadnej z nich? Czas dołączyć do ponad 3 miliardów użytkowników WhatsApp albo ponad miliarda użytkowników Telegrama."),
          ("Czy Quickler może korzystać z mojego własnego wzoru raportu?", "Tak. Wyślij gotowy raport w Wordzie lub PDF. Każdy nowy raport wróci w tym układzie."),
-         ("Ile to kosztuje?", "14 dni za darmo, bez karty. Potem £75 miesięcznie za numer telefonu. Albo płać rocznie: £750 z góry za rok, za każdy numer telefonu (2 miesiące gratis). Nieograniczona liczba bezpłatnych kont w panelu. Bez umowy, możesz zrezygnować w każdej chwili. Konta płatne nie mają limitów."),
+         ("Ile to kosztuje?", "14 dni za darmo, bez karty. Potem [[price:month]] miesięcznie za numer telefonu. Albo płać rocznie: [[price:year]] z góry za rok, za każdy numer telefonu (2 miesiące gratis). Nieograniczona liczba bezpłatnych kont w panelu. Bez umowy, możesz zrezygnować w każdej chwili. Konta płatne nie mają limitów."),
          ("Czy raport nadal podpisuję ja?", "Tak. Quickler go pisze. Ty go czytasz, zmieniasz dowolne słowa i podpisujesz jak zawsze.")],
     end=("Wypróbuj przy następnej wizycie.", "14 dni za darmo, wszystkie funkcje odblokowane. Karta nie jest potrzebna. Najpierw wypróbuj w pojedynkę, a zespół dodaj później.", "Wypróbuj Quickler za darmo przez 14 dni",
-         "Potem £75 miesięcznie za numer telefonu. Albo płać rocznie: £750 z góry za rok, za każdy numer telefonu (2 miesiące gratis). Bez umowy, możesz zrezygnować w każdej chwili."),
+         "Potem [[price:month]] miesięcznie za numer telefonu. Albo płać rocznie: [[price:year]] z góry za rok, za każdy numer telefonu (2 miesiące gratis). Bez umowy, możesz zrezygnować w każdej chwili."),
 )
 
 T["ro"] = dict(
@@ -442,7 +442,7 @@ T["ro"] = dict(
     help='Aveți nevoie de ajutor? Scrieți la <a href="mailto:hello@quickler.co">hello@quickler.co</a> sau consultați <a href="/pages/help/">centrul de ajutor</a>.',
     menu=[("Cum funcționează", "De la primul mesaj la raportul semnat"),
           ("Funcționalități", "Tot ce face Quickler"),
-          ("Prețuri și creare cont", "14 zile gratuit, apoi £75 pe număr de telefon pe lună"),
+          ("Prețuri și creare cont", "14 zile gratuit, apoi [[price:month]] pe număr de telefon pe lună"),
           ("Înainte și după", "Vizita pe teren: diferența ca de la cer la pământ"),
           ("Trecerea la Quickler", "De la hârtie, Word sau SafetyCulture"),
           ("Securitate și date", "Unde sunt păstrate rapoartele dumneavoastră și cât timp"),
@@ -479,10 +479,10 @@ T["ro"] = dict(
     faq=[("Cui se adresează?", "În primul rând consultanților și inspectorilor SSM, precum și responsabililor și consilierilor SSM interni, inclusiv evaluatorilor riscului de incendiu. Este folosit și de cămine de îngrijire, creșe, școli și administratori de clădiri, firme de curățenie și meseriași."),
          ("Am nevoie de o aplicație nouă?", "Aveți WhatsApp? Nu aveți nevoie de nicio aplicație nouă. Aveți Telegram? Nu aveți nevoie de nicio aplicație nouă. Nu aveți niciuna? E momentul să vă alăturați celor peste 3 miliarde de oameni de pe WhatsApp sau celor peste 1 miliard de pe Telegram."),
          ("Poate Quickler folosi propriul meu model de raport?", "Da. Trimiteți un raport finalizat în Word sau PDF. Fiecare raport nou revine în acel format."),
-         ("Cât costă?", "14 zile gratuit, fără card. Apoi £75 pe număr de telefon pe lună. Sau plătiți anual: £750 pe an, în avans, pentru fiecare număr de telefon (2 luni gratuite). Conturi gratuite nelimitate pentru tabloul de bord. Fără contract, puteți renunța oricând. Conturile plătite nu au limite."),
+         ("Cât costă?", "14 zile gratuit, fără card. Apoi [[price:month]] pe număr de telefon pe lună. Sau plătiți anual: [[price:year]] pe an, în avans, pentru fiecare număr de telefon (2 luni gratuite). Conturi gratuite nelimitate pentru tabloul de bord. Fără contract, puteți renunța oricând. Conturile plătite nu au limite."),
          ("Semnez în continuare eu raportul?", "Da. Quickler îl redactează. Dumneavoastră îl citiți, schimbați orice cuvânt doriți și îl semnați ca întotdeauna.")],
     end=("Încercați-l la următoarea vizită.", "14 zile gratuit, cu toate funcțiile deblocate. Nu aveți nevoie de card. Încercați-l mai întâi pe cont propriu și adăugați echipa mai târziu.", "Încercați Quickler gratuit timp de 14 zile",
-         "Apoi £75 pe număr de telefon pe lună. Sau plătiți anual: £750 pe an, în avans, pentru fiecare număr de telefon (2 luni gratuite). Fără contract, puteți renunța oricând."),
+         "Apoi [[price:month]] pe număr de telefon pe lună. Sau plătiți anual: [[price:year]] pe an, în avans, pentru fiecare număr de telefon (2 luni gratuite). Fără contract, puteți renunța oricând."),
 )
 
 T["cs"] = dict(
@@ -502,7 +502,7 @@ T["cs"] = dict(
     help='Potřebujete pomoc? Napište na <a href="mailto:hello@quickler.co">hello@quickler.co</a> nebo si projděte <a href="/pages/help/">nápovědu</a>.',
     menu=[("Jak to funguje", "Od prvního vzkazu po podepsanou zprávu"),
           ("Funkce", "Vše, co Quickler umí"),
-          ("Ceny a registrace", "14 dní zdarma, poté £75 za telefonní číslo měsíčně"),
+          ("Ceny a registrace", "14 dní zdarma, poté [[price:month]] za telefonní číslo měsíčně"),
           ("Před a po", "Vaše obchůzka: rozdíl jako den a noc"),
           ("Přechod na Quickler", "Z papíru, Wordu nebo SafetyCulture"),
           ("Zabezpečení a data", "Kde jsou vaše zprávy uloženy a jak dlouho"),
@@ -539,10 +539,10 @@ T["cs"] = dict(
     faq=[("Pro koho je Quickler určen?", "V první řadě pro konzultanty a inspektory BOZP a pro interní manažery a poradce BOZP, včetně posuzovatelů požárního rizika. Používají ho také pečovatelské domovy, jesle a školky, školy a správci nemovitostí, úklidové firmy a řemeslníci."),
          ("Potřebuji novou aplikaci?", "Máte WhatsApp? Žádnou novou aplikaci nepotřebujete. Máte Telegram? Žádnou novou aplikaci nepotřebujete. Nemáte ani jedno? Je čas přidat se k více než 3 miliardám lidí na WhatsAppu nebo k více než 1 miliardě na Telegramu."),
          ("Může Quickler použít moji vlastní šablonu zprávy?", "Ano. Pošlete hotovou zprávu ve Wordu nebo PDF. Každá nová zpráva se vrátí v tomto formátu."),
-         ("Kolik to stojí?", "14 dní zdarma, bez karty. Poté £75 za telefonní číslo měsíčně. Nebo plaťte ročně: £750 ročně předem za každé telefonní číslo (2 měsíce zdarma). Neomezený počet bezplatných účtů na přehledovém panelu. Žádná smlouva, zrušit můžete kdykoli. Placené účty nemají žádné limity."),
+         ("Kolik to stojí?", "14 dní zdarma, bez karty. Poté [[price:month]] za telefonní číslo měsíčně. Nebo plaťte ročně: [[price:year]] ročně předem za každé telefonní číslo (2 měsíce zdarma). Neomezený počet bezplatných účtů na přehledovém panelu. Žádná smlouva, zrušit můžete kdykoli. Placené účty nemají žádné limity."),
          ("Podepisuji zprávu i nadále já?", "Ano. Quickler ji sepíše. Vy si ji přečtete, změníte jakékoli slovo a podepíšete ji jako vždy.")],
     end=("Vyzkoušejte ho při příští obchůzce.", "14 dní zdarma, vše odemčeno. Karta není potřeba. Nejdřív to zkuste sami a tým přidejte později.", "Vyzkoušejte Quickler zdarma na 14 dní",
-         "Poté £75 za telefonní číslo měsíčně. Nebo plaťte ročně: £750 ročně předem za každé telefonní číslo (2 měsíce zdarma). Žádná smlouva, zrušit můžete kdykoli."),
+         "Poté [[price:month]] za telefonní číslo měsíčně. Nebo plaťte ročně: [[price:year]] ročně předem za každé telefonní číslo (2 měsíce zdarma). Žádná smlouva, zrušit můžete kdykoli."),
 )
 
 T["sv"] = dict(
@@ -562,7 +562,7 @@ T["sv"] = dict(
     help='Behöver du hjälp? Skriv till <a href="mailto:hello@quickler.co">hello@quickler.co</a> eller se <a href="/pages/help/">hjälpsidan</a>.',
     menu=[("Så fungerar det", "Från första meddelandet till signerad rapport"),
           ("Funktioner", "Allt Quickler kan göra"),
-          ("Priser och registrering", "14 dagar gratis, därefter £75 per telefonnummer och månad"),
+          ("Priser och registrering", "14 dagar gratis, därefter [[price:month]] per telefonnummer och månad"),
           ("Före och efter", "Ditt platsbesök: skillnad som natt och dag"),
           ("Byta till Quickler", "Från papper, Word eller SafetyCulture"),
           ("Säkerhet och data", "Var dina rapporter lagras och hur länge"),
@@ -599,10 +599,10 @@ T["sv"] = dict(
     faq=[("Vem passar Quickler för?", "I första hand arbetsmiljökonsulter och inspektörer samt interna arbetsmiljöansvariga och rådgivare, inklusive brandriskbedömare. Det används också av vårdboenden, förskolor, skolor och fastighetsförvaltare, städföretag och hantverkare."),
          ("Behöver jag en ny app?", "Har du WhatsApp? Då behöver du ingen ny app. Har du Telegram? Då behöver du ingen ny app. Ingen av dem? Då är det dags att ansluta dig till de över 3 miljarder som använder WhatsApp, eller de över 1 miljard på Telegram."),
          ("Kan Quickler använda min egen rapportmall?", "Ja. Skicka en färdig rapport i Word eller PDF. Varje ny rapport kommer tillbaka i det formatet."),
-         ("Vad kostar det?", "14 dagar gratis, inget kort. Därefter £75 per telefonnummer och månad. Eller betala per år: £750 per år i förskott för varje telefonnummer (2 månader gratis). Obegränsat antal gratis konton i panelen. Ingen bindningstid, säg upp när du vill. Betalkonton har inga begränsningar."),
+         ("Vad kostar det?", "14 dagar gratis, inget kort. Därefter [[price:month]] per telefonnummer och månad. Eller betala per år: [[price:year]] per år i förskott för varje telefonnummer (2 månader gratis). Obegränsat antal gratis konton i panelen. Ingen bindningstid, säg upp när du vill. Betalkonton har inga begränsningar."),
          ("Skriver jag fortfarande under rapporten?", "Ja. Quickler skriver den. Du läser den, ändrar vilka ord du vill och skriver under som vanligt.")],
     end=("Testa vid ditt nästa platsbesök.", "14 dagar gratis, med allt upplåst. Inget kort behövs. Testa själv först och lägg till ditt team senare.", "Testa Quickler gratis i 14 dagar",
-         "Därefter £75 per telefonnummer och månad. Eller betala per år: £750 per år i förskott för varje telefonnummer (2 månader gratis). Ingen bindningstid, säg upp när du vill."),
+         "Därefter [[price:month]] per telefonnummer och månad. Eller betala per år: [[price:year]] per år i förskott för varje telefonnummer (2 månader gratis). Ingen bindningstid, säg upp när du vill."),
 )
 
 T["el"] = dict(
@@ -622,7 +622,7 @@ T["el"] = dict(
     help='Χρειάζεστε βοήθεια; Γράψτε στο <a href="mailto:hello@quickler.co">hello@quickler.co</a> ή δείτε το <a href="/pages/help/">Κέντρο βοήθειας</a>.',
     menu=[("Πώς λειτουργεί", "Από το πρώτο μήνυμα μέχρι την υπογεγραμμένη αναφορά"),
           ("Λειτουργίες", "Όλα όσα κάνει το Quickler"),
-          ("Τιμές και εγγραφή", "14 ημέρες δωρεάν, μετά £75 ανά αριθμό τηλεφώνου τον μήνα"),
+          ("Τιμές και εγγραφή", "14 ημέρες δωρεάν, μετά [[price:month]] ανά αριθμό τηλεφώνου τον μήνα"),
           ("Πριν και μετά", "Η επίσκεψή σας: διαφορά μέρας με νύχτα"),
           ("Η μετάβαση", "Από χαρτί, Word ή SafetyCulture"),
           ("Ασφάλεια και δεδομένα", "Πού αποθηκεύονται οι αναφορές σας και για πόσο καιρό"),
@@ -659,10 +659,10 @@ T["el"] = dict(
     faq=[("Για ποιον είναι;", "Πρώτα απ' όλα για συμβούλους υγείας και ασφάλειας, επιθεωρητές και εσωτερικούς υπευθύνους και συμβούλους υγείας και ασφάλειας, μεταξύ αυτών και αξιολογητές κινδύνου πυρκαγιάς. Το χρησιμοποιούν επίσης μονάδες φροντίδας ηλικιωμένων, παιδικοί σταθμοί, σχολεία και διαχειριστές ακινήτων, εταιρείες καθαρισμού και τεχνίτες."),
          ("Χρειάζομαι νέα εφαρμογή;", "Έχετε WhatsApp; Δεν χρειάζεστε καμία νέα εφαρμογή. Έχετε Telegram; Δεν χρειάζεστε καμία νέα εφαρμογή. Κανένα από τα δύο; Ήρθε η ώρα να ενταχθείτε στους πάνω από 3 δισεκατομμύρια ανθρώπους στο WhatsApp ή στους πάνω από 1 δισεκατομμύριο στο Telegram."),
          ("Μπορεί να χρησιμοποιήσει το δικό μου πρότυπο αναφοράς;", "Ναι. Στείλτε μια ολοκληρωμένη αναφορά σε Word ή PDF. Κάθε νέα αναφορά βγαίνει σε αυτή τη διάταξη."),
-         ("Πόσο κοστίζει;", "14 ημέρες δωρεάν, χωρίς κάρτα. Μετά £75 ανά αριθμό τηλεφώνου τον μήνα. Ή πληρώστε ετησίως: £750 τον χρόνο προκαταβολικά για κάθε αριθμό τηλεφώνου (2 μήνες δωρεάν). Δωρεάν και απεριόριστοι λογαριασμοί πίνακα ελέγχου. Χωρίς συμβόλαιο, ακυρώστε όποτε θέλετε. Οι επί πληρωμή λογαριασμοί δεν έχουν όρια."),
+         ("Πόσο κοστίζει;", "14 ημέρες δωρεάν, χωρίς κάρτα. Μετά [[price:month]] ανά αριθμό τηλεφώνου τον μήνα. Ή πληρώστε ετησίως: [[price:year]] τον χρόνο προκαταβολικά για κάθε αριθμό τηλεφώνου (2 μήνες δωρεάν). Δωρεάν και απεριόριστοι λογαριασμοί πίνακα ελέγχου. Χωρίς συμβόλαιο, ακυρώστε όποτε θέλετε. Οι επί πληρωμή λογαριασμοί δεν έχουν όρια."),
          ("Υπογράφω ακόμη εγώ την αναφορά;", "Ναι. Το Quickler τη γράφει. Εσείς τη διαβάζετε, αλλάζετε όποια λέξη θέλετε και την υπογράφετε όπως πάντα.")],
     end=("Δοκιμάστε το στην επόμενη επίσκεψή σας.", "14 ημέρες δωρεάν, με όλα ξεκλείδωτα. Δεν χρειάζεται κάρτα. Δοκιμάστε το πρώτα μόνοι σας και προσθέστε την ομάδα σας αργότερα.", "Δοκιμάστε το Quickler δωρεάν για 14 ημέρες",
-         "Μετά £75 ανά αριθμό τηλεφώνου τον μήνα. Ή πληρώστε ετησίως: £750 τον χρόνο προκαταβολικά για κάθε αριθμό τηλεφώνου (2 μήνες δωρεάν). Χωρίς συμβόλαιο, ακυρώστε όποτε θέλετε."),
+         "Μετά [[price:month]] ανά αριθμό τηλεφώνου τον μήνα. Ή πληρώστε ετησίως: [[price:year]] τον χρόνο προκαταβολικά για κάθε αριθμό τηλεφώνου (2 μήνες δωρεάν). Χωρίς συμβόλαιο, ακυρώστε όποτε θέλετε."),
 )
 
 T["hu"] = dict(
@@ -682,7 +682,7 @@ T["hu"] = dict(
     help='Segítségre van szüksége? Írjon a <a href="mailto:hello@quickler.co">hello@quickler.co</a> címre, vagy nézze meg a <a href="/pages/help/">Súgót</a>.',
     menu=[("Hogyan működik", "Az első üzenettől az aláírt jelentésig"),
           ("Funkciók", "Minden, amit a Quickler tud"),
-          ("Árak és regisztráció", "14 nap ingyen, utána £75 telefonszámonként havonta"),
+          ("Árak és regisztráció", "14 nap ingyen, utána [[price:month]] telefonszámonként havonta"),
           ("Előtte és utána", "A bejárás: ég és föld a különbség"),
           ("Az átállás", "Papírról, Wordről vagy a SafetyCulture-ről"),
           ("Biztonság és adatok", "Hol tároljuk a jelentéseit, és meddig"),
@@ -719,10 +719,10 @@ T["hu"] = dict(
     faq=[("Kinek szól?", "Elsősorban munkavédelmi tanácsadóknak, ellenőröknek, valamint házon belüli munkavédelmi vezetőknek és tanácsadóknak, köztük tűzvédelmi kockázatértékelőknek. Használják idősotthonok, bölcsődék, iskolák és ingatlankezelők, takarítócégek és szakiparosok is."),
          ("Kell hozzá új alkalmazás?", "Van WhatsAppja? Nincs szükség új alkalmazásra. Van Telegramja? Nincs szükség új alkalmazásra. Egyik sincs? Ideje csatlakoznia a WhatsApp több mint 3 milliárd, vagy a Telegram több mint 1 milliárd felhasználójához."),
          ("Használható a saját jelentéssablonom?", "Igen. Küldjön egy kész jelentést Wordben vagy PDF-ben. Minden új jelentés ebben az elrendezésben készül el."),
-         ("Mennyibe kerül?", "14 nap ingyen, bankkártya nélkül. Utána £75 telefonszámonként havonta. Vagy fizessen inkább évente: £750 évente, előre, telefonszámonként (2 hónap ingyen). Ingyenes, korlátlan számú vezérlőpult-fiók. Nincs szerződés, bármikor lemondhatja. A fizetős fiókokra nincsenek korlátok."),
+         ("Mennyibe kerül?", "14 nap ingyen, bankkártya nélkül. Utána [[price:month]] telefonszámonként havonta. Vagy fizessen inkább évente: [[price:year]] évente, előre, telefonszámonként (2 hónap ingyen). Ingyenes, korlátlan számú vezérlőpult-fiók. Nincs szerződés, bármikor lemondhatja. A fizetős fiókokra nincsenek korlátok."),
          ("Továbbra is én írom alá a jelentést?", "Igen. A Quickler megírja. Ön elolvassa, átír benne bármit, amit szeretne, és aláírja, mint mindig.")],
     end=("Próbálja ki a következő bejárásán.", "14 nap ingyen, minden funkció elérhető. Nincs szükség bankkártyára. Próbálja ki először egyedül, és a csapatát vonja be később.", "Próbálja ki a Quicklert 14 napig ingyen",
-         "Utána £75 telefonszámonként havonta. Vagy fizessen inkább évente: £750 évente, előre, telefonszámonként (2 hónap ingyen). Nincs szerződés, bármikor lemondhatja."),
+         "Utána [[price:month]] telefonszámonként havonta. Vagy fizessen inkább évente: [[price:year]] évente, előre, telefonszámonként (2 hónap ingyen). Nincs szerződés, bármikor lemondhatja."),
 )
 
 T["da"] = dict(
@@ -742,7 +742,7 @@ T["da"] = dict(
     help='Brug for hjælp? Skriv til <a href="mailto:hello@quickler.co">hello@quickler.co</a>, eller se <a href="/pages/help/">hjælpecentret</a>.',
     menu=[("Sådan virker det", "Fra den første besked til den underskrevne rapport"),
           ("Funktioner", "Alt, hvad Quickler kan"),
-          ("Priser og tilmelding", "14 dage gratis, derefter £75 pr. telefonnummer om måneden"),
+          ("Priser og tilmelding", "14 dage gratis, derefter [[price:month]] pr. telefonnummer om måneden"),
           ("Før og efter", "Din runde: forskellen er som nat og dag"),
           ("Skift til Quickler", "Fra papir, Word eller SafetyCulture"),
           ("Sikkerhed og data", "Hvor dine rapporter ligger, og hvor længe"),
@@ -779,10 +779,10 @@ T["da"] = dict(
     faq=[("Hvem er det til?", "Først og fremmest arbejdsmiljørådgivere, inspektører og interne arbejdsmiljøansvarlige og -rådgivere, herunder brandrisikovurderere. Det bruges også af plejehjem, vuggestuer, skoler og ejendomme, rengøringsfirmaer og håndværkere."),
          ("Skal jeg have en ny app?", "Har du WhatsApp? Så skal du ikke bruge nogen ny app. Har du Telegram? Så skal du ikke bruge nogen ny app. Ingen af dem? Så er det på tide at slutte dig til de over 3 milliarder mennesker på WhatsApp eller de over 1 milliard på Telegram."),
          ("Kan den bruge min egen rapportskabelon?", "Ja. Send en færdig rapport i Word eller PDF. Hver ny rapport kommer tilbage i det layout."),
-         ("Hvad koster det?", "14 dage gratis, uden kort. Derefter £75 pr. telefonnummer om måneden. Eller betal årligt i stedet: £750 om året forud for hvert telefonnummer (2 måneder gratis). Ubegrænsede gratis konti til dashboardet. Ingen binding, opsig når som helst. Betalte konti har ingen begrænsninger."),
+         ("Hvad koster det?", "14 dage gratis, uden kort. Derefter [[price:month]] pr. telefonnummer om måneden. Eller betal årligt i stedet: [[price:year]] om året forud for hvert telefonnummer (2 måneder gratis). Ubegrænsede gratis konti til dashboardet. Ingen binding, opsig når som helst. Betalte konti har ingen begrænsninger."),
          ("Underskriver jeg stadig rapporten?", "Ja. Quickler skriver den. Du læser den, ændrer de ord, du vil, og underskriver den, som du plejer.")],
     end=("Prøv det på din næste runde.", "14 dage gratis, med alt låst op. Intet kort kræves. Prøv det først selv, og tag dit team med senere.", "Prøv Quickler gratis i 14 dage",
-         "Derefter £75 pr. telefonnummer om måneden. Eller betal årligt i stedet: £750 om året forud for hvert telefonnummer (2 måneder gratis). Ingen binding, opsig når som helst."),
+         "Derefter [[price:month]] pr. telefonnummer om måneden. Eller betal årligt i stedet: [[price:year]] om året forud for hvert telefonnummer (2 måneder gratis). Ingen binding, opsig når som helst."),
 )
 
 T["fi"] = dict(
@@ -802,7 +802,7 @@ T["fi"] = dict(
     help='Tarvitsetko apua? Kirjoita osoitteeseen <a href="mailto:hello@quickler.co">hello@quickler.co</a> tai katso <a href="/pages/help/">ohjekeskus</a>.',
     menu=[("Näin se toimii", "Ensimmäisestä viestistä allekirjoitettuun raporttiin"),
           ("Ominaisuudet", "Kaikki, mitä Quickler tekee"),
-          ("Hinnat ja rekisteröityminen", "14 päivää ilmaiseksi, sen jälkeen £75 puhelinnumeroa kohden kuukaudessa"),
+          ("Hinnat ja rekisteröityminen", "14 päivää ilmaiseksi, sen jälkeen [[price:month]] puhelinnumeroa kohden kuukaudessa"),
           ("Ennen ja jälkeen", "Tarkastuskäyntisi: ero kuin yöllä ja päivällä"),
           ("Siirtyminen", "Paperista, Wordista tai SafetyCulturesta"),
           ("Turvallisuus ja tiedot", "Missä raporttisi säilytetään ja kuinka kauan"),
@@ -839,10 +839,10 @@ T["fi"] = dict(
     faq=[("Kenelle tämä on tarkoitettu?", "Ensisijaisesti työturvallisuuskonsulteille, tarkastajille sekä yritysten omille työturvallisuuspäälliköille ja -asiantuntijoille, myös paloriskien arvioijille. Sitä käyttävät myös hoivakodit, päiväkodit, koulut ja kiinteistöt, siivousyritykset ja eri alojen ammattilaiset."),
          ("Tarvitsenko uuden sovelluksen?", "Onko sinulla WhatsApp? Uutta sovellusta ei tarvita. Onko sinulla Telegram? Uutta sovellusta ei tarvita. Ei kumpaakaan? On aika liittyä yli 3 miljardin WhatsApp-käyttäjän tai yli miljardin Telegram-käyttäjän joukkoon."),
          ("Voiko se käyttää omaa raporttipohjaani?", "Kyllä. Lähetä valmis raportti Word- tai PDF-muodossa. Jokainen uusi raportti tulee samassa asettelussa."),
-         ("Paljonko se maksaa?", "14 päivää ilmaiseksi, ei korttia. Sen jälkeen £75 puhelinnumeroa kohden kuukaudessa. Tai maksa vuosittain: £750 vuodessa etukäteen jokaisesta puhelinnumerosta (2 kuukautta ilmaiseksi). Rajattomasti ilmaisia hallintapaneelin tilejä. Ei sopimussidontaa, voit lopettaa milloin haluat. Maksullisilla tileillä ei ole rajoituksia."),
+         ("Paljonko se maksaa?", "14 päivää ilmaiseksi, ei korttia. Sen jälkeen [[price:month]] puhelinnumeroa kohden kuukaudessa. Tai maksa vuosittain: [[price:year]] vuodessa etukäteen jokaisesta puhelinnumerosta (2 kuukautta ilmaiseksi). Rajattomasti ilmaisia hallintapaneelin tilejä. Ei sopimussidontaa, voit lopettaa milloin haluat. Maksullisilla tileillä ei ole rajoituksia."),
          ("Allekirjoitanko raportin edelleen itse?", "Kyllä. Quickler kirjoittaa sen. Sinä luet sen, muutat haluamasi sanat ja allekirjoitat sen kuten ennenkin.")],
     end=("Kokeile sitä seuraavalla käynnilläsi.", "14 päivää ilmaiseksi, kaikki ominaisuudet käytössä. Korttia ei tarvita. Kokeile ensin yksin ja ota tiimisi mukaan myöhemmin.", "Kokeile Quickleriä ilmaiseksi 14 päivää",
-         "Sen jälkeen £75 puhelinnumeroa kohden kuukaudessa. Tai maksa vuosittain: £750 vuodessa etukäteen jokaisesta puhelinnumerosta (2 kuukautta ilmaiseksi). Ei sopimussidontaa, voit lopettaa milloin haluat."),
+         "Sen jälkeen [[price:month]] puhelinnumeroa kohden kuukaudessa. Tai maksa vuosittain: [[price:year]] vuodessa etukäteen jokaisesta puhelinnumerosta (2 kuukautta ilmaiseksi). Ei sopimussidontaa, voit lopettaa milloin haluat."),
 )
 
 T["sk"] = dict(
@@ -862,7 +862,7 @@ T["sk"] = dict(
     help='Potrebujete pomoc? Napíšte na <a href="mailto:hello@quickler.co">hello@quickler.co</a> alebo si pozrite <a href="/pages/help/">Centrum pomoci</a>.',
     menu=[("Ako to funguje", "Od prvej správy po podpísanú správu o inšpekcii"),
           ("Funkcie", "Všetko, čo Quickler robí"),
-          ("Ceny a registrácia", "14 dní zadarmo, potom £75 za telefónne číslo mesačne"),
+          ("Ceny a registrácia", "14 dní zadarmo, potom [[price:month]] za telefónne číslo mesačne"),
           ("Pred a po", "Vaša obhliadka: rozdiel ako deň a noc"),
           ("Prechod", "Z papiera, Wordu alebo SafetyCulture"),
           ("Bezpečnosť a údaje", "Kde sú vaše správy uložené a ako dlho"),
@@ -899,10 +899,10 @@ T["sk"] = dict(
     faq=[("Pre koho je určený?", "V prvom rade pre konzultantov bezpečnosti a ochrany zdravia pri práci, inšpektorov a interných zodpovedných pracovníkov a poradcov BOZP vrátane hodnotiteľov požiarneho rizika. Používajú ho aj domovy sociálnej starostlivosti, škôlky, školy a správcovia budov, upratovacie firmy a remeselníci."),
          ("Potrebujem novú aplikáciu?", "Máte WhatsApp? Nová aplikácia nie je potrebná. Máte Telegram? Nová aplikácia nie je potrebná. Nemáte ani jedno? Je čas pridať sa k viac ako 3 miliardám ľudí na WhatsAppe alebo k viac ako 1 miliarde na Telegrame."),
          ("Dokáže Quickler používať moju vlastnú šablónu správy?", "Áno. Pošlite hotovú správu vo Worde alebo PDF. Každá nová správa príde v rovnakom formáte."),
-         ("Koľko to stojí?", "14 dní zadarmo, bez karty. Potom £75 za telefónne číslo mesačne. Alebo plaťte ročne: £750 ročne vopred za každé telefónne číslo (2 mesiace zadarmo). Neobmedzené bezplatné účty na paneli. Bez záväzkov, zrušte kedykoľvek. Platené účty nemajú žiadne obmedzenia."),
+         ("Koľko to stojí?", "14 dní zadarmo, bez karty. Potom [[price:month]] za telefónne číslo mesačne. Alebo plaťte ročne: [[price:year]] ročne vopred za každé telefónne číslo (2 mesiace zadarmo). Neobmedzené bezplatné účty na paneli. Bez záväzkov, zrušte kedykoľvek. Platené účty nemajú žiadne obmedzenia."),
          ("Podpisujem správu aj naďalej ja?", "Áno. Quickler ju napíše. Vy si ju prečítate, zmeníte, ktorékoľvek slovo chcete, a podpíšete ju ako vždy.")],
     end=("Vyskúšajte ho pri ďalšej obhliadke.", "14 dní zadarmo, so všetkými funkciami. Karta nie je potrebná. Najprv to vyskúšajte sami a tím pridajte neskôr.", "Vyskúšajte Quickler na 14 dní zadarmo",
-         "Potom £75 za telefónne číslo mesačne. Alebo plaťte ročne: £750 ročne vopred za každé telefónne číslo (2 mesiace zadarmo). Bez záväzkov, zrušte kedykoľvek."),
+         "Potom [[price:month]] za telefónne číslo mesačne. Alebo plaťte ročne: [[price:year]] ročne vopred za každé telefónne číslo (2 mesiace zadarmo). Bez záväzkov, zrušte kedykoľvek."),
 )
 
 T["lt"] = dict(
@@ -922,7 +922,7 @@ T["lt"] = dict(
     help='Reikia pagalbos? Rašykite adresu <a href="mailto:hello@quickler.co">hello@quickler.co</a> arba apsilankykite <a href="/pages/help/">pagalbos centre</a>.',
     menu=[("Kaip tai veikia", "Nuo pirmos žinutės iki pasirašytos ataskaitos"),
           ("Funkcijos", "Viskas, ką gali Quickler"),
-          ("Kainos ir registracija", "14 dienų nemokamai, vėliau £75 už telefono numerį per mėnesį"),
+          ("Kainos ir registracija", "14 dienų nemokamai, vėliau [[price:month]] už telefono numerį per mėnesį"),
           ("Prieš ir po", "Jūsų apžiūra: skirtumas kaip diena ir naktis"),
           ("Perėjimas", "Iš popieriaus, Word ar SafetyCulture"),
           ("Sauga ir duomenys", "Kur saugomos Jūsų ataskaitos ir kiek laiko"),
@@ -959,10 +959,10 @@ T["lt"] = dict(
     faq=[("Kam tai skirta?", "Pirmiausia darbuotojų saugos ir sveikatos konsultantams, inspektoriams bei įmonių saugos ir sveikatos vadovams ir patarėjams, įskaitant gaisro rizikos vertintojus. Taip pat naudoja slaugos namai, vaikų darželiai, mokyklos ir nekilnojamojo turto valdytojai, valymo įmonės bei įvairių amatų specialistai."),
          ("Ar reikia naujos programėlės?", "Turite WhatsApp? Naujos programėlės nereikia. Turite Telegram? Naujos programėlės nereikia. Nei vieno, nei kito? Metas prisijungti prie daugiau nei 3 milijardų WhatsApp naudotojų arba daugiau nei milijardo Telegram naudotojų."),
          ("Ar galima naudoti mano ataskaitos šabloną?", "Taip. Atsiųskite baigtą ataskaitą Word arba PDF formatu. Kiekviena nauja ataskaita sugrįš tokiu pat formatu."),
-         ("Kiek tai kainuoja?", "14 dienų nemokamai, be kortelės. Vėliau £75 už telefono numerį per mėnesį. Arba mokėkite kasmet: £750 per metus iš anksto už kiekvieną telefono numerį (2 mėnesiai nemokamai). Valdymo skydelio paskyros nemokamos ir neribotos. Jokios sutarties, atsisakyti galite bet kada. Mokamos paskyros neturi apribojimų."),
+         ("Kiek tai kainuoja?", "14 dienų nemokamai, be kortelės. Vėliau [[price:month]] už telefono numerį per mėnesį. Arba mokėkite kasmet: [[price:year]] per metus iš anksto už kiekvieną telefono numerį (2 mėnesiai nemokamai). Valdymo skydelio paskyros nemokamos ir neribotos. Jokios sutarties, atsisakyti galite bet kada. Mokamos paskyros neturi apribojimų."),
          ("Ar vis tiek pasirašau ataskaitą?", "Taip. Quickler ją parašo. Jūs ją perskaitote, pakeičiate norimus žodžius ir pasirašote kaip visada.")],
     end=("Išbandykite per kitą apžiūrą.", "14 dienų nemokamai, su visomis funkcijomis. Kortelės nereikia. Pirmiausia išbandykite savarankiškai, o komandą pridėkite vėliau.", "Išbandykite Quickler nemokamai 14 dienų",
-         "Vėliau £75 už telefono numerį per mėnesį. Arba mokėkite kasmet: £750 per metus iš anksto už kiekvieną telefono numerį (2 mėnesiai nemokamai). Jokios sutarties, atsisakyti galite bet kada."),
+         "Vėliau [[price:month]] už telefono numerį per mėnesį. Arba mokėkite kasmet: [[price:year]] per metus iš anksto už kiekvieną telefono numerį (2 mėnesiai nemokamai). Jokios sutarties, atsisakyti galite bet kada."),
 )
 
 T["sl"] = dict(
@@ -982,7 +982,7 @@ T["sl"] = dict(
     help='Potrebujete pomoč? Pišite na <a href="mailto:hello@quickler.co">hello@quickler.co</a> ali obiščite <a href="/pages/help/">center za pomoč</a>.',
     menu=[("Kako deluje", "Od prvega sporočila do podpisanega poročila"),
           ("Funkcije", "Vse, kar zmore Quickler"),
-          ("Cene in registracija", "14 dni brezplačno, nato £75 na telefonsko številko na mesec"),
+          ("Cene in registracija", "14 dni brezplačno, nato [[price:month]] na telefonsko številko na mesec"),
           ("Prej in potem", "Vaš pregled: razlika kot noč in dan"),
           ("Prehod", "S papirja, iz Worda ali SafetyCulture"),
           ("Varnost in podatki", "Kje so shranjena vaša poročila in kako dolgo"),
@@ -1019,10 +1019,10 @@ T["sl"] = dict(
     faq=[("Komu je namenjeno?", "Predvsem svetovalcem za varnost in zdravje pri delu, inšpektorjem ter internim vodjem in svetovalcem za varnost in zdravje, vključno z ocenjevalci požarne ogroženosti. Uporabljajo ga tudi domovi za ostarele, vrtci, šole in upravljavci nepremičnin, čistilna podjetja in obrtniki."),
          ("Ali potrebujem novo aplikacijo?", "Imate WhatsApp? Nobene nove aplikacije ne potrebujete. Imate Telegram? Nobene nove aplikacije ne potrebujete. Nobenega od obeh? Čas je, da se pridružite več kot 3 milijardam ljudi v WhatsApp ali več kot milijardi v Telegram."),
          ("Ali lahko uporabi mojo predlogo poročila?", "Da. Pošljite dokončano poročilo v Wordu ali PDF-ju. Vsako novo poročilo se vrne v tej obliki."),
-         ("Koliko stane?", "14 dni brezplačno, brez kartice. Nato £75 na telefonsko številko na mesec. Ali plačajte letno: £750 na leto vnaprej za vsako telefonsko številko (2 meseca brezplačno). Računi za nadzorno ploščo so brezplačni in neomejeni. Brez pogodbe, odpoved kadar koli. Plačljivi računi nimajo omejitev."),
+         ("Koliko stane?", "14 dni brezplačno, brez kartice. Nato [[price:month]] na telefonsko številko na mesec. Ali plačajte letno: [[price:year]] na leto vnaprej za vsako telefonsko številko (2 meseca brezplačno). Računi za nadzorno ploščo so brezplačni in neomejeni. Brez pogodbe, odpoved kadar koli. Plačljivi računi nimajo omejitev."),
          ("Ali poročilo še vedno podpišem?", "Da. Quickler ga napiše. Vi ga preberete, spremenite besede, ki jih želite, in ga podpišete kot vedno.")],
     end=("Preizkusite ob naslednjem pregledu.", "14 dni brezplačno, z vsemi odklenjenimi funkcijami. Kartice ne potrebujete. Najprej preizkusite sami, ekipo dodajte pozneje.", "Preizkusite Quickler brezplačno 14 dni",
-         "Nato £75 na telefonsko številko na mesec. Ali plačajte letno: £750 na leto vnaprej za vsako telefonsko številko (2 meseca brezplačno). Brez pogodbe, odpoved kadar koli."),
+         "Nato [[price:month]] na telefonsko številko na mesec. Ali plačajte letno: [[price:year]] na leto vnaprej za vsako telefonsko številko (2 meseca brezplačno). Brez pogodbe, odpoved kadar koli."),
 )
 
 T["lv"] = dict(
@@ -1042,7 +1042,7 @@ T["lv"] = dict(
     help='Vajadzīga palīdzība? Rakstiet uz <a href="mailto:hello@quickler.co">hello@quickler.co</a> vai skatiet <a href="/pages/help/">palīdzības centru</a>.',
     menu=[("Kā tas darbojas", "No pirmās ziņas līdz parakstītai atskaitei"),
           ("Iespējas", "Viss, ko Quickler dara"),
-          ("Cenas un reģistrēšanās", "14 dienas bez maksas, pēc tam £75 par tālruņa numuru mēnesī"),
+          ("Cenas un reģistrēšanās", "14 dienas bez maksas, pēc tam [[price:month]] par tālruņa numuru mēnesī"),
           ("Pirms un pēc", "Jūsu objekta apmeklējums: atšķirība kā diena un nakts"),
           ("Pāreja", "No papīra, Word vai SafetyCulture"),
           ("Drošība un dati", "Kur glabājas jūsu atskaites un cik ilgi"),
@@ -1079,10 +1079,10 @@ T["lv"] = dict(
     faq=[("Kam tas paredzēts?", "Pirmkārt, darba drošības konsultantiem, inspektoriem, kā arī iekšējiem darba drošības vadītājiem un padomdevējiem, tostarp ugunsdrošības riska novērtētājiem. To izmanto arī aprūpes nami, bērnudārzi, skolas un nekustamo īpašumu pārvaldnieki, tīrīšanas uzņēmumi un amatnieki."),
          ("Vai man vajadzīga jauna lietotne?", "Vai jums ir WhatsApp? Jauna lietotne nav vajadzīga. Vai jums ir Telegram? Jauna lietotne nav vajadzīga. Nav neviena? Pienācis laiks pievienoties vairāk nekā 3 miljardiem cilvēku WhatsApp vai vairāk nekā miljardam Telegram."),
          ("Vai tas var izmantot manu atskaites veidni?", "Jā. Nosūtiet gatavu atskaiti Word vai PDF formātā. Katra jaunā atskaite tiks sagatavota šajā izkārtojumā."),
-         ("Cik tas maksā?", "14 dienas bez maksas, bez kartes. Pēc tam £75 par tālruņa numuru mēnesī. Vai maksājiet reizi gadā: £750 gadā avansā par katru tālruņa numuru (2 mēneši bez maksas). Bezmaksas un neierobežoti paneļa konti. Bez līguma, atcelt var jebkurā laikā. Maksas kontiem nav ierobežojumu."),
+         ("Cik tas maksā?", "14 dienas bez maksas, bez kartes. Pēc tam [[price:month]] par tālruņa numuru mēnesī. Vai maksājiet reizi gadā: [[price:year]] gadā avansā par katru tālruņa numuru (2 mēneši bez maksas). Bezmaksas un neierobežoti paneļa konti. Bez līguma, atcelt var jebkurā laikā. Maksas kontiem nav ierobežojumu."),
          ("Vai atskaiti joprojām parakstu es?", "Jā. Quickler to uzraksta. Jūs to izlasāt, maināt vārdus, kurus vēlaties, un parakstāt kā vienmēr.")],
     end=("Izmēģiniet nākamajā apmeklējumā.", "14 dienas bez maksas, ar visām iespējām. Karte nav vajadzīga. Izmēģiniet vispirms paši un komandu pievienojiet vēlāk.", "Izmēģiniet Quickler bez maksas 14 dienas",
-         "Pēc tam £75 par tālruņa numuru mēnesī. Vai maksājiet reizi gadā: £750 gadā avansā par katru tālruņa numuru (2 mēneši bez maksas). Bez līguma, atcelt var jebkurā laikā."),
+         "Pēc tam [[price:month]] par tālruņa numuru mēnesī. Vai maksājiet reizi gadā: [[price:year]] gadā avansā par katru tālruņa numuru (2 mēneši bez maksas). Bez līguma, atcelt var jebkurā laikā."),
 )
 
 T["et"] = dict(
@@ -1102,7 +1102,7 @@ T["et"] = dict(
     help='Vajate abi? Kirjutage aadressile <a href="mailto:hello@quickler.co">hello@quickler.co</a> või vaadake <a href="/pages/help/">abilehte</a>.',
     menu=[("Kuidas see töötab", "Esimesest sõnumist allkirjastatud aruandeni"),
           ("Funktsioonid", "Kõik, mida Quickler teeb"),
-          ("Hinnad ja liitumine", "14 päeva tasuta, seejärel £75 telefoninumbri kohta kuus"),
+          ("Hinnad ja liitumine", "14 päeva tasuta, seejärel [[price:month]] telefoninumbri kohta kuus"),
           ("Enne ja pärast", "Teie kontrollkäik: vahe nagu ööl ja päeval"),
           ("Üleminek", "Paberilt, Wordist või SafetyCulture'ist"),
           ("Turvalisus ja andmed", "Kus teie aruandeid hoitakse ja kui kaua"),
@@ -1139,10 +1139,10 @@ T["et"] = dict(
     faq=[("Kellele see on mõeldud?", "Eelkõige töötervishoiu ja tööohutuse konsultantidele, inspektoritele ning ettevõtete oma tööohutusjuhtidele ja -spetsialistidele, sealhulgas tuleohutuse riskihindajatele. Seda kasutavad ka hooldekodud, lasteaiad, koolid ja kinnisvarahaldus, koristusfirmad ning ehitus- ja hooldustöö tegijad."),
          ("Kas mul on vaja uut rakendust?", "Kas teil on WhatsApp? Uut rakendust pole vaja. Kas teil on Telegram? Uut rakendust pole vaja. Pole kumbagi? Siis on aeg liituda enam kui 3 miljardi WhatsAppi kasutajaga või enam kui miljardi Telegrami kasutajaga."),
          ("Kas Quickler saab kasutada minu enda aruandemalli?", "Jah. Saatke valmis aruanne Wordi või PDF-failina. Iga uus aruanne tuleb tagasi samas vormingus."),
-         ("Kui palju see maksab?", "14 päeva tasuta, pangakaarti pole vaja. Seejärel £75 telefoninumbri kohta kuus. Või makske aasta kaupa: £750 aastas iga telefoninumbri eest ette (2 kuud tasuta). Piiramatu arv tasuta töölauakontosid. Lepingut pole, loobuda saab igal ajal. Tasulistel kontodel piiranguid pole."),
+         ("Kui palju see maksab?", "14 päeva tasuta, pangakaarti pole vaja. Seejärel [[price:month]] telefoninumbri kohta kuus. Või makske aasta kaupa: [[price:year]] aastas iga telefoninumbri eest ette (2 kuud tasuta). Piiramatu arv tasuta töölauakontosid. Lepingut pole, loobuda saab igal ajal. Tasulistel kontodel piiranguid pole."),
          ("Kas ma allkirjastan aruande endiselt ise?", "Jah. Quickler kirjutab selle valmis. Teie loete selle läbi, muudate mis tahes sõnu ja allkirjastate nagu alati.")],
     end=("Proovige oma järgmisel kontrollkäigul.", "14 päeva tasuta, kõik funktsioonid avatud. Pangakaarti pole vaja. Proovige kõigepealt ise ja lisage meeskond hiljem.", "Proovige Quicklerit 14 päeva tasuta",
-         "Seejärel £75 telefoninumbri kohta kuus. Või makske aasta kaupa: £750 aastas iga telefoninumbri eest ette (2 kuud tasuta). Lepingut pole, loobuda saab igal ajal."),
+         "Seejärel [[price:month]] telefoninumbri kohta kuus. Või makske aasta kaupa: [[price:year]] aastas iga telefoninumbri eest ette (2 kuud tasuta). Lepingut pole, loobuda saab igal ajal."),
 )
 
 T["mt"] = dict(
@@ -1159,7 +1159,7 @@ T["mt"] = dict(
     more='U hemm aktar.',
     walk='Ispezzjoni tajba!',
     help='Għandek bżonn għajnuna? Ikteb lil <a href="mailto:hello@quickler.co">hello@quickler.co</a> jew ara l-<a href="/pages/help/">għajnuna</a>.',
-    menu=[('Kif jaħdem', 'Mill-ewwel messaġġ sar-rapport iffirmat'), ('Funzjonijiet', 'Dak kollu li jagħmel Quickler'), ('Prezzijiet u reġistrazzjoni', "14-il jum b'xejn, imbagħad £75 għal kull numru tat-telefon fix-xahar"), ('Qabel u wara', 'L-ispezzjoni tiegħek, mil-lejl għas-sebħ'), ('Il-bidla', 'Mill-karta, minn Word jew minn SafetyCulture'), ('Sigurtà u dejta', 'Fejn jinżammu r-rapporti tiegħek u għal kemm żmien'), ('Gwidi', "Gwidi b'xejn għal kull tip ta' kontroll")],
+    menu=[('Kif jaħdem', 'Mill-ewwel messaġġ sar-rapport iffirmat'), ('Funzjonijiet', 'Dak kollu li jagħmel Quickler'), ('Prezzijiet u reġistrazzjoni', "14-il jum b'xejn, imbagħad [[price:month]] għal kull numru tat-telefon fix-xahar"), ('Qabel u wara', 'L-ispezzjoni tiegħek, mil-lejl għas-sebħ'), ('Il-bidla', 'Mill-karta, minn Word jew minn SafetyCulture'), ('Sigurtà u dejta', 'Fejn jinżammu r-rapporti tiegħek u għal kemm żmien'), ('Gwidi', "Gwidi b'xejn għal kull tip ta' kontroll")],
     wall_h='In-nies <em>tassew iħobbu</em> Quickler.',
     wall_sub='Konsulenti tas-saħħa u s-sigurtà, ispetturi u timijiet interni tas-saħħa u s-sigurtà jużawh, u hekk ukoll timijiet tad-djar tal-kura.',
     wall=[{'who': 'Graeme Clark, Direttur, Ethos Safety', 'quote': 'Forsi nonfqu biss ħamsa, jew saħansitra sitta, tal-ħin biex nagħmlu l-kompitu fil-fatt.', 'bold': 'ħamsa, jew saħansitra sitta, tal-ħin', 'big': '14-il minuta', 'text': 'Il-kitba tiegħu niżlet minn siegħa jew sagħtejn għal 14-il minuta, bħala medja.'}, {'who': 'Konsulent tas-saħħa u s-sigurtà, l-Iskozja', 'quote': 'Ma tistax timmaġina kemm se jkun aktar faċli dan, għax insib il-valutazzjonijiet tar-riskju kimiku tassew tedjanti.', 'bold': 'kemm se jkun aktar faċli dan'}, {'who': 'Konsulent tas-sigurtà', 'quote': 'Ħafna aktar mgħaġġel.'}, {'who': 'Ispettur tas-sit', 'quote': 'Fantastiku, inħobb dak li qed tagħmlu.'}, {'who': "Tim ta' dar tal-kura", 'quote': 'Għajnuna kbira, li ħelset ħafna ħin tal-kitba.'}],
@@ -1168,8 +1168,8 @@ T["mt"] = dict(
     letter=['Bonġu,', 'Jien Philip u waqqaft Quickler.', 'Jekk tagħmel l-ispezzjonijiet għall-ħobża, tkun taf x\'jiġri wara ż-żjara: tiktob, tmexxi r-ritratti, tifformattja. Iż-żjara hija l-parti siewja, għax hemmhekk hemm bżonn tal-għarfien tiegħek.', "Imbagħad tasal l-iskrivanija. Noti mħawdin dwar affarijiet li innutajt waqt li kont ħiereġ, ritratti li ħsibt li tkun tista' tirranġa aktar tard, kitba bl-id li ma tinqrax, jew menu li jġiegħlek tgħid xi ħaġa li mhix eżatt korretta.", "Quickler isolvi dan kollu, f'inqas minn 20 % tal-ħin. Tkellem fuq WhatsApp jew Telegram waqt li tagħmel ir-rawnd. Ibgħat ritratti meta jkun hemm bżonn. Irċievi tfakkira ta' dak li għadek ma semmejtx. Quickler iqiegħed kull ħaġa fil-post it-tajjeb, fil-format tiegħek stess. Jekk ma tgħidx xi ħaġa, ma nivvintawhiex. Jekk tgħidha, ma nitilfuhiex. Saħansitra jinnota dak li jaħrab minnek.", "Mhux se jkun perfett. Kultant ir-ritratt tad-dawl ta' emerġenza jispiċċa mad-dawl tal-evakwazzjoni. Imma kull darba li tikkoreġi, tgħallem lil Quickler, bħalma tagħmel ma' kollega ġdid.", 'Il-<a href="/believe/">prinċipji ta\' Quickler jinsabu hawn</a> (bl-Ingliż). <a href="https://app.quickler.co/signup">Ipprova b\'xejn għal 14-il jum</a> u naqqas il-ħin tiegħek fuq l-iskrivanija b\'80 %. Jekk tinqabad, <a href="mailto:philipross@quickler.co">ikteb lili</a>. Naqrahom kollha.'],
     role='Il-Fundatur',
     faq_h='Mistoqsijiet frekwenti.',
-    faq=[('Għal min hu?', 'L-ewwel nett, għal konsulenti tas-saħħa u s-sigurtà, ispetturi u maniġers u konsulenti interni tas-saħħa u s-sigurtà, inklużi l-assessuri tar-riskju tan-nar. Jintuża wkoll minn djar tal-kura, nurseries, skejjel u proprjetajiet, kumpaniji tat-tindif u nies tal-mestier.'), ('Għandi bżonn applikazzjoni ġdida?', "Għandek WhatsApp? M'għandekx bżonn l-ebda applikazzjoni ġdida. Għandek Telegram? M'għandekx bżonn l-ebda applikazzjoni ġdida. L-ebda waħda mit-tnejn? Wasal iż-żmien li tingħaqad ma' aktar minn 3 biljun persuna fuq WhatsApp, jew ma' aktar minn biljun fuq Telegram."), ("Nista' nuża t-template tiegħi stess tar-rapport?", "Iva. Ibgħat rapport lest f'Word jew PDF. Kull rapport ġdid jirritorna f'dak il-format."), ('Kemm jiswa?', "14-il jum b'xejn, mingħajr karta. Imbagħad £75 għal kull numru tat-telefon fix-xahar. Jew ħallas fis-sena: £750 fis-sena bil-quddiem għal kull numru tat-telefon (xahrejn b'xejn). Kontijiet tad-dashboard b'xejn u bla limitu. Ebda kuntratt, ikkanċella meta trid. Il-kontijiet imħallsa m'għandhom l-ebda limitu."), ('Għadni niffirma r-rapport?', 'Iva. Quickler jikteb. Inti taqrah, tbiddel il-kliem li trid u tiffirmah bħas-soltu.')],
-    end=('Ipprova fiż-żjara li jmiss.', "14-il jum b'xejn, b'kollox mgħoddi. M'hemmx bżonn ta' karta. Ipprova int waħdek l-ewwel u żid it-tim tiegħek aktar tard.", "Ipprova Quickler b'xejn għal 14-il jum", "Imbagħad £75 għal kull numru tat-telefon fix-xahar. Jew ħallas fis-sena: £750 fis-sena bil-quddiem għal kull numru tat-telefon (xahrejn b'xejn). Ebda kuntratt, ikkanċella meta trid."),
+    faq=[('Għal min hu?', 'L-ewwel nett, għal konsulenti tas-saħħa u s-sigurtà, ispetturi u maniġers u konsulenti interni tas-saħħa u s-sigurtà, inklużi l-assessuri tar-riskju tan-nar. Jintuża wkoll minn djar tal-kura, nurseries, skejjel u proprjetajiet, kumpaniji tat-tindif u nies tal-mestier.'), ('Għandi bżonn applikazzjoni ġdida?', "Għandek WhatsApp? M'għandekx bżonn l-ebda applikazzjoni ġdida. Għandek Telegram? M'għandekx bżonn l-ebda applikazzjoni ġdida. L-ebda waħda mit-tnejn? Wasal iż-żmien li tingħaqad ma' aktar minn 3 biljun persuna fuq WhatsApp, jew ma' aktar minn biljun fuq Telegram."), ("Nista' nuża t-template tiegħi stess tar-rapport?", "Iva. Ibgħat rapport lest f'Word jew PDF. Kull rapport ġdid jirritorna f'dak il-format."), ('Kemm jiswa?', "14-il jum b'xejn, mingħajr karta. Imbagħad [[price:month]] għal kull numru tat-telefon fix-xahar. Jew ħallas fis-sena: [[price:year]] fis-sena bil-quddiem għal kull numru tat-telefon (xahrejn b'xejn). Kontijiet tad-dashboard b'xejn u bla limitu. Ebda kuntratt, ikkanċella meta trid. Il-kontijiet imħallsa m'għandhom l-ebda limitu."), ('Għadni niffirma r-rapport?', 'Iva. Quickler jikteb. Inti taqrah, tbiddel il-kliem li trid u tiffirmah bħas-soltu.')],
+    end=('Ipprova fiż-żjara li jmiss.', "14-il jum b'xejn, b'kollox mgħoddi. M'hemmx bżonn ta' karta. Ipprova int waħdek l-ewwel u żid it-tim tiegħek aktar tard.", "Ipprova Quickler b'xejn għal 14-il jum", "Imbagħad [[price:month]] għal kull numru tat-telefon fix-xahar. Jew ħallas fis-sena: [[price:year]] fis-sena bil-quddiem għal kull numru tat-telefon (xahrejn b'xejn). Ebda kuntratt, ikkanċella meta trid."),
 )
 
 T["ga"] = dict(
@@ -1186,7 +1186,7 @@ T["ga"] = dict(
     more='Agus tá i bhfad níos mó ann.',
     walk='Cigireacht mhaith!',
     help='An bhfuil cabhair uait? Scríobh chuig <a href="mailto:hello@quickler.co">hello@quickler.co</a> nó féach ar an <a href="/pages/help/">leathanach cabhrach</a>.',
-    menu=[('Conas a oibríonn sé', 'Ón gcéad teachtaireacht go dtí an tuarascáil shínithe'), ('Gnéithe', 'An rud ar fad a dhéanann Quickler'), ('Praghsanna agus clárú', '14 lá saor in aisce, ansin £75 in aghaidh an uimhir ghutháin sa mhí'), ('Roimh agus tar éis', 'Do chigireacht, ón oíche go dtí an mhaidin'), ('An t-athrú', 'Ó pháipéar, ó Word nó ó SafetyCulture'), ('Slándáil agus sonraí', 'Cá gcoinnítear do thuarascálacha agus ar feadh cé chomh fada'), ('Treoracha', 'Treoracha saor in aisce do gach cineál seiceála')],
+    menu=[('Conas a oibríonn sé', 'Ón gcéad teachtaireacht go dtí an tuarascáil shínithe'), ('Gnéithe', 'An rud ar fad a dhéanann Quickler'), ('Praghsanna agus clárú', '14 lá saor in aisce, ansin [[price:month]] in aghaidh an uimhir ghutháin sa mhí'), ('Roimh agus tar éis', 'Do chigireacht, ón oíche go dtí an mhaidin'), ('An t-athrú', 'Ó pháipéar, ó Word nó ó SafetyCulture'), ('Slándáil agus sonraí', 'Cá gcoinnítear do thuarascálacha agus ar feadh cé chomh fada'), ('Treoracha', 'Treoracha saor in aisce do gach cineál seiceála')],
     wall_h='Is <em>breá le daoine</em> Quickler.',
     wall_sub='Úsáideann comhairleoirí sláinte agus sábháilteachta, cigirí agus foirne inmheánacha sláinte agus sábháilteachta é, mar a úsáideann foirne tithe cúraim.',
     wall=[{'who': 'Graeme Clark, Stiúrthóir, Ethos Safety', 'quote': "B'fhéidir nach gcaithimid ach an cúigiú cuid, nó fiú an séú cuid, den am ag déanamh na hoibre i ndáiríre.", 'bold': 'an cúigiú cuid, nó fiú an séú cuid, den am', 'big': '14 nóiméad', 'text': 'Thit a chuid scríbhneoireachta ó 1 go 2 uair an chloig go 14 nóiméad, ar an meán.'}, {'who': 'Comhairleoir sláinte agus sábháilteachta, in Albain', 'quote': 'Ní fhéadfá a shamhlú an méid is éasca a bheidh seo, mar braithim go bhfuil measúnuithe ar rioscaí ceimiceacha a dhéanamh thar a bheith pianmhar.', 'bold': 'an méid is éasca a bheidh seo'}, {'who': 'Comhairleoir sábháilteachta', 'quote': 'I bhfad níos tapa.'}, {'who': 'Cigire suímh', 'quote': 'Iontach, is breá liom an méid atá á dhéanamh agaibh.'}, {'who': 'Foireann tí cúraim', 'quote': 'Cabhair mhór, a shaor a lán ama scríbhneoireachta.'}],
@@ -1195,8 +1195,8 @@ T["ga"] = dict(
     letter=['Haigh,', 'Is mise Philip agus bhunaigh mé Quickler.', 'Má dhéanann tú cigireachtaí chun do bheatha a thabhairt i dtír, tá aithne agat ar an trioblóid a thagann tar éis na cuairte: scríobh, grianghraif a bhogadh, formáidiú. Is í an chuairt an chuid luachmhar, mar is ansin a bhfuil do shaineolas de dhíth.', "Ach ansin tagann an deasc. Nótaí mearbhallacha faoi rudaí a thug tú faoi deara agus tú ag imeacht, grianghraif a cheap tú a d'fhéadfá a shórtáil níos déanaí, scríbhneoireacht nach féidir a léamh, nó roghchlár anuas a chuireann iallach ort rud a rá nach bhfuil go hiomlán ceart.", "Réitíonn Quickler é seo ar fad, i níos lú ná 20 % den am. Labhair isteach i WhatsApp nó i Telegram agus tú ag déanamh do chuairte. Seol grianghraif nuair is gá. Faigh meabhrúchán faoin méid nach bhfuil luaite agat go fóill. Cuireann Quickler gach rud san áit cheart, i d'fhormáid féin. Mura ndeir tú rud, ní chumaimid é. Má deir tú, ní chaillimid é. Tugann sé faoi deara fiú an méid a éalaíonn uait.", 'Ní bheidh sé foirfe. Uaireanta críochnaíonn an grianghraf de sholas éigeandála le solas aslonnaithe. Ach gach uair a cheartaíonn tú é, múineann tú do Quickler, mar a dhéanfá le comhghleacaí nua.', 'Tá <a href="/believe/">prionsabail Quickler anseo</a> (as Béarla). <a href="https://app.quickler.co/signup">Bain triail as saor in aisce ar feadh 14 lá</a> agus laghdaigh d\'am ag an deasc 80 %. Má bhíonn fadhb agat, <a href="mailto:philipross@quickler.co">scríobh chugam</a>. Léim gach ceann acu.'],
     role='Bunaitheoir',
     faq_h='Ceisteanna coitianta.',
-    faq=[('Cé dó a bhfuil sé?', 'Ar an gcéad dul síos, do chomhairleoirí sláinte agus sábháilteachta, do chigirí agus do bhainisteoirí agus do chomhairleoirí inmheánacha sláinte agus sábháilteachta, lena n-áirítear measúnóirí riosca dóiteáin. Úsáideann tithe cúraim, naíonraí, scoileanna agus eastáit, comhlachtaí glantacháin agus lucht ceirde é freisin.'), ('An bhfuil aip nua uaim?', 'An bhfuil WhatsApp agat? Níl aon aip nua uait. An bhfuil Telegram agat? Níl aon aip nua uait. Ceachtar acu? Tá sé in am páirt a ghlacadh leis na breis agus 3 billiún duine ar WhatsApp, nó leis an mbreis agus billiún ar Telegram.'), ('An féidir liom mo theimpléad tuarascála féin a úsáid?', 'Is féidir. Seol tuarascáil chríochnaithe i Word nó i PDF. Filleann gach tuarascáil nua sa fhormáid sin.'), ('Cé mhéad a chosnaíonn sé?', '14 lá saor in aisce, gan cárta. Ansin £75 in aghaidh an uimhir ghutháin sa mhí. Nó íoc go bliantúil: £750 sa bhliain roimh ré in aghaidh an uimhir ghutháin (2 mhí saor in aisce). Cuntais painéil saor in aisce agus gan teorainn. Gan conradh, cealaigh am ar bith. Níl aon teorainn ar chuntais íoctha.'), ('An sínim an tuarascáil fós?', 'Síníonn. Scríobhann Quickler í. Léann tú í, athraíonn tú na focail is mian leat agus síníonn tú í mar is gnách.')],
-    end=('Bain triail as ag do chéad chuairt eile.', "14 lá saor in aisce, le gach rud díghlasáilte. Níl cárta ag teastáil. Bain triail as leat féin ar dtús agus cuir d'fhoireann leis níos déanaí.", 'Bain triail as Quickler saor in aisce ar feadh 14 lá', 'Ansin £75 in aghaidh an uimhir ghutháin sa mhí. Nó íoc go bliantúil: £750 sa bhliain roimh ré in aghaidh an uimhir ghutháin (2 mhí saor in aisce). Gan conradh, cealaigh am ar bith.'),
+    faq=[('Cé dó a bhfuil sé?', 'Ar an gcéad dul síos, do chomhairleoirí sláinte agus sábháilteachta, do chigirí agus do bhainisteoirí agus do chomhairleoirí inmheánacha sláinte agus sábháilteachta, lena n-áirítear measúnóirí riosca dóiteáin. Úsáideann tithe cúraim, naíonraí, scoileanna agus eastáit, comhlachtaí glantacháin agus lucht ceirde é freisin.'), ('An bhfuil aip nua uaim?', 'An bhfuil WhatsApp agat? Níl aon aip nua uait. An bhfuil Telegram agat? Níl aon aip nua uait. Ceachtar acu? Tá sé in am páirt a ghlacadh leis na breis agus 3 billiún duine ar WhatsApp, nó leis an mbreis agus billiún ar Telegram.'), ('An féidir liom mo theimpléad tuarascála féin a úsáid?', 'Is féidir. Seol tuarascáil chríochnaithe i Word nó i PDF. Filleann gach tuarascáil nua sa fhormáid sin.'), ('Cé mhéad a chosnaíonn sé?', '14 lá saor in aisce, gan cárta. Ansin [[price:month]] in aghaidh an uimhir ghutháin sa mhí. Nó íoc go bliantúil: [[price:year]] sa bhliain roimh ré in aghaidh an uimhir ghutháin (2 mhí saor in aisce). Cuntais painéil saor in aisce agus gan teorainn. Gan conradh, cealaigh am ar bith. Níl aon teorainn ar chuntais íoctha.'), ('An sínim an tuarascáil fós?', 'Síníonn. Scríobhann Quickler í. Léann tú í, athraíonn tú na focail is mian leat agus síníonn tú í mar is gnách.')],
+    end=('Bain triail as ag do chéad chuairt eile.', "14 lá saor in aisce, le gach rud díghlasáilte. Níl cárta ag teastáil. Bain triail as leat féin ar dtús agus cuir d'fhoireann leis níos déanaí.", 'Bain triail as Quickler saor in aisce ar feadh 14 lá', 'Ansin [[price:month]] in aghaidh an uimhir ghutháin sa mhí. Nó íoc go bliantúil: [[price:year]] sa bhliain roimh ré in aghaidh an uimhir ghutháin (2 mhí saor in aisce). Gan conradh, cealaigh am ar bith.'),
 )
 
 T["bg"] = dict(
@@ -1216,7 +1216,7 @@ T["bg"] = dict(
     help='Нужна ви е помощ? Пишете на <a href="mailto:hello@quickler.co">hello@quickler.co</a> или посетете <a href="/pages/help/">помощния център</a>.',
     menu=[("Как работи", "От първото съобщение до подписания отчет"),
           ("Функции", "Всичко, което Quickler прави"),
-          ("Цени и регистрация", "14 дни безплатно, после £75 на телефонен номер на месец"),
+          ("Цени и регистрация", "14 дни безплатно, после [[price:month]] на телефонен номер на месец"),
           ("Преди и след", "Вашата обиколка: разлика като ден и нощ"),
           ("Преминаване", "От хартия, Word или SafetyCulture"),
           ("Сигурност и данни", "Къде се пазят отчетите ви и за колко време"),
@@ -1253,10 +1253,10 @@ T["bg"] = dict(
     faq=[("За кого е?", "На първо място за консултанти по здраве и безопасност, инспектори, вътрешни отговорници и съветници по здраве и безопасност, включително оценители на пожарния риск. Използват го и домове за грижи, детски градини, училища и управители на сгради, фирми за почистване и занаятчии."),
          ("Нужно ли ми е ново приложение?", "Имате ли WhatsApp? Не ви трябва ново приложение. Имате ли Telegram? Не ви трябва ново приложение. Нито едното, нито другото? Време е да се присъедините към над 3 милиарда души във WhatsApp или над милиард в Telegram."),
          ("Може ли да използвам собствения си шаблон за отчет?", "Да. Изпратете завършен отчет във Word или PDF. Всеки нов отчет се връща в същия формат."),
-         ("Колко струва?", "14 дни безплатно, без карта. После £75 на телефонен номер на месец. Или плащайте годишно: £750 на година, предплатени, за всеки телефонен номер (2 месеца безплатно). Безплатни и неограничени профили за таблото. Без договор, отказвате се, когато пожелаете. Платените профили нямат ограничения."),
+         ("Колко струва?", "14 дни безплатно, без карта. После [[price:month]] на телефонен номер на месец. Или плащайте годишно: [[price:year]] на година, предплатени, за всеки телефонен номер (2 месеца безплатно). Безплатни и неограничени профили за таблото. Без договор, отказвате се, когато пожелаете. Платените профили нямат ограничения."),
          ("Все още ли подписвам отчета?", "Да. Quickler го пише. Вие го четете, променяте думите, които искате, и го подписвате както винаги.")],
     end=("Опитайте на следващата си обиколка.", "14 дни безплатно, с отключени всички функции. Не е нужна карта. Опитайте първо сами и добавете екипа по-късно.", "Опитайте Quickler безплатно 14 дни",
-         "После £75 на телефонен номер на месец. Или плащайте годишно: £750 на година, предплатени, за всеки телефонен номер (2 месеца безплатно). Без договор, отказвате се, когато пожелаете."),
+         "После [[price:month]] на телефонен номер на месец. Или плащайте годишно: [[price:year]] на година, предплатени, за всеки телефонен номер (2 месеца безплатно). Без договор, отказвате се, когато пожелаете."),
 )
 
 T["hr"] = dict(
@@ -1276,7 +1276,7 @@ T["hr"] = dict(
     help='Trebate pomoć? Pišite na <a href="mailto:hello@quickler.co">hello@quickler.co</a> ili posjetite <a href="/pages/help/">centar za pomoć</a>.',
     menu=[("Kako radi", "Od prve poruke do potpisanog izvješća"),
           ("Mogućnosti", "Sve što Quickler radi"),
-          ("Cijene i registracija", "14 dana besplatno, zatim £75 po telefonskom broju mjesečno"),
+          ("Cijene i registracija", "14 dana besplatno, zatim [[price:month]] po telefonskom broju mjesečno"),
           ("Prije i poslije", "Vaš obilazak: razlika kao dan i noć"),
           ("Prelazak", "S papira, Worda ili SafetyCulturea"),
           ("Sigurnost i podaci", "Gdje se čuvaju vaša izvješća i koliko dugo"),
@@ -1313,8 +1313,8 @@ T["hr"] = dict(
     faq=[("Za koga je?", "Prije svega za konzultante zaštite zdravlja i sigurnosti, inspektore te interne voditelje i savjetnike zaštite zdravlja i sigurnosti, uključujući procjenitelje požarnog rizika. Koriste ga i domovi za njegu, vrtići, škole i upravitelji nekretnina, tvrtke za čišćenje i obrtnici."),
          ("Treba li mi nova aplikacija?", "Imate li WhatsApp? Ne treba vam nova aplikacija. Imate li Telegram? Ne treba vam nova aplikacija. Nijedno od toga? Vrijeme je da se pridružite više od 3 milijarde ljudi na WhatsAppu ili više od milijarde na Telegramu."),
          ("Mogu li koristiti vlastiti predložak izvješća?", "Da. Pošaljite dovršeno izvješće u Wordu ili PDF-u. Svako novo izvješće vraća se u tom formatu."),
-         ("Koliko košta?", "14 dana besplatno, bez kartice. Zatim £75 po telefonskom broju mjesečno. Ili plaćajte godišnje: £750 godišnje, unaprijed, za svaki telefonski broj (2 mjeseca besplatno). Besplatni i neograničeni računi za nadzornu ploču. Bez ugovora, otkažite kada želite. Plaćeni računi nemaju ograničenja."),
+         ("Koliko košta?", "14 dana besplatno, bez kartice. Zatim [[price:month]] po telefonskom broju mjesečno. Ili plaćajte godišnje: [[price:year]] godišnje, unaprijed, za svaki telefonski broj (2 mjeseca besplatno). Besplatni i neograničeni računi za nadzornu ploču. Bez ugovora, otkažite kada želite. Plaćeni računi nemaju ograničenja."),
          ("Potpisujem li izvješće i dalje?", "Da. Quickler ga napiše. Vi ga pročitate, promijenite riječi koje želite i potpišete kao i uvijek.")],
     end=("Isprobajte na sljedećem obilasku.", "14 dana besplatno, sa svime otključanim. Kartica nije potrebna. Prvo isprobajte sami, a tim dodajte kasnije.", "Isprobajte Quickler besplatno 14 dana",
-         "Zatim £75 po telefonskom broju mjesečno. Ili plaćajte godišnje: £750 godišnje, unaprijed, za svaki telefonski broj (2 mjeseca besplatno). Bez ugovora, otkažite kada želite."),
+         "Zatim [[price:month]] po telefonskom broju mjesečno. Ili plaćajte godišnje: [[price:year]] godišnje, unaprijed, za svaki telefonski broj (2 mjeseca besplatno). Bez ugovora, otkažite kada želite."),
 )

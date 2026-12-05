@@ -198,5 +198,5 @@ INSPECTIE = base('inspectierapport-sjabloon', eyebrow='Sjabloon · Inspectie',
   ('Mag ik een rapport achteraf aanpassen?', 'Niet stilzwijgend. Maak een nieuwe versie met een nieuw versienummer, noteer wat er veranderd is en bewaar de oude versie.'),
   ('Hoe verstuur ik een inspectierapport het beste?', 'Als PDF, met in de mail drie zinnen: wat vandaag actie vraagt, wat niet bekeken is en wat u van de ontvanger verwacht.'),
   ('Wat is een conditiescore?', 'Een cijfer voor de technische staat van een onderdeel. Bij de NEN 2767 loopt dat van 1 (uitstekend) tot 6 (zeer slecht). U kunt ook een eigen schaal gebruiken, als u die bovenaan het rapport uitlegt.'),
-  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'),
+  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'),
  ])

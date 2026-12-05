@@ -13,7 +13,7 @@
 //   4. Rebuild. Every page that renders pricing via the shortcodes follows.
 //
 // CURRENT MODEL (Philip 5 Nov 2026 08:18, via the Money chat): a 14-day free
-// trial with everything unlocked and no card to start. Then £75 a month for
+// trial with everything unlocked and no card to start. Then [[price:month]] a month for
 // each phone number on the account. Reports, the dashboard, sharing and
 // downloads are free for everyone else. No free plan, no freemium, nothing
 // priced by who was active that month. Paid accounts have no limits (reports,
@@ -23,6 +23,19 @@
 // {{ pricing.sentence }} / {{ pricing.shortSentence }} so they stay in sync.
 // ============================================================================
 
+// ---- THE PRICE: the only place it is set -----------------------------------
+// Change gbp_month (and gbp_year, normally 10 x the month) and every page on
+// every language site follows: English in pounds, each other language in its
+// local currency worked out from these two numbers and the committed ECB rates
+// (src/_data/fxrates.json, refreshed by tools/update-fx.py). See tools/price.js.
+// show_gbp_note: when true, every non-English price also carries the pound
+// figure in brackets, e.g. "90 € (£75)". On since Philip said yes (5 Dec 2026, Q65); headline monthly and yearly prices only.
+const setting = {
+  gbp_month: 75,
+  gbp_year: 750,
+  show_gbp_note: true,
+};
+
 const CURRENCY = "£";
 
 // The pricing model. One of: "report" (per completed report), "seat" (per
@@ -31,10 +44,10 @@ const model = "seat";
 
 // What one unit is, in the current model. Used in generated sentences.
 const unit = {
-  singular: "phone number",             // "£75 per phone number"
+  singular: "phone number",             // "[[price:month]] per phone number"
   plural: "phone numbers",              // "only pay for the phone numbers doing checks"
-  perUnitPrice: "£75",                  // headline per-unit price, or "" if not per-unit
-  perUnitLine: "£75 per phone number per month",
+  perUnitPrice: "[[price:month]]",                  // headline per-unit price, or "" if not per-unit
+  perUnitLine: "[[price:month]] per phone number per month",
 };
 
 // The plans/tiers. Keep the SAME shape if you switch model:
@@ -51,10 +64,10 @@ const plans = [
   },
   {
     name: "Paid",
-    price: 75,
+    price: setting.gbp_month,
     priceSuffix: " per phone number, per month",
     quantity: 0,
-    quantityLabel: "£75 per month per phone number & unlimited free dashboard accounts.",
+    quantityLabel: "[[price:month]] per month per phone number & unlimited free dashboard accounts.",
     note: "Reports, the dashboard, sharing and downloads are free for everyone else.",
   },
 ];
@@ -100,10 +113,10 @@ const fairUse =
   "conversation about the right plan for how you actually use it.";
 
 // The old "monthly minimum" wording is gone with the per-active-number model;
-// the price is £75 per month per phone number & unlimited free dashboard accounts. These two
+// the price is [[price:month]] per month per phone number & unlimited free dashboard accounts. These two
 // keep their names so [[price:minimum]] tokens still resolve, to the price.
-const minimumLine = "£75 per month per phone number & unlimited free dashboard accounts.";
-const minimumShort = "£75 per month per phone number & unlimited free dashboard accounts.";
+const minimumLine = "[[price:month]] per month per phone number & unlimited free dashboard accounts.";
+const minimumShort = "[[price:month]] per month per phone number & unlimited free dashboard accounts.";
 
 // Overflow line for big teams.
 const overflowLine = "Big team? Talk to us.";
@@ -120,13 +133,13 @@ const trialLine = trial.days
 // A full, dense pricing sentence for prose / SEO bodies / FAQ answers.
 const sentence =
   model === "seat"
-    ? `Start with a 14-day free trial. Everything is unlocked and you need no card to start. Then £75 per month per phone number & unlimited free dashboard accounts. Paid accounts have no limits: reports, photos and messages are unlimited. ${billing}`
+    ? `Start with a 14-day free trial. Everything is unlocked and you need no card to start. Then [[price:month]] per month per phone number & unlimited free dashboard accounts. Paid accounts have no limits: reports, photos and messages are unlimited. ${billing}`
     : `Plans from ${CURRENCY}${plans[0].price}/mo. ${billing}`;
 
 // A short version for tight spots (meta descriptions, cards).
 const shortSentence =
   model === "seat"
-    ? `14-day free trial, no card needed to start. Then £75 per month per phone number & unlimited free dashboard accounts.`
+    ? `14-day free trial, no card needed to start. Then [[price:month]] per month per phone number & unlimited free dashboard accounts.`
     : `Plans from ${CURRENCY}${plans[0].price}/mo.`;
 
 // A plain description for guide prose, reads naturally mid-paragraph, no
@@ -134,13 +147,14 @@ const shortSentence =
 // "free for everyone else" and "no card" lines, which it used to repeat.
 const bundleList =
   model === "seat"
-    ? `£75 per month per phone number & unlimited free dashboard accounts, after a 14-day free trial`
+    ? `[[price:month]] per month per phone number & unlimited free dashboard accounts, after a 14-day free trial`
     : plans.map((p) => `${p.name} at ${CURRENCY}${p.price} a month`).join(", ");
 
 // The pricing headline as a sentence fragment, for prose openers.
 const perReportLine = unit.perUnitLine;
 
 module.exports = {
+  setting,
   currency: CURRENCY,
   model,
   unit,

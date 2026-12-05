@@ -117,7 +117,7 @@ IT = dict(
      'La parte lenta del DVR non è la legge, è la trascrizione. Con Quickler fate il giro e rispondete su WhatsApp o Telegram, con messaggi vocali, testo o foto. Quickler mette ogni cosa al suo posto, nel vostro formato, e ricevete il rapporto in PDF o Word. Vedi anche <a href="/it/telegram/">WhatsApp o Telegram</a>.',
      'Quello che non dite, Quickler non lo inventa. Chi fa il giro non installa nessuna app nuova. Ogni modifica fatta al rapporto compare nei file scaricati.',
      'Nell\'esempio della ditta di pulizie, il giro per mansione (rischi, persone esposte, foto) si raccoglie parlando, e il rapporto esce con i campi del vostro formato. Decidere cosa è un rischio e quali misure adottare resta una scelta del datore di lavoro, che la legge non permette di delegare (art. 17).',
-     '14 giorni gratis, senza carta. Poi £75 per numero di telefono al mese, oppure £750 all\'anno in anticipo (2 mesi gratis). Senza contratto.')),
+     '14 giorni gratis, senza carta. Poi [[price:month]] per numero di telefono al mese, oppure [[price:year]] all\'anno in anticipo (2 mesi gratis). Senza contratto.')),
   ('Cosa Quickler non fa', p('Quickler non sostituisce il vostro giudizio e non decide al posto vostro cosa sia un rischio. La valutazione e la responsabilità restano del datore di lavoro, e non sono delegabili (art. 17, comma 1, lettera a). Quickler vi evita di riscrivere quello che avete già detto e fotografato.')),
  ],
  faq=[
@@ -141,6 +141,6 @@ IT = dict(
   ('Cosa devo tenere pronto per un controllo?', 'Il DVR con data certa, custodito in sede, con le sue parti; la prova dell\'informazione all\'RLS dopo ogni aggiornamento; il documento sui rischi da interferenze per gli appalti; nomina di RSPP e medico competente; attestati di formazione e, sopra i 15 lavoratori, il verbale della riunione periodica (artt. 18, 26, 28, 29, 35, 37).'),
   ('Come si collega il DVR alla valutazione del rischio chimico o del rumore?', 'Le valutazioni specifiche si fanno nell\'ambito della valutazione dell\'articolo 28 e si riportano nel DVR (artt. 190 e 223); la valutazione degli agenti fisici è almeno quadriennale (art. 181).'),
   ('Si può fare il giro di valutazione da WhatsApp o Telegram?', 'Con Quickler potete raccogliere il giro su WhatsApp o Telegram con vocali, testo e foto e ricevere il rapporto in PDF o Word nel vostro formato. La legge non impone un formato; la valutazione resta del datore di lavoro e non è delegabile.'),
-  ('Quanto costa Quickler?', '14 giorni gratis senza carta, poi £75 per numero di telefono al mese, oppure £750 all\'anno in anticipo (2 mesi gratis). Senza contratto.'),
+  ('Quanto costa Quickler?', '14 giorni gratis senza carta, poi [[price:month]] per numero di telefono al mese, oppure [[price:year]] all\'anno in anticipo (2 mesi gratis). Senza contratto.'),
  ],
  more=_more('dvr-documento-valutazione-rischi'))  # all Italian guides listed (5 Dec 2026)

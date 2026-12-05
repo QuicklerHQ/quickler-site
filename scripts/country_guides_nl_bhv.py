@@ -236,7 +236,7 @@ GUIDE = dict(
     "Het lastige aan BHV is niet de wet, maar het bijhouden: namen, cursusdata, controles en oefeningen. Met Quickler loopt u de rondgang en antwoordt u via WhatsApp of Telegram, met spraakberichten, tekst of foto's. Quickler zet alles op zijn plek, in uw eigen format, en u krijgt het rapport als PDF of Word.",
     "Wat u niet zegt, verzint Quickler niet. Wie de ronde loopt, hoeft geen nieuwe app te installeren. Elke wijziging die u in het rapport maakt, staat ook in de downloads.",
     "Tijdens de rondgang legt u vast wat u ziet: de vluchtwegen, de nooduitgangen, de blussers, de hesjes en de verzamelplaats, met foto's en datum. Wie bhv'er is en hoeveel er nodig zijn, blijft uw beslissing.",
-    "14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.")),
+    "14 dagen gratis, zonder kaart. Daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.")),
   ("Wat Quickler niet doet", p("Quickler vervangt uw oordeel niet en bepaalt niet voor u hoeveel bhv'ers u nodig heeft of welke opleiding zij nodig hebben. De BHV-organisatie en de verantwoordelijkheid blijven bij uw bedrijf. Quickler bespaart u het opnieuw uitschrijven van wat u al gezegd en gefotografeerd heeft.")),
  ],
  faq=[
@@ -266,6 +266,6 @@ GUIDE = dict(
   ("Wat kost een geblokkeerde nooduitgang?", "Artikel 3.7, lid 1 en 2 is categorie 5, zware overtreding: direct een boete. Bij 8 werknemers: 4.500 euro maal 20 procent is 900 euro, maal twee voor een zware overtreding is 1.800 euro, voor verdere verhogingen of verlagingen."),
   ("Hoe weet ik of mijn BHV in orde is?", "Loop de checklist op deze pagina na, oefen een ontruiming en vraag een paar medewerkers wie de bhv'ers zijn en hoe ze alarm slaan, want dat vraagt de inspecteur ook. De gratis zelfinspectietool op zelfinspectie.nl helpt bij de rest van uw arbozaken."),
   ("Kan ik de BHV-rondgang met WhatsApp of Telegram doen?", "Met Quickler legt u de rondgang vast via WhatsApp of Telegram, met spraakberichten, tekst en foto's, en krijgt u het rapport in uw eigen format als PDF of Word. Quickler bepaalt niet hoeveel bhv'ers u nodig heeft."),
-  ("Wat kost Quickler?", "14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract."),
+  ("Wat kost Quickler?", "14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract."),
  ],
  more=None)

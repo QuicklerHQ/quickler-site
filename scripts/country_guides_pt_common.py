@@ -39,7 +39,7 @@ GUIDES = {
 }
 def gl(slug, label=None): return il(f'/pt/{slug}/', label or GUIDES[slug])
 
-PRICE = '14 dias grátis sem cartão, depois £75 por número de telefone, por mês, ou £750 por ano, adiantados (2 meses grátis). Sem contrato.'
+PRICE = '14 dias grátis sem cartão, depois [[price:month]] por número de telefone, por mês, ou [[price:year]] por ano, adiantados (2 meses grátis). Sem contrato.'
 
 def more(me):
     items = [il('/pt/', 'Voltar à página inicial do Quickler'), il('/pt/guias/', 'Todos os guias em português')]

@@ -4,7 +4,7 @@
   "site": {
     "name": "Quickler",
     "url": "https://quickler.co/",
-    "description": "Quickler is a WhatsApp report writer for anyone who inspects or keeps records: care homes, nurseries, schools, estates teams, cleaning firms and trades. The person on the job answers in WhatsApp by voice note, text or photo, and Quickler writes the Record and the report in the firm's own layout. No new app to install. £75 a month for each phone number, after a 14-day free trial.",
+    "description": "Quickler is a WhatsApp report writer for anyone who inspects or keeps records: care homes, nurseries, schools, estates teams, cleaning firms and trades. The person on the job answers in WhatsApp by voice note, text or photo, and Quickler writes the Record and the report in the firm's own layout. No new app to install. [[price:month]] a month for each phone number, after a 14-day free trial.",
     "contact_email": "hello@quickler.co",
     "agent_navigation": {
       "homepage": "https://quickler.co/",
@@ -25,7 +25,7 @@
     "ico_registration": "ZC124993",
     "founder": "Philip Ross"
   },
-  "primary_positioning": "AI-first report writer for assessors. The person on site answers in WhatsApp by voice note, text or photo; AI writes the finished report in the firm's own template. No new app to install. £75 a month for each phone number on the account, after a 14-day free trial. EU data residency.",
+  "primary_positioning": "AI-first report writer for assessors. The person on site answers in WhatsApp by voice note, text or photo; AI writes the finished report in the firm's own template. No new app to install. [[price:month]] a month for each phone number on the account, after a 14-day free trial. EU data residency.",
   "workflows": [
     {
       "name": "EICR",

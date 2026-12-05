@@ -44,7 +44,7 @@ GUIDES_L4 = {
 ALL_GUIDES = {**GUIDES, **GUIDES_L2, **GUIDES_L3, **GUIDES_L4}
 def gl(slug, label=None): return il(f'/de/{slug}/', label or ALL_GUIDES[slug])
 
-PRICE = '14 Tage kostenlos testen, ohne Karte. Danach £75 pro Telefonnummer und Monat oder £750 pro Jahr im Voraus (2 Monate geschenkt). Kein Vertrag.'
+PRICE = '14 Tage kostenlos testen, ohne Karte. Danach [[price:month]] pro Telefonnummer und Monat oder [[price:year]] pro Jahr im Voraus (2 Monate geschenkt). Kein Vertrag.'
 
 def more(me):
     items = [il('/de/', 'Zurück zur Startseite von Quickler'), il('/de/leitfaeden/', 'Alle Leitfäden auf Deutsch')]

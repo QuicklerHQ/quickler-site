@@ -29,7 +29,7 @@ GIDS_RIE = a('/nl/rie-risico-inventarisatie-en-evaluatie/', 'onze gids over de R
 GIDS_VIB = a('/nl/stoffenbeoordeling-veiligheidsinformatieblad/', 'onze gids over het veiligheidsinformatieblad (VIB)')
 GIDS_BHV = a('/nl/bhv-bedrijfshulpverlening/', 'onze gids over bedrijfshulpverlening')
 GIDS_BRAND = a('/nl/brandveiligheid-checklist/', 'onze gids over brandveiligheid')
-PRICE = '14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'
+PRICE = '14 dagen gratis, zonder kaart. Daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'
 
 GUIDE = dict(
  slug='register-gevaarlijke-stoffen', locale='nl_NL', htmllang='nl', home='/nl/',

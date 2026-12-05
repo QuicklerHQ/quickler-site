@@ -35,7 +35,7 @@ GUIDES = {
 def gl(slug, label=None): return il(f'/it/{slug}/', label or GUIDES[slug])
 DVR = gl('dvr-documento-valutazione-rischi', 'la nostra guida al DVR')
 
-PRICE = '14 giorni gratis, nessuna carta necessaria. Poi £75 al mese per numero di telefono, oppure £750 all\'anno in anticipo (2 mesi gratis). Account dashboard gratuiti illimitati per tutti gli altri.'
+PRICE = '14 giorni gratis, nessuna carta necessaria. Poi [[price:month]] al mese per numero di telefono, oppure [[price:year]] all\'anno in anticipo (2 mesi gratis). Account dashboard gratuiti illimitati per tutti gli altri.'
 
 def more(me):
     items = [il('/it/', 'Torna alla pagina iniziale di Quickler'), il('/it/guide/', 'Tutte le guide in italiano')]

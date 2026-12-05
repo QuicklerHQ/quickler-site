@@ -97,7 +97,7 @@
       ]
     ],
     "transcript": [],
-    "more": "The demo covers each stage in order: signing up, setting up a Check, a walk on the phone, the Record, sharing and downloads, real jobs, and your account and pricing. The chapter list above jumps to each part. Quickler is £75 a month for each phone number, with a 14-day free trial and no card needed."
+    "more": "The demo covers each stage in order: signing up, setting up a Check, a walk on the phone, the Record, sharing and downloads, real jobs, and your account and pricing. The chapter list above jumps to each part. Quickler is [[price:month]] a month for each phone number, with a 14-day free trial and no card needed."
   },
   {
     "slug": "voice-notes",
@@ -612,7 +612,7 @@
       "intro": [
         "Nobody loves another app on their phone. Quickler works on WhatsApp, the same app that 90% of people in the UK already have.",
         "There is nothing to download and no login for your team. If they know how to send a message, they know how to use Quickler.",
-        "Quickler also works on Telegram for anyone who prefers it, and both work on iPhone and Android. Each person adds their name and phone number in Contacts and asks Quickler for a Check when it is due. Quickler is £75 a month for each phone number, with a 14-day free trial and no card needed."
+        "Quickler also works on Telegram for anyone who prefers it, and both work on iPhone and Android. Each person adds their name and phone number in Contacts and asks Quickler for a Check when it is due. Quickler is [[price:month]] a month for each phone number, with a 14-day free trial and no card needed."
       ],
       "faq": []
     }
@@ -1445,7 +1445,7 @@
       "intro": [
         "Adding someone to Quickler takes seconds. In Contacts, all you need is their name and their phone number.",
         "There is no app for them to download and no password to remember. When it is time for a Check, they just ask Quickler for it on WhatsApp.",
-        "Each person can use WhatsApp or Telegram, whichever they already have, on iPhone or Android. Dashboard accounts for people who only read, share and download Records are free. Quickler is £75 a month for each phone number, with a 14-day free trial and no card needed."
+        "Each person can use WhatsApp or Telegram, whichever they already have, on iPhone or Android. Dashboard accounts for people who only read, share and download Records are free. Quickler is [[price:month]] a month for each phone number, with a 14-day free trial and no card needed."
       ],
       "faq": []
     }

@@ -122,7 +122,7 @@ FAQ = [
  ('Wat is NEN 1006?', 'De norm voor leidingwaterinstallaties. Het Besluit bouwwerken leefomgeving schrijft voor dat een voorziening voor drinkwater en voor warm water voldoet aan NEN 1006, bij bestaande bouw (artikel 3.109 en 3.110) en bij nieuwbouw (artikel 4.202 en 4.203). De ILT controleert dit bij prioritaire locaties.'),
  ('Ik heb geen collectieve installatie. Moet ik iets?', 'Als werkgever beoordeelt u in uw RI&E of werknemers aan legionella kunnen worden blootgesteld, bijvoorbeeld door natte koeltorens, spoelmachines, fonteinen, vernevelingsinstallaties in kassen of autowasstraten. Voor luchtbevochtigers en andere installaties die nevel maken geldt de grens van 100 kve/l uit artikel 4.87b.'),
  ('Kan ik de legionellaronde met WhatsApp of Telegram doen?', 'Ja, met Quickler legt u de ronde vast via WhatsApp of Telegram, met spraakberichten, tekst en foto\'s, en krijgt u het rapport in uw eigen format als PDF of Word. Quickler vervangt de risicoanalyse en het beheersplan van een gecertificeerd bedrijf niet.'),
- ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'),
+ ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'),
 ]
 
 GUIDE = dict(
@@ -277,7 +277,7 @@ GUIDE = dict(
     'Het lastige aan legionellapreventie is zelden de regel zelf. Het is elke week spoelen, meten en opschrijven, en dat drie jaar kunnen laten zien. Met Quickler loopt u de ronde en antwoordt u via WhatsApp of Telegram, met spraakberichten, tekst of foto\'s. Quickler zet alles op zijn plek, in uw eigen format, en u krijgt het rapport als PDF of Word.',
     'Wat u niet zegt, verzint Quickler niet. Wie de ronde loopt, hoeft geen nieuwe app te installeren. Elke wijziging die u in het rapport maakt, staat ook in de downloads.',
     'Bij een locatie als in het voorbeeld zegt u welke kranen u heeft gespoeld en welke temperaturen u mat, met een foto van de thermometer of de laboratoriumuitslag. Welke maatregel u neemt en wanneer, blijft uw beslissing. Quickler is een manier om de ronde vast te leggen, geen risicoanalyse of beheersplan van een gecertificeerd bedrijf.',
-    '14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.')),
+    '14 dagen gratis, zonder kaart. Daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.')),
   ('Wat Quickler niet doet', p('Quickler vervangt uw oordeel niet en bepaalt niet voor u wat een risico is. De legionellapreventie en de verantwoordelijkheid blijven bij de eigenaar van de installatie. Quickler bespaart u het opnieuw uitschrijven van wat u al gezegd en gefotografeerd heeft.')),
  ],
  faq=FAQ,

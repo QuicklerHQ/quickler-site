@@ -21,7 +21,7 @@ ZELF = a('https://www.zelfinspectie.nl/zelfinspecties/werken-met-gevaarlijke-sto
 REG = a('/nl/register-gevaarlijke-stoffen/', 'onze gids over het register van gevaarlijke stoffen')
 RIEG = a('/nl/rie-risico-inventarisatie-en-evaluatie/', 'onze gids over de RI&E')
 BHVG = a('/nl/bhv-bedrijfshulpverlening/', 'onze gids over bedrijfshulpverlening')
-PRICE = '14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'
+PRICE = '14 dagen gratis, zonder kaart. Daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'
 
 GUIDE = dict(
  slug='stoffenbeoordeling-veiligheidsinformatieblad', locale='nl_NL', htmllang='nl', home='/nl/',

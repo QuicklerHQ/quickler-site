@@ -18,7 +18,7 @@ for n in range(1, 7):
         for tok in re.findall(r'£[\d.,]+|\+44[\d ]+|https?://[^\s"<)]+|[\w.]+@quickler\.co', e):
             tok = tok.strip().rstrip('.,')
             alts = {tok}
-            if tok.startswith('£'):  # local decimal comma (£7,50) is the same price as £7.50
+            if tok.startswith('£'):  # local decimal comma ([[price:month/10]]) is the same price as [[price:month/10]]
                 alts.add(tok.replace('.', ','))
                 alts.add(tok.translate(str.maketrans('.,', ',.')))
             if not any(a in t for a in alts): print(n, k, 'lost', tok); bad += 1
