@@ -1,0 +1,35 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.280
+Under ett besök nämner man
+oftast bara det som är fel.
+
+2
+00:00:03.280 --> 00:00:07.770
+Så Quickler utgår automatiskt från
+att allt du inte nämner är OK.
+
+3
+00:00:07.770 --> 00:00:11.500
+Quickler läser varje fråga för att avgöra om
+en plats
+
+4
+00:00:11.500 --> 00:00:12.840
+kanske inte har det.
+
+5
+00:00:12.840 --> 00:00:16.840
+Om rapporten till exempel frågar
+om solpaneler har de flesta
+
+6
+00:00:16.840 --> 00:00:21.600
+byggnader inga, så om de inte nämns
+markerar Quickler dem som ej tillämpligt.
+
+7
+00:00:21.600 --> 00:00:25.520
+Och du kan förstås alltid ändra vilket
+svar som helst i protokollet efteråt.

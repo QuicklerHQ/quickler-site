@@ -1,0 +1,518 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.680
+Du har kanske hört folk
+säga att AI tar fel, och att
+
+2
+00:00:03.680 --> 00:00:05.080
+den gör misstag.
+
+3
+00:00:05.080 --> 00:00:06.120
+Men varför är det så?
+
+4
+00:00:06.820 --> 00:00:11.920
+I slutet av videon har du en idé om
+varför, och hur du styr den rätt.
+
+5
+00:00:11.920 --> 00:00:14.980
+Vi börjar med att prata om en strömbrytare.
+
+6
+00:00:15.760 --> 00:00:18.500
+Det är något ganska enkelt och bekant.
+
+7
+00:00:18.500 --> 00:00:20.840
+Du slår på den och lampan tänds.
+
+8
+00:00:21.580 --> 00:00:24.540
+Så fungerar gammaldags datorkod.
+
+9
+00:00:24.540 --> 00:00:27.560
+Samma handling ger samma
+resultat, utan överraskningar.
+
+10
+00:00:28.200 --> 00:00:30.680
+Men AI är annorlunda.
+
+11
+00:00:30.680 --> 00:00:32.240
+Den är mer som ett tärningskast.
+
+12
+00:00:32.940 --> 00:00:35.620
+Den är inte magi, inte
+mänsklig och den tänker inte.
+
+13
+00:00:36.260 --> 00:00:37.080
+Bara en maskin.
+
+14
+00:00:37.940 --> 00:00:42.260
+Den räknar ut sannolikheter
+med smart matematik och
+
+15
+00:00:42.260 --> 00:00:44.220
+väljer sedan ett av de mest sannolika.
+
+16
+00:00:45.220 --> 00:00:48.040
+Tänk dig en tärning där vi vill slå en sexa.
+
+17
+00:00:48.920 --> 00:00:52.000
+Med en vanlig tärning slår vi och hoppas.
+
+18
+00:00:52.000 --> 00:00:55.340
+För det mesta får vi ingen
+sexa, men ibland får vi det.
+
+19
+00:00:55.340 --> 00:01:01.540
+Riktig AI klarar sig mycket bättre,
+men kan ändå ha fel på liknande sätt.
+
+20
+00:01:02.420 --> 00:01:05.460
+Och det är roten till hur AI tar fel.
+
+21
+00:01:05.460 --> 00:01:09.380
+Inte för att den är trasig, utan för
+att tärningen landade på fel sida.
+
+22
+00:01:10.140 --> 00:01:13.300
+Tänk dig nu en butik som
+säljer specialtärningar.
+
+23
+00:01:14.260 --> 00:01:16.100
+Tärningar med en sexa på varje sida.
+
+24
+00:01:16.900 --> 00:01:20.000
+Slår du en sådan kan den
+bara landa på en sexa.
+
+25
+00:01:20.000 --> 00:01:23.400
+Det är vad du gör när du tydligt
+säger till en AI vad du vill ha.
+
+26
+00:01:23.400 --> 00:01:27.680
+Varje tydlig, relevant sak du säger
+målar en sida till med en sexa.
+
+27
+00:01:28.940 --> 00:01:33.875
+Vår riktiga AI-tärning har
+inte sex sidor, den har hundra
+
+28
+00:01:33.875 --> 00:01:35.000
+tusen sidor eller fler.
+
+29
+00:01:36.020 --> 00:01:39.540
+För varje ord den skriver, eller
+till och med en del av ett ord,
+
+30
+00:01:39.540 --> 00:01:41.020
+slår den om.
+
+31
+00:01:41.840 --> 00:01:46.320
+Du kommer aldrig att måla alla
+sidor med dina bildliga sexor,
+
+32
+00:01:46.320 --> 00:01:50.220
+men ju fler du målar, desto
+bättre är chansen att slå en sexa.
+
+33
+00:01:51.200 --> 00:01:52.180
+Men det finns en hake.
+
+34
+00:01:52.180 --> 00:01:55.060
+Tänk dig att du vuxit
+upp på en avlägsen öde ö.
+
+35
+00:01:55.740 --> 00:01:59.620
+Hela din värld är palmer, sol och fisk.
+
+36
+00:01:59.620 --> 00:02:02.860
+Du har en enda bok, och
+den handlar om isbjörnar.
+
+37
+00:02:03.760 --> 00:02:06.500
+En dag kommer någon och
+frågar dig om Nordpolen.
+
+38
+00:02:07.360 --> 00:02:12.620
+Du vet förstås några saker, men har
+ingen riktig aning om hur det är.
+
+39
+00:02:12.620 --> 00:02:17.620
+Du kan bara föreställa dig en
+kall öde ö med stora, vita,
+
+40
+00:02:17.620 --> 00:02:19.220
+extremt hungriga fluffdjur.
+
+41
+00:02:20.020 --> 00:02:21.320
+AI har samma problem.
+
+42
+00:02:21.320 --> 00:02:25.760
+Har den inte fått veta något fyller
+den luckan med det som verkar troligt.
+
+43
+00:02:26.380 --> 00:02:28.440
+Och den säger inte ”jag vet inte”.
+
+44
+00:02:28.440 --> 00:02:32.500
+I stället gissar den som
+om det vore rätt svar, för
+
+45
+00:02:32.500 --> 00:02:34.480
+den vet för lite för att förstå felet.
+
+46
+00:02:35.240 --> 00:02:38.700
+Tänk dig två inspektörer som
+går runt i samma byggnad med
+
+47
+00:02:38.700 --> 00:02:41.240
+samma checklista och samma AI-system.
+
+48
+00:02:42.000 --> 00:02:44.900
+Den ena får en perfekt rapport direkt.
+
+49
+00:02:45.660 --> 00:02:47.940
+Den andra lägger en halvtimme på rättningar.
+
+50
+00:02:47.940 --> 00:02:49.500
+Skillnaden är inte AI:n.
+
+51
+00:02:49.500 --> 00:02:51.220
+Det är hur de pratar.
+
+52
+00:02:52.300 --> 00:02:54.620
+Den ene säger ”dörrstängaren är trasig”.
+
+53
+00:02:55.560 --> 00:02:56.040
+Vilken?
+
+54
+00:02:56.900 --> 00:02:58.160
+AI:n måste gissa.
+
+55
+00:02:58.160 --> 00:03:02.800
+Den andra säger ”köket, tredje våningen,
+andra branddörren, dörrstängaren
+
+56
+00:03:02.800 --> 00:03:03.520
+är trasig”.
+
+57
+00:03:04.440 --> 00:03:05.980
+Då finns inget att gissa.
+
+58
+00:03:05.980 --> 00:03:06.580
+Tydligt.
+
+59
+00:03:07.540 --> 00:03:10.800
+Tre vanor gör att Quickler fungerar bättre.
+
+60
+00:03:10.800 --> 00:03:15.440
+De är i grunden samma sak som
+att måla sexor på tärningen.
+
+61
+00:03:15.440 --> 00:03:17.840
+De två första gäller när vi sätter upp.
+
+62
+00:03:17.840 --> 00:03:22.160
+Första: gör frågorna precisa
+och tydligt åtskilda.
+
+63
+00:03:22.940 --> 00:03:26.820
+Om två frågor frågar nästan samma
+sak skulle till och med en människa
+
+64
+00:03:26.820 --> 00:03:29.960
+ha svårt att veta i vilken
+ruta svaret hör hemma.
+
+65
+00:03:29.960 --> 00:03:31.640
+En AI har det svårt här också.
+
+66
+00:03:32.660 --> 00:03:37.680
+Andra: vi kan använda avsnittsrubriker
+som vägvisare, som Branddörrar,
+
+67
+00:03:37.680 --> 00:03:39.500
+Belysning och Kök.
+
+68
+00:03:39.500 --> 00:03:44.220
+De hjälper AI:n, precis som de skulle hjälpa
+en människa, att räkna ut vart något hör.
+
+69
+00:03:44.920 --> 00:03:48.300
+Den tredje gäller när du är på
+plats, och den är viktigast.
+
+70
+00:03:49.040 --> 00:03:53.120
+Prata om det du ser medan du
+går runt, och var specifik.
+
+71
+00:03:53.120 --> 00:03:56.260
+Skicka inte bara foton eller
+information var för sig.
+
+72
+00:03:56.260 --> 00:03:59.880
+Något som ”brandsläckaren
+vid huvudtrappan är i datum,
+
+73
+00:03:59.880 --> 00:04:03.220
+och sprint och plomb är i gott
+skick” är till stor hjälp.
+
+74
+00:04:03.960 --> 00:04:07.220
+Ett foto ensamt säger inget, inte ens för en
+
+75
+00:04:07.220 --> 00:04:11.060
+människa, om det inte
+finns läsbar text i bilden.
+
+76
+00:04:11.060 --> 00:04:14.880
+I vår egen data kommer ungefär en
+tredjedel av fotona helt utan ord.
+
+77
+00:04:15.840 --> 00:04:20.600
+Tänk dig en ny lärling på
+första dagen, och du säger ”gå
+
+78
+00:04:20.600 --> 00:04:23.980
+och fixa det där”, och ingen av
+er vet riktigt vad som händer
+
+79
+00:04:23.980 --> 00:04:28.880
+sedan, för ingen är helt
+säker på vad ”det där” är.
+
+80
+00:04:28.880 --> 00:04:32.640
+Men säger vi till lärlingen ”byt
+den spruckna plattan vid dörr
+
+81
+00:04:32.640 --> 00:04:37.140
+tre” får du en ny platta vid dörr tre.
+
+82
+00:04:37.140 --> 00:04:38.260
+Med AI är det likadant.
+
+83
+00:04:38.920 --> 00:04:41.740
+Säg först var du är, och säg vad du ser.
+
+84
+00:04:41.740 --> 00:04:44.940
+”Rum sexton, fönstrens
+tätningar är skadade.”
+
+85
+00:04:45.860 --> 00:04:49.680
+Om vi kom in någonstans och
+bara sa ”skadade tätningar”,
+
+86
+00:04:49.680 --> 00:04:53.700
+finns det inget sammanhang; man vet
+inte om det är en skadad fönster-
+
+87
+00:04:53.700 --> 00:04:57.460
+tätning, en dörrtätning eller en säl.
+
+88
+00:04:57.460 --> 00:05:00.260
+Det beror på att AI inte
+ersätter din expertis.
+
+89
+00:05:00.900 --> 00:05:04.340
+Den expertisen finns i ditt huvud,
+och det enda sättet att få ut den
+
+90
+00:05:04.340 --> 00:05:06.140
+är att du talar ordentligt.
+
+91
+00:05:06.840 --> 00:05:10.620
+Allt det här gör att du
+kan gå runt och göra din
+
+92
+00:05:10.620 --> 00:05:11.700
+inspektion naturligt.
+
+93
+00:05:12.340 --> 00:05:15.740
+De flesta inspektionsappar liknar
+en hiss, där du åker våning för
+
+94
+00:05:15.740 --> 00:05:17.560
+våning i fast ordning.
+
+95
+00:05:17.560 --> 00:05:20.440
+Fråga ett, fråga två, fråga tre.
+
+96
+00:05:20.440 --> 00:05:22.620
+I ordning, en i taget.
+
+97
+00:05:22.620 --> 00:05:24.140
+Men det är inte naturligt.
+
+98
+00:05:24.140 --> 00:05:28.340
+I verkligheten kliver du in i ett
+klassrum och ser golvet, väggarna
+
+99
+00:05:28.340 --> 00:05:30.530
+och brandlarmen på en gång.
+
+100
+00:05:30.530 --> 00:05:32.440
+Quickler låter dig arbeta så.
+
+101
+00:05:33.240 --> 00:05:35.060
+Det fungerar lite som ett postrum.
+
+102
+00:05:35.060 --> 00:05:39.620
+Det tömmer hela säcken,
+alltså alla dina meddelanden,
+
+103
+00:05:40.220 --> 00:05:44.480
+läser varje adress och lägger
+varje brev i rätt fack.
+
+104
+00:05:44.480 --> 00:05:48.600
+Med den extra fördelen att om du
+sagt ”inga brister” på skåpbilarna
+
+105
+00:05:48.600 --> 00:05:52.200
+och tio minuter senare ser en
+trasig sidospegel kan du bara säga
+
+106
+00:05:52.200 --> 00:05:54.460
+det, och det senaste svaret gäller.
+
+107
+00:05:55.180 --> 00:05:59.360
+Det finns förstås saker som
+aldrig får lämnas åt AI, och
+
+108
+00:05:59.360 --> 00:06:01.020
+Quickler lämnar inte allt åt AI.
+
+109
+00:06:01.720 --> 00:06:05.640
+Mycket täcks av våra
+bildliga strömbrytare, och de
+
+110
+00:06:05.640 --> 00:06:07.100
+fungerar likadant varje gång.
+
+111
+00:06:08.240 --> 00:06:12.540
+Så nästa gång du är på plats: säg
+vad du ser, var specifik och prata
+
+112
+00:06:12.540 --> 00:06:13.860
+om dina foton.
+
+113
+00:06:13.860 --> 00:06:16.840
+Var inspektören som är precis i sitt språk.
+
+114
+00:06:16.840 --> 00:06:21.100
+Så målar du din tärning med sexor, och
+
+115
+00:06:21.100 --> 00:06:22.160
+du slår en sexa.
