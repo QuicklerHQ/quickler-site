@@ -18,3 +18,4 @@ node_modules/
 !/pages/custom.html
 !/pages/dpa.html
 !/pages/help/contact.html
+__pycache__/

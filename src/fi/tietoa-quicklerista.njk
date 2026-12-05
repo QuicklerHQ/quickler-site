@@ -1,0 +1,66 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/fi/tietoa-quicklerista/index.html",
+  "seo": {
+    "title": "Tietoa Quicklerista | Quickler",
+    "description": "Mistä Quickler tuli, kuka sen takana on ja miten se toimii.",
+    "canonical": "https://quickler.co/fi/tietoa-quicklerista/",
+    "lang": "fi",
+    "ogLocale": "fi_FI",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">Mistä tulemme.</h1>
+  <p class="site-words">Olen Philip Ross. Perustin Quicklerin Dundeessa maaliskuussa 2026.</p>
+  <p class="site-words">Opiskelin insinööriksi Strathclyden yliopistossa ja olin harjoittelussa tekoälyanalytiikkaa tekevässä startupissa. Ennen Quickleriä rakensin pieniä automaatioita yrityksille ja hyväntekeväisyysjärjestöille.</p>
+  <p class="site-words">Sama asia toistui. Ihmiset hoitivat työn vaikean osan hyvin työmaalla ja menettivät sitten tunteja pöydän ääressä sen kirjoittamiseen. Sekavia muistiinpanoja. Lajiteltavia kuvia. Muotoilua. Työmaalla tarvitaan osaamistasi. Pöydän ääressä ei.</p>
+  <p class="site-words">Siksi rakensin Quicklerin. Puhut WhatsAppissa kierroksen aikana ja lähetät kuvia tarvittaessa. Quickler sijoittaa kaiken paikalleen omassa asettelussasi. Luet sen, muutat mitä tahansa sanaa ja allekirjoitat.</p>
+  <p class="site-words">Se ei ole täydellinen. Kun korjaat sitä, opetat sitä, kuten uutta työntekijää.</p>
+  <p class="site-words">Jos jäät jumiin, kirjoita minulle osoitteeseen <a href="mailto:philipross@quickler.co">philipross@quickler.co</a>. Luen jokaisen viestin.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Miten toimimme ja miksi.</h2>
+  <p class="site-words">Emme keksi asioita. Jos et sano sitä, sitä ei ole raportissa. Jos sanot, emme hukkaa sitä.</p>
+  <p class="site-words">Sinä allekirjoitat, emme me. Jokaista sanaa voi muuttaa. Raporttisi säilyttää sinun asettelusi, ei meidän.</p>
+  <p class="site-words">Ei asennettavaa sovellusta. Jos se vaatii koulutusta, se jää käyttämättä. Siksi se toimii puhelimesi WhatsAppissa tai Telegramissa.</p>
+  <p class="site-words">Julkaisemme pieniä muutoksia usein ja kirjaamme jokaisen sivulle <a href="/new/">Uutuudet</a>.</p>
+  <p class="site-words">Yhdeksän periaatetta löytyvät <a href="/believe/">periaatteet-sivulta</a>.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Tarina tähän asti.</h2>
+  {%- set tl = [
+    { d: "Toukokuu 2025", t: "Valmistuin sähkö- ja konetekniikan BEng-tutkinnolla Strathclyden yliopistosta. Sitten työskentelin Dijunossa, tekoälyanalytiikkaa tekevässä startupissa, ja tein jonkin aikaa konsultointia." },
+    { d: "6. maaliskuuta 2026", t: "Tämän verkkosivuston ensimmäinen versio julkaistaan, uudelleennimettynä aiemmasta konsultointibrändistäni Lochrossista. Quickler alkaa tästä." },
+    { d: "9. maaliskuuta 2026", t: "Itse tuotteen ensimmäinen koodi." },
+    { d: "16. maaliskuuta 2026", t: "Quickler Ltd rekisteröidään Companies Housessa (SC882439)." },
+    { d: "10. huhtikuuta 2026", t: "Hallintapaneelin ensimmäinen koodi, jossa näet ja allekirjoitat pöytäkirjasi." },
+    { d: "15. huhtikuuta 2026", t: "Rekisteröity Information Commissionille (aiemmin ICO), ZC124993." },
+    { d: "25. elokuuta 2026", t: "Ihmiset yhdessä paikassa: kaikki, jotka tekevät kirjauksia puolestasi, hallittuna yhdellä sivulla." },
+    { d: "17. syyskuuta 2026", t: "Pitkät ääniviestit toimivat, ja pöytäkirjojen lista yksinkertaistuu." },
+    { d: "24. syyskuuta 2026", t: "Checkissäsi voi olla oma logosi." },
+    { d: "5. lokakuuta 2026", t: "PDF:t muuttuvat vaakasuuntaisiksi ja pienemmiksi, kuvat ruutuina." },
+    { d: "21. lokakuuta 2026", t: "Tavalliset vastaukset: kysymys voi täyttyä itse tavalla, jolla yleensä vastaat." },
+    { d: "28. lokakuuta 2026", t: "Yksi yksinkertainen hinta: £75 kuukaudessa puhelinnumeroa kohden, ja kaikille muille ilmaiset hallintapaneelin tilit." },
+    { d: "3. marraskuuta 2026", t: "Poistetun pöytäkirjan voi palauttaa, ja kaikki tietosi voi ladata." },
+    { d: "5. marraskuuta 2026", t: "Julkinen tilasivu näyttää, onko Quickler toiminnassa." }
+  ] %}
+  {%- for e in tl %}
+  <p class="site-words"><b>{{ e.d }}.</b> {{ e.t }}</p>
+  {%- endfor %}
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Faktat.</h2>
+  <p class="site-words">Yritys: Quickler Ltd, rekisteröity Skotlannissa, yritysnumero SC882439, perustettu 16. maaliskuuta 2026.</p>
+  <p class="site-words">Information Commissionin rekisteröinti: ZC124993.</p>
+  <p class="site-words">Hinta: £75 kuukaudessa puhelinnumeroa kohden. 14 päivän ilmainen kokeilu, aloittaminen ei vaadi korttia.</p>
+  <p class="site-words">Missä tietosi sijaitsevat: Hetznerin palvelimilla Suomessa, EU:ssa. Poistetaan automaattisesti kolmen vuoden kuluttua pöytäkirjan viimeisestä toiminnasta.</p>
+  <p class="site-words">Mitattu yhden asiakkaan raporteista: raportin kirjoittaminen lyheni 1 tai 2 tunnista 12-22 minuuttiin.</p>
+  <p class="site-words">Sähköposti: <a href="mailto:hello@quickler.co">hello@quickler.co</a></p>
+</div>

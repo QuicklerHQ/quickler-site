@@ -1,0 +1,66 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/pl/o-quickler/index.html",
+  "seo": {
+    "title": "O nas | Quickler",
+    "description": "Skąd wziął się Quickler, kto za nim stoi i jak działa.",
+    "canonical": "https://quickler.co/pl/o-quickler/",
+    "lang": "pl",
+    "ogLocale": "pl_PL",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">Skąd jesteśmy.</h1>
+  <p class="site-words">Jestem Philip Ross. Założyłem Quickler w Dundee w marcu 2026.</p>
+  <p class="site-words">Z wykształcenia jestem inżynierem po Strathclyde i odbyłem staż w start-upie zajmującym się analityką AI. Przed Quickler budowałem małe automatyzacje dla firm i organizacji charytatywnych.</p>
+  <p class="site-words">Wciąż powtarzało się to samo. Ludzie dobrze wykonywali trudną część pracy na miejscu, a potem tracili godziny przy biurku na jej przepisywanie. Chaotyczne notatki. Zdjęcia do uporządkowania. Formatowanie. Na miejscu potrzebna jest Twoja umiejętność. Biurko jej nie potrzebuje.</p>
+  <p class="site-words">Więc zbudowałem Quickler. Mówisz w WhatsApp w trakcie obchodu i wysyłasz zdjęcia, gdy trzeba. Quickler umieszcza każdą rzecz tam, gdzie jej miejsce, w Twoim własnym układzie. Czytasz, zmieniasz dowolne słowo i podpisujesz.</p>
+  <p class="site-words">Nie będzie idealnie. Gdy poprawiasz, uczysz go, jak nowego współpracownika.</p>
+  <p class="site-words">Jeśli utkniesz, napisz do mnie na <a href="mailto:philipross@quickler.co">philipross@quickler.co</a>. Czytam każdą wiadomość.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Jak pracujemy i dlaczego.</h2>
+  <p class="site-words">Nie wymyślamy. Jeśli czegoś nie powiesz, nie ma tego w raporcie. Jeśli powiesz, nie zgubimy tego.</p>
+  <p class="site-words">Podpisujesz Ty, nie my. Każde słowo można zmienić. Twój raport zachowuje Twój układ, nie nasz.</p>
+  <p class="site-words">Żadnej aplikacji do instalowania. Jeśli wymaga szkolenia, ludzie go pomijają. Dlatego działa w WhatsApp, który już masz w telefonie, albo w Telegramie.</p>
+  <p class="site-words">Często wprowadzamy małe zmiany i każdą zapisujemy w <a href="/new/">Nowościach</a>.</p>
+  <p class="site-words">Dziewięć zasad znajdziesz na <a href="/believe/">stronie z zasadami</a>.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Dotychczasowa historia.</h2>
+  {%- set tl = [
+    { d: "maj 2025", t: "Ukończyłem studia (BEng z inżynierii elektrycznej i mechanicznej) na University of Strathclyde. Potem pracowałem w Dijuno, start-upie zajmującym się analityką AI, i przez jakiś czas zajmowałem się doradztwem." },
+    { d: "6 marca 2026", t: "Pojawia się pierwsza wersja tej strony, przemianowana z mojej wcześniejszej marki doradczej, Lochross. Tu zaczyna się Quickler." },
+    { d: "9 marca 2026", t: "Pierwszy kod samego produktu." },
+    { d: "16 marca 2026", t: "Quickler Ltd zostaje zarejestrowany w Companies House (SC882439)." },
+    { d: "10 kwietnia 2026", t: "Pierwszy kod panelu, w którym widzisz i podpisujesz swoje Zapisy." },
+    { d: "15 kwietnia 2026", t: "Rejestracja w Information Commission (dawniej ICO), ZC124993." },
+    { d: "25 sierpnia 2026", t: "Ludzie w jednym miejscu: wszyscy, którzy nagrywają dla Ciebie, zarządzani na jednej stronie." },
+    { d: "17 września 2026", t: "Długie wiadomości głosowe działają, a lista Zapisów staje się prostsza." },
+    { d: "24 września 2026", t: "Twój Check może nieść Twoje własne logo." },
+    { d: "5 października 2026", t: "PDF-y stają się poziome, mniejsze, ze zdjęciami jako kafelkami." },
+    { d: "21 października 2026", t: "Zwykłe odpowiedzi: pytanie może wypełnić się tak, jak zwykle odpowiadasz." },
+    { d: "28 października 2026", t: "Jedna prosta cena: £75 miesięcznie za numer telefonu, z bezpłatnymi kontami w panelu dla wszystkich pozostałych." },
+    { d: "3 listopada 2026", t: "Cofanie usuniętego Zapisu i pobieranie wszystkich Twoich danych." },
+    { d: "5 listopada 2026", t: "Publiczna strona statusu pokazuje, czy Quickler działa." }
+  ] %}
+  {%- for e in tl %}
+  <p class="site-words"><b>{{ e.d }}.</b> {{ e.t }}</p>
+  {%- endfor %}
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Fakty.</h2>
+  <p class="site-words">Firma: Quickler Ltd, zarejestrowana w Szkocji, numer firmy SC882439, założona 16 marca 2026.</p>
+  <p class="site-words">Rejestracja w Information Commission: ZC124993.</p>
+  <p class="site-words">Cena: £75 miesięcznie za numer telefonu. 14 dni próby za darmo, na start nie potrzeba karty.</p>
+  <p class="site-words">Gdzie są Twoje dane: serwery Hetzner w Finlandii, w UE. Usuwane automatycznie trzy lata po ostatniej aktywności przy Zapisie.</p>
+  <p class="site-words">Zmierzone na raportach jednego klienta: spisywanie skróciło się z 1-2 godzin do 12-22 minut.</p>
+  <p class="site-words">E-mail: <a href="mailto:hello@quickler.co">hello@quickler.co</a></p>
+</div>

@@ -1,0 +1,66 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/cs/o-quickleru/index.html",
+  "seo": {
+    "title": "O Quickleru | Quickler",
+    "description": "Odkud Quickler pochází, kdo za ním stojí a jak funguje.",
+    "canonical": "https://quickler.co/cs/o-quickleru/",
+    "lang": "cs",
+    "ogLocale": "cs_CZ",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">Odkud jsme přišli.</h1>
+  <p class="site-words">Jsem Philip Ross. Quickler jsem založil v Dundee v březnu 2026.</p>
+  <p class="site-words">Vystudoval jsem inženýrství na Strathclyde a absolvoval stáž v začínající firmě zaměřené na analytiku s AI. Před Quicklerem jsem pro firmy a charity vytvářel malé automatizace.</p>
+  <p class="site-words">Pořád se opakovalo totéž. Lidé dělali náročnou část práce dobře, v terénu, a pak ztráceli hodiny u stolu jejím přepisováním. Zmatené poznámky. Fotky k roztřídění. Formátování. V terénu je potřeba vaše dovednost. U stolu ne.</p>
+  <p class="site-words">Tak jsem vytvořil Quickler. Mluvíte ve WhatsAppu při obchůzce a fotky posíláte, když je potřeba. Quickler zařadí každou věc na správné místo, ve vašem vlastním uspořádání. Přečtete si to, změníte jakékoli slovo a podepíšete.</p>
+  <p class="site-words">Nebude to dokonalé. Když ho opravíte, učíte ho, jako nového kolegu.</p>
+  <p class="site-words">Pokud se zaseknete, napište mi na <a href="mailto:philipross@quickler.co">philipross@quickler.co</a>. Čtu všechny.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Jak pracujeme a proč.</h2>
+  <p class="site-words">Nic si nevymýšlíme. Pokud to neřeknete, ve zprávě to není. Pokud to řeknete, neztratíme to.</p>
+  <p class="site-words">Podepisujete vy, ne my. Každé slovo se dá změnit. Vaše zpráva si drží vaše uspořádání, ne naše.</p>
+  <p class="site-words">Žádná aplikace k instalaci. Pokud to vyžaduje školení, přeskočí se to. Proto to běží ve WhatsAppu, který už v telefonu máte, nebo v Telegramu.</p>
+  <p class="site-words">Často vydáváme malé změny a každou zapisujeme na stránku <a href="/new/">Novinky</a>.</p>
+  <p class="site-words">Devět zásad najdete na <a href="/believe/">stránce se zásadami</a>.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Příběh dosud.</h2>
+  {%- set tl = [
+    { d: "Květen 2025", t: "Absolvoval jsem BEng z elektrického a strojního inženýrství na University of Strathclyde. Poté jsem pracoval v Dijuno, začínající firmě zaměřené na analytiku s AI, a nějakou dobu jsem poskytoval poradenství." },
+    { d: "6. března 2026", t: "Spouští se první verze tohoto webu, přejmenovaná z mé dřívější poradenské značky Lochross. Tady začíná Quickler." },
+    { d: "9. března 2026", t: "První kód samotného produktu." },
+    { d: "16. března 2026", t: "Quickler Ltd je zapsán u Companies House (SC882439)." },
+    { d: "10. dubna 2026", t: "První kód přehledového panelu, kde své Záznamy vidíte a podepisujete." },
+    { d: "15. dubna 2026", t: "Registrace u Information Commission (dříve ICO), ZC124993." },
+    { d: "25. srpna 2026", t: "Lidé na jednom místě: všichni, kdo pro vás zaznamenávají, spravovaní na jedné stránce." },
+    { d: "17. září 2026", t: "Dlouhé hlasové zprávy fungují a seznam Záznamů je jednodušší." },
+    { d: "24. září 2026", t: "Váš Check může nést vaše vlastní logo." },
+    { d: "5. října 2026", t: "PDF se stávají širokými, menšími, s fotkami jako dlaždicemi." },
+    { d: "21. října 2026", t: "Obvyklé odpovědi: otázka se může vyplnit sama tak, jak obvykle odpovídáte." },
+    { d: "28. října 2026", t: "Jedna jednoduchá cena: £75 měsíčně za telefonní číslo, s účty na přehledovém panelu zdarma pro všechny ostatní." },
+    { d: "3. listopadu 2026", t: "Vrácení smazaného Záznamu a stažení všech vašich dat." },
+    { d: "5. listopadu 2026", t: "Veřejná stránka stavu ukazuje, zda Quickler funguje." }
+  ] %}
+  {%- for e in tl %}
+  <p class="site-words"><b>{{ e.d }}.</b> {{ e.t }}</p>
+  {%- endfor %}
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Fakta.</h2>
+  <p class="site-words">Společnost: Quickler Ltd, registrovaná ve Skotsku, číslo společnosti SC882439, zapsaná 16. března 2026.</p>
+  <p class="site-words">Registrace u Information Commission: ZC124993.</p>
+  <p class="site-words">Cena: £75 měsíčně za telefonní číslo. 14denní zkušební verze zdarma, k zahájení není potřeba karta.</p>
+  <p class="site-words">Kde jsou vaše data: servery Hetzner ve Finsku, v EU. Automaticky se mažou tři roky po poslední činnosti na Záznamu.</p>
+  <p class="site-words">Změřeno na zprávách jednoho zákazníka: sepisování kleslo z 1 až 2 hodin na 12 až 22 minut.</p>
+  <p class="site-words">E-mail: <a href="mailto:hello@quickler.co">hello@quickler.co</a></p>
+</div>

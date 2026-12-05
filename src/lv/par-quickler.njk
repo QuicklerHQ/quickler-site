@@ -1,0 +1,66 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/lv/par-quickler/index.html",
+  "seo": {
+    "title": "Par Quickler | Quickler",
+    "description": "No kurienes nācis Quickler, kas to veido un kā tas darbojas.",
+    "canonical": "https://quickler.co/lv/par-quickler/",
+    "lang": "lv",
+    "ogLocale": "lv_LV",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">No kurienes mēs nākam.</h1>
+  <p class="site-words">Es esmu Philip Ross. Es nodibināju Quickler Dundī 2026. gada martā.</p>
+  <p class="site-words">Es studēju inženierzinātnes Strathclyde universitātē un stažējos MI analītikas jaunuzņēmumā. Pirms Quickler es veidoju nelielas automatizācijas uzņēmumiem un labdarības organizācijām.</p>
+  <p class="site-words">Atkal un atkal atkārtojās viens un tas pats. Cilvēki darba sarežģīto daļu objektā izdarīja labi, bet pēc tam stundām ilgi pārrakstīja to pie galda. Juceklīgas piezīmes. Foto, kas jāsakārto. Formatēšana. Objektā ir vajadzīga jūsu prasme. Pie galda nav.</p>
+  <p class="site-words">Tāpēc es izveidoju Quickler. Jūs runājat WhatsApp, kamēr ejat apkārt, un sūtāt foto, kad vajag. Quickler ieliek katru lietu savā vietā, jūsu pašu izkārtojumā. Jūs izlasāt, nomaināt jebkuru vārdu un parakstāt.</p>
+  <p class="site-words">Tas nebūs perfekti. Kad jūs to labojat, jūs to mācāt, tāpat kā jaunu kolēģi.</p>
+  <p class="site-words">Ja iestrēgstat, rakstiet man uz <a href="mailto:philipross@quickler.co">philipross@quickler.co</a>. Es izlasu visu.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Kā mēs strādājam un kāpēc.</h2>
+  <p class="site-words">Mēs neizdomājam. Ja jūs to nepasakāt, tas nav atskaitē. Ja pasakāt, mēs to nepazaudējam.</p>
+  <p class="site-words">Parakstāt jūs, nevis mēs. Katru vārdu var mainīt. Jūsu atskaite saglabā jūsu izkārtojumu, nevis mūsējo.</p>
+  <p class="site-words">Nav lietotnes, ko instalēt. Ja vajag apmācību, to izlaiž. Tāpēc tas darbojas WhatsApp, kas jau ir jūsu tālrunī, vai Telegram.</p>
+  <p class="site-words">Mēs bieži izlaižam nelielas izmaiņas un katru pierakstām lapā <a href="/new/">Jaunumi</a>.</p>
+  <p class="site-words">Deviņi principi ir <a href="/believe/">principu lapā</a>.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Stāsts līdz šim.</h2>
+  {%- set tl = [
+    { d: "2025. gada maijs", t: "Pabeidzu Strathclyde universitāti ar elektrotehnikas un mehānikas inženierijas bakalaura grādu (BEng). Pēc tam strādāju MI analītikas jaunuzņēmumā Dijuno un kādu laiku konsultēju." },
+    { d: "2026. gada 6. marts", t: "Parādās šīs vietnes pirmā versija, pārdēvēta no mana agrākā konsultāciju zīmola Lochross. Šeit sākas Quickler." },
+    { d: "2026. gada 9. marts", t: "Paša produkta pirmais kods." },
+    { d: "2026. gada 16. marts", t: "Quickler Ltd tiek reģistrēts Companies House (SC882439)." },
+    { d: "2026. gada 10. aprīlis", t: "Pirmais infopaneļa kods: tajā jūs redzat un parakstāt savus Ierakstus." },
+    { d: "2026. gada 15. aprīlis", t: "Reģistrācija Information Commission (agrāk ICO), ZC124993." },
+    { d: "2026. gada 25. augusts", t: "Cilvēki vienuviet: visi, kas veic ierakstus, tiek pārvaldīti vienā lapā." },
+    { d: "2026. gada 17. septembris", t: "Garas balss ziņas darbojas, un Ierakstu saraksts kļūst vienkāršāks." },
+    { d: "2026. gada 24. septembris", t: "Katram Check var būt savs logotips." },
+    { d: "2026. gada 5. oktobris", t: "PDF tiek veidoti ainavas orientācijā, kompaktāki, ar foto flīžu veidā." },
+    { d: "2026. gada 21. oktobris", t: "Parastās atbildes: jautājums var aizpildīties tā, kā jūs parasti atbildat." },
+    { d: "2026. gada 28. oktobris", t: "Viena vienkārša cena: £75 mēnesī par tālruņa numuru, ar bezmaksas informācijas paneļa kontiem visiem pārējiem." },
+    { d: "2026. gada 3. novembris", t: "Dzēsta Ieraksta atjaunošana un visu jūsu datu lejupielāde." },
+    { d: "2026. gada 5. novembris", t: "Publiska statusa lapa rāda, vai Quickler darbojas." }
+  ] %}
+  {%- for e in tl %}
+  <p class="site-words"><b>{{ e.d }}.</b> {{ e.t }}</p>
+  {%- endfor %}
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Fakti.</h2>
+  <p class="site-words">Uzņēmums: Quickler Ltd, reģistrēts Skotijā, uzņēmuma numurs SC882439, dibināts 2026. gada 16. martā.</p>
+  <p class="site-words">Information Commission reģistrācija: ZC124993.</p>
+  <p class="site-words">Cena: £75 mēnesī par tālruņa numuru. 14 dienu bezmaksas izmēģinājums, sākšanai karte nav vajadzīga.</p>
+  <p class="site-words">Kur glabājas jūsu dati: Hetzner serveros Somijā, ES. Tie tiek dzēsti automātiski trīs gadus pēc pēdējās darbības ar Ierakstu.</p>
+  <p class="site-words">Izmērīts viena klienta atskaitēm: rakstīšana saruka no 1 līdz 2 stundām uz 12 līdz 22 minūtēm.</p>
+  <p class="site-words">E-pasts: <a href="mailto:hello@quickler.co">hello@quickler.co</a></p>
+</div>

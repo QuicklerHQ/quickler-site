@@ -1,0 +1,124 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "appMode": "share",
+  "share": {
+    "check": "Funkcia",
+    "day": "Aktualizované 4. 12. 2026",
+    "ledeQ": "Odpoveď",
+    "introQ": "O tomto sprievodcovi",
+    "introLabel": "V skratke",
+    "blocksLabel": "Na prvý pohľad",
+    "panelsLabel": "Sprievodca"
+  },
+  "permalink": "/sk/vypocty-a-kalkulacky-v-kontrolach-inspekcie/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Funkcia",
+    "heading": "Výpočty a kalkulačky: čísla vypočítané kódom.",
+    "lede": "Check môže za vás vypočítať čísla, napríklad dátum preskúmania o rok neskôr, súčet, percento alebo pásmo, napríklad pásmo expozície pri Checku vibrácií prenášaných na ruky (HAVS). Výpočet robí jednoduchý kód, nehádže ho model, a prepočíta sa, keď upravíte bunku.",
+    "actions": [
+      {
+        "label": "Vyskúšajte ukážku",
+        "href": "/pages/demo.html",
+        "style": "btn-primary"
+      },
+      {
+        "label": "Pozrite si ceny",
+        "href": "/pages/pricing.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14-dňová bezplatná skúšobná verzia. Na začiatok nepotrebujete kartu. Bez záväzkov, zrušte kedykoľvek."
+  },
+  "blocks": [
+    {
+      "type": "prose",
+      "eyebrow": "Stručne",
+      "heading": "Výpočty a kalkulačky: čísla vypočítané kódom.",
+      "text": "Check môže obsahovať výpočty nad vlastnými otázkami: dátumy, súčty, priemery, percentá a pásma."
+    }
+  ],
+  "articlePanels": [
+    {
+      "kind": "lede",
+      "html": "<p>Check môže za vás vypočítať čísla, napríklad dátum preskúmania o rok neskôr, súčet, percento alebo pásmo, napríklad pásmo expozície pri Checku vibrácií prenášaných na ruky (HAVS). Výpočet robí jednoduchý kód, nehádže ho model, a prepočíta sa, keď upravíte bunku.</p>"
+    },
+    {
+      "kind": "takeaways",
+      "heading": "Stručná verzia",
+      "html": "<ul><li>Check môže obsahovať výpočty nad vlastnými otázkami: dátumy, súčty, priemery, percentá a pásma.</li><li>Výpočet môžete napísať slovami, napríklad „0,5 krát Hmotnosť krát druhá mocnina Rýchlosti“.</li><li>Kód overí vzorec a vypočíta ho; výpočet nerobí žiadny model.</li><li>Upravte bunku tabuľky na stránke Záznamu a čísla sa prepočítajú.</li><li>Check HAVS uvádza jeden riadok na náradie a používa výpočet pre celkové body a pásmo.</li></ul>"
+    },
+    {
+      "kind": "default",
+      "heading": "Čo výpočet dokáže",
+      "html": "<p>Výpočet vie pridať dni, mesiace alebo roky k dátumu, takže dátum preskúmania je o rok neskôr. Vie nájsť počet dní medzi dvoma dátumami, sčítať, spriemerovať, vziať percento, zaokrúhliť a dať slová pásma, napríklad nízkeho, stredného alebo vysokého. Vie vynechať prázdne riadky v súčte, takže voľné riadky nevadia.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Písanie výpočtu slovami",
+      "html": "<p>Napíšte výpočet tak, ako by ste ho povedali, s názvami vlastných otázok Checku. Model ho zapíše ako vzorec nad týmito otázkami. Kód potom ponechá iba vzorec, ktorý používa znaky potrebné pre výpočet a otázky tohto Checku. Model nikdy výsledok nevypočíta.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Úprava čísla",
+      "html": "<p>Zmeňte bunku tabuľky na stránke Záznamu a výpočty, ktoré od nej závisia, sa prepočítajú, na stránke aj v každom stiahnutí. Pozrite si <a href=\"/pages/feature-edit-the-record-page.html\">Úprava stránky Záznamu</a>.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "HAVS a expozícia",
+      "html": "<p>Check vibrácií prenášaných na ruky (HAVS) má jeden riadok na náradie a vypočíta svoje celkové body a pásmo výpočtom.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Prečo kód",
+      "html": "<p>Číslo v bezpečnostnom zázname musí byť správne. Pretože výpočet je jednoduchý kód, rovnaké odpovede vždy dajú rovnaké číslo.</p>"
+    },
+    {
+      "kind": "faq",
+      "heading": "Otázky a odpovede",
+      "html": "<h3>Dokáže Quickler vypočítať súčet alebo dátum?</h3><p>Áno. Check môže obsahovať výpočty, napríklad dátum preskúmania o rok neskôr, súčty, priemery, percentá a pásma.</p><h3>Môžem napísať výpočet slovami?</h3><p>Áno. Napíšte ho tak, ako by ste ho povedali. Zmení sa na vzorec nad otázkami Checku a overí ho kód.</p><h3>Počíta matematiku model umelej inteligencie?</h3><p>Nie. Model môže pomôcť napísať vzorec; číslo vypočíta kód.</p><h3>Čo sa stane, ak upravím bunku?</h3><p>Čísla, ktoré od nej závisia, sa prepočítajú.</p><h3>Má Quickler Check HAVS?</h3><p>Áno. Zaznamenáva jeden riadok na náradie a výpočtom vypočíta celkové body a pásmo.</p><h3>Súvisiace stránky</h3><ul><li><a href=\"/pages/feature-edit-the-record-page.html\">Úprava stránky Záznamu</a></li><li><a href=\"/pages/feature-scoring-and-grades.html\">Bodovanie a hodnotenie</a></li><li><a href=\"/pages/feature-fault-and-to-do-list.html\">Nedostatky a Zoznam úloh</a></li><li><a href=\"/pages/feature-downloads.html\">Stiahnutia</a></li><li><a href=\"/pages/pricing.html\">Ceny</a></li><li><a href=\"/pages/help/faq.html\">Pomoc: časté otázky</a></li></ul>"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Úprava stránky Záznamu",
+      "href": "/pages/feature-edit-the-record-page.html"
+    },
+    {
+      "label": "Bodovanie a hodnotenie",
+      "href": "/pages/feature-scoring-and-grades.html"
+    },
+    {
+      "label": "Nedostatky a Zoznam úloh",
+      "href": "/pages/feature-fault-and-to-do-list.html"
+    },
+    {
+      "label": "Stiahnutia",
+      "href": "/pages/feature-downloads.html"
+    },
+    {
+      "label": "Ceny",
+      "href": "/pages/pricing.html"
+    }
+  ],
+  "seo": {
+    "title": "Výpočty a kalkulačky v Checkoch inšpekcie | Quickler",
+    "description": "Checky Quickleru dokážu vypočítať dátumy, súčty, percentá a pásma, napríklad body expozície HAVS, jednoduchým kódom, ktorý sa prepočíta, keď upravíte bunku.",
+    "canonical": "https://quickler.co/sk/vypocty-a-kalkulacky-v-kontrolach-inspekcie/",
+    "keywords": "",
+    "hasAuthor": true,
+    "hasTwitterDesc": false,
+    "hasTwitter": true,
+    "hasOg": true,
+    "ogType": "article",
+    "hasMetaTitle": true,
+    "lang": "sk",
+    "jsonld": "",
+    "ogLocale": "sk_SK"
+  },
+  "scripts": [
+    "/js/analytics-events.js"
+  ]
+}
+---

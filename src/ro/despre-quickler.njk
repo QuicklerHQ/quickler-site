@@ -1,0 +1,66 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/ro/despre-quickler/index.html",
+  "seo": {
+    "title": "Despre Quickler | Quickler",
+    "description": "De unde vine Quickler, cine este în spatele lui și cum funcționează.",
+    "canonical": "https://quickler.co/ro/despre-quickler/",
+    "lang": "ro",
+    "ogLocale": "ro_RO",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">De unde venim.</h1>
+  <p class="site-words">Sunt Philip Ross. Am început Quickler în Dundee, în martie 2026.</p>
+  <p class="site-words">M-am format ca inginer la Strathclyde și am făcut un stagiu la o companie nou-înființată de analiză bazată pe IA. Înainte de Quickler, construiam mici automatizări pentru firme și organizații caritabile.</p>
+  <p class="site-words">Același lucru apărea mereu. Oamenii făceau bine partea grea a lucrării, pe teren, apoi pierdeau ore la birou scriind-o. Notițe încurcate. Fotografii de sortat. Formatare. Pe teren este nevoie de priceperea dumneavoastră. La birou, nu.</p>
+  <p class="site-words">Așa că am construit Quickler. Vorbiți pe WhatsApp în timp ce faceți ronda și trimiteți fotografii când e nevoie. Quickler pune fiecare lucru la locul lui, în formatul dumneavoastră. Îl citiți, schimbați orice cuvânt și semnați.</p>
+  <p class="site-words">Nu va fi perfect. Când îl corectați, îl învățați, ca pe un coleg nou.</p>
+  <p class="site-words">Dacă vă blocați, scrieți-mi la <a href="mailto:philipross@quickler.co">philipross@quickler.co</a>. Le citesc pe toate.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Cum lucrăm și de ce.</h2>
+  <p class="site-words">Nu inventăm. Dacă nu spuneți, nu apare în raport. Dacă spuneți, nu pierdem.</p>
+  <p class="site-words">Dumneavoastră semnați, nu noi. Fiecare cuvânt poate fi schimbat. Raportul păstrează formatul dumneavoastră, nu al nostru.</p>
+  <p class="site-words">Nicio aplicație de instalat. Dacă cere instruire, este ignorată. Așa că rulează pe WhatsApp, pe care îl aveți deja în telefon, sau pe Telegram.</p>
+  <p class="site-words">Lansăm des schimbări mici și le notăm pe fiecare la <a href="/new/">Noutăți</a>.</p>
+  <p class="site-words">Cele nouă principii sunt pe <a href="/believe/">pagina de principii</a>.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Povestea de până acum.</h2>
+  {%- set tl = [
+    { d: "mai 2025", t: "Am absolvit BEng în Inginerie electrică și mecanică la University of Strathclyde. Apoi am lucrat la Dijuno, o companie nou-înființată de analiză bazată pe IA, și am făcut o vreme consultanță." },
+    { d: "6 martie 2026", t: "Apare prima versiune a acestui site, redenumit după vechiul meu brand de consultanță, Lochross. Quickler începe aici." },
+    { d: "9 martie 2026", t: "Primul cod al produsului propriu-zis." },
+    { d: "16 martie 2026", t: "Quickler Ltd este înființată la Companies House (SC882439)." },
+    { d: "10 aprilie 2026", t: "Primul cod al tabloului de bord, unde vă vedeți și semnați Înregistrările." },
+    { d: "15 aprilie 2026", t: "Înregistrare la Information Commission (fostul ICO), ZC124993." },
+    { d: "25 august 2026", t: "Persoanele, într-un singur loc: toți cei care înregistrează pentru dumneavoastră, gestionați pe o singură pagină." },
+    { d: "17 septembrie 2026", t: "Notele vocale lungi funcționează, iar lista de Înregistrări devine mai simplă." },
+    { d: "24 septembrie 2026", t: "Check-ul dumneavoastră poate purta propria siglă." },
+    { d: "5 octombrie 2026", t: "PDF-urile devin pe orizontală, mai mici, cu fotografii ca plăci." },
+    { d: "21 octombrie 2026", t: "Răspunsuri obișnuite: o întrebare se poate completa singură în felul în care răspundeți de obicei." },
+    { d: "28 octombrie 2026", t: "Un singur preț simplu: £75 pe lună pe număr de telefon, cu conturi de tablou de bord gratuite pentru toți ceilalți." },
+    { d: "3 noiembrie 2026", t: "Anulare pentru o Înregistrare ștearsă și o descărcare a tuturor datelor dumneavoastră." },
+    { d: "5 noiembrie 2026", t: "O pagină publică de stare arată dacă Quickler funcționează." }
+  ] %}
+  {%- for e in tl %}
+  <p class="site-words"><b>{{ e.d }}.</b> {{ e.t }}</p>
+  {%- endfor %}
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Faptele.</h2>
+  <p class="site-words">Companie: Quickler Ltd, înregistrată în Scoția, număr de companie SC882439, înființată la 16 martie 2026.</p>
+  <p class="site-words">Înregistrare la Information Commission: ZC124993.</p>
+  <p class="site-words">Preț: £75 pe lună pe număr de telefon. Probă gratuită de 14 zile, fără card pentru a începe.</p>
+  <p class="site-words">Unde se află datele dumneavoastră: servere Hetzner din Finlanda, în UE. Șterse automat la trei ani după ultima activitate pe o Înregistrare.</p>
+  <p class="site-words">Măsurat pe rapoartele unui client: redactarea a scăzut de la 1 sau 2 ore la 12 până la 22 de minute.</p>
+  <p class="site-words">E-mail: <a href="mailto:hello@quickler.co">hello@quickler.co</a></p>
+</div>

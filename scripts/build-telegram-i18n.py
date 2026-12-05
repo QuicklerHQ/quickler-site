@@ -10,7 +10,7 @@ EN = {  # key -> (english file, english url)
  'several': ('src/pages/feature-several-checks-and-people.njk', 'https://quickler.co/pages/feature-several-checks-and-people.html'),
  'own': ('src/pages/feature-your-own-format.njk', 'https://quickler.co/pages/feature-your-own-format.html'),
 }
-HL = {'es': 'es', 'it': 'it', 'pt': 'pt-BR'}
+HL = {'es': 'es', 'it': 'it', 'pt': 'pt'}
 def url(l, key): return f"https://quickler.co/{l}/{T[l]['slugs'][key]}/"
 def hreflang(key):
     out = [{'lang': 'en-GB', 'href': EN[key][1]}]

@@ -1,0 +1,66 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/hu/rolunk/index.html",
+  "seo": {
+    "title": "Rólunk | Quickler",
+    "description": "Honnan jött a Quickler, ki áll mögötte, és hogyan működik.",
+    "canonical": "https://quickler.co/hu/rolunk/",
+    "lang": "hu",
+    "ogLocale": "hu_HU",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">Honnan jöttünk.</h1>
+  <p class="site-words">Philip Ross vagyok. A Quicklert 2026 márciusában indítottam Dundee-ban.</p>
+  <p class="site-words">Mérnöknek tanultam a Strathclyde-en, és gyakornok voltam egy MI-elemző startupnál. A Quickler előtt kis automatizálásokat építettem vállalkozásoknak és jótékonysági szervezeteknek.</p>
+  <p class="site-words">Ugyanaz a dolog bukkant fel újra meg újra. Az emberek jól végezték a munka nehezebb részét a helyszínen, aztán órákat vesztettek az íróasztalnál a leírással. Összevissza jegyzetek. Rendezendő fotók. Formázás. A helyszínen az Ön szakértelmére van szükség. Az íróasztalnál nincs.</p>
+  <p class="site-words">Így építettem meg a Quicklert. Bejárás közben beszél a WhatsAppon, és fotókat küld, amikor kell. A Quickler mindent a megfelelő helyre tesz, az Ön saját elrendezésében. Elolvassa, módosít bármelyik szót, és aláírja.</p>
+  <p class="site-words">Nem lesz tökéletes. Amikor kijavítja, tanítja, mint egy új munkatársat.</p>
+  <p class="site-words">Ha elakad, írjon nekem a <a href="mailto:philipross@quickler.co">philipross@quickler.co</a> címre. Mindet elolvasom.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">Hogyan dolgozunk, és miért.</h2>
+  <p class="site-words">Nem találunk ki dolgokat. Ha Ön nem mondja, nincs a jelentésben. Ha mondja, nem veszítjük el.</p>
+  <p class="site-words">Ön ír alá, nem mi. Minden szó módosítható. A jelentése az Ön elrendezését tartja meg, nem a miénket.</p>
+  <p class="site-words">Nincs telepítendő alkalmazás. Ha betanulás kell hozzá, kihagyják. Ezért a telefonján már meglévő WhatsAppon fut, vagy a Telegramon.</p>
+  <p class="site-words">Gyakran adunk ki kis változtatásokat, és mindegyiket leírjuk az <a href="/new/">Újdonságok</a> oldalon.</p>
+  <p class="site-words">A kilenc alapelv az <a href="/believe/">alapelvek oldalon</a> olvasható.</p>
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">A történet eddig.</h2>
+  {%- set tl = [
+    { d: "2025. május", t: "Elvégeztem a Strathclyde-i Egyetem villamos- és gépészmérnöki BEng-szakát. Utána a Dijunónál, egy MI-elemző startupnál dolgoztam, és egy ideig tanácsadással is foglalkoztam." },
+    { d: "2026. március 6.", t: "Felkerül ennek a weboldalnak az első változata, korábbi tanácsadói márkám, a Lochross nevéből átnevezve. Innen indul a Quickler." },
+    { d: "2026. március 9.", t: "Magának a terméknek az első kódja." },
+    { d: "2026. március 16.", t: "A Quickler Ltd.-t bejegyzik a Companies House-nál (SC882439)." },
+    { d: "2026. április 10.", t: "A vezérlőpult első kódja, ahol Ön látja és aláírja a Jegyzőkönyveit." },
+    { d: "2026. április 15.", t: "Bejegyezve az Information Commissionnél (korábban ICO), ZC124993." },
+    { d: "2026. augusztus 25.", t: "Az emberek egy helyen: mindenki, aki az Ön számára rögzít, egyetlen oldalon kezelve." },
+    { d: "2026. szeptember 17.", t: "A hosszú hangüzenetek működnek, és a Jegyzőkönyvek listája egyszerűbb lesz." },
+    { d: "2026. szeptember 24.", t: "Az Ön Checkje viheti az Ön saját logóját." },
+    { d: "2026. október 5.", t: "A PDF-ek fekvő tájolásúak, kisebbek lesznek, a fotók csempékként jelennek meg." },
+    { d: "2026. október 21.", t: "Szokásos válaszok: egy kérdés úgy töltheti ki magát, ahogy Ön általában válaszol rá." },
+    { d: "2026. október 28.", t: "Egyetlen egyszerű ár: havi £75 telefonszámonként, mindenki másnak ingyenes vezérlőpult-fiókkal." },
+    { d: "2026. november 3.", t: "Visszavonás egy törölt Jegyzőkönyvhöz, és az összes adat letöltése." },
+    { d: "2026. november 5.", t: "Egy nyilvános állapotoldal mutatja, hogy működik-e a Quickler." }
+  ] %}
+  {%- for e in tl %}
+  <p class="site-words"><b>{{ e.d }}.</b> {{ e.t }}</p>
+  {%- endfor %}
+</div>
+
+<div class="card">
+  <h2 class="site-home-h2">A tények.</h2>
+  <p class="site-words">Cég: Quickler Ltd, Skóciában bejegyezve, cégjegyzékszám SC882439, bejegyezve 2026. március 16-án.</p>
+  <p class="site-words">Information Commission-regisztráció: ZC124993.</p>
+  <p class="site-words">Ár: havi £75 telefonszámonként. 14 napos ingyenes próba, az induláshoz nincs szükség bankkártyára.</p>
+  <p class="site-words">Hol vannak az adatai: Hetzner-szerverek Finnországban, az EU-ban. Egy Jegyzőkönyv utolsó tevékenysége után három évvel automatikusan törlődnek.</p>
+  <p class="site-words">Egy ügyfél jelentésein mérve: a jelentésírás 1-2 óráról 12-22 percre csökkent.</p>
+  <p class="site-words">E-mail: <a href="mailto:hello@quickler.co">hello@quickler.co</a></p>
+</div>
