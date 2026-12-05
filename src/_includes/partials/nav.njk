@@ -10,6 +10,9 @@
     {%- for link in nav.links %}
     <a href="{{ link.href }}">{% if link.new %}<span class="nav-new">NEW!</span>{% endif %}{{ link.label | tr(_lg) | safe }}</a>
     {%- endfor %}
+    {%- for ix in templateLib.indexes %}{% if ix.lang == _lg %}
+    <a href="{{ ix.url }}">{{ "Templates" | tr(_lg) | safe }}</a>
+    {%- endif %}{% endfor %}
     <a href="{{ nav.phone.href }}" class="nav-phone">{{ nav.phone.label }}</a>
     <a href="{{ nav.login.href }}" class="nav-login">{{ nav.login.label | tr(_lg) | safe }}</a>
     <a href="{{ nav.cta.href }}{% if _ctaSlug %}?check={{ _ctaSlug }}{% endif %}" class="nav-cta-pill" style="background: linear-gradient(90deg, #2F6BFF, #7C3AED 55%, #F43F8C) !important;">
