@@ -562,6 +562,6 @@ module.exports = function (eleventyConfig) {
     // We author templates in Nunjucks + Markdown; output plain HTML.
     htmlTemplateEngine: "njk",
     markdownTemplateEngine: "njk",
-    templateFormats: ["njk", "md", "html"],
+    templateFormats: ["njk", "md", "html", "11ty.js"],
   };
 };
