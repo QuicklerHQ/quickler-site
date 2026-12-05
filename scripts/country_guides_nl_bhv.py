@@ -23,7 +23,7 @@ ZI = a('https://www.zelfinspectie.nl/', 'zelfinspectie.nl')
 GUIDE = dict(
  slug='bhv-bedrijfshulpverlening', locale='nl_NL', htmllang='nl', home='/nl/',
  homeLabel='Terug naar de startpagina van Quickler', tg='/nl/', tgLabel='WhatsApp of Telegram',
- day='Bijgewerkt op 4 december 2026', eyebrow='Gids · Arbo', inshort='Kort samengevat', guide='De volledige gids',
+ day='Bijgewerkt op 5 december 2026', eyebrow='Gids · Arbo', inshort='Kort samengevat', guide='De volledige gids',
  faqlabel='Veelgestelde vragen', ledeQ='Het antwoord', introQ='Over deze pagina', takeQ='Te doen',
  title='Bedrijfshulpverlening (BHV): de complete gids voor kleine werkgevers | Quickler',
  desc="Wie BHV moet regelen, hoeveel bhv'ers, opleiding en herhaling, uitrusting, vluchtwegen, ontruimingsplan, werken bij klanten, de eigenaar als bhv'er, wat de Arbeidsinspectie vraagt, boetes met rekenvoorbeeld en een checklist voor de rondgang. Met bronnen en 27 veelgestelde vragen.",

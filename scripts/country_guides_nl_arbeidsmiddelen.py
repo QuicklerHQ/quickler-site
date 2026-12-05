@@ -28,7 +28,7 @@ RIEG = a('/nl/rie-risico-inventarisatie-en-evaluatie/', 'onze gids over de RI&E'
 GUIDE = dict(
  slug='keuring-arbeidsmiddelen', locale='nl_NL', htmllang='nl', home='/nl/',
  homeLabel='Terug naar de startpagina van Quickler', tg='/nl/', tgLabel='WhatsApp of Telegram',
- day='Bijgewerkt op 4 december 2026', eyebrow='Gids · Arbo', inshort='Kort samengevat', guide='De volledige gids',
+ day='Bijgewerkt op 5 december 2026', eyebrow='Gids · Arbo', inshort='Kort samengevat', guide='De volledige gids',
  faqlabel='Veelgestelde vragen', ledeQ='Het antwoord', introQ='Over deze pagina', takeQ='Te doen',
  title='Keuring van arbeidsmiddelen: de complete gids voor kleine werkgevers (Arbobesluit) | Quickler',
  desc='Wat een arbeidsmiddel is, welke keuringen artikel 7.4a voorschrijft, hoe vaak, wie mag keuren, wat u bewaart, ladders, steigers, hijsgereedschap, hoogwerkers, gehuurde middelen, boetes met rekenvoorbeeld en een checklist per middel. Met bronnen en 29 veelgestelde vragen.',

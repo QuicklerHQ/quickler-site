@@ -47,7 +47,7 @@ for l, t in ([] if ONLY else [(l, t) for l, t in G.items() if l in PUBLISH]) + E
       {'@type': 'Article', 'headline': t['title'], 'description': t['desc'], 'inLanguage': t['htmllang'],
        'author': {'@type': 'Organization', 'name': 'Quickler'},
        'publisher': {'@type': 'Organization', 'name': 'Quickler', 'url': 'https://quickler.co'},
-       'datePublished': '2026-12-04', 'dateModified': '2026-12-04', 'mainEntityOfPage': url},
+       'datePublished': '2026-12-04', 'dateModified': t.get('modified', '2026-12-04'), 'mainEntityOfPage': url},
       {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip(a)}} for q, a in t['faq']]}]}
     fm = {
       'layout': 'layouts/story.njk', 'appMode': 'share',

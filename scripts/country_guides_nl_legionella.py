@@ -128,7 +128,7 @@ FAQ = [
 GUIDE = dict(
  slug='legionellapreventie', locale='nl_NL', htmllang='nl', home='/nl/',
  homeLabel='Terug naar de startpagina van Quickler', tg='/nl/', tgLabel='WhatsApp of Telegram',
- day='Bijgewerkt op 4 december 2026', eyebrow='Gids · Water', inshort='Kort samengevat', guide='De volledige gids',
+ day='Bijgewerkt op 5 december 2026', eyebrow='Gids · Water', inshort='Kort samengevat', guide='De volledige gids',
  faqlabel='Veelgestelde vragen', ledeQ='Het antwoord', introQ='Over deze pagina', takeQ='Te doen',
  title='Legionellapreventie: de complete gids voor zorginstellingen, hotels en andere prioritaire locaties | Quickler',
  desc=f'Welke locaties onder artikel 35 van het Drinkwaterbesluit vallen, wie de risicoanalyse en het beheersplan maakt, wanneer ze opnieuw moeten, hoe vaak u bemonstert, wat u doet boven 100 of 1000 kve/l, spoelen, het logboek, de Arbo-regels en de handhaving. Met een checklist van {NQ} vragen en {len(FAQ)} veelgestelde vragen.',
