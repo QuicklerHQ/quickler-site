@@ -1,0 +1,515 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.680
+Já deve ter ouvido dizer que a IA se engana
+
+2
+00:00:03.680 --> 00:00:05.080
+e comete erros.
+
+3
+00:00:05.080 --> 00:00:06.120
+Mas porquê?
+
+4
+00:00:06.820 --> 00:00:11.920
+No fim deste vídeo, vai perceber
+porquê e como a orientar bem.
+
+5
+00:00:11.920 --> 00:00:14.980
+Para isso, comecemos por
+um interruptor de luz.
+
+6
+00:00:15.760 --> 00:00:18.500
+É algo simples e familiar.
+
+7
+00:00:18.500 --> 00:00:20.840
+Carrega-se e a luz acende.
+
+8
+00:00:21.580 --> 00:00:24.540
+É assim que funciona o
+código informático antigo.
+
+9
+00:00:24.540 --> 00:00:27.560
+A mesma ação dá o mesmo
+resultado, sem surpresas.
+
+10
+00:00:28.200 --> 00:00:30.680
+A IA é diferente.
+
+11
+00:00:30.680 --> 00:00:32.240
+É muito mais como lançar um dado.
+
+12
+00:00:32.940 --> 00:00:35.620
+Não é magia, não é humana e não pensa.
+
+13
+00:00:36.260 --> 00:00:37.080
+É uma máquina.
+
+14
+00:00:37.940 --> 00:00:42.260
+Calcula probabilidades
+com matemática engenhosa
+
+15
+00:00:42.260 --> 00:00:44.220
+e escolhe uma das respostas mais prováveis.
+
+16
+00:00:45.220 --> 00:00:48.040
+Imagine um dado e que
+queremos tirar um seis.
+
+17
+00:00:48.920 --> 00:00:52.000
+Com um dado normal, lançamos e esperamos.
+
+18
+00:00:52.000 --> 00:00:55.340
+Quase sempre não sai seis, mas às vezes sai.
+
+19
+00:00:55.340 --> 00:01:01.540
+A IA a sério faz muito melhor,
+mas pode errar de forma parecida.
+
+20
+00:01:02.420 --> 00:01:05.460
+E é aqui que está a raiz dos erros da IA.
+
+21
+00:01:05.460 --> 00:01:09.380
+Não por estar avariada, mas
+porque o dado caiu do lado errado.
+
+22
+00:01:10.140 --> 00:01:13.300
+Agora imagine uma loja de dados especiais.
+
+23
+00:01:14.260 --> 00:01:16.100
+Dados com um seis em todas as faces.
+
+24
+00:01:16.900 --> 00:01:20.000
+Se lançar um destes, só pode sair seis.
+
+25
+00:01:20.000 --> 00:01:23.400
+É isso que faz quando diz a uma
+IA, com clareza, o que quer.
+
+26
+00:01:23.400 --> 00:01:27.680
+Cada coisa clara e relevante que
+diz pinta outra face com um seis.
+
+27
+00:01:28.940 --> 00:01:33.875
+Ora, o nosso dado de IA
+não tem seis faces, tem cem
+
+28
+00:01:33.875 --> 00:01:35.000
+mil faces ou mais.
+
+29
+00:01:36.020 --> 00:01:39.540
+Por cada palavra que
+escreve, ou até parte de uma
+
+30
+00:01:39.540 --> 00:01:41.020
+palavra, lança de novo.
+
+31
+00:01:41.840 --> 00:01:46.320
+Nunca vai conseguir pintar
+todas as faces com os seus seis,
+
+32
+00:01:46.320 --> 00:01:50.220
+mas quanto mais pintar, melhores
+as hipóteses de sair seis.
+
+33
+00:01:51.200 --> 00:01:52.180
+Mas há um senão.
+
+34
+00:01:52.180 --> 00:01:55.060
+Imagine que cresceu numa
+ilha deserta e remota.
+
+35
+00:01:55.740 --> 00:01:59.620
+O seu mundo são palmeiras, sol e peixe.
+
+36
+00:01:59.620 --> 00:02:02.860
+Mas tem um livro, só sobre ursos-polares.
+
+37
+00:02:03.760 --> 00:02:06.500
+Um dia, alguém lhe pergunta pelo Polo Norte.
+
+38
+00:02:07.360 --> 00:02:12.620
+Bem, sabe algumas coisas,
+mas não faz ideia de como é.
+
+39
+00:02:12.620 --> 00:02:17.620
+Só imagina uma ilha deserta
+e fria com mamíferos
+
+40
+00:02:17.620 --> 00:02:19.220
+grandes, brancos, fofos e esfomeadíssimos.
+
+41
+00:02:20.020 --> 00:02:21.320
+A IA tem o mesmo problema.
+
+42
+00:02:21.320 --> 00:02:25.760
+Se não lhe disseram algo, preenche
+a lacuna com o que parecer provável.
+
+43
+00:02:26.380 --> 00:02:28.440
+E não diz «não sei».
+
+44
+00:02:28.440 --> 00:02:32.500
+Em vez disso, dá um palpite
+como se fosse a resposta certa,
+
+45
+00:02:32.500 --> 00:02:34.480
+porque não sabe o bastante
+para saber que está errada.
+
+46
+00:02:35.240 --> 00:02:38.700
+Imagine dois inspetores
+no mesmo edifício, com a
+
+47
+00:02:38.700 --> 00:02:41.240
+mesma lista e o mesmo sistema de IA.
+
+48
+00:02:42.000 --> 00:02:44.900
+Um recebe logo um relatório certeiro.
+
+49
+00:02:45.660 --> 00:02:47.940
+O outro passa meia hora a corrigi-lo.
+
+50
+00:02:47.940 --> 00:02:49.500
+A diferença não está na IA.
+
+51
+00:02:49.500 --> 00:02:51.220
+Está na forma como falam.
+
+52
+00:02:52.300 --> 00:02:54.620
+Um diz: «o fecho da porta está avariado».
+
+53
+00:02:55.560 --> 00:02:56.040
+Que porta?
+
+54
+00:02:56.900 --> 00:02:58.160
+A IA tem de adivinhar.
+
+55
+00:02:58.160 --> 00:03:02.800
+O outro diz: «cozinha, segunda
+porta corta-fogo, terceiro andar,
+
+56
+00:03:02.800 --> 00:03:03.520
+o fecho da porta está avariado».
+
+57
+00:03:04.440 --> 00:03:05.980
+Não há nada a adivinhar.
+
+58
+00:03:05.980 --> 00:03:06.580
+É claro.
+
+59
+00:03:07.540 --> 00:03:10.800
+Há três hábitos que fazem o
+Quickler funcionar melhor.
+
+60
+00:03:10.800 --> 00:03:15.440
+São, no fundo, o mesmo que
+pintar seis no nosso dado.
+
+61
+00:03:15.440 --> 00:03:17.840
+Os dois primeiros são para a configuração.
+
+62
+00:03:17.840 --> 00:03:22.160
+Primeiro, as perguntas devem
+ser precisas e distintas.
+
+63
+00:03:22.940 --> 00:03:26.820
+Se duas perguntas pedem
+quase o mesmo, até uma pessoa
+
+64
+00:03:26.820 --> 00:03:29.960
+teria dúvidas sobre onde pôr a resposta.
+
+65
+00:03:29.960 --> 00:03:31.640
+Uma IA também.
+
+66
+00:03:32.660 --> 00:03:37.680
+Segundo, os títulos de secção servem
+de sinais, como Portas corta-fogo,
+
+67
+00:03:37.680 --> 00:03:39.500
+Iluminação e Cozinha.
+
+68
+00:03:39.500 --> 00:03:44.220
+Ajudam a IA, tal como uma
+pessoa, a perceber onde algo vai.
+
+69
+00:03:44.920 --> 00:03:48.300
+O terceiro é para quando está
+no local e é o principal.
+
+70
+00:03:49.040 --> 00:03:53.120
+Ao percorrer o local, fale
+do que vê e seja específico.
+
+71
+00:03:53.120 --> 00:03:56.260
+Não envie só fotografias
+ou informação soltas.
+
+72
+00:03:56.260 --> 00:03:59.880
+Algo como «o extintor junto às
+escadas principais está válido,
+
+73
+00:03:59.880 --> 00:04:03.220
+e o pino e o selo estão em
+bom estado» ajuda muito.
+
+74
+00:04:03.960 --> 00:04:07.220
+Uma fotografia sozinha não
+diz o que significa, nem a
+
+75
+00:04:07.220 --> 00:04:11.060
+uma pessoa, a menos que haja
+texto legível na imagem.
+
+76
+00:04:11.060 --> 00:04:14.880
+Nos nossos dados, cerca de um terço das
+fotografias chega sem palavra alguma.
+
+77
+00:04:15.840 --> 00:04:20.600
+Pense num aprendiz novo, no
+primeiro dia, a quem diz «vai
+
+78
+00:04:20.600 --> 00:04:23.980
+tratar disso», e nenhum dos dois
+sabe bem o que vai acontecer
+
+79
+00:04:23.980 --> 00:04:28.880
+a seguir, porque ninguém
+sabe ao certo o que é «isso».
+
+80
+00:04:28.880 --> 00:04:32.640
+Mas se dissermos ao aprendiz
+«substitui o azulejo partido
+
+81
+00:04:32.640 --> 00:04:37.140
+junto à porta três», terá um azulejo
+partido substituído junto à porta três.
+
+82
+00:04:37.140 --> 00:04:38.260
+Com a IA é igual.
+
+83
+00:04:38.920 --> 00:04:41.740
+Diga primeiro onde está e o que vê.
+
+84
+00:04:41.740 --> 00:04:44.940
+«Sala dezasseis, as janelas
+têm vedantes danificados.»
+
+85
+00:04:45.860 --> 00:04:49.680
+Se entrássemos num sítio e
+disséssemos só «vedantes danificados»,
+
+86
+00:04:49.680 --> 00:04:53.700
+não há contexto; não se sabe
+se é o vedante de uma janela,
+
+87
+00:04:53.700 --> 00:04:57.460
+de uma porta ou um selo de correio.
+
+88
+00:04:57.460 --> 00:05:00.260
+É porque a IA não substitui a sua perícia.
+
+89
+00:05:00.900 --> 00:05:04.340
+Essa perícia está na sua cabeça
+e a única forma de a tirar
+
+90
+00:05:04.340 --> 00:05:06.140
+de lá é falar com clareza.
+
+91
+00:05:06.840 --> 00:05:10.620
+Isto permite-lhe andar por aí e fazer
+
+92
+00:05:10.620 --> 00:05:11.700
+a inspeção com naturalidade.
+
+93
+00:05:12.340 --> 00:05:15.740
+A maioria das apps de inspeção
+são como um elevador, em que vai
+
+94
+00:05:15.740 --> 00:05:17.560
+de andar em andar, por ordem fixa.
+
+95
+00:05:17.560 --> 00:05:20.440
+Pergunta um, pergunta dois, pergunta três.
+
+96
+00:05:20.440 --> 00:05:22.620
+Por ordem, uma de cada vez.
+
+97
+00:05:22.620 --> 00:05:24.140
+Mas isso não é natural.
+
+98
+00:05:24.140 --> 00:05:28.340
+Na realidade, entra numa sala
+de aula e vê o chão, as paredes
+
+99
+00:05:28.340 --> 00:05:30.530
+e os botões de alarme ao mesmo tempo.
+
+100
+00:05:30.530 --> 00:05:32.440
+O Quickler deixa-o trabalhar assim.
+
+101
+00:05:33.240 --> 00:05:35.060
+Funciona um pouco como uma sala de correio.
+
+102
+00:05:35.060 --> 00:05:39.620
+Despeja o saco todo, ou seja,
+todas as suas mensagens,
+
+103
+00:05:40.220 --> 00:05:44.480
+lê cada morada e põe cada
+carta no escaninho certo.
+
+104
+00:05:44.480 --> 00:05:48.600
+Com a vantagem de que, se disse
+«sem defeitos» nas carrinhas
+
+105
+00:05:48.600 --> 00:05:52.200
+e dez minutos depois viu um
+espelho retrovisor partido, basta
+
+106
+00:05:52.200 --> 00:05:54.460
+dizê-lo e a resposta mais recente prevalece.
+
+107
+00:05:55.180 --> 00:05:59.360
+Claro que há coisas que nunca
+devem ficar entregues à IA, e
+
+108
+00:05:59.360 --> 00:06:01.020
+o Quickler não deixa tudo à IA.
+
+109
+00:06:01.720 --> 00:06:05.640
+Muita coisa é tratada pelos
+nossos interruptores de luz, que
+
+110
+00:06:05.640 --> 00:06:07.100
+funcionam sempre da mesma forma.
+
+111
+00:06:08.240 --> 00:06:12.540
+Por isso, da próxima vez no local,
+diga o que vê, seja específico e fale
+
+112
+00:06:12.540 --> 00:06:13.860
+das suas fotografias.
+
+113
+00:06:13.860 --> 00:06:16.840
+Seja o inspetor preciso na linguagem.
+
+114
+00:06:16.840 --> 00:06:21.100
+Assim, está a pintar o dado com seis
+
+115
+00:06:21.100 --> 00:06:22.160
+e vai tirar um seis.
