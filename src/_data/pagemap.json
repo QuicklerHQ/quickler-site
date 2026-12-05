@@ -547,9 +547,9 @@
  },
  "feature-coshh-from-safety-data-sheet": {
   "en": "/pages/feature-coshh-from-safety-data-sheet.html",
-  "es": "/es/registro-coshh-desde-ficha-de-seguridad/",
-  "it": "/it/record-coshh-da-una-scheda-di-sicurezza/",
-  "pt": "/pt/registo-coshh-a-partir-de-uma-ficha-de-dados-de-seguranca/",
+  "es": "/es/evaluacion-riesgo-quimico-desde-ficha-de-seguridad/",
+  "it": "/it/valutazione-rischio-chimico-da-scheda-di-sicurezza/",
+  "pt": "/pt/avaliacao-de-riscos-quimicos-a-partir-de-uma-ficha-de-dados-de-seguranca/",
   "fr": "/fr/fiche-coshh-depuis-fiche-donnees-securite/",
   "de": "/de/coshh-protokoll-aus-sicherheitsdatenblatt/",
   "nl": "/nl/coshh-registratie-uit-veiligheidsinformatieblad/",

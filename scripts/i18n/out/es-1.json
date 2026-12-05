@@ -31,7 +31,7 @@
  "922b4d23": "Envíe Word, PDF, Excel o una foto de un formulario en papel. Quickler escribe las preguntas a partir de él.",
  "b7152342": "Tamaño",
  "94f271d4": "Tan grande como necesite",
- "b4c2922d": "Un Check corto o una evaluación larga. Quickler puede con las dos. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH a partir de una ficha de datos de seguridad</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Puntuación y calificaciones</a>.",
+ "b4c2922d": "Un Check corto o una evaluación larga. Quickler puede con las dos. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Evaluación de riesgo químico a partir de una ficha de datos de seguridad</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Puntuación y calificaciones</a>.",
  "7ce48995": "Sus palabras",
  "ab042029": "Las frases que siempre escribe",
  "838d4282": "Envíe los párrafos que reutiliza. Solo aparecen cuando la visita los pide. <a href=\"/pages/feature-learns-from-your-edits.html\">Cómo aprende Quickler de sus cambios</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Recordatorios",
  "b0469240": "Quien no ha respondido recibe un recordatorio. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Cómo funcionan los calendarios, Enviar ahora y los recordatorios</a>.",
  "cef76bdd": "Varios Checks seguidas",
- "28c4f942": "¿Ha terminado uno? Envíe \"new COSHH\" o el nombre de cualquier Check y empieza el siguiente. Cada uno tiene su propio Registro, y los informes llegan en el orden en que los hizo.",
+ "28c4f942": "¿Ha terminado uno? Envíe \"nueva evaluación química\" o el nombre de cualquier Check y empieza el siguiente. Cada uno tiene su propio Registro, y los informes llegan en el orden en que los hizo.",
  "8c4e0e44": "Todo el equipo, un Check",
  "7dfcb460": "Varias personas pueden hacer el mismo Check a la vez, cada una con su propio Registro. Usted elige quién hace qué Check, y cuándo. <a href=\"/pages/feature-client-accounts.html\">¿Se ocupa de otras empresas? Cuentas de cliente</a>.",
  "ca103246": "También incluido",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Antes</th><th>Con Quickler</th></tr></thead><tbody><tr><td><strong>En la visita</strong></td><td>Portapapeles, notas, un teléfono lleno de fotos</td><td>Hable por WhatsApp mientras camina</td></tr><tr><td><strong>Fotos</strong></td><td>Ordenadas después, una a una</td><td>Guardadas con la respuesta a la que pertenecen</td></tr><tr><td><strong>La redacción</strong></td><td>De 1 a 2 horas en una mesa (un cliente, medido)</td><td>De 12 a 22 minutos para revisar y enviar</td></tr><tr><td><strong>El informe</strong></td><td>Reconstruido en Word cada vez</td><td>Vuelve con su propio diseño</td></tr><tr><td><strong>Fallos</strong></td><td>Copiados a una lista de acciones aparte</td><td>Cada Fallo pasa a ser una tarea de la Lista por hacer</td></tr><tr><td><strong>El equipo</strong></td><td>Una aplicación nueva que aprender, a menudo ignorada</td><td>El WhatsApp que ya usan</td></tr></tbody></table></div>",
  "cc6d2e31": "Lado a lado.",
  "bce12845": "Sus palabras.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Sus palabras.</h2><h3>Graeme Clark, Ethos Safety: inspecciones de seguridad en obra</h3><p><strong>Antes:</strong> de 1 a 2 horas de redacción después de cada visita a la obra.</p><p><strong>Con Quickler:</strong> de 12 a 22 minutos, 14 minutos de media el mes pasado. Con sus palabras: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Lea la historia de Graeme\">\"Es muy fácil.\"</a></p><h3>Una colega de una consultoría de seguridad: evaluaciones COSHH</h3><p><strong>Antes:</strong> \"Probablemente me lleva al menos 30 minutos porque me gusta comprobarlo todo dos veces.\"</p><p><strong>Con Quickler:</strong> nuestra propia prueba cronometrada del mismo tipo de evaluación llevó 2 minutos y 24 segundos de trabajo manual; Quickler la redacta en segundo plano. Sus propios tiempos llegarán cuando lo use de verdad.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Sus palabras.</h2><h3>Graeme Clark, Ethos Safety: inspecciones de seguridad en obra</h3><p><strong>Antes:</strong> de 1 a 2 horas de redacción después de cada visita a la obra.</p><p><strong>Con Quickler:</strong> de 12 a 22 minutos, 14 minutos de media el mes pasado. Con sus palabras: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Lea la historia de Graeme\">\"Es muy fácil.\"</a></p><h3>Una colega de una consultoría de seguridad: evaluaciones de riesgo químico</h3><p><strong>Antes:</strong> \"Probablemente me lleva al menos 30 minutos porque me gusta comprobarlo todo dos veces.\"</p><p><strong>Con Quickler:</strong> nuestra propia prueba cronometrada del mismo tipo de evaluación llevó 2 minutos y 24 segundos de trabajo manual; Quickler la redacta en segundo plano. Sus propios tiempos llegarán cuando lo use de verdad.</p></div>"
 }
