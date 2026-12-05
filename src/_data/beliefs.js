@@ -10,5 +10,5 @@ module.exports = [
   { n: "06", title: "Every word can be changed.", text: "Nothing in a report is locked. Click any line and change it. A tool that will not let you fix its mistakes is a tool you cannot trust." },
   { n: "07", title: "Short words win.", text: "Reports, messages and this website are written so anyone can read them. A sentence a tired person can follow at the end of a long day is better than a clever one." },
   { n: "08", title: "Your Records do not train AI.", text: "The AI services Quickler uses do not train their models on your content. Your reports, photos and voice notes are yours. It says so in our privacy policy." },
-  { n: "09", title: "Stored in Europe, deleted on time.", text: "Your Records are stored on Hetzner servers in Finland, in the EU. Messages, photos, voice notes and filed reports are deleted automatically three years after the last activity on a Record. Every service we use is named in our privacy policy. We keep what you need, not everything forever." }
+  { n: "09", title: "Stored in Europe, deleted when you say.", text: "Your Records are stored on Hetzner servers in Finland, in the EU. Messages, photos, voice notes and filed reports are kept for as long as your account exists, and deleted when you delete them or ask us to. Every service we use is named in our privacy policy." }
 ];

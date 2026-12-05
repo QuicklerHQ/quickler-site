@@ -1206,7 +1206,7 @@
       "intro": [
         "Every Record keeps the whole chat it came from, attached at the bottom of the Record: every message, photo, voice note and any documents, with the time they were sent.",
         "So if anyone ever asks where the data came from, you can show them.",
-        "Voice notes can be played back with the written-out words beneath them, and you can search the chat for a word. Messages are kept while the Record is in use and deleted three years after the last activity."
+        "Voice notes can be played back with the written-out words beneath them, and you can search the chat for a word. Messages are kept for as long as your account exists, and deleted when you delete them or ask us to."
       ],
       "faq": []
     }
@@ -1669,8 +1669,8 @@
     "slug": "your-data-looked-after",
     "page": "/features/your-data-looked-after/",
     "title": "Quickler: your data, looked after",
-    "summary": "Your reports are kept on secure servers in the EU, backed up and encrypted to a second location. Older messages and data are deleted after three years.",
-    "description": "Where is your data kept? Your reports are kept on secure servers in the European Union. They are backed up and encrypted to a second location. Any older messages and older data are deleted after three years.",
+    "summary": "Your reports are kept on secure servers in the EU, backed up and encrypted to a second location. Your Records and messages are kept for as long as your account exists, and deleted when you delete them or ask us to.",
+    "description": "Where is your data kept? Your reports are kept on secure servers in the European Union. They are backed up and encrypted to a second location. Your Records and messages are kept for as long as your account exists, and deleted when you delete them or ask us to.",
     "video": "https://videos.quickler.co/feature-your-data.mp4?v=1",
     "poster": "https://videos.quickler.co/your-data-looked-after-thumb.jpg?v=1",
     "duration": "PT17S",
@@ -1687,13 +1687,13 @@
       ],
       [
         "0:08",
-        "Older messages and data deleted after three years"
+        "Records and messages kept until you delete them or ask us to"
       ]
     ],
     "transcript": [
       "Your reports are kept on secure servers in the European Union.",
       "They're backed up and encrypted to a second location.",
-      "Any older messages and older data is deleted after three years."
+      "Your Records and messages are kept for as long as your account exists, and deleted when you delete them or ask us to."
     ],
     "feature": {
       "name": "Your data, looked after",
@@ -1701,7 +1701,7 @@
       "short": "Reports are kept on secure servers in the European Union, backed up and encrypted to a second location.",
       "intro": [
         "Your reports are kept on secure servers in the European Union. They are backed up and encrypted to a second location.",
-        "Any older messages and older data are deleted after three years.",
+        "Your Records and messages are kept for as long as your account exists, and deleted when you delete them or ask us to.",
         "Every Record also keeps the whole chat it was made from, with the time of each message, photo and voice note. Every edit is kept in the Record's history with who made it and when. Your Records can be downloaded at any time."
       ],
       "faq": []
