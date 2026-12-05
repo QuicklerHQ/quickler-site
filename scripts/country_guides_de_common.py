@@ -41,7 +41,15 @@ GUIDES_L4 = {
  'regalpruefung-lagereinrichtungen': 'Regalprüfung: Regale und Lagereinrichtungen prüfen',
  'arbeitsmedizinische-vorsorge-arbmedvv': 'Arbeitsmedizinische Vorsorge nach ArbMedVV',
 }
-ALL_GUIDES = {**GUIDES, **GUIDES_L2, **GUIDES_L3, **GUIDES_L4}
+# Batch 5 (5 Dec 2026, review logs de-l5-review-*.md).
+GUIDES_L5 = {
+ 'laerm-und-vibrationen-laermvibrationsarbschv': 'Lärm und Vibrationen am Arbeitsplatz: Messung, Gehörschutz, Lärmbereiche',
+ 'arbeitszeit-aufzeichnen-arbzg-milog': 'Arbeitszeit aufzeichnen: ArbZG, MiLoG und Zeiterfassung',
+ 'psa-persoenliche-schutzausruestung-bereitstellen': 'Persönliche Schutzausrüstung (PSA) im Betrieb: Auswahl, Bereitstellung, Unterweisung',
+ 'bildschirmarbeit-arbstaettv-anhang-6': 'Bildschirmarbeit und Büroarbeitsplätze nach ArbStättV',
+ 'betriebsarzt-fachkraft-arbeitssicherheit-asig-dguv-v2': 'Betriebsarzt und Fachkraft für Arbeitssicherheit: ASiG und DGUV Vorschrift 2',
+}
+ALL_GUIDES = {**GUIDES, **GUIDES_L2, **GUIDES_L3, **GUIDES_L4, **GUIDES_L5}
 def gl(slug, label=None): return il(f'/de/{slug}/', label or ALL_GUIDES[slug])
 
 PRICE = '14 Tage kostenlos testen, ohne Karte. Danach [[price:month]] pro Telefonnummer und Monat oder [[price:year]] pro Jahr im Voraus (2 Monate geschenkt). Kein Vertrag.'
