@@ -481,6 +481,95 @@
   ]
  },
  {
+  "slug": "bhv-bedrijfshulpverlening",
+  "name": "BHV rondgang",
+  "sections": [
+   "Bedrijf en locaties",
+   "Aangewezen bhv'ers",
+   "Opleiding en herhaling",
+   "Uitrusting en voorzieningen",
+   "Plannen en oefeningen",
+   "Informatie aan medewerkers",
+   "Incidenten en controle"
+  ]
+ },
+ {
+  "slug": "keuring-arbeidsmiddelen",
+  "name": "Keuring arbeidsmiddelen",
+  "sections": [
+   "Het arbeidsmiddel",
+   "Welke keuringsplicht geldt",
+   "Keuring",
+   "Bewijs van de keuring",
+   "Onderhoud en gebruik",
+   "Ladders, steigers en hijsgereedschap",
+   "Controle van de registratie"
+  ]
+ },
+ {
+  "slug": "register-gevaarlijke-stoffen",
+  "name": "Register gevaarlijke stoffen",
+  "sections": [
+   "Bedrijf en blootstelling",
+   "Register van gevaarlijke stoffen",
+   "Gegevens per stof",
+   "CMR-stoffen",
+   "Beoordeling van de blootstelling",
+   "Maatregelen",
+   "RI&E en borging",
+   "Noodplan en bijzondere regels"
+  ]
+ },
+ {
+  "slug": "stoffenbeoordeling-veiligheidsinformatieblad",
+  "name": "Stoffenbeoordeling met VIB",
+  "sections": [
+   "Producten en stoffen",
+   "Het VIB",
+   "Gevaren en samenstelling",
+   "Grenswaarden en blootstelling",
+   "Maatregelen",
+   "Bijzondere stoffen",
+   "Leveranciers, instructie en controle"
+  ]
+ },
+ {
+  "slug": "haccp-hygienecode",
+  "name": "HACCP en hygiënecode",
+  "sections": [
+   "Bedrijf en registratie",
+   "Hygiënecode of voedselveiligheidsplan",
+   "Temperatuur",
+   "Etiketten en allergenen",
+   "Schoonmaak, ruimtes en ongedierte",
+   "Procedures, personeel en bewaren"
+  ]
+ },
+ {
+  "slug": "legionellapreventie",
+  "name": "Legionellapreventie",
+  "sections": [
+   "Locatie en voorziening",
+   "Risicoanalyse en beheersplan",
+   "Maatregelen en logboek",
+   "Bemonstering",
+   "Overschrijdingen en meldingen",
+   "Werknemers en overige regels"
+  ]
+ },
+ {
+  "slug": "brandveiligheid-checklist",
+  "name": "Brandveiligheid bedrijfspand",
+  "sections": [
+   "Pand en gebruiksmelding",
+   "Vluchtroutes en zorgplicht",
+   "Brandmelding en alarm",
+   "Blusmiddelen",
+   "BHV en ontruiming",
+   "RI&E, noodplan en controle"
+  ]
+ },
+ {
   "slug": "forklift-daily-inspection-checklist-us",
   "name": "Forklift daily inspection",
   "sections": [

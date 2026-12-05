@@ -26,9 +26,17 @@ try:
     EXTRA += [('nl', x) for x in (INSPECTIE, VGM, DAG, OPL, VOER)]
 except ImportError:
     pass
+# Extra Dutch law guides: scripts/country_guides_nl_<key>.py, each exposing GUIDE (same keys as NL). (4 Dec 2026)
+import glob, importlib
+ONLY = os.environ.get('GUIDE_ONLY')  # build just one extra guide while writing it
+for f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), 'country_guides_nl_*.py'))):
+    if ONLY and not f.endswith(f'country_guides_nl_{ONLY}.py'): continue
+    mod = importlib.import_module(os.path.basename(f)[:-3])
+    if hasattr(mod, 'GUIDE'): EXTRA.append(('nl', mod.GUIDE))
+if ONLY: EXTRA = [e for e in EXTRA if e[1] is getattr(importlib.import_module(f'country_guides_nl_{ONLY}'), 'GUIDE', None)]
 
 strip = lambda s: re.sub('<[^>]+>', '', s)
-for l, t in [(l, t) for l, t in G.items() if l in PUBLISH] + EXTRA:
+for l, t in ([] if ONLY else [(l, t) for l, t in G.items() if l in PUBLISH]) + EXTRA:
     url = f"https://quickler.co/{l}/{t['slug']}/"
     ap = [{'kind': 'lede', 'html': f'<p>{t["lede"]}</p>'}, {'kind': 'takeaways', 'heading': t['takeQ'], 'html': ul(t['take'])}]
     ap += [{'kind': 'default', 'heading': x[0], 'html': ''.join(x[1:])} for x in t['panels']]
