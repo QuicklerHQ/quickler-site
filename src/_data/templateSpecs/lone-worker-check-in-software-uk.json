@@ -1,0 +1,255 @@
+{
+ "slug": "lone-worker-check-in-software-uk",
+ "name": "Lone working check",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "Health and Safety at Work etc Act 1974; Management of Health and Safety at Work Regulations 1999, regulations 3 and 5; HSE INDG73",
+  "sources": [
+   "https://www.hse.gov.uk/pubns/indg73.htm",
+   "https://www.hse.gov.uk/lone-working/",
+   "https://www.legislation.gov.uk/ukpga/1974/37/section/2",
+   "https://www.legislation.gov.uk/uksi/1999/3242/regulation/3",
+   "https://www.legislation.gov.uk/uksi/1999/3242/regulation/5"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The job and the person",
+   "questions": [
+    {
+     "label": "Name of the lone worker",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "What is the job and where?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is lone working covered in the written risk assessment for this job?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the worker experienced and trained for this task?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the worker trained and experienced for working alone?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has the assessment considered anything that makes this worker more vulnerable (young, pregnant, disabled, trainee)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the worker medically suited to work alone?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If any part of the job needs a second person (for example a confined space or work near live electrical conductors), is one arranged?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "The place",
+   "questions": [
+    {
+     "label": "If the place is isolated, rural or someone else's premises, have the extra risks been planned for?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there a safe way in and out, including outside normal hours?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the worker have a reliable way to call for help?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has the phone or radio signal been checked on site?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is everything the worker must lift or operate manageable by one person?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the way in and the route out",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "The work and the risk to the person",
+   "questions": [
+    {
+     "label": "Where the job involves cash, taking payment or removing goods, are the violence risks planned for?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Where work is early, late or with the public who may be drunk or on drugs, are the risks planned for?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has the worker had personal safety training where the assessment calls for it?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Keeping in touch",
+   "questions": [
+    {
+     "label": "What check-in times were agreed before the job?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who takes the check-in?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the procedure after a missed check-in written down?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the worker know what happens after a missed check-in?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If an alarm or monitoring device is used, was it tested?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has the worker confirmed they are back at base or home at the end?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Emergencies, review and record",
+   "questions": [
+    {
+     "label": "Are foreseeable emergencies covered (fire, equipment failure, illness, accident)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date the emergency procedure was last tested",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has the assessment been reviewed since any change of staff, process or equipment?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the significant findings recorded (required with five or more employees)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Since the last record, has every incident or near miss, including abuse or violence, been written down and followed up?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last catch-up with this worker about wellbeing",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Details of anything found and who will deal with it",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

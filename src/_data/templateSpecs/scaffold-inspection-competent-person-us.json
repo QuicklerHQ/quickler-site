@@ -1,0 +1,239 @@
+{
+ "slug": "scaffold-inspection-competent-person-us",
+ "name": "Scaffold inspection",
+ "language": "en",
+ "country": "US",
+ "kind": "check",
+ "law": {
+  "name": "29 CFR 1926.451(f)(3); 1926.450(b) definitions",
+  "sources": [
+   "https://www.ecfr.gov/current/title-29/section-1926.451",
+   "https://www.ecfr.gov/current/title-29/section-1926.450"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Inspection details",
+   "questions": [
+    {
+     "label": "Scaffold location and type",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Competent person inspecting",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date and time",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Reason for inspection",
+     "type": "choice",
+     "options": [
+      "Before shift",
+      "After an occurrence"
+     ],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Base and structure",
+   "questions": [
+    {
+     "label": "Base plates on mud sills or firm foundation, footings level and sound?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "No unstable objects supporting the scaffold or used as a platform?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Plumb and braced against swaying?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Tied, guyed or braced where height to base width is more than 4 to 1?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Free of damaged, bent or missing components?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of any defect",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Platform and access",
+   "questions": [
+    {
+     "label": "Fully planked or decked, gaps no more than 1 inch?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Platform at least 18 inches wide (or an allowed exception)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Front edge no more than 14 inches from the work (or protected)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Debris cleared from platforms?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Safe access provided where a platform is more than 2 feet above or below the access point?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Load within the maximum intended load?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Protection and surroundings",
+   "questions": [
+    {
+     "label": "Guardrails or personal fall arrest where more than 10 feet above a lower level?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Guardrail top edge height (inches)",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Toeboards, screens or barricade against falling objects?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Clear of power lines by the required distance?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Free of snow, ice and slippery material?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wind or storm conditions safe for work?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Suspension scaffolds and outcome",
+   "questions": [
+    {
+     "label": "Suspension ropes inspected, no listed defects?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Counterweights and support devices sound?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Defects found",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Action taken",
+     "type": "choice",
+     "options": [
+      "Repaired or replaced",
+      "Braced",
+      "Removed from service",
+      "None needed"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Safe for the shift to start?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

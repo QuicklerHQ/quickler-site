@@ -1,0 +1,240 @@
+{
+ "slug": "lockout-tagout-periodic-inspection-us",
+ "name": "Lockout/tagout periodic inspection",
+ "language": "en",
+ "country": "US",
+ "kind": "check",
+ "law": {
+  "name": "29 CFR 1910.147(c)(6)",
+  "sources": [
+   "https://www.ecfr.gov/current/title-29/section-1910.147"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Procedure and inspector",
+   "questions": [
+    {
+     "label": "Machine or equipment covered by the procedure",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the inspection",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Person performing the inspection (an authorized employee)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the inspector someone other than the people using this procedure?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Employees included in the inspection",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the procedure documented, with its intended use, shutdown steps, device steps and testing steps?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the system lockout or tagout?",
+     "type": "choice",
+     "options": [
+      "Lockout",
+      "Tagout"
+     ],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Devices",
+   "questions": [
+    {
+     "label": "Are lockout and tagout devices singularly identified and used for nothing else?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are they standardized by color, shape or size (and print and format for tags)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are locks substantial and tags non-reusable, self-locking with 50 pounds minimum unlocking strength?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do devices show who applied them?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do tags carry a legend such as Do Not Start or Do Not Energize?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the energy isolating devices and locks",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Sequence of application",
+   "questions": [
+    {
+     "label": "Does the authorized employee know the type and magnitude of the energy and how to control it?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Orderly shutdown used?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "All energy isolating devices located and operated?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Devices applied to each energy isolating device by an authorized employee?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Stored or residual energy relieved, restrained or made safe?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Isolation verified before work starts?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Release and special situations",
+   "questions": [
+    {
+     "label": "Work area checked and nonessential items removed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Employees safely positioned and affected employees notified?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Each device removed by the employee who applied it?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Contractors, group lockout and shift changes covered?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Review and certification",
+   "questions": [
+    {
+     "label": "Responsibilities reviewed with each authorized employee (and each affected employee under tagout)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Deviations or inadequacies found",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "How each was corrected",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is everyone following the procedure correctly, with no retraining needed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of anything that needs fixing",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "slug": "fire-safety-checklist-business-uk",
+ "name": "Fire safety checklist for a business",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "Regulatory Reform (Fire Safety) Order 2005, articles 3, 8, 9, 11 to 15, 17 to 22 (England and Wales)",
+  "sources": [
+   "https://www.legislation.gov.uk/uksi/2005/1541/contents",
+   "https://www.legislation.gov.uk/uksi/2005/1541/article/9",
+   "https://www.legislation.gov.uk/uksi/2005/1541/article/14",
+   "https://www.legislation.gov.uk/uksi/2005/1541/article/17",
+   "https://www.gov.uk/workplace-fire-safety-your-responsibilities",
+   "https://www.gov.uk/workplace-fire-safety-your-responsibilities/fire-safety-equipment-drills-and-training",
+   "https://www.gov.uk/government/publications/fire-safety-risk-assessment-5-step-checklist",
+   "https://www.gov.uk/government/publications/fire-safety-risk-assessment-offices-and-shops"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Premises and responsible person",
+   "questions": [
+    {
+     "label": "Premises name and address",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Name of the responsible person (employer, owner, landlord or occupier in control)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If someone else shares responsibility for the building, do you co-operate and share risk information with them?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If the building contains two or more homes, does the assessment also cover the structure, external walls, common parts and flat entrance doors?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Fire risk assessment and arrangements",
+   "questions": [
+    {
+     "label": "Is there a written fire risk assessment for these premises?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last review of the fire risk assessment",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has the assessment been reviewed after any significant change (layout, use, staff, equipment)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the assessment name anyone especially at risk (young workers, disabled people, lone or night staff, visitors)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there a written note of who does what in fire safety and how it is checked and reviewed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Name of the competent person appointed to help with fire safety",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Alarm panel and alarm",
+   "questions": [
+    {
+     "label": "Does the alarm panel show normal?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If not, what fault does it show?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last weekly alarm test and the call point used",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last six-monthly service by a competent person",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are all call points visible and uncovered?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Escape routes and exits (walk from the furthest room)",
+   "questions": [
+    {
+     "label": "Are all escape routes clear of stock, rubbish and obstruction?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do the routes lead as directly as possible to a place of safety?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do all emergency exit doors open in the direction of escape?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Can every fire exit be opened easily and immediately, without a key, by anyone who needs to?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are all fire exits free of bolts, padlocks and other locking devices that need a key?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are escape routes and exits signed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the emergency lighting work and look in good repair?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last monthly emergency lighting test",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last yearly emergency lighting service",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of any blocked route, locked exit or faulty sign",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Fire doors and extinguishers",
+   "questions": [
+    {
+     "label": "Do fire doors close fully on their own?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are all fire doors free of wedges and door stops holding them open?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are fire door frames and seals intact?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are all extinguishers on their brackets or stands, signed and easy to reach?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is each extinguisher the right type for what is kept nearby (for example water, foam, CO2)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date on the extinguisher service labels",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of any damaged door or extinguisher fault",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "What could start or feed a fire",
+   "questions": [
+    {
+     "label": "Is the fixed electrical installation inspected and tested at least every five years?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are portable electrical appliances periodically inspected and tested?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are heaters, cooking equipment, filters and ducts maintained and clean?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is rubbish and packaging cleared, and are bins kept away from the building?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are dangerous substances stored and handled safely?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are adequate measures in place to stop people smoking on the premises where it is not allowed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Where hot work such as welding or grinding is done, is it controlled so it cannot start a fire?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "People, plan and records",
+   "questions": [
+    {
+     "label": "Is there a written emergency plan, including how disabled people get out?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are enough competent people named to run an evacuation?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last fire drill and its recorded result",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Have all staff been told the risks, the plan and who the wardens are?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Have contractors' employers been told about the risks and the plan?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is someone named to call and meet the fire and rescue service?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the assembly point signed and known to everyone?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are tests, faults and repairs written down?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Faults found and who will fix each, by when",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

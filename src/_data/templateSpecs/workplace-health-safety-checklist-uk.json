@@ -1,0 +1,406 @@
+{
+ "slug": "workplace-health-safety-checklist-uk",
+ "name": "Workplace health and safety walk",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "Workplace (Health, Safety and Welfare) Regulations 1992; HSE INDG244, INDG293 and INDG225",
+  "sources": [
+   "https://www.legislation.gov.uk/uksi/1992/3004/contents",
+   "https://www.hse.gov.uk/pubns/indg244.pdf",
+   "https://www.hse.gov.uk/pubns/indg293.pdf",
+   "https://www.hse.gov.uk/pubns/indg225.htm"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The workplace",
+   "questions": [
+    {
+     "label": "Name and address of the workplace",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who controls this workplace (employer, landlord, managing agent)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "How many people work here on the busiest shift?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Building, air, warmth and light",
+   "questions": [
+    {
+     "label": "Are the building and its ventilation, heating and lighting equipment in efficient working order and good repair?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the building look stable and solid enough for its use (cracks, sagging floors, overloaded mezzanines)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does every enclosed room get enough fresh air?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If people rely on mechanical ventilation, is there a warning if it fails?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Room temperature reading in degrees Celsius",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is it at least 16 degrees Celsius (13 degrees if the work involves physical effort)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there a thermometer people can check?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are heaters free of fumes that could harm people?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there enough light to work and move about safely?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Where a power cut would put people in danger, is there emergency lighting?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are floors, walls, furniture and fittings clean?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is waste kept in suitable bins and cleared often enough?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Space and workstations",
+   "questions": [
+    {
+     "label": "How many people normally work in this room?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there at least 11 cubic metres of room per person (counting any height over 3 metres as 3 metres)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there enough free space to move about safely?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does each workstation suit the person and the job?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Can people leave their workstation quickly in an emergency?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there a suitable seat for seated work, with a footrest where needed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Floors, stairs, glass, windows and doors",
+   "questions": [
+    {
+     "label": "Are floors and stairs free of holes, slopes, uneven or slippery patches?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are floors and routes clear of anything people could slip or trip on, including trailing cables?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do staircases have handrails?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is entrance matting in place?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are spillages removed promptly?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is glass in doors, walls and partitions safety material or protected, and marked so people see it?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do windows and skylights open, close and adjust safely?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Can windows and skylights be cleaned safely?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Can people and vehicles move round safely, with vehicle routes kept apart from doors and footpaths?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do doors and gates work safely (sliding doors on track, powered doors can be opened by hand, swing doors with a clear view)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If there are escalators, do they work safely with an easy-to-reach emergency stop?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of any floor, door or glass fault",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Welfare",
+   "questions": [
+    {
+     "label": "Number of toilets for the people on the busiest shift",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is that at least the number HSE gives for this many people (1 for up to 5, 2 for 6 to 25, 3 for 26 to 50)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the toilets easy to reach, lit and ventilated?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the toilets clean and orderly?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Can each toilet be locked from inside, or are there separate rooms for men and women?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Number of washbasins",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is that at least the number HSE gives for this many people?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do the basins have hot and cold or warm water, next to the toilets?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Do the basins have soap and towels or a dryer?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is wholesome drinking water easy to get to, with cups unless it comes from a drinking jet?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there a changing room where people must wear special clothing?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there a rest area with tables and seats with backs, and somewhere to eat where meals are regularly eaten?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there a place to rest for pregnant workers and nursing mothers?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Disabled people, poster, signs and Faults",
+   "questions": [
+    {
+     "label": "Are doors, passageways, stairs, toilets and workstations used by disabled people organised to take account of them?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the health and safety law poster displayed where people can read it, or the leaflet given to each person?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Where a risk cannot be avoided or reduced, is the right safety sign up and in good order?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Faults found, with the place of each",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who will fix each and by when?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

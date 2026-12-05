@@ -1,0 +1,308 @@
+{
+ "slug": "eicr-checklist-uk",
+ "name": "EICR visual inspection",
+ "language": "en",
+ "country": "GB",
+ "kind": "check",
+ "law": {
+  "name": "Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) Regulations 2020, as amended; BS 7671 and IET Guidance Note 3 (industry standards)",
+  "sources": [
+   "https://www.legislation.gov.uk/uksi/2020/312",
+   "https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The installation",
+   "questions": [
+    {
+     "label": "Address of the installation",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is this a rented home in England?",
+     "type": "choice",
+     "options": [
+      "Private rented home in England",
+      "Social rented home in England",
+      "Not a rented home in England"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is this a visual inspection only, or visual plus testing?",
+     "type": "choice",
+     "options": [
+      "Visual inspection only",
+      "Visual and test schedule"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was every part of the installation visible and reachable (nothing hidden or locked away)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Consumer unit and switchgear",
+   "questions": [
+    {
+     "label": "Is the consumer unit secure and the cover in good order?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are all protective devices present and in good order, with the right ratings?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the terminations sound, with no heat damage or scorching?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the circuit labels clear and correct?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there room to work and easy access to the equipment?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the consumer unit with the cover off",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Wiring and accessories",
+   "questions": [
+    {
+     "label": "Is the cable condition and fixing sound, with cables supported?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there mechanical protection where cables could be damaged (garage, utility room)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the sockets free of heat damage (colour change, burn marks, melted insulation)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are sockets and switches undamaged, fixed and the right type for the place (such as bathrooms)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are outdoor sockets and bathroom circuits RCD protected?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of any damaged wiring or accessory",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Earthing, bonding and notices",
+   "questions": [
+    {
+     "label": "Is the main earth terminal and conductor in place and sound?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is main bonding in place to gas, water and other services?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is supplementary bonding in place where needed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the earth electrode, if there is one, in good order?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are circuit charts present and right?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the periodic inspection notice on the consumer unit?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is a caution notice fitted where there is more than one supply (dual supply)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the RCD test notice in place?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Observations and coding",
+   "questions": [
+    {
+     "label": "Observation, with its place",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Code you give it",
+     "type": "choice",
+     "options": [
+      "C1",
+      "C2",
+      "C3",
+      "FI",
+      "None"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the observation",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Overall, is the installation satisfactory or unsatisfactory?",
+     "type": "choice",
+     "options": [
+      "Satisfactory",
+      "Unsatisfactory"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the inspection",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Landlord follow-up (rented homes in England)",
+   "questions": [
+    {
+     "label": "Is the installation inspected and tested by a qualified person at least every 5 years?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date the report copy went to the tenant",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date it was or will be sent to the council if requested",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the installation free of C1 and C2 observations?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date the remedial work for any C1 or C2 is due",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was the report and written confirmation of the remedial work given to the tenant and the council within 28 days of finishing?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

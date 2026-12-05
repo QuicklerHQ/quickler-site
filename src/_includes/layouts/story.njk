@@ -32,7 +32,9 @@
 {%- set _tcSlug = '' %}{% for g in guideChecks %}{% if g.slug == page.fileSlug %}{% set _tcSlug = g.slug %}{% endif %}{% endfor %}
 {%- set _tcShow = guideSignupLive and _tcSlug %}
 {%- macro tryCheck(slug) %}<div class="site-try-check" style="text-align:center;margin:16px 0;"><a class="btn-round-add btn-round-add-primary" href="https://app.quickler.co/signup?check={{ slug }}">Try this Check now</a></div>{% endmacro %}
-{%- if _mode == 'share' %}{% set headExtra = '<link rel="stylesheet" href="/appui/record.css?v=' + site.version + '">' %}{% endif %}
+{%- if _mode == 'share' %}{% set headExtra = '<link rel="stylesheet" href="/appui/record.css?v=' + site.version + '">' + (altLinks or '') %}{% endif %}
+{#- Template library (4 Dec 2026): a guide with a template lists it with its related guides; src/_data/templateLib.js. -#}
+{%- if templateLib.byGuide[page.fileSlug] %}{% set relatedLinks = (relatedLinks or []).concat([templateLib.byGuide[page.fileSlug]]) %}{% endif %}
 {%- set _chev %}<svg class="wf-expand-chevron" width="16" height="10" viewBox="0 0 12 7" fill="none" aria-hidden="true"><path d="M1 1l5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>{% endset %}
 
 {%- macro actionGroup(actions, domain) %}

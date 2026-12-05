@@ -1,0 +1,182 @@
+{
+ "slug": "fire-extinguisher-monthly-annual-checks-us",
+ "name": "Fire extinguisher monthly and annual checks",
+ "language": "en",
+ "country": "US",
+ "kind": "check",
+ "law": {
+  "name": "29 CFR 1910.157(e) to (g)",
+  "sources": [
+   "https://www.ecfr.gov/current/title-29/section-1910.157"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Extinguisher details",
+   "questions": [
+    {
+     "label": "Location",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Type and class (for example water, CO2, dry chemical)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Serial number or other identifier",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of this check",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Monthly visual check",
+   "questions": [
+    {
+     "label": "In its designated place?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Readily accessible, not blocked?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Identified so people can find it?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Fully charged and operable (gauge, pin and seal as you check them)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Free of visible damage, corrosion or leaks?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Right type for the hazard, within the travel distance?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of any fault",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Annual and test dates",
+   "questions": [
+    {
+     "label": "Date of the last annual maintenance check",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date of the last hydrostatic test",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Next hydrostatic test due (year)",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Stored-pressure dry chemical extinguisher that needs a 12-year hydrostatic test: date it was last emptied and maintained (every 6 years)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Alternate protection in place while it is away?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "People and outcome",
+   "questions": [
+    {
+     "label": "Employees educated on hire and in the last year?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Designated users trained in the last year?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Faults found",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Action taken",
+     "type": "choice",
+     "options": [
+      "Moved or fixed",
+      "Recharged",
+      "Replaced",
+      "Sent for test",
+      "None needed"
+     ],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

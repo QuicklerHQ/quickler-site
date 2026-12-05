@@ -1,0 +1,281 @@
+{
+ "slug": "safe-work-method-statement-swms-au",
+ "name": "Safe work method statement (SWMS) review",
+ "language": "en",
+ "country": "AU",
+ "kind": "check",
+ "law": {
+  "name": "Model WHS Regulations, regs 291 and 299 to 303, as in the Work Health and Safety Regulation 2011 (Qld). In Victoria: Occupational Health and Safety Regulations 2017, and the WorkSafe Victoria page on safe work method statements.",
+  "sources": [
+   "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2011-0240",
+   "https://www.worksafe.vic.gov.au/safe-work-method-statements-swms",
+   "https://www.legislation.vic.gov.au/in-force/statutory-rules/occupational-health-and-safety-regulations-2017"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "The job",
+   "questions": [
+    {
+     "label": "Site and address",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Person conducting the business or undertaking (PCBU)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Who is preparing the SWMS",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date the work starts",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work include a fall of more than 2 m?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work include a trench or shaft deeper than 1.5 m?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work involve energised electrical services?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work take place in an area with powered mobile plant?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work take place in or near a traffic corridor?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work include a confined space?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work involve asbestos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the work include demolition or temporary support of structures?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Any other high risk construction work (describe)",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "The four things a SWMS must say",
+   "questions": [
+    {
+     "label": "Does it identify the work that is high risk construction work?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does it state the hazards and the risks for each activity?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does it describe the control measures, in clear terms (who, where, how)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does it describe how controls are implemented, monitored and reviewed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does it take account of the circumstances at this site?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does it take account of the WHS management plan, if there is a construction project?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is it set out so the workers using it can read and understand it?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Falls of more than 2 m",
+   "questions": [
+    {
+     "label": "Is a fall of more than 2 m a risk on this job?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the controls only administrative controls or PPE?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If so, does the SWMS describe all the control measures considered and why they were not used?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of the edge, scaffold or fall protection",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Consultation and sharing",
+   "questions": [
+    {
+     "label": "Were the workers, their health and safety representatives and the supervisor consulted?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Have all the workers on the job read it before work starts?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has a copy been given to the principal contractor before work starts, if there is one?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is a copy readily accessible to the workers during the work?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "On the day",
+   "questions": [
+    {
+     "label": "Is the work being done as the SWMS says?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "If not, was work stopped immediately or as soon as safe, and restarted only in line with the SWMS?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has anything changed (work, plant, site conditions, controls) that needs a review?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Notes on any breach or change",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Photo of any breach or change",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "What needs to be revised, and who will do it",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}
