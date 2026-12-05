@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/sl/varnost-in-podatki/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Varnost in podatki",
+    "heading": "Vaša poročila so varna in vaša.",
+    "lede": "Jasni odgovori o tem, kje so vaši podatki, kdo lahko dostopa do njih, kako so varnostno kopirani in kaj spremljamo. Kjer česa še nismo naredili, to tudi povemo.",
+    "actions": [
+      {
+        "label": "Preizkusite Quickler brezplačno 14 dni",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Preizkusite predstavitev",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 dni brezplačno. Kartice za začetek ne potrebujete. Brez pogodbe, odpoved kadar koli."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "Na kratko.",
+      "html": "<ul class=\"site-words\"><li>Strežniki v EU, pri Hetznerju.</li><li>HTTPS med vami in Quicklerjem.</li><li>Varnostne kopije vsako minuto, zunaj lokacije, obnova preizkušena vsak mesec, ena mesečna kopija pa je zaklenjena 12 mesecev.</li><li>Nova koda pride v delujoči izdelek le, ko tako reče ustanovitelj in potrdi s kodo iz aplikacije za overjanje.</li><li>Napake se sporočajo Sentryju; delovanje je javno na naši <a href=\"/status/\">strani stanja</a>.</li><li>Registrirani pri Information Commission (prej ICO), ZC124993.</li><li>Še ne: šifriranje diskov na naših strežnikih. Več spodaj.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Strežniki Hetzner v EU.",
+      "html": "<p class=\"site-words\">Izdelek teče na strežnikih Hetzner v EU. Storitve umetne inteligence, ki jih uporabljamo, svojih modelov ne učijo z vašo vsebino. Zapisniki, fotografije in glasovne opombe se izbrišejo tri leta po zadnji dejavnosti na Zapisniku ali prej, če jih izbrišete sami. Vsaka sprememba Zapisnika se hrani, skupaj z imenom osebe, ki jo je naredila, in časom. Pravilnik o zasebnosti navaja vsako podjetje, ki obdeluje podatke za nas, in zakaj.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Med prenosom da. V mirovanju še ne.",
+      "html": "<p class=\"site-words\">Vse med vami in Quicklerjem uporablja HTTPS (TLS 1.3 na app.quickler.co). Šifriranja diskov na lastnih strežnikih še nismo vklopili. Bilo je na seznamu ukrepov naše zadnje ocene varstva podatkov, 14. avgusta 2026, in ne bomo trdili, da ga imamo, dokler ne bo narejeno.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Vsako minuto, shranjeno drugje.",
+      "html": "<p class=\"site-words\">Obe produktni zbirki podatkov se vsakih 60 sekund kopirata zunaj lokacije na Backblaze, zato se lahko vrnemo na katero koli točko v zadnjih 7 dneh. Nočna kopija se naredi tudi na strežniku in se hrani 3 dni. Enkrat na mesec gre popolna kopija na Backblaze in je zaklenjena za 12 mesecev, tako da je nihče, tudi mi ne, ne more predčasno izbrisati. Fotografije in glasovne opombe se kopirajo zunaj lokacije vsako noč. Enkrat na mesec delujočo zbirko podatkov obnovimo iz kopije zunaj lokacije in na njej zaženemo preverjanje celovitosti. Zadnje preverjanje, 1. novembra 2026, je bilo uspešno.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kdo lahko dostopa do delujočega izdelka.",
+      "html": "<p class=\"site-words\">Delujoči strežniki sprejemajo prijavo samo s ključem SSH. Gesla so izklopljena, ponavljajoče se neuspešne prijave pa se samodejno blokirajo. Quickler je podjetje z enim direktorjem in ta dostop ima ustanovitelj.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kako nova koda začne delovati.",
+      "html": "<p class=\"site-words\">Spremembe se najprej zgradijo in preizkusijo na ločenem preizkusnem sistemu. Koda pride v delujoči izdelek le prek koraka, ki ga ustanovitelj sproži z izrecno besedo, od kjer koli razen iz ene klepetalne aplikacije pa še z enkratno kodo iz svoje aplikacije za overjanje. Koda se preveri v programski opremi, vsaka koda velja samo enkrat, pet napačnih kod v eni uri pa korak zaklene. Samodejna naloga ali pomočnik z umetno inteligenco ga ne more sprožiti. Če preverjanje po zagonu ne uspe, se prejšnja različica samodejno povrne, zbirka podatkov pa se prej skopira.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Spremljanje napak in izpadov.",
+      "html": "<p class=\"site-words\">Napake aplikacije se sporočajo Sentryju. Delovanje vsakih 5 minut spremlja UptimeRobot, zunanja storitev, iste številke pa se objavljajo v živo na naši <a href=\"/status/\">strani stanja</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Preverjamo svoje delo.",
+      "html": "<p class=\"site-words\">Oktobra 2026 smo v treh pregledih revidirali lastno kodo in strežnike ter vodimo razvrščen seznam, kaj popraviti. Vsak delujoči strežnik vsak teden preveri, ali posodobitev zahteva ponovni zagon, in se tiho znova zažene le, kadar je to potrebno.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Če gre kaj narobe.",
+      "html": "<p class=\"site-words\">Imamo pisni načrt ravnanja ob kršitvi in dnevnik vsakega incidenta in skoraj incidenta, tudi tistih, o katerih ni treba poročati. Stranke o kršitvi varstva osebnih podatkov obvestimo v 72 urah, kot določajo naši pogoji za stranke (točka S1.8), in poročamo Information Commission, kjer to zahteva zakon.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Ste našli varnostno težavo? Sporočite nam.",
+      "html": "<p class=\"site-words\">Pišite na <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a> in nam sporočite, kaj ste našli. Prebere jo oseba. Prosimo, dajte nam priložnost, da to popravimo, preden to delite z drugimi.</p><p class=\"site-words\">Več: <a href=\"/pages/privacy.html\">pravilnik o zasebnosti</a>, <a href=\"/pages/dpa.html\">pogodba o obdelavi podatkov</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Varnost in podatki | Quickler",
+    "description": "Kje Quickler hrani vaše podatke, kako so varnostno kopirani, kdo lahko dostopa do delujočega izdelka, kako nova koda začne delovati in kako prijaviti ranljivost.",
+    "canonical": "https://quickler.co/sl/varnost-in-podatki/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Varnost in podatki | Quickler",
+    "ogDescription": "Kje Quickler hrani vaše podatke, kako so varnostno kopirani, kdo lahko dostopa do delujočega izdelka, kako nova koda začne delovati in kako prijaviti ranljivost.",
+    "lang": "sl",
+    "ogLocale": "sl_SI",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

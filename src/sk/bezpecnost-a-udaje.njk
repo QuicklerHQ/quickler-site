@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/sk/bezpecnost-a-udaje/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Bezpečnosť a údaje",
+    "heading": "Vaše správy sú v bezpečí a patria vám.",
+    "lede": "Jasné odpovede o tom, kde sú vaše údaje, kto sa k nim dostane, ako ich zálohujeme a čo sledujeme. Kde sme niečo ešte neurobili, povieme to.",
+    "actions": [
+      {
+        "label": "Vyskúšajte Quickler na 14 dní zadarmo",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Vyskúšajte ukážku",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 dní zadarmo. Na začiatok nepotrebujete kartu. Bez záväzkov, zrušte kedykoľvek."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "V skratke.",
+      "html": "<ul class=\"site-words\"><li>Servery v EÚ, u poskytovateľa Hetzner.</li><li>HTTPS medzi vami a Quicklerom.</li><li>Zálohy každú minútu, mimo servera, s mesačným testom obnovy a s mesačnou kópiou uzamknutou na 12 mesiacov.</li><li>Nový kód sa dostane do ostrého produktu, len keď to povie zakladateľ a potvrdí to kódom z overovacej aplikácie.</li><li>Chyby sa hlásia do Sentry; dostupnosť je verejná na našej <a href=\"/status/\">stránke stavu</a>.</li><li>Registrované v Information Commission (predtým ICO), ZC124993.</li><li>Zatiaľ nie: šifrovanie diskov na našich vlastných serveroch. Viac nižšie.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Servery Hetzner v EÚ.",
+      "html": "<p class=\"site-words\">Produkt beží na serveroch Hetzner v EÚ. Služby umelej inteligencie, ktoré používame, netrénujú svoje modely na vašom obsahu. Záznamy, fotky a hlasové správy sa mažú tri roky po poslednej aktivite pri Zázname, alebo skôr, ak ich vymažete. Každá zmena Záznamu sa uchováva, vrátane toho, kto ju urobil a kedy. Zásady ochrany osobných údajov uvádzajú každú firmu, ktorá pre nás spracúva údaje, a prečo.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Pri prenose áno. Pri uložení zatiaľ nie.",
+      "html": "<p class=\"site-words\">Všetko medzi vami a Quicklerom používa HTTPS (TLS 1.3 na app.quickler.co). Šifrovanie diskov na našich vlastných serveroch sme zatiaľ nezapli. Bolo na zozname opatrení z nášho posledného posúdenia ochrany údajov zo 14. augusta 2026 a nebudeme to tvrdiť, kým to nebude hotové.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Každú minútu, uložené inde.",
+      "html": "<p class=\"site-words\">Obe produktové databázy sa kopírujú mimo servera do Backblaze každých 60 sekúnd, takže sa môžeme vrátiť do ktoréhokoľvek bodu za posledných 7 dní. Na serveri sa navyše robí nočná kópia, ktorá sa drží 3 dni. Raz mesačne ide úplná kópia do Backblaze a je na 12 mesiacov uzamknutá, takže ju nikto, ani my, nemôže vymazať predčasne. Fotky a hlasové správy sa kopírujú mimo servera každú noc. Raz mesačne obnovíme ostrú databázu z kópie mimo servera a skontrolujeme jej integritu. Posledná kontrola z 1. novembra 2026 prebehla úspešne.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kto sa dostane k ostrému produktu.",
+      "html": "<p class=\"site-words\">Ostré servery prijímajú prihlásenie len pomocou kľúča SSH. Heslá sú vypnuté a opakované neúspešné prihlásenia sa automaticky blokujú. Quickler je firma s jedným riaditeľom a tento prístup má zakladateľ.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Ako sa nový kód dostane do ostrej prevádzky.",
+      "html": "<p class=\"site-words\">Zmeny sa najprv zostavia a vyskúšajú na samostatnom testovacom systéme. Kód sa dostane do ostrého produktu len krokom, ktorý zakladateľ spustí výslovným slovom, a odkiaľkoľvek inde než z jednej chatovacej aplikácie aj jednorazovým kódom zo svojej overovacej aplikácie. Kód sa kontroluje softvérom, každý kód platí len raz a päť chybných kódov za hodinu ho zamkne. Automatická úloha ani AI asistent to spustiť nemôžu. Ak kontrola po nasadení zlyhá, automaticky sa vráti predchádzajúca verzia a databáza sa predtým skopíruje.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Sledovanie chýb a výpadkov.",
+      "html": "<p class=\"site-words\">Chyby aplikácie sa hlásia do Sentry. Dostupnosť každých 5 minút sleduje UptimeRobot, externá služba, a rovnaké čísla zverejňujeme naživo na našej <a href=\"/status/\">stránke stavu</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kontrolujeme vlastnú prácu.",
+      "html": "<p class=\"site-words\">V októbri 2026 sme v troch revíziách preverili vlastný kód a servery a vedieme zoradený zoznam toho, čo opraviť. Každý ostrý server každý týždeň skontroluje, či aktualizácia vyžaduje reštart, a ticho sa reštartuje, len keď áno.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Keď sa niečo pokazí.",
+      "html": "<p class=\"site-words\">Vedieme písomný postup pre prípad porušenia zabezpečenia a záznam o každom incidente a takmer incidente, vrátane tých, ktoré sa nehlásia. Zákazníkov o porušení ochrany osobných údajov informujeme do 72 hodín, ako uvádzajú naše podmienky pre zákazníkov (klauzula S1.8), a Information Commission hlásime, kde to vyžaduje zákon.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Našli ste bezpečnostný problém? Napíšte nám.",
+      "html": "<p class=\"site-words\">Napíšte na <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a>, čo ste našli. Číta to človek. Dajte nám prosím šancu to opraviť, skôr než to zverejníte.</p><p class=\"site-words\">Viac: <a href=\"/pages/privacy.html\">zásady ochrany osobných údajov</a>, <a href=\"/pages/dpa.html\">zmluva o spracúvaní údajov</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Bezpečnosť a údaje | Quickler",
+    "description": "Kde Quickler uchováva vaše údaje, ako ich zálohuje, kto sa dostane k ostrému produktu, ako sa nový kód dostane do ostrej prevádzky a ako nahlásiť zraniteľnosť.",
+    "canonical": "https://quickler.co/sk/bezpecnost-a-udaje/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Bezpečnosť a údaje | Quickler",
+    "ogDescription": "Kde Quickler uchováva vaše údaje, ako ich zálohuje, kto sa dostane k ostrému produktu, ako sa nový kód dostane do ostrej prevádzky a ako nahlásiť zraniteľnosť.",
+    "lang": "sk",
+    "ogLocale": "sk_SK",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

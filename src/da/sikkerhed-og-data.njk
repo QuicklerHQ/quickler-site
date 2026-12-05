@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/da/sikkerhed-og-data/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Sikkerhed og data",
+    "heading": "Dine rapporter er sikre, og de er dine.",
+    "lede": "Klare svar om, hvor dine data ligger, hvem der kan få adgang til dem, hvordan der tages backup, og hvad vi holder øje med. Det, vi endnu ikke har gjort, siger vi også.",
+    "actions": [
+      {
+        "label": "Prøv Quickler gratis i 14 dage",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Prøv demoen",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 dage gratis. Intet kort kræves for at komme i gang. Ingen binding, opsig når som helst."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "Kortversionen.",
+      "html": "<ul class=\"site-words\"><li>Servere i EU, hos Hetzner.</li><li>HTTPS mellem dig og Quickler.</li><li>Backup hvert minut, eksternt, gendannelsestestet hver måned, med en månedlig kopi, der er låst i 12 måneder.</li><li>Ny kode når kun det live produkt, når grundlæggeren siger til og bekræfter med en autentificeringskode.</li><li>Fejl indberettes til Sentry; oppetiden er offentlig på vores <a href=\"/status/\">statusside</a>.</li><li>Registreret hos Information Commission (tidligere ICO), ZC124993.</li><li>Endnu ikke: diskkryptering på vores egne servere. Mere nedenfor.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hetzner-servere i EU.",
+      "html": "<p class=\"site-words\">Produktet kører på Hetzner-servere i EU. De AI-tjenester, vi bruger, træner ikke deres modeller på dit indhold. Protokoller, fotos og talebeskeder slettes tre år efter den seneste aktivitet på en protokol, eller tidligere, hvis du sletter dem. Hver ændring af en protokol gemmes, med hvem der foretog den, og hvornår. Privatlivspolitikken oplister alle virksomheder, der behandler data for os, og hvorfor.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Under overførsel, ja. Ved lagring, endnu ikke.",
+      "html": "<p class=\"site-words\">Alt mellem dig og Quickler bruger HTTPS (TLS 1.3 på app.quickler.co). Vi har endnu ikke slået diskkryptering til på vores egne servere. Det stod på handlingslisten i vores seneste vurdering af databeskyttelsen, den 14. august 2026, og vi påstår ikke, at vi har det, før det er gjort.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hvert minut, gemt et andet sted.",
+      "html": "<p class=\"site-words\">De to produktdatabaser kopieres eksternt til Backblaze hvert 60. sekund, så vi kan gå tilbage til et hvilket som helst tidspunkt inden for de seneste 7 dage. Der tages også en natlig kopi på serveren, som gemmes i 3 dage. Én gang om måneden går en fuld kopi til Backblaze og låses i 12 måneder, så ingen, heller ikke os, kan slette den for tidligt. Fotos og talebeskeder kopieres eksternt hver nat. Én gang om måneden gendanner vi den live database fra den eksterne kopi og kører en integritetskontrol af databasen. Den seneste kontrol, den 1. november 2026, bestod.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hvem der har adgang til det live produkt.",
+      "html": "<p class=\"site-words\">De live servere accepterer kun login med SSH-nøgle. Adgangskoder er slået fra, og gentagne mislykkede loginforsøg blokeres automatisk. Quickler er en virksomhed med én direktør, og grundlæggeren har den adgang.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Sådan går ny kode live.",
+      "html": "<p class=\"site-words\">Ændringer bygges og afprøves først på et separat testsystem. Kode når kun det live produkt gennem et trin, som grundlæggeren starter med et udtrykkeligt ord og, fra alle steder undtagen én chatapp, også med en engangskode fra sin autentificeringsapp. Koden kontrolleres i software, hver kode virker én gang, og fem forkerte koder inden for en time låser trinnet. En automatiseret opgave eller en AI-assistent kan ikke starte det. Hvis en kontrol fejler, efter at koden er gået live, bliver den tidligere version lagt tilbage automatisk, og databasen kopieres først.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Overvågning af fejl og nedetid.",
+      "html": "<p class=\"site-words\">Applikationsfejl indberettes til Sentry. Oppetiden overvåges hvert 5. minut af UptimeRobot, en ekstern tjeneste, og de samme tal offentliggøres live på vores <a href=\"/status/\">statusside</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Vi kontrollerer vores eget arbejde.",
+      "html": "<p class=\"site-words\">I oktober 2026 reviderede vi vores egen kode og vores egne servere i tre gennemgange, og vi fører en prioriteret liste over, hvad der skal rettes. Hver live server tjekker hver uge, om en opdatering kræver genstart, og genstarter sig selv i stilhed, kun når det er nødvendigt.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hvis noget går galt.",
+      "html": "<p class=\"site-words\">Vi har en skriftlig beredskabsplan for brud på persondatasikkerheden og en log over hver hændelse og næsten-hændelse, også dem, der ikke skal anmeldes. Kunder får besked om et brud på persondatasikkerheden inden for 72 timer, som vores kundevilkår siger (punkt S1.8), og vi anmelder til Information Commission, hvor loven kræver det.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Fundet et sikkerhedsproblem? Fortæl os det.",
+      "html": "<p class=\"site-words\">Skriv til <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a> med det, du fandt. Et menneske læser det. Giv os en chance for at rette det, før du deler det.</p><p class=\"site-words\">Mere: <a href=\"/pages/privacy.html\">privatlivspolitik</a>, <a href=\"/pages/dpa.html\">databehandleraftale</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Sikkerhed og data | Quickler",
+    "description": "Hvor Quickler opbevarer dine data, hvordan der tages backup, hvem der har adgang til det live produkt, hvordan ny kode går live, og hvordan du indberetter en sårbarhed.",
+    "canonical": "https://quickler.co/da/sikkerhed-og-data/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Sikkerhed og data | Quickler",
+    "ogDescription": "Hvor Quickler opbevarer dine data, hvordan der tages backup, hvem der har adgang til det live produkt, hvordan ny kode går live, og hvordan du indberetter en sårbarhed.",
+    "lang": "da",
+    "ogLocale": "da_DK",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

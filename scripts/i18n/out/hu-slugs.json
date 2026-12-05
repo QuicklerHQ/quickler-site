@@ -29,5 +29,8 @@
  "feature-shareable-link": "megoszthato-jelentes-hivatkozas",
  "feature-sums-and-calculators": "szamitasok-es-kalkulatorok",
  "feature-usual-answers": "szokasos-valaszok",
- "feature-your-own-format": "sajat-jelentesformatum"
+ "feature-your-own-format": "sajat-jelentesformatum",
+ "contact": "kapcsolat-es-tamogatas",
+ "support": "tamogatas",
+ "security": "biztonsag-es-adatok"
 }

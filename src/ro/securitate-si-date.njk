@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/ro/securitate-si-date/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Securitate și date",
+    "heading": "Rapoartele dumneavoastră sunt în siguranță și sunt ale dumneavoastră.",
+    "lede": "Răspunsuri clare despre unde se află datele dumneavoastră, cine le poate accesa, cum se fac copiile de rezervă și ce monitorizăm. Acolo unde nu am făcut încă ceva, spunem asta.",
+    "actions": [
+      {
+        "label": "Încercați Quickler gratuit timp de 14 zile",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Încercați demonstrația",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 zile gratuit. Nu aveți nevoie de card pentru a începe. Fără contract, anulați oricând."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "Pe scurt.",
+      "html": "<ul class=\"site-words\"><li>Servere în UE, la Hetzner.</li><li>HTTPS între dumneavoastră și Quickler.</li><li>Copii de rezervă în fiecare minut, în afara serverului, testate la restaurare în fiecare lună, cu o copie lunară blocată timp de 12 luni.</li><li>Codul nou ajunge în produsul live doar când fondatorul hotărăște și confirmă cu un cod din aplicația de autentificare.</li><li>Erorile sunt raportate la Sentry; disponibilitatea este publică pe <a href=\"/status/\">pagina noastră de stare</a>.</li><li>Înregistrat la Information Commission (fosta ICO), ZC124993.</li><li>Încă nu: criptarea discurilor de pe serverele noastre. Mai multe mai jos.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Servere Hetzner în UE.",
+      "html": "<p class=\"site-words\">Produsul rulează pe servere Hetzner din UE. Serviciile de inteligență artificială pe care le folosim nu își antrenează modelele pe conținutul dumneavoastră. Înregistrările, fotografiile și notele vocale sunt șterse la trei ani după ultima activitate pe o Înregistrare, sau mai devreme dacă le ștergeți dumneavoastră. Fiecare modificare a unei Înregistrări este păstrată, cu cine a făcut-o și când. Politica de confidențialitate enumeră fiecare companie care prelucrează date pentru noi și motivul.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "În tranzit, da. În repaus, încă nu.",
+      "html": "<p class=\"site-words\">Tot ce circulă între dumneavoastră și Quickler folosește HTTPS (TLS 1.3 pe app.quickler.co). Nu am activat încă criptarea discurilor de pe serverele noastre. Se afla pe lista de acțiuni a ultimei noastre evaluări a protecției datelor, din 14 august 2026, și nu vom afirma că o avem până nu este făcută.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "În fiecare minut, păstrat în altă parte.",
+      "html": "<p class=\"site-words\">Cele două baze de date ale produsului sunt copiate în afara serverului, la Backblaze, la fiecare 60 de secunde, așa că ne putem întoarce la orice moment din ultimele 7 zile. O copie nocturnă se face și pe server și se păstrează 3 zile. O dată pe lună, o copie completă ajunge la Backblaze și este blocată timp de 12 luni, astfel încât nimeni, nici noi, să nu o poată șterge mai devreme. Fotografiile și notele vocale sunt copiate în afara serverului în fiecare noapte. O dată pe lună restaurăm baza de date live din copia externă și rulăm o verificare a integrității bazei de date. Ultima verificare, din 1 noiembrie 2026, a fost trecută cu succes.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Cine poate accesa produsul live.",
+      "html": "<p class=\"site-words\">Serverele live acceptă autentificarea doar cu cheie SSH. Parolele sunt dezactivate, iar autentificările eșuate repetate sunt blocate automat. Quickler este o companie cu un singur director, iar fondatorul deține acest acces.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Cum ajunge codul nou în produsul live.",
+      "html": "<p class=\"site-words\">Modificările sunt construite și încercate mai întâi pe un sistem de test separat. Codul ajunge în produsul live doar printr-un pas pe care fondatorul îl pornește cu un cuvânt explicit și, de oriunde în afară de o aplicație de chat, și cu un cod unic din aplicația lui de autentificare. Codul este verificat prin software, fiecare cod funcționează o singură dată, iar cinci coduri greșite într-o oră îl blochează. O sarcină automată sau un asistent AI nu îl poate porni. Dacă o verificare eșuează după lansare, versiunea anterioară este repusă automat, iar baza de date este copiată înainte.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Monitorizăm erorile și întreruperile.",
+      "html": "<p class=\"site-words\">Erorile aplicației sunt raportate la Sentry. Disponibilitatea este monitorizată la fiecare 5 minute de UptimeRobot, un serviciu extern, iar aceleași cifre sunt publicate în direct pe <a href=\"/status/\">pagina noastră de stare</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Ne verificăm propria muncă.",
+      "html": "<p class=\"site-words\">În octombrie 2026 ne-am auditat propriul cod și serverele în trei analize și păstrăm o listă ierarhizată a ceea ce trebuie reparat. Fiecare server live verifică în fiecare săptămână dacă o actualizare necesită repornire și se repornește singur, discret, doar atunci când este nevoie.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Dacă ceva nu merge bine.",
+      "html": "<p class=\"site-words\">Păstrăm un plan scris pentru încălcări ale securității și un jurnal al fiecărui incident și al fiecărei situații evitate la limită, inclusiv al celor care nu trebuie raportate. Clienții sunt informați despre o încălcare a securității datelor cu caracter personal în termen de 72 de ore, așa cum prevăd termenii noștri pentru clienți (clauza S1.8), iar noi raportăm la Information Commission acolo unde legea o cere.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Ați găsit o problemă de securitate? Spuneți-ne.",
+      "html": "<p class=\"site-words\">Scrieți la <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a> și spuneți-ne ce ați găsit. O citește o persoană. Vă rugăm să ne dați ocazia să remediem problema înainte de a o face publică.</p><p class=\"site-words\">Mai multe: <a href=\"/pages/privacy.html\">politica de confidențialitate</a>, <a href=\"/pages/dpa.html\">acordul de prelucrare a datelor</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Securitate și date | Quickler",
+    "description": "Unde păstrează Quickler datele dumneavoastră, cum se fac copiile de rezervă, cine poate accesa produsul live, cum ajunge codul nou în producție și cum raportați o vulnerabilitate.",
+    "canonical": "https://quickler.co/ro/securitate-si-date/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Securitate și date | Quickler",
+    "ogDescription": "Unde păstrează Quickler datele dumneavoastră, cum se fac copiile de rezervă, cine poate accesa produsul live, cum ajunge codul nou în producție și cum raportați o vulnerabilitate.",
+    "lang": "ro",
+    "ogLocale": "ro_RO",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

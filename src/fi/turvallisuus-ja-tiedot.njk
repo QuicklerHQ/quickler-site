@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/fi/turvallisuus-ja-tiedot/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Turvallisuus ja tiedot",
+    "heading": "Raporttisi ovat turvassa, ja ne ovat sinun.",
+    "lede": "Selkeät vastaukset siihen, missä tietosi ovat, kuka pääsee niihin käsiksi, miten niistä otetaan varmuuskopiot ja mitä me seuraamme. Missä emme ole vielä tehneet jotain, sanomme sen.",
+    "actions": [
+      {
+        "label": "Kokeile Quickleriä ilmaiseksi 14 päivää",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Kokeile demoa",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 päivää ilmaiseksi. Aloittaminen ei vaadi korttia. Ei sopimussidontaa, voit lopettaa milloin haluat."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "Lyhyesti.",
+      "html": "<ul class=\"site-words\"><li>Palvelimet EU:ssa, Hetznerillä.</li><li>HTTPS sinun ja Quicklerin välillä.</li><li>Varmuuskopiot joka minuutti, toisessa paikassa, palautus testataan joka kuukausi, ja kuukausikopio on lukittu 12 kuukaudeksi.</li><li>Uusi koodi pääsee tuotantoon vain, kun perustaja niin sanoo ja vahvistaa sen todennussovelluksen koodilla.</li><li>Virheet raportoidaan Sentryyn; käytettävyys on julkista <a href=\"/status/\">tilasivullamme</a>.</li><li>Rekisteröity Information Commissioniin (aiemmin ICO), ZC124993.</li><li>Ei vielä: levysalaus omilla palvelimillamme. Lisää alempana.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hetznerin palvelimet EU:ssa.",
+      "html": "<p class=\"site-words\">Tuote toimii Hetznerin palvelimilla EU:ssa. Käyttämämme tekoälypalvelut eivät kouluta mallejaan sisällölläsi. Pöytäkirjat, kuvat ja äänimuistiot poistetaan kolme vuotta pöytäkirjan viimeisen toiminnan jälkeen tai aiemmin, jos poistat ne itse. Jokainen pöytäkirjan muutos säilytetään, samoin se, kuka sen teki ja milloin. Tietosuojaselosteessa luetellaan jokainen yritys, joka käsittelee tietoja puolestamme, ja syy siihen.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Siirrossa kyllä. Levossa ei vielä.",
+      "html": "<p class=\"site-words\">Kaikessa sinun ja Quicklerin välisessä liikenteessä käytetään HTTPS:ää (TLS 1.3 osoitteessa app.quickler.co). Emme ole vielä ottaneet levysalausta käyttöön omilla palvelimillamme. Se oli viimeisimmän tietosuoja-arviointimme toimenpidelistalla 14. elokuuta 2026, emmekä väitä sitä valmiiksi ennen kuin se on tehty.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Joka minuutti, säilytetään muualla.",
+      "html": "<p class=\"site-words\">Kaksi tuotetietokantaa kopioidaan toiseen paikkaan Backblazeen 60 sekunnin välein, joten voimme palata mihin tahansa hetkeen viimeisen 7 päivän ajalta. Palvelimella otetaan lisäksi yökopio, jota säilytetään 3 päivää. Kerran kuukaudessa täysi kopio viedään Backblazeen ja lukitaan 12 kuukaudeksi, jotta kukaan, emme mekään, voi poistaa sitä aiemmin. Kuvat ja äänimuistiot kopioidaan toiseen paikkaan joka yö. Kerran kuukaudessa palautamme tuotantotietokannan toisessa paikassa olevasta kopiosta ja ajamme sille tietokannan eheystarkistuksen. Viimeisin tarkistus, 1. marraskuuta 2026, meni läpi.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kuka pääsee tuotantoon käsiksi.",
+      "html": "<p class=\"site-words\">Tuotantopalvelimet hyväksyvät kirjautumisen vain SSH-avaimella. Salasanat on poistettu käytöstä, ja toistuvat epäonnistuneet kirjautumisyritykset estetään automaattisesti. Quickler on yhden johtajan yritys, ja tämä pääsy on perustajalla.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Miten uusi koodi viedään tuotantoon.",
+      "html": "<p class=\"site-words\">Muutokset rakennetaan ja kokeillaan ensin erillisessä testijärjestelmässä. Koodi pääsee tuotantoon vain vaiheen kautta, jonka perustaja käynnistää nimenomaisella sanalla ja, mistä tahansa muualta paitsi yhdestä keskustelusovelluksesta, myös todennussovelluksensa kertakäyttökoodilla. Koodin tarkistaa ohjelmisto, jokainen koodi toimii vain kerran, ja viisi väärää koodia tunnin sisällä lukitsee vaiheen. Automaattinen tehtävä tai tekoälyavustaja ei voi käynnistää sitä. Jos jokin tarkistus epäonnistuu käyttöönoton jälkeen, edellinen versio palautetaan automaattisesti, ja tietokanta kopioidaan ensin.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Virheiden ja käyttökatkojen seuranta.",
+      "html": "<p class=\"site-words\">Sovellusvirheet raportoidaan Sentryyn. UptimeRobot, ulkopuolinen palvelu, seuraa käytettävyyttä 5 minuutin välein, ja samat luvut julkaistaan livenä <a href=\"/status/\">tilasivullamme</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Tarkistamme oman työmme.",
+      "html": "<p class=\"site-words\">Lokakuussa 2026 auditoimme oman koodimme ja palvelimemme kolmessa katselmuksessa, ja pidämme tärkeysjärjestyksessä listaa siitä, mitä pitää korjata. Jokainen tuotantopalvelin tarkistaa joka viikko, vaatiiko päivitys uudelleenkäynnistyksen, ja käynnistyy hiljaa uudelleen vain silloin, kun se vaatii.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Jos jotain menee pieleen.",
+      "html": "<p class=\"site-words\">Meillä on kirjallinen toimintaohje tietoturvaloukkauksia varten ja loki jokaisesta tapauksesta ja läheltä piti -tilanteesta, myös niistä, joista ei tarvitse ilmoittaa. Asiakkaille kerrotaan henkilötietojen tietoturvaloukkauksesta 72 tunnin kuluessa, kuten asiakasehtomme (kohta S1.8) sanovat, ja ilmoitamme asiasta Information Commissionille, kun laki sitä edellyttää.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Löysitkö tietoturvaongelman? Kerro meille.",
+      "html": "<p class=\"site-words\">Lähetä sähköpostia osoitteeseen <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a> ja kerro, mitä löysit. Ihminen lukee viestin. Anna meille tilaisuus korjata asia, ennen kuin kerrot siitä muille.</p><p class=\"site-words\">Lisää: <a href=\"/pages/privacy.html\">tietosuojaseloste</a>, <a href=\"/pages/dpa.html\">henkilötietojen käsittelysopimus</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Turvallisuus ja tiedot | Quickler",
+    "description": "Missä Quickler säilyttää tietosi, miten niistä otetaan varmuuskopiot, kuka pääsee tuotantoon käsiksi, miten uusi koodi viedään tuotantoon ja miten haavoittuvuudesta ilmoitetaan.",
+    "canonical": "https://quickler.co/fi/turvallisuus-ja-tiedot/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Turvallisuus ja tiedot | Quickler",
+    "ogDescription": "Missä Quickler säilyttää tietosi, miten niistä otetaan varmuuskopiot, kuka pääsee tuotantoon käsiksi, miten uusi koodi viedään tuotantoon ja miten haavoittuvuudesta ilmoitetaan.",
+    "lang": "fi",
+    "ogLocale": "fi_FI",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

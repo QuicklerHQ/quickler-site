@@ -29,5 +29,8 @@
  "feature-shareable-link": "zdielatelny-odkaz-na-spravu-bez-prihlasenia",
  "feature-sums-and-calculators": "vypocty-a-kalkulacky-v-kontrolach-inspekcie",
  "feature-usual-answers": "obvykle-odpovede-pre-kontroly-a-zaznamy",
- "feature-your-own-format": "vlastny-format-spravy-vyplneny-z-whatsappu"
+ "feature-your-own-format": "vlastny-format-spravy-vyplneny-z-whatsappu",
+ "contact": "kontakt-quickler",
+ "support": "podpora-quickler",
+ "security": "bezpecnost-a-udaje"
 }

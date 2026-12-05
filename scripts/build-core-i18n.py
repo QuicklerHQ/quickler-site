@@ -14,7 +14,7 @@ want = sys.argv[1:] or LANGS
 
 def complete(l):
     try:
-        for n in range(1, 5): json.load(open(f'scripts/i18n/out/{l}-{n}.json'))
+        for n in range(1, 6): json.load(open(f'scripts/i18n/out/{l}-{n}.json'))
         json.load(open(f'scripts/i18n/out/{l}-slugs.json')); return True
     except Exception: return False
 
@@ -26,7 +26,7 @@ done = []
 for l in want:
     if not complete(l): print('skip (not complete):', l); continue
     tr = {}
-    for n in range(1, 5): tr.update(json.load(open(f'scripts/i18n/out/{l}-{n}.json')))
+    for n in range(1, 6): tr.update(json.load(open(f'scripts/i18n/out/{l}-{n}.json')))
     slugs = json.load(open(f'scripts/i18n/out/{l}-slugs.json'))
     for key, (path, enurl) in PAGES.items():
         if key in OLD and l in TG: continue
@@ -39,7 +39,7 @@ def t_of(tr, s):
     return tr[sid(s)]
 for l in done:
     tr = {}
-    for n in range(1, 5): tr.update(json.load(open(f'scripts/i18n/out/{l}-{n}.json')))
+    for n in range(1, 6): tr.update(json.load(open(f'scripts/i18n/out/{l}-{n}.json')))
     slugs = json.load(open(f'scripts/i18n/out/{l}-slugs.json'))
     for key, (path, enurl) in PAGES.items():
         if key in OLD and l in TG: continue

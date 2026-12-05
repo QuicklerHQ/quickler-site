@@ -29,5 +29,8 @@
  "feature-shareable-link": "sdileny-odkaz-na-zpravu-bez-prihlaseni",
  "feature-sums-and-calculators": "vypocty-a-kalkulacky-v-inspekcnich-checcich",
  "feature-usual-answers": "obvykle-odpovedi-pro-checky-a-zaznamy",
- "feature-your-own-format": "vlastni-format-zpravy-vyplneny-z-whatsappu"
+ "feature-your-own-format": "vlastni-format-zpravy-vyplneny-z-whatsappu",
+ "contact": "kontakt-quickler",
+ "support": "podpora-quickler",
+ "security": "zabezpeceni-a-data"
 }

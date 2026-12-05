@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/lv/drosiba-un-dati/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Drošība un dati",
+    "heading": "Jūsu atskaites ir drošībā un pieder jums.",
+    "lede": "Skaidras atbildes par to, kur atrodas jūsu dati, kam tie ir pieejami, kā tiek veidotas rezerves kopijas un ko mēs uzraugām. Kur kaut ko vēl neesam izdarījuši, mēs to sakām.",
+    "actions": [
+      {
+        "label": "Izmēģiniet Quickler bez maksas 14 dienas",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Izmēģināt demonstrāciju",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 dienas bez maksas. Lai sāktu, karte nav vajadzīga. Bez līguma, atcelt var jebkurā laikā."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "Īsumā.",
+      "html": "<ul class=\"site-words\"><li>Serveri ES, pie Hetzner.</li><li>HTTPS savienojums starp jums un Quickler.</li><li>Rezerves kopijas katru minūti, citā vietā, atjaunošana pārbaudīta katru mēnesi, un viena mēneša kopija ir bloķēta uz 12 mēnešiem.</li><li>Jauns kods dzīvajā produktā nonāk tikai tad, kad to saka dibinātājs un apstiprina ar autentifikatora lietotnes kodu.</li><li>Kļūdas tiek ziņotas Sentry; darbspēja ir publiska mūsu <a href=\"/status/\">statusa lapā</a>.</li><li>Reģistrēti Information Commission (agrāk ICO), ZC124993.</li><li>Vēl nē: disku šifrēšana mūsu pašu serveros. Vairāk zemāk.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hetzner serveri ES.",
+      "html": "<p class=\"site-words\">Produkts darbojas Hetzner serveros ES. Mākslīgā intelekta pakalpojumi, ko izmantojam, savus modeļus neapmāca ar jūsu saturu. Ieraksti, foto un balss piezīmes tiek dzēsti trīs gadus pēc pēdējās darbības ar Ierakstu vai agrāk, ja tos izdzēšat paši. Katra Ieraksta izmaiņa tiek saglabāta, norādot, kas un kad to izdarīja. Privātuma politikā ir uzskaitīts katrs uzņēmums, kas apstrādā datus mūsu vārdā, un kāpēc.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Pārsūtīšanā jā. Glabāšanā vēl ne.",
+      "html": "<p class=\"site-words\">Viss starp jums un Quickler izmanto HTTPS (TLS 1.3 vietnē app.quickler.co). Mēs vēl neesam ieslēguši disku šifrēšanu savos serveros. Tā bija mūsu pēdējā datu aizsardzības novērtējuma rīcības sarakstā 2026. gada 14. augustā, un mēs nesakām, ka tā ir, kamēr tas nav izdarīts.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Katru minūti, glabāts citur.",
+      "html": "<p class=\"site-words\">Abas produkta datubāzes tiek kopētas citā vietā uz Backblaze ik pēc 60 sekundēm, tāpēc varam atgriezties pie jebkura brīža pēdējo 7 dienu laikā. Naktī serverī tiek izveidota arī kopija, ko glabājam 3 dienas. Reizi mēnesī pilna kopija nonāk Backblaze un tiek bloķēta uz 12 mēnešiem, tāpēc neviens, arī mēs, to nevar izdzēst pirms laika. Foto un balss piezīmes tiek kopētas citā vietā katru nakti. Reizi mēnesī mēs dzīvo datubāzi atjaunojam no kopijas, kas glabājas citā vietā, un veicam tās integritātes pārbaudi. Pēdējā pārbaude, 2026. gada 1. novembrī, bija sekmīga.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kam ir piekļuve dzīvajam produktam.",
+      "html": "<p class=\"site-words\">Dzīvie serveri pieņem pieteikšanos tikai ar SSH atslēgu. Paroles ir izslēgtas, un atkārtotas neveiksmīgas pieteikšanās tiek bloķētas automātiski. Quickler ir viena direktora uzņēmums, un šī piekļuve ir dibinātājam.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kā jauns kods nonāk dzīvajā produktā.",
+      "html": "<p class=\"site-words\">Izmaiņas vispirms tiek veidotas un izmēģinātas atsevišķā testa sistēmā. Kods dzīvajā produktā nonāk tikai ar soli, ko dibinātājs sāk ar skaidri izteiktu vārdu, un no jebkuras vietas, izņemot vienu tērzēšanas lietotni, arī ar vienreizēju kodu no savas autentifikatora lietotnes. Kods tiek pārbaudīts programmatūrā, katrs kods derīgs tikai vienu reizi, un pieci nepareizi kodi stundas laikā šo soli bloķē. Automatizēts uzdevums vai mākslīgā intelekta asistents to nevar sākt. Ja pārbaude neizdodas pēc palaišanas, iepriekšējā versija tiek atjaunota automātiski, un datubāze iepriekš tiek nokopēta.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kļūdu un dīkstāves uzraudzība.",
+      "html": "<p class=\"site-words\">Lietotnes kļūdas tiek ziņotas Sentry. Darbspēju ik pēc 5 minūtēm uzrauga UptimeRobot, ārējs pakalpojums, un tie paši rādītāji tiek publicēti tiešraidē mūsu <a href=\"/status/\">statusa lapā</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Pārbaudām savu darbu.",
+      "html": "<p class=\"site-words\">2026. gada oktobrī mēs trīs pārskatos auditējām savu kodu un serverus, un mums ir pēc svarīguma sakārtots labojamo lietu saraksts. Katrs dzīvais serveris katru nedēļu pārbauda, vai atjauninājumam vajadzīga pārstartēšana, un klusi pārstartējas tikai tad, kad vajag.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Ja kaut kas noiet greizi.",
+      "html": "<p class=\"site-words\">Mums ir rakstisks rīcības plāns datu aizsardzības pārkāpuma gadījumam un žurnāls par katru incidentu un gandrīz notikušu incidentu, arī tiem, par kuriem nav jāziņo. Klientiem par personas datu aizsardzības pārkāpumu paziņojam 72 stundu laikā, kā norādīts mūsu klientu noteikumos (S1.8 punkts), un Information Commission ziņojam, ja to prasa likums.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Atradāt drošības problēmu? Pastāstiet mums.",
+      "html": "<p class=\"site-words\">Rakstiet uz <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a> un pastāstiet, ko atradāt. To lasa cilvēks. Lūdzu, dodiet mums iespēju to novērst, pirms to izpaužat citiem.</p><p class=\"site-words\">Vairāk: <a href=\"/pages/privacy.html\">privātuma politika</a>, <a href=\"/pages/dpa.html\">datu apstrādes līgums</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Drošība un dati | Quickler",
+    "description": "Kur Quickler glabā jūsu datus, kā tiek veidotas rezerves kopijas, kam ir piekļuve dzīvajam produktam, kā jauns kods nonāk dzīvajā produktā un kā ziņot par ievainojamību.",
+    "canonical": "https://quickler.co/lv/drosiba-un-dati/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Drošība un dati | Quickler",
+    "ogDescription": "Kur Quickler glabā jūsu datus, kā tiek veidotas rezerves kopijas, kam ir piekļuve dzīvajam produktam, kā jauns kods nonāk dzīvajā produktā un kā ziņot par ievainojamību.",
+    "lang": "lv",
+    "ogLocale": "lv_LV",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

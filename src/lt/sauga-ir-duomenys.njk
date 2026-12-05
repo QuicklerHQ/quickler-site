@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/lt/sauga-ir-duomenys/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Sauga ir duomenys",
+    "heading": "Jūsų ataskaitos saugios ir priklauso Jums.",
+    "lede": "Aiškūs atsakymai, kur yra Jūsų duomenys, kas gali juos pasiekti, kaip daromos atsarginės kopijos ir ką stebime. Jei ko nors dar nepadarėme, tai ir sakome.",
+    "actions": [
+      {
+        "label": "Išbandykite Quickler nemokamai 14 dienų",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Išbandyti demonstraciją",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 dienų nemokamai. Pradėti kortelės nereikia. Jokios sutarties, atsisakyti galite bet kada."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "Trumpai.",
+      "html": "<ul class=\"site-words\"><li>Serveriai ES, Hetzner.</li><li>HTTPS ryšys tarp Jūsų ir Quickler.</li><li>Atsarginės kopijos kas minutę, saugomos kitoje vietoje, atkūrimas tikrinamas kas mėnesį, o viena mėnesio kopija užrakinama 12 mėnesių.</li><li>Naujas kodas į veikiantį produktą patenka tik tada, kai tai pasako įkūrėjas ir patvirtina autentifikavimo programėlės kodu.</li><li>Klaidos pranešamos Sentry; veikimo laikas viešas mūsų <a href=\"/status/\">būsenos puslapyje</a>.</li><li>Registruoti Information Commission (anksčiau ICO), ZC124993.</li><li>Dar ne: mūsų pačių serverių diskų šifravimas. Daugiau žemiau.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hetzner serveriai ES.",
+      "html": "<p class=\"site-words\">Produktas veikia Hetzner serveriuose ES. Naudojamos dirbtinio intelekto paslaugos nemoko savo modelių pagal Jūsų turinį. Įrašai, nuotraukos ir balso pastabos ištrinami praėjus trims metams nuo paskutinės veiklos prie Įrašo arba anksčiau, jei juos ištrinate Jūs. Kiekvienas Įrašo pakeitimas išsaugomas nurodant, kas ir kada jį padarė. Privatumo politikoje išvardyta kiekviena įmonė, kuri tvarko duomenis mūsų vardu, ir kodėl.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Perduodami, taip. Saugomi, dar ne.",
+      "html": "<p class=\"site-words\">Viskas tarp Jūsų ir Quickler naudoja HTTPS (TLS 1.3 app.quickler.co). Savo serveriuose diskų šifravimo dar neįjungėme. Jis buvo paskutinio duomenų apsaugos vertinimo veiksmų sąraše 2026 m. rugpjūčio 14 d., ir nesakysime, kad jį turime, kol to nepadarysime.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kas minutę, saugoma kitur.",
+      "html": "<p class=\"site-words\">Dvi produkto duomenų bazės kopijuojamos į išorinę vietą Backblaze kas 60 sekundžių, todėl galime grįžti į bet kurį momentą per pastarąsias 7 dienas. Kasnaktinė kopija taip pat daroma serveryje ir saugoma 3 dienas. Kartą per mėnesį visa kopija siunčiama į Backblaze ir užrakinama 12 mėnesių, todėl niekas, net mes, negali jos anksčiau ištrinti. Nuotraukos ir balso pastabos į išorinę vietą kopijuojamos kas naktį. Kartą per mėnesį veikiančią duomenų bazę atkuriame iš išorinės kopijos ir atliekame jos vientisumo patikrą. Paskutinė patikra, 2026 m. lapkričio 1 d., buvo sėkminga.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kas gali pasiekti veikiantį produktą.",
+      "html": "<p class=\"site-words\">Veikiantys serveriai leidžia prisijungti tik SSH raktu. Slaptažodžiai išjungti, o pakartotiniai nesėkmingi bandymai prisijungti blokuojami automatiškai. Quickler yra vieno direktoriaus įmonė, ir tą prieigą turi įkūrėjas.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kaip naujas kodas pradeda veikti.",
+      "html": "<p class=\"site-words\">Pakeitimai pirmiausia sukuriami ir išbandomi atskiroje bandymų sistemoje. Kodas į veikiantį produktą patenka tik per žingsnį, kurį įkūrėjas pradeda aiškiu žodžiu, o iš bet kur, išskyrus vieną pokalbių programėlę, dar ir vienkartiniu kodu iš savo autentifikavimo programėlės. Kodas tikrinamas programinėje įrangoje, kiekvienas kodas galioja tik kartą, o penki neteisingi kodai per valandą šį žingsnį užrakina. Automatinė užduotis ar dirbtinio intelekto asistentas jo paleisti negali. Jei patikra nepavyksta paleidus gyvai, automatiškai grąžinama ankstesnė versija, o duomenų bazė prieš tai nukopijuojama.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Klaidų ir prastovų stebėjimas.",
+      "html": "<p class=\"site-words\">Programos klaidos pranešamos Sentry. Veikimą kas 5 minutes stebi išorinė paslauga UptimeRobot, o tie patys rodikliai gyvai skelbiami mūsų <a href=\"/status/\">būsenos puslapyje</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Tikriname savo darbą.",
+      "html": "<p class=\"site-words\">2026 m. spalį trimis apžvalgomis auditavome savo kodą ir serverius ir tvarkome pagal svarbą surikiuotą taisytinų dalykų sąrašą. Kiekvienas veikiantis serveris kas savaitę patikrina, ar atnaujinimui reikia perkrovimo, ir tyliai persikrauna tik tada, kai reikia.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Jei kas nors nutinka.",
+      "html": "<p class=\"site-words\">Turime parašytą pažeidimų veiksmų planą ir žurnalą apie kiekvieną incidentą ir vos nenutikusį incidentą, įskaitant tuos, apie kuriuos pranešti nereikia. Klientams apie asmens duomenų pažeidimą pranešame per 72 valandas, kaip nurodyta mūsų klientų sąlygose (S1.8 punktas), o Information Commission pranešame ten, kur to reikalauja įstatymai.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Radote saugos problemą? Pasakykite mums.",
+      "html": "<p class=\"site-words\">Parašykite adresu <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a> apie tai, ką radote. Tai skaito žmogus. Prašome suteikti mums galimybę tai ištaisyti, kol to nepaviešinote.</p><p class=\"site-words\">Daugiau: <a href=\"/pages/privacy.html\">privatumo politika</a>, <a href=\"/pages/dpa.html\">duomenų tvarkymo sutartis</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Sauga ir duomenys | Quickler",
+    "description": "Kur Quickler saugo Jūsų duomenis, kaip daromos atsarginės kopijos, kas gali pasiekti veikiantį produktą, kaip naujas kodas pradeda veikti ir kaip pranešti apie pažeidžiamumą.",
+    "canonical": "https://quickler.co/lt/sauga-ir-duomenys/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Sauga ir duomenys | Quickler",
+    "ogDescription": "Kur Quickler saugo Jūsų duomenis, kaip daromos atsarginės kopijos, kas gali pasiekti veikiantį produktą, kaip naujas kodas pradeda veikti ir kaip pranešti apie pažeidžiamumą.",
+    "lang": "lt",
+    "ogLocale": "lt_LT",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

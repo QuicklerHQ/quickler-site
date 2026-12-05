@@ -29,5 +29,8 @@
  "feature-shareable-link": "lien-rapport-partageable-sans-connexion",
  "feature-sums-and-calculators": "calculs-et-calculatrices-controles",
  "feature-usual-answers": "reponses-habituelles-controles-fiches",
- "feature-your-own-format": "votre-propre-format-de-rapport"
+ "feature-your-own-format": "votre-propre-format-de-rapport",
+ "contact": "contact-et-assistance",
+ "support": "assistance-quickler",
+ "security": "securite-et-donnees"
 }

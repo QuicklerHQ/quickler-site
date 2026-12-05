@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/nl/beveiliging-en-gegevens/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Beveiliging en gegevens",
+    "heading": "Uw rapporten zijn veilig, en van u.",
+    "lede": "Heldere antwoorden over waar uw gegevens staan, wie erbij kan, hoe er een back-up van wordt gemaakt en waarop wij letten. Wat we nog niet gedaan hebben, zeggen we ook.",
+    "actions": [
+      {
+        "label": "Probeer Quickler 14 dagen gratis",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Probeer de demo",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 dagen gratis. Geen creditcard nodig om te beginnen. Geen contract, opzeggen wanneer u wilt."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "De korte versie.",
+      "html": "<ul class=\"site-words\"><li>Servers in de EU, bij Hetzner.</li><li>HTTPS tussen u en Quickler.</li><li>Elke minuut een back-up, extern opgeslagen, elke maand getest op herstel, met een maandelijkse kopie die 12 maanden vergrendeld is.</li><li>Nieuwe code komt pas in het live product als de oprichter dat zegt en bevestigt met een authenticatiecode.</li><li>Fouten worden gemeld aan Sentry; de beschikbaarheid is openbaar op onze <a href=\"/status/\">statuspagina</a>.</li><li>Geregistreerd bij de Information Commission (voorheen de ICO), ZC124993.</li><li>Nog niet: schijfversleuteling op onze eigen servers. Meer hieronder.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hetzner-servers in de EU.",
+      "html": "<p class=\"site-words\">Het product draait op Hetzner-servers in de EU. De AI-diensten die wij gebruiken, trainen hun modellen niet op uw inhoud. Registraties, foto's en spraakberichten worden drie jaar na de laatste activiteit op een Registratie verwijderd, of eerder als u ze zelf verwijdert. Elke wijziging in een Registratie wordt bewaard, met wie haar maakte en wanneer. Het privacybeleid noemt elk bedrijf dat voor ons gegevens verwerkt en waarom.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Onderweg wel. In opslag nog niet.",
+      "html": "<p class=\"site-words\">Alles tussen u en Quickler loopt via HTTPS (TLS 1.3 op app.quickler.co). Schijfversleuteling op onze eigen servers hebben we nog niet ingeschakeld. Het stond op de actielijst van onze laatste beoordeling van gegevensbescherming, op 14 augustus 2026, en we beweren niet dat we het hebben voordat het klaar is.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Elke minuut, elders bewaard.",
+      "html": "<p class=\"site-words\">De twee productdatabases worden elke 60 seconden extern naar Backblaze gekopieerd, zodat we naar elk moment in de afgelopen 7 dagen terug kunnen. Op de server wordt ook elke nacht een kopie gemaakt, die 3 dagen bewaard blijft. Eén keer per maand gaat een volledige kopie naar Backblaze en wordt die 12 maanden vergrendeld, zodat niemand, ook wij niet, haar te vroeg kan verwijderen. Foto's en spraakberichten worden elke nacht extern gekopieerd. Eén keer per maand zetten we de live database terug vanaf de externe kopie en voeren we er een integriteitscontrole van de database op uit. De laatste controle, op 1 november 2026, is geslaagd.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Wie erbij kan bij het live product.",
+      "html": "<p class=\"site-words\">De live servers accepteren alleen inloggen met een SSH-sleutel. Wachtwoorden staan uit en herhaalde mislukte inlogpogingen worden automatisch geblokkeerd. Quickler is een bedrijf met één bestuurder en de oprichter heeft die toegang.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hoe nieuwe code live gaat.",
+      "html": "<p class=\"site-words\">Wijzigingen worden eerst gebouwd en uitgeprobeerd op een apart testsysteem. Code komt alleen in het live product via een stap die de oprichter met een uitdrukkelijk woord start en, vanuit alles behalve één chat-app, ook met een eenmalige code uit zijn authenticator-app. De code wordt in software gecontroleerd, elke code werkt één keer en vijf foute codes binnen een uur vergrendelen de stap. Een geautomatiseerde taak of een AI-assistent kan hem niet starten. Als een controle na het live gaan mislukt, wordt de vorige versie automatisch teruggezet, en de database wordt eerst gekopieerd.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Toezicht op fouten en storingen.",
+      "html": "<p class=\"site-words\">Applicatiefouten worden gemeld aan Sentry. De beschikbaarheid wordt elke 5 minuten bewaakt door UptimeRobot, een externe dienst, en dezelfde cijfers worden live gepubliceerd op onze <a href=\"/status/\">statuspagina</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "We controleren ons eigen werk.",
+      "html": "<p class=\"site-words\">In oktober 2026 hebben we onze eigen code en servers in drie reviews doorgelicht, en we houden een lijst bij van wat er hersteld moet worden, op volgorde van belang. Elke live server controleert elke week of een update een herstart nodig heeft en start alleen dan zelf stil opnieuw op.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Als er iets misgaat.",
+      "html": "<p class=\"site-words\">We hebben een schriftelijk draaiboek voor datalekken en een logboek van elk incident en bijna-incident, ook die niet meldingsplichtig zijn. Klanten horen binnen 72 uur van een datalek met persoonsgegevens, zoals onze klantvoorwaarden zeggen (clausule S1.8), en we melden aan de Information Commission waar de wet dat vereist.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Een beveiligingsprobleem gevonden? Laat het ons weten.",
+      "html": "<p class=\"site-words\">Mail <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a> met wat u hebt gevonden. Een mens leest het. Geef ons de kans het te verhelpen voordat u het deelt.</p><p class=\"site-words\">Meer: <a href=\"/pages/privacy.html\">privacybeleid</a>, <a href=\"/pages/dpa.html\">verwerkersovereenkomst</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Beveiliging en gegevens | Quickler",
+    "description": "Waar Quickler uw gegevens bewaart, hoe er een back-up van wordt gemaakt, wie bij het live product kan, hoe nieuwe code live gaat en hoe u een kwetsbaarheid meldt.",
+    "canonical": "https://quickler.co/nl/beveiliging-en-gegevens/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Beveiliging en gegevens | Quickler",
+    "ogDescription": "Waar Quickler uw gegevens bewaart, hoe er een back-up van wordt gemaakt, wie bij het live product kan, hoe nieuwe code live gaat en hoe u een kwetsbaarheid meldt.",
+    "lang": "nl",
+    "ogLocale": "nl_NL",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

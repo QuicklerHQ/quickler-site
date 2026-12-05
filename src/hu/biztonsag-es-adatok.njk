@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/hu/biztonsag-es-adatok/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Biztonság és adatok",
+    "heading": "A jelentései biztonságban vannak, és az Öné.",
+    "lede": "Egyszerű válaszok arra, hol vannak az adatai, ki fér hozzájuk, hogyan készül róluk mentés, és mit figyelünk. Ahol valamit még nem csináltunk meg, azt megmondjuk.",
+    "actions": [
+      {
+        "label": "Próbálja ki a Quicklert 14 napig ingyen",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Próbálja ki a bemutatót",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 nap ingyen. Az induláshoz nincs szükség bankkártyára. Nincs szerződés, bármikor lemondhatja."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "A rövid változat.",
+      "html": "<ul class=\"site-words\"><li>Szerverek az EU-ban, a Hetzner szolgáltatónál.</li><li>HTTPS az Ön és a Quickler között.</li><li>Percenkénti mentés külső helyre, havi visszaállítási teszttel, és egy havi másolat, amely 12 hónapig zárolva van.</li><li>Új kód csak akkor kerül az éles termékbe, ha az alapító kiadja a parancsot, és hitelesítő alkalmazás kódjával megerősíti.</li><li>A hibákat a Sentry jelzi; a rendelkezésre állás nyilvános az <a href=\"/status/\">állapotoldalunkon</a>.</li><li>Az Information Commission (korábban ICO) nyilvántartásában szerepelünk, ZC124993.</li><li>Még nem: lemeztitkosítás a saját szervereinken. Erről lentebb bővebben.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hetzner szerverek az EU-ban.",
+      "html": "<p class=\"site-words\">A termék az EU-ban lévő Hetzner szervereken fut. Az általunk használt mesterségesintelligencia-szolgáltatások nem tanítják a modelljeiket az Ön tartalmán. A Jegyzőkönyveket, a fényképeket és a hangüzeneteket a Jegyzőkönyv utolsó tevékenysége után három évvel töröljük, vagy korábban, ha Ön törli őket. A Jegyzőkönyvek minden módosítását megőrizzük, azzal együtt, hogy ki végezte és mikor. Az adatvédelmi tájékoztató felsorol minden olyan céget, amely nevünkben adatokat kezel, és azt is, miért.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Átvitel közben igen. Tároláskor még nem.",
+      "html": "<p class=\"site-words\">Minden, ami az Ön és a Quickler között megy, HTTPS-t használ (TLS 1.3 az app.quickler.co címen). A saját szervereinken a lemeztitkosítást még nem kapcsoltuk be. Ez szerepelt a legutóbbi adatvédelmi felmérésünk teendőlistáján, 2026. augusztus 14-én, és addig nem állítjuk, hogy megvan, amíg el nem készült.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Percenként, máshol őrizve.",
+      "html": "<p class=\"site-words\">A két termékadatbázist 60 másodpercenként külső helyre, a Backblaze-hez másoljuk, így az elmúlt 7 nap bármelyik pontjára visszaállhatunk. Éjszakánként másolat készül magán a szerveren is, amelyet 3 napig tartunk meg. Havonta egyszer egy teljes másolat a Backblaze-hez kerül, és 12 hónapra zárolva van, így senki, mi sem törölheti korábban. A fényképeket és a hangüzeneteket éjszakánként külső helyre másoljuk. Havonta egyszer visszaállítjuk az éles adatbázist a külső másolatból, és adatbázis-integritásellenőrzést futtatunk rajta. A legutóbbi ellenőrzés, 2026. november 1-jén, sikeres volt.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Ki fér hozzá az éles termékhez.",
+      "html": "<p class=\"site-words\">Az éles szerverek csak SSH-kulccsal fogadnak bejelentkezést. A jelszavak ki vannak kapcsolva, az ismételt sikertelen bejelentkezéseket pedig automatikusan blokkoljuk. A Quickler egyigazgatós cég, és ezt a hozzáférést az alapító birtokolja.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hogyan kerül élesbe az új kód.",
+      "html": "<p class=\"site-words\">A módosításokat először egy különálló tesztrendszerben építjük fel és próbáljuk ki. A kód csak olyan lépésen keresztül kerülhet az éles termékbe, amelyet az alapító egy kifejezett szóval indít el, és egyetlen csevegőalkalmazás kivételével bárhonnan a hitelesítő alkalmazásából származó egyszer használatos kóddal is. A kódot szoftver ellenőrzi, minden kód csak egyszer érvényes, és öt hibás kód egy órán belül zárolja a lépést. Automatizált feladat vagy mesterségesintelligencia-asszisztens nem tudja elindítani. Ha az élesítés után egy ellenőrzés hibát jelez, az előző verzió automatikusan visszaáll, és az adatbázisról előbb másolat készül.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hibák és kiesések figyelése.",
+      "html": "<p class=\"site-words\">Az alkalmazáshibákat a Sentry jelzi. A rendelkezésre állást az UptimeRobot, egy külső szolgáltatás figyeli 5 percenként, és ugyanezeket az adatokat élőben közzétesszük az <a href=\"/status/\">állapotoldalunkon</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Saját munkánkat is ellenőrizzük.",
+      "html": "<p class=\"site-words\">2026 októberében három felülvizsgálatban auditáltuk a saját kódunkat és szervereinket, és fontossági sorrendben vezetjük, mit kell kijavítani. Minden éles szerver hetente ellenőrzi, hogy egy frissítés újraindítást igényel-e, és csak akkor indul újra csendben, ha igen.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Ha valami balul sül el.",
+      "html": "<p class=\"site-words\">Írásos adatvédelmi incidens-forgatókönyvet vezetünk, és naplózunk minden incidenst és majdnem-incidenst, azokat is, amelyeket nem kell bejelenteni. Az ügyfeleket személyes adatokkal kapcsolatos incidensről 72 órán belül értesítjük, ahogy az ügyfélfeltételeink előírják (S1.8. pont), és az Information Commissionnek is jelentjük, ahol a jog megköveteli.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Biztonsági problémát talált? Szóljon nekünk.",
+      "html": "<p class=\"site-words\">Írjon a <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a> címre arról, amit talált. Ember olvassa. Kérjük, adjon időt a javításra, mielőtt nyilvánosságra hozza.</p><p class=\"site-words\">Továbbá: <a href=\"/pages/privacy.html\">adatvédelmi tájékoztató</a>, <a href=\"/pages/dpa.html\">adatfeldolgozási megállapodás</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Biztonság és adatok | Quickler",
+    "description": "Hol tárolja a Quickler az adatait, hogyan készül róluk mentés, ki fér hozzá az éles termékhez, hogyan kerül élesbe az új kód, és hogyan jelentheti be a sebezhetőséget.",
+    "canonical": "https://quickler.co/hu/biztonsag-es-adatok/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Biztonság és adatok | Quickler",
+    "ogDescription": "Hol tárolja a Quickler az adatait, hogyan készül róluk mentés, ki fér hozzá az éles termékhez, hogyan kerül élesbe az új kód, és hogyan jelentheti be a sebezhetőséget.",
+    "lang": "hu",
+    "ogLocale": "hu_HU",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

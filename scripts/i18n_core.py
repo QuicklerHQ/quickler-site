@@ -15,6 +15,9 @@ PAGES = {
  'faq': ('src/pages/help/faq.njk', '/pages/help/faq.html'),
  'telegram': ('src/features/telegram/index.njk', '/features/telegram/'),
  'about': ('src/about-new/index.njk', '/pages/about.html'),
+ 'contact': ('src/pages/help/contact.njk', '/pages/help/contact.html'),
+ 'support': ('src/pages/help/index.njk', '/pages/help/'),
+ 'security': ('src/pages/security.njk', '/pages/security.html'),
 }
 for p in sorted(glob.glob('src/pages/feature-*.njk')):
     s = p.split('/')[-1][:-4]

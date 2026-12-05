@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/de/sicherheit-und-daten/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Sicherheit und Daten",
+    "heading": "Ihre Berichte sind sicher, und sie gehören Ihnen.",
+    "lede": "Klare Antworten darauf, wo Ihre Daten liegen, wer darauf zugreifen kann, wie sie gesichert werden und was wir überwachen. Was wir noch nicht umgesetzt haben, sagen wir offen.",
+    "actions": [
+      {
+        "label": "Quickler 14 Tage kostenlos testen",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Demo ausprobieren",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 Tage kostenlos. Keine Karte nötig. Kein Vertrag, jederzeit kündbar."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "Die Kurzfassung.",
+      "html": "<ul class=\"site-words\"><li>Server in der EU, bei Hetzner.</li><li>HTTPS zwischen Ihnen und Quickler.</li><li>Sicherungen jede Minute, extern gespeichert, jeden Monat auf Wiederherstellung getestet, dazu eine Monatskopie, die 12 Monate gesperrt bleibt.</li><li>Neuer Code gelangt nur dann ins Live-Produkt, wenn der Gründer es sagt und mit einem Authenticator-Code bestätigt.</li><li>Fehler werden an Sentry gemeldet; die Verfügbarkeit ist öffentlich auf unserer <a href=\"/status/\">Statusseite</a> einsehbar.</li><li>Bei der Information Commission (früher ICO) registriert, ZC124993.</li><li>Noch nicht: Festplattenverschlüsselung auf unseren eigenen Servern. Mehr dazu unten.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hetzner-Server in der EU.",
+      "html": "<p class=\"site-words\">Das Produkt läuft auf Hetzner-Servern in der EU. Die KI-Dienste, die wir nutzen, trainieren ihre Modelle nicht mit Ihren Inhalten. Protokolle, Fotos und Sprachnachrichten werden drei Jahre nach der letzten Aktivität an einem Protokoll gelöscht, oder früher, wenn Sie sie löschen. Jede Änderung an einem Protokoll wird aufbewahrt, mit Angabe, wer sie wann vorgenommen hat. Die Datenschutzerklärung nennt jedes Unternehmen, das für uns Daten verarbeitet, und warum.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Bei der Übertragung ja, bei der Speicherung noch nicht.",
+      "html": "<p class=\"site-words\">Alles zwischen Ihnen und Quickler läuft über HTTPS (TLS 1.3 auf app.quickler.co). Die Festplattenverschlüsselung auf unseren eigenen Servern haben wir noch nicht eingeschaltet. Sie stand auf der Maßnahmenliste unserer letzten Datenschutzprüfung am 14. August 2026, und wir sagen erst, dass wir sie haben, wenn sie umgesetzt ist.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Jede Minute, an anderer Stelle aufbewahrt.",
+      "html": "<p class=\"site-words\">Die beiden Produktdatenbanken werden alle 60 Sekunden extern zu Backblaze kopiert, sodass wir auf jeden Zeitpunkt der letzten 7 Tage zurückgehen können. Nachts entsteht außerdem eine Kopie auf dem Server, die 3 Tage aufbewahrt wird. Einmal im Monat geht eine vollständige Kopie zu Backblaze und wird für 12 Monate gesperrt, sodass niemand sie vorzeitig löschen kann, auch wir nicht. Fotos und Sprachnachrichten werden jede Nacht extern kopiert. Einmal im Monat stellen wir die Live-Datenbank aus der externen Kopie wieder her und prüfen ihre Integrität. Die letzte Prüfung am 1. November 2026 war erfolgreich.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Wer Zugriff auf das Live-Produkt hat.",
+      "html": "<p class=\"site-words\">Die Live-Server lassen die Anmeldung nur per SSH-Schlüssel zu. Passwörter sind abgeschaltet, und wiederholte fehlgeschlagene Anmeldungen werden automatisch gesperrt. Quickler ist ein Unternehmen mit einem einzigen Geschäftsführer, und der Gründer hält diesen Zugang.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Wie neuer Code live geht.",
+      "html": "<p class=\"site-words\">Änderungen werden zuerst auf einem getrennten Testsystem gebaut und ausprobiert. Code gelangt nur über einen Schritt ins Live-Produkt, den der Gründer mit einem ausdrücklichen Wort startet, und von überall außer einer Chat-App zusätzlich mit einem Einmalcode aus seiner Authenticator-App. Der Code wird per Software geprüft, jeder Code gilt nur einmal, und fünf falsche Codes innerhalb einer Stunde sperren ihn. Eine automatische Aufgabe oder ein KI-Assistent kann diesen Schritt nicht starten. Schlägt nach dem Livegang eine Prüfung fehl, wird die vorherige Version automatisch wieder eingespielt, und die Datenbank wird vorher kopiert.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Wir achten auf Fehler und Ausfälle.",
+      "html": "<p class=\"site-words\">Anwendungsfehler werden an Sentry gemeldet. Die Verfügbarkeit überwacht UptimeRobot, ein externer Dienst, alle 5 Minuten, und dieselben Zahlen veröffentlichen wir live auf unserer <a href=\"/status/\">Statusseite</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Wir prüfen unsere eigene Arbeit.",
+      "html": "<p class=\"site-words\">Im Oktober 2026 haben wir unseren eigenen Code und unsere Server in drei Überprüfungen durchleuchtet, und wir führen eine priorisierte Liste dessen, was zu beheben ist. Jeder Live-Server prüft jede Woche, ob ein Update einen Neustart braucht, und startet nur dann leise von selbst neu.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Wenn etwas schiefgeht.",
+      "html": "<p class=\"site-words\">Wir führen ein schriftliches Handbuch für Datenpannen und ein Protokoll jedes Vorfalls und Beinahe-Vorfalls, auch solcher, die nicht meldepflichtig sind. Kunden erfahren von einer Verletzung des Schutzes personenbezogener Daten innerhalb von 72 Stunden, wie es unsere Kundenbedingungen vorsehen (Klausel S1.8), und wir melden sie der Information Commission, wo das Gesetz es verlangt.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Sicherheitsproblem gefunden? Sagen Sie es uns.",
+      "html": "<p class=\"site-words\">Schreiben Sie an <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a>, was Sie gefunden haben. Ein Mensch liest es. Bitte geben Sie uns die Gelegenheit, es zu beheben, bevor Sie es weitergeben.</p><p class=\"site-words\">Mehr: <a href=\"/pages/privacy.html\">Datenschutzerklärung</a>, <a href=\"/pages/dpa.html\">Auftragsverarbeitungsvertrag</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Sicherheit und Daten | Quickler",
+    "description": "Wo Quickler Ihre Daten aufbewahrt, wie sie gesichert werden, wer auf das Live-Produkt zugreifen kann, wie neuer Code live geht und wie Sie eine Schwachstelle melden.",
+    "canonical": "https://quickler.co/de/sicherheit-und-daten/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Sicherheit und Daten | Quickler",
+    "ogDescription": "Wo Quickler Ihre Daten aufbewahrt, wie sie gesichert werden, wer auf das Live-Produkt zugreifen kann, wie neuer Code live geht und wie Sie eine Schwachstelle melden.",
+    "lang": "de",
+    "ogLocale": "de_DE",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

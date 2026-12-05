@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/et/turvalisus-ja-andmed/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Turvalisus ja andmed",
+    "heading": "Teie aruanded on turvalised ja teie omad.",
+    "lede": "Selged vastused selle kohta, kus teie andmed asuvad, kes neile ligi pääseb, kuidas neist varukoopiaid tehakse ja mida me jälgime. Kui me pole midagi veel teinud, ütleme seda ausalt.",
+    "actions": [
+      {
+        "label": "Proovige Quicklerit 14 päeva tasuta",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Proovige demot",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 päeva tasuta. Alustamiseks pole kaarti vaja. Lepingut pole, saate igal ajal tühistada."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "Lühidalt.",
+      "html": "<ul class=\"site-words\"><li>Serverid ELis, Hetzneri juures.</li><li>HTTPS teie ja Quickleri vahel.</li><li>Varukoopiad iga minut, mujal hoitavad, igakuine taastamiskatse ja igakuine koopia, mis on lukustatud 12 kuuks.</li><li>Uus kood jõuab töötavasse tootesse alles siis, kui asutaja seda ütleb ja kinnitab autentimisrakenduse koodiga.</li><li>Vigadest teatatakse teenusele Sentry; töökindlus on avalik meie <a href=\"/status/\">olekulehel</a>.</li><li>Registreeritud Information Commissionis (varem ICO), ZC124993.</li><li>Veel mitte: ketaste krüpteerimine meie enda serverites. Rohkem allpool.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Hetzneri serverid ELis.",
+      "html": "<p class=\"site-words\">Toode töötab Hetzneri serverites ELis. Meie kasutatavad tehisintellektiteenused ei treeni oma mudeleid teie sisu peal. Protokollid, fotod ja häälsõnumid kustutatakse kolm aastat pärast Protokolli viimast tegevust või varem, kui te need ise kustutate. Iga Protokolli muudatus säilitatakse koos teabega, kes ja millal selle tegi. Privaatsuspoliitikas on loetletud kõik ettevõtted, kes meie eest andmeid töötlevad, ja see, miks.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Edastamisel jah. Salvestatuna veel mitte.",
+      "html": "<p class=\"site-words\">Kõik teie ja Quickleri vahel liikuv kasutab HTTPS-i (TLS 1.3 aadressil app.quickler.co). Ketaste krüpteerimist pole me oma serverites veel sisse lülitanud. See oli meie viimase andmekaitsehinnangu tegevuskavas 14. augustil 2026 ja me ei väida, et see on olemas, enne kui see on tehtud.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Iga minut, hoitakse mujal.",
+      "html": "<p class=\"site-words\">Kaks toote andmebaasi kopeeritakse iga 60 sekundi järel Backblaze'i, nii et saame minna tagasi mis tahes hetkele viimase 7 päeva jooksul. Serveris tehakse ka öine koopia, mida hoitakse 3 päeva. Kord kuus läheb täielik koopia Backblaze'i ja see lukustatakse 12 kuuks, nii et keegi, ka meie ise, ei saa seda enneaegselt kustutada. Fotod ja häälsõnumid kopeeritakse mujale igal ööl. Kord kuus taastame töötava andmebaasi mujal hoitavast koopiast ja teeme sellele andmebaasi terviklikkuse kontrolli. Viimane kontroll, 1. novembril 2026, läbiti edukalt.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kes pääseb töötavale tootele ligi.",
+      "html": "<p class=\"site-words\">Töötavad serverid lubavad sisselogimist ainult SSH-võtmega. Paroolid on välja lülitatud ja korduvad ebaõnnestunud sisselogimised blokeeritakse automaatselt. Quickler on ühe juhatuse liikmega ettevõte ja selle ligipääsu hoiab asutaja.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kuidas uus kood tööle läheb.",
+      "html": "<p class=\"site-words\">Muudatused ehitatakse ja proovitakse esmalt eraldi testsüsteemis. Kood jõuab töötavasse tootesse ainult sammu kaudu, mille asutaja käivitab selgesõnaliselt, ja kõikjalt peale ühe vestlusrakenduse nõutakse lisaks ühekordset koodi tema autentimisrakendusest. Koodi kontrollib tarkvara, iga kood kehtib ainult üks kord ja viis valet koodi tunni jooksul lukustavad selle. Automaatne ülesanne või tehisintellekti assistent ei saa seda käivitada. Kui kontroll pärast tööle minekut ebaõnnestub, pannakse eelmine versioon automaatselt tagasi ja andmebaas kopeeritakse enne.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Vigade ja katkestuste jälgimine.",
+      "html": "<p class=\"site-words\">Rakenduse vigadest teatatakse teenusele Sentry. Töökindlust jälgib iga 5 minuti järel UptimeRobot, väline teenus, ja samad näitajad avaldatakse reaalajas meie <a href=\"/status/\">olekulehel</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kontrollime ka oma tööd.",
+      "html": "<p class=\"site-words\">2026. aasta oktoobris auditeerisime oma koodi ja servereid kolmes ülevaatuses ning peame järjestatud nimekirja asjadest, mida parandada. Iga töötav server kontrollib igal nädalal, kas mõni uuendus vajab taaskäivitamist, ja taaskäivitab end vaikselt ainult siis, kui seda vaja on.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kui midagi läheb valesti.",
+      "html": "<p class=\"site-words\">Meil on kirjalik rikkumiste tegevusjuhend ning logi kõigist vahejuhtumitest ja napilt möödunud juhtumitest, ka neist, millest ei pea teatama. Kliente teavitatakse isikuandmete rikkumisest 72 tunni jooksul, nagu meie kliendi tingimustes kirjas (punkt S1.8), ja me teatame Information Commissionile, kui seadus seda nõuab.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Leidsite turvaprobleemi? Andke teada.",
+      "html": "<p class=\"site-words\">Kirjutage aadressile <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a>, mida te leidsite. Seda loeb inimene. Palun andke meile võimalus see parandada, enne kui sellest avalikult räägite.</p><p class=\"site-words\">Veel: <a href=\"/pages/privacy.html\">privaatsuspoliitika</a>, <a href=\"/pages/dpa.html\">andmetöötluslepe</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Turvalisus ja andmed | Quickler",
+    "description": "Kus Quickler teie andmeid hoiab, kuidas neist varukoopiaid tehakse, kes pääseb töötavale tootele ligi, kuidas uus kood tööle läheb ja kuidas turvaaugust teatada.",
+    "canonical": "https://quickler.co/et/turvalisus-ja-andmed/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Turvalisus ja andmed | Quickler",
+    "ogDescription": "Kus Quickler teie andmeid hoiab, kuidas neist varukoopiaid tehakse, kes pääseb töötavale tootele ligi, kuidas uus kood tööle läheb ja kuidas turvaaugust teatada.",
+    "lang": "et",
+    "ogLocale": "et_EE",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

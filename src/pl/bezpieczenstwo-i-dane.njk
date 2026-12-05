@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/pl/bezpieczenstwo-i-dane/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Bezpieczeństwo i dane",
+    "heading": "Twoje raporty są bezpieczne i należą do Ciebie.",
+    "lede": "Proste odpowiedzi na pytania, gdzie są Twoje dane, kto ma do nich dostęp, jak robimy kopie zapasowe i co monitorujemy. Jeśli czegoś jeszcze nie zrobiliśmy, mówimy to wprost.",
+    "actions": [
+      {
+        "label": "Wypróbuj Quickler za darmo przez 14 dni",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Wypróbuj demo",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 dni za darmo. Na start nie potrzeba karty. Bez umowy, możesz zrezygnować w dowolnej chwili."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "W skrócie.",
+      "html": "<ul class=\"site-words\"><li>Serwery w UE, u dostawcy Hetzner.</li><li>HTTPS między Tobą a Quickler.</li><li>Kopie zapasowe co minutę, poza serwerem, z testem odtwarzania co miesiąc i miesięczną kopią zablokowaną na 12 miesięcy.</li><li>Nowy kod trafia do działającego produktu tylko wtedy, gdy zdecyduje założyciel i potwierdzi to kodem z aplikacji uwierzytelniającej.</li><li>Błędy są zgłaszane do Sentry; dostępność jest publiczna na naszej <a href=\"/status/\">stronie statusu</a>.</li><li>Zarejestrowany w Information Commission (dawniej ICO), ZC124993.</li><li>Jeszcze nie: szyfrowanie dysków na naszych własnych serwerach. Więcej niżej.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Serwery Hetzner w UE.",
+      "html": "<p class=\"site-words\">Produkt działa na serwerach Hetzner w UE. Usługi AI, z których korzystamy, nie trenują swoich modeli na Twoich treściach. Zapisy, zdjęcia i notatki głosowe są usuwane trzy lata po ostatniej aktywności w Zapisie albo wcześniej, jeśli sam je usuniesz. Każda zmiana w Zapisie jest zachowywana, razem z informacją, kto jej dokonał i kiedy. Polityka prywatności wymienia każdą firmę, która przetwarza dla nas dane, i podaje dlaczego.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "W przesyle tak. W spoczynku jeszcze nie.",
+      "html": "<p class=\"site-words\">Wszystko między Tobą a Quickler korzysta z HTTPS (TLS 1.3 na app.quickler.co). Nie włączyliśmy jeszcze szyfrowania dysków na naszych własnych serwerach. Było na liście działań po naszej ostatniej ocenie ochrony danych, z 14 sierpnia 2026, i nie będziemy tego deklarować, dopóki nie zostanie wdrożone.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Co minutę, przechowywane gdzie indziej.",
+      "html": "<p class=\"site-words\">Dwie bazy danych produktu są kopiowane poza serwer do Backblaze co 60 sekund, więc możemy cofnąć się do dowolnego punktu z ostatnich 7 dni. Kopia nocna jest też robiona na samym serwerze i przechowywana przez 3 dni. Raz w miesiącu pełna kopia trafia do Backblaze i jest zablokowana na 12 miesięcy, więc nikt, łącznie z nami, nie może jej wcześniej usunąć. Zdjęcia i notatki głosowe są kopiowane poza serwer co noc. Raz w miesiącu odtwarzamy działającą bazę danych z kopii zewnętrznej i sprawdzamy jej spójność. Ostatnia kontrola, 1 listopada 2026, zakończyła się wynikiem pozytywnym.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Kto ma dostęp do działającego produktu.",
+      "html": "<p class=\"site-words\">Działające serwery przyjmują logowanie wyłącznie kluczem SSH. Hasła są wyłączone, a wielokrotne nieudane próby logowania są blokowane automatycznie. Quickler to firma z jednym dyrektorem i to założyciel ma ten dostęp.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Jak nowy kod trafia na żywo.",
+      "html": "<p class=\"site-words\">Zmiany są najpierw budowane i sprawdzane na osobnym systemie testowym. Kod trafia do działającego produktu tylko przez krok, który założyciel uruchamia wyraźnym słowem, a spoza jednej aplikacji czatu także jednorazowym kodem z jego aplikacji uwierzytelniającej. Kod jest weryfikowany programowo, każdy kod działa tylko raz, a pięć błędnych kodów w ciągu godziny blokuje całość. Zautomatyzowane zadanie ani asystent AI nie mogą tego uruchomić. Jeśli kontrola po wdrożeniu się nie powiedzie, poprzednia wersja jest przywracana automatycznie, a baza danych jest wcześniej kopiowana.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Pilnowanie błędów i przestojów.",
+      "html": "<p class=\"site-words\">Błędy aplikacji są zgłaszane do Sentry. Dostępność co 5 minut sprawdza UptimeRobot, usługa zewnętrzna, a te same dane są publikowane na żywo na naszej <a href=\"/status/\">stronie statusu</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Sprawdzamy własną pracę.",
+      "html": "<p class=\"site-words\">W październiku 2026 przeprowadziliśmy audyt własnego kodu i serwerów w trzech przeglądach i prowadzimy uszeregowaną listę rzeczy do poprawy. Każdy działający serwer co tydzień sprawdza, czy aktualizacja wymaga restartu, i restartuje się po cichu tylko wtedy, gdy trzeba.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Gdy coś pójdzie nie tak.",
+      "html": "<p class=\"site-words\">Prowadzimy spisaną procedurę na wypadek naruszenia oraz rejestr każdego incydentu i sytuacji o włos od incydentu, także tych, których nie trzeba zgłaszać. Klientów informujemy o naruszeniu ochrony danych osobowych w ciągu 72 godzin, jak mówią nasze warunki dla klientów (klauzula S1.8), a Information Commission zgłaszamy tam, gdzie wymaga tego prawo.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Masz informację o problemie z bezpieczeństwem? Napisz do nas.",
+      "html": "<p class=\"site-words\">Napisz na <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a> i opisz, co zostało wykryte. Czyta to człowiek. Prosimy, daj nam szansę na naprawę, zanim ujawnisz to publicznie.</p><p class=\"site-words\">Więcej: <a href=\"/pages/privacy.html\">polityka prywatności</a>, <a href=\"/pages/dpa.html\">umowa powierzenia przetwarzania danych</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Bezpieczeństwo i dane | Quickler",
+    "description": "Gdzie Quickler przechowuje Twoje dane, jak robimy kopie zapasowe, kto ma dostęp do działającego produktu, jak nowy kod trafia na żywo i jak zgłosić lukę w zabezpieczeniach.",
+    "canonical": "https://quickler.co/pl/bezpieczenstwo-i-dane/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Bezpieczeństwo i dane | Quickler",
+    "ogDescription": "Gdzie Quickler przechowuje Twoje dane, jak robimy kopie zapasowe, kto ma dostęp do działającego produktu, jak nowy kod trafia na żywo i jak zgłosić lukę w zabezpieczeniach.",
+    "lang": "pl",
+    "ogLocale": "pl_PL",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---

@@ -1,0 +1,89 @@
+---json
+{
+  "layout": "layouts/story.njk",
+  "permalink": "/it/sicurezza-e-dati/index.html",
+  "bodyClass": "page-story",
+  "hero": {
+    "eyebrow": "Sicurezza e dati",
+    "heading": "I vostri rapporti sono al sicuro, e sono vostri.",
+    "lede": "Risposte chiare su dove si trovano i vostri dati, chi può accedervi, come ne facciamo il backup e cosa teniamo d'occhio. Quello che non abbiamo ancora fatto, lo diciamo.",
+    "actions": [
+      {
+        "label": "Provate Quickler gratis per 14 giorni",
+        "href": "https://app.quickler.co/signup"
+      },
+      {
+        "label": "Provate la demo",
+        "href": "/pages/demo.html",
+        "style": "btn-secondary"
+      }
+    ],
+    "actionNote": "14 giorni gratis. Nessuna carta necessaria per iniziare. Nessun contratto, disdite quando volete."
+  },
+  "blocks": [
+    {
+      "type": "raw",
+      "heading": "In breve.",
+      "html": "<ul class=\"site-words\"><li>Server nell'UE, su Hetzner.</li><li>HTTPS tra voi e Quickler.</li><li>Backup ogni minuto, fuori sede, con prova di ripristino ogni mese e una copia mensile bloccata per 12 mesi.</li><li>Il nuovo codice arriva nel prodotto attivo solo quando lo dice il fondatore e lo conferma con un codice di autenticazione.</li><li>Gli errori vengono segnalati a Sentry; la disponibilità è pubblica sulla nostra <a href=\"/status/\">pagina di stato</a>.</li><li>Registrata presso la Information Commission (già ICO), ZC124993.</li><li>Non ancora: la cifratura dei dischi sui nostri server. Più sotto i dettagli.</li></ul>"
+    },
+    {
+      "type": "raw",
+      "heading": "Server Hetzner nell'UE.",
+      "html": "<p class=\"site-words\">Il prodotto funziona su server Hetzner nell'UE. I servizi di IA che usiamo non addestrano i loro modelli con i vostri contenuti. I Registri, le foto e i messaggi vocali vengono eliminati tre anni dopo l'ultima attività su un Registro, o prima se li eliminate voi. Ogni modifica a un Registro viene conservata, con chi l'ha fatta e quando. L'informativa sulla privacy elenca ogni azienda che tratta dati per noi e perché.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "In transito, sì. A riposo, non ancora.",
+      "html": "<p class=\"site-words\">Tutto ciò che passa tra voi e Quickler usa HTTPS (TLS 1.3 su app.quickler.co). Non abbiamo ancora attivato la cifratura dei dischi sui nostri server. Era nell'elenco delle azioni dell'ultima valutazione sulla protezione dei dati, il 14 agosto 2026, e non diremo di averla finché non sarà fatta.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Ogni minuto, custodito altrove.",
+      "html": "<p class=\"site-words\">I due database del prodotto vengono copiati fuori sede su Backblaze ogni 60 secondi, così possiamo tornare a qualsiasi momento degli ultimi 7 giorni. Ogni notte si fa anche una copia sul server, conservata per 3 giorni. Una volta al mese una copia completa va su Backblaze e viene bloccata per 12 mesi, quindi nessuno, noi compresi, può cancellarla prima. Le foto e i messaggi vocali vengono copiati fuori sede ogni notte. Una volta al mese ripristiniamo il database attivo dalla copia esterna e ne verifichiamo l'integrità. L'ultima verifica, il 1° novembre 2026, ha dato esito positivo.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Chi può accedere al prodotto attivo.",
+      "html": "<p class=\"site-words\">I server attivi accettano l'accesso solo con chiave SSH. Le password sono disattivate e i ripetuti accessi falliti vengono bloccati in automatico. Quickler è un'azienda con un amministratore unico, e il fondatore detiene quell'accesso.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Come il nuovo codice va online.",
+      "html": "<p class=\"site-words\">Le modifiche vengono create e provate prima su un sistema di prova separato. Il codice arriva nel prodotto attivo solo tramite un passaggio che il fondatore avvia con una parola esplicita e, da qualsiasi punto tranne una sola app di chat, anche con un codice monouso della sua app di autenticazione. Il codice viene controllato via software, ogni codice vale una volta sola e cinque codici sbagliati in un'ora lo bloccano. Un'attività automatica o un assistente IA non può avviare questo passaggio. Se un controllo fallisce dopo la messa online, la versione precedente viene rimessa automaticamente, e prima si copia il database.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Controlliamo errori e interruzioni.",
+      "html": "<p class=\"site-words\">Gli errori dell'applicazione vengono segnalati a Sentry. La disponibilità è controllata ogni 5 minuti da UptimeRobot, un servizio esterno, e gli stessi dati sono pubblicati in tempo reale sulla nostra <a href=\"/status/\">pagina di stato</a>.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Controlliamo il nostro stesso lavoro.",
+      "html": "<p class=\"site-words\">Nell'ottobre 2026 abbiamo sottoposto a verifica il nostro codice e i nostri server in tre revisioni, e teniamo un elenco in ordine di priorità di ciò che va corretto. Ogni server attivo controlla ogni settimana se un aggiornamento richiede un riavvio, e si riavvia da solo, senza fare rumore, solo in quel caso.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Se qualcosa va storto.",
+      "html": "<p class=\"site-words\">Teniamo una procedura scritta per le violazioni dei dati e un registro di ogni incidente e quasi incidente, anche di quelli che non vanno notificati. I clienti vengono informati di una violazione di dati personali entro 72 ore, come prevedono le nostre condizioni per i clienti (clausola S1.8), e la segnaliamo alla Information Commission quando la legge lo richiede.</p>"
+    },
+    {
+      "type": "raw",
+      "heading": "Avete trovato un problema di sicurezza? Segnalatecelo.",
+      "html": "<p class=\"site-words\">Scrivete a <a href=\"mailto:hello@quickler.co\">hello@quickler.co</a> con quello che avete trovato. Lo legge una persona. Vi chiediamo di darci modo di risolverlo prima di divulgarlo.</p><p class=\"site-words\">Altro: <a href=\"/pages/privacy.html\">informativa sulla privacy</a>, <a href=\"/pages/dpa.html\">accordo sul trattamento dei dati</a>.</p>"
+    }
+  ],
+  "seo": {
+    "title": "Sicurezza e dati | Quickler",
+    "description": "Dove Quickler conserva i vostri dati, come ne facciamo il backup, chi può accedere al prodotto attivo, come il nuovo codice va online e come segnalare una vulnerabilità.",
+    "canonical": "https://quickler.co/it/sicurezza-e-dati/",
+    "hasMetaTitle": true,
+    "hasOg": true,
+    "ogTitle": "Sicurezza e dati | Quickler",
+    "ogDescription": "Dove Quickler conserva i vostri dati, come ne facciamo il backup, chi può accedere al prodotto attivo, come il nuovo codice va online e come segnalare una vulnerabilità.",
+    "lang": "it",
+    "ogLocale": "it_IT",
+    "keywords": "",
+    "jsonld": ""
+  }
+}
+---
