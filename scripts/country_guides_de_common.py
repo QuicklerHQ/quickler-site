@@ -49,7 +49,15 @@ GUIDES_L5 = {
  'bildschirmarbeit-arbstaettv-anhang-6': 'Bildschirmarbeit und Büroarbeitsplätze nach ArbStättV',
  'betriebsarzt-fachkraft-arbeitssicherheit-asig-dguv-v2': 'Betriebsarzt und Fachkraft für Arbeitssicherheit: ASiG und DGUV Vorschrift 2',
 }
-ALL_GUIDES = {**GUIDES, **GUIDES_L2, **GUIDES_L3, **GUIDES_L4, **GUIDES_L5}
+# Batch 6 (5 Dec 2026, review logs de-l6-review-*.md).
+GUIDES_L6 = {
+ 'jugendarbeitsschutz-jarbschg-nachweise': 'Jugendarbeitsschutz im Betrieb: Verzeichnis, Untersuchungsbescheinigungen, Unterweisung, Arbeitszeit, Aushang',
+ 'druckbehaelter-druckluft-pruefung-betrsichv': 'Druckbehälter und Druckluftanlagen prüfen: Zuständigkeit, Fristen, Bescheinigungen',
+ 'explosionsschutzdokument-gefstoffv': 'Explosionsschutzdokument: Inhalt, Zonen, Prüfung auf Explosionssicherheit, Fristen',
+ 'krane-anschlagmittel-pruefung': 'Krane, Lastaufnahmemittel und Anschlagmittel prüfen: Fristen, Zuständigkeit, Nachweis',
+ 'biostoffe-biostoffverordnung-betriebsanweisung': 'Biologische Arbeitsstoffe: Gefährdungsbeurteilung, Betriebsanweisung, Unterweisung, Vorsorge',
+}
+ALL_GUIDES = {**GUIDES, **GUIDES_L2, **GUIDES_L3, **GUIDES_L4, **GUIDES_L5, **GUIDES_L6}
 def gl(slug, label=None): return il(f'/de/{slug}/', label or ALL_GUIDES[slug])
 
 PRICE = '14 Tage kostenlos testen, ohne Karte. Danach [[price:month]] pro Telefonnummer und Monat oder [[price:year]] pro Jahr im Voraus (2 Monate geschenkt). Kein Vertrag.'
