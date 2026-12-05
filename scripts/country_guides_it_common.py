@@ -3,13 +3,17 @@
 # (official sources outside quickler.co are fine).
 from country_guides_texts import ul, p, a
 def ol(items, start=1): return (f'<ol start="{start}">' if start != 1 else '<ol>') + ''.join(f'<li>{i}</li>' for i in items) + '</ol>'
+def table(head, rows):  # max 4 short columns (batch 2, 5 Dec 2026); must not scroll sideways at 390 px
+    assert len(head) <= 4 and all(len(r) == len(head) for r in rows)
+    return ('<table><thead><tr>' + ''.join(f'<th>{h}</th>' for h in head) + '</tr></thead><tbody>'
+            + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table>')
 def il(href, label): return f'<a href="{href}">{label}</a>'  # internal link, no rel
 
 NRM = 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:'
 def nrm(urn, label): return a(NRM + urn, label)
 def d81(n, label=None): return nrm(f'stato:decreto.legislativo:2008-04-09;81~art{n}', label or f'art. {n} D.Lgs. 81/2008')
 
-# The live DVR guide plus the five law guides (slug -> link text). Cross-links use these only.
+# The live DVR guide plus the law guides (batch 2 added 5 Dec 2026, it-l2-review.md) (slug -> link text). Cross-links use these only.
 GUIDES = {
  'dvr-documento-valutazione-rischi': 'DVR, documento di valutazione dei rischi',
  'verifica-impianti-messa-a-terra-dpr-462': 'Verifica degli impianti di messa a terra (D.P.R. 462/2001)',
@@ -17,6 +21,11 @@ GUIDES = {
  'primo-soccorso-aziendale-dm-388': 'Primo soccorso aziendale (D.M. 388/2003)',
  'duvri-appalti-art-26': 'DUVRI e appalti (art. 26)',
  'formazione-sicurezza-lavoratori-art-37': 'Formazione dei lavoratori sulla sicurezza (art. 37)',
+ 'antincendio-controllo-manutenzione-dm-1-settembre-2021': 'Controllo e manutenzione antincendio (D.M. 1 settembre 2021)',
+ 'gestione-emergenze-antincendio-dm-2-settembre-2021': 'Gestione delle emergenze e addetti antincendio (D.M. 2 settembre 2021)',
+ 'haccp-igiene-alimenti-reg-852-2004': 'HACCP e igiene degli alimenti (Reg. CE 852/2004)',
+ 'legionella-valutazione-rischio-linee-guida': 'Legionella: valutazione del rischio e Linee guida 2015',
+ 'cantiere-notifica-preliminare-psc-pos': 'Cantieri: notifica preliminare, PSC e POS (Titolo IV)',
 }
 def gl(slug, label=None): return il(f'/it/{slug}/', label or GUIDES[slug])
 DVR = gl('dvr-documento-valutazione-rischi', 'la nostra guida al DVR')
