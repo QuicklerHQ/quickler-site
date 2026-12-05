@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/pt/ajuda-primeiros-passos-no-quickler/index.html",
+  "seo": {
+    "title": "Ajuda: primeiros passos | Quickler",
+    "description": "Como se registar no Quickler, dar nome à sua empresa, criar o primeiro Check, adicionar uma pessoa e receber o primeiro relatório.",
+    "canonical": "https://quickler.co/pt/ajuda-primeiros-passos-no-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Ajuda: primeiros passos | Quickler",
+    "twitterDescription": "Como se registar no Quickler, dar nome à sua empresa, criar o primeiro Check, adicionar uma pessoa e receber o primeiro relatório.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "pt",
+    "jsonld": "",
+    "ogLocale": "pt_PT",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Como se registar", "Guia do Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Do registo ao primeiro relatório", "Experimente na sua próxima ronda. A equipa pode vir depois.") }}
+
+{{ todo([
+  { html: 'Registe-se com o seu número de telemóvel em <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. O Quickler escreve-lhe no WhatsApp. Depois junte o seu e-mail e uma palavra-passe com pelo menos 10 caracteres.' },
+  { html: 'Dê um nome à sua empresa. Indique o nome comercial. Aparece em todos os relatórios.' },
+  { html: 'Crie um Check. Um Check é um conjunto de perguntas e o relatório que elas geram. Comece com 4 a 6 perguntas: referência do trabalho, local, fotos, Falhas, assinatura.' },
+  { html: 'Experimente no seu próprio telemóvel. Clique em Adicionar em Contatos e introduza o seu nome e o seu número de telemóvel. Recebe uma saudação no WhatsApp. Quando responder, envie o Check a si mesmo. Faça a ronda, diga done e o Quickler escreve um relatório web e envia-lho por e-mail.' }
+]) }}
+
+{{ answers([
+  { q: "A sua primeira semana", a: "Comece pequeno. Depois cresça.", note: "Dia 1: registe-se, crie um Check e junte o seu próprio número.\nDias 2 e 3: use-o na sua próxima ronda a sério. Corrija as perguntas a partir do PDF.\nQuando gostar, adicione a equipa. Este passo é opcional e pode esperar o tempo que quiser." },
+  { q: "Encravado?", a: '<a href="/pages/help/#contact-form-section">Escreva-nos</a>, ou veja <a href="/pages/help/">todos os guias</a>.' }
+]) }}
+</div>

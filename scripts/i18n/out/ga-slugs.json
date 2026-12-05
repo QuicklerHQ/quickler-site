@@ -32,5 +32,11 @@
  "feature-your-own-format": "dfhormaid-tuarascala-fein-lionta-o-whatsapp",
  "contact": "cabhair-teagmhail-agus-tacaiocht",
  "support": "tacaiocht-quickler",
- "security": "slandail-agus-sonrai"
+ "security": "slandail-agus-sonrai",
+ "help-getting-started": "cabhair-tosu-le-quickler",
+ "help-troubleshooting": "fabhtcheartu-quickler-deisithe-tapa",
+ "help-workflows": "conas-a-oibrionn-checks-in-quickler",
+ "help-engineers": "daoine-a-chur-le-quickler",
+ "help-team": "roil-foirne-agus-cuireadh",
+ "help-plans": "pleananna-agus-bille-quickler"
 }

@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/lt/pagalba-darbo-pradzia/index.html",
+  "seo": {
+    "title": "Pagalba: darbo pradžia | Quickler",
+    "description": "Kaip užsiregistruoti Quickler, pavadinti įmonę, sukurti pirmąjį Check'ą, pridėti žmogų ir gauti pirmąją ataskaitą.",
+    "canonical": "https://quickler.co/lt/pagalba-darbo-pradzia/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Pagalba: darbo pradžia | Quickler",
+    "twitterDescription": "Kaip užsiregistruoti Quickler, pavadinti įmonę, sukurti pirmąjį Check'ą, pridėti žmogų ir gauti pirmąją ataskaitą.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "lt",
+    "jsonld": "",
+    "ogLocale": "lt_LT",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Kaip užsiregistruoti", "Quickler vadovas", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Nuo registracijos iki pirmos ataskaitos", "Išbandykite per savo kitą apžiūrą. Komanda gali prisijungti vėliau.") }}
+
+{{ todo([
+  { html: 'Užsiregistruokite savo mobiliojo telefono numeriu adresu <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler Jums parašo per WhatsApp. Tada pridėkite el. pašto adresą ir bent 10 simbolių slaptažodį.' },
+  { html: 'Pavadinkite įmonę. Nurodykite prekybos pavadinimą. Jis rodomas kiekvienoje ataskaitoje.' },
+  { html: 'Sukurkite Check’ą. Check’as yra klausimų rinkinys ir iš jo sudaroma ataskaita. Pradėkite nuo 4 iki 6 klausimų: darbo nuoroda, vieta, nuotraukos, Defektai, parašas.' },
+  { html: 'Išbandykite savo telefonu. Skiltyje Kontaktai spustelėkite Pridėti ir įveskite savo vardą bei mobiliojo telefono numerį. WhatsApp gausite pasveikinimą. Kai atsakysite, išsiųskite sau Check’ą. Apeikite objektą, pasakykite done, ir Quickler parašys internetinę ataskaitą bei atsiųs ją Jums el. paštu.' }
+]) }}
+
+{{ answers([
+  { q: "Jūsų pirma savaitė", a: "Pradėkite nuo mažo. Paskui plėskitės.", note: "1 diena: užsiregistruokite, sukurkite vieną Check’ą, pridėkite savo numerį.\n2 ir 3 dienos: išbandykite per kitą tikrą apžiūrą. Pataisykite klausimus pagal PDF.\nKai patiks, pridėkite komandą. Šis žingsnis neprivalomas ir gali palaukti tiek, kiek norite." },
+  { q: "Užstrigote?", a: '<a href="/pages/help/#contact-form-section">Parašykite mums</a> arba žiūrėkite <a href="/pages/help/">visus vadovus</a>.' }
+]) }}
+</div>

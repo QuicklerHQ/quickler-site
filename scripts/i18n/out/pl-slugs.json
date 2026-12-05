@@ -32,5 +32,11 @@
  "feature-your-own-format": "wlasny-format-raportu-wypelniany-z-whatsapp",
  "contact": "kontakt-z-quickler",
  "support": "wsparcie-quickler",
- "security": "bezpieczenstwo-i-dane"
+ "security": "bezpieczenstwo-i-dane",
+ "help-getting-started": "pomoc-pierwsze-kroki-z-quickler",
+ "help-troubleshooting": "pomoc-rozwiazywanie-problemow-quickler",
+ "help-workflows": "jak-dzialaja-checki-w-quickler",
+ "help-engineers": "dodawanie-osob-do-quickler",
+ "help-team": "role-w-zespole-i-zaproszenia",
+ "help-plans": "plany-i-rozliczenia-quickler"
 }

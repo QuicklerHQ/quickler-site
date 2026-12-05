@@ -32,5 +32,11 @@
  "feature-your-own-format": "seu-proprio-formato-de-relatorio-preenchido-pelo-whatsapp",
  "contact": "contacto-e-suporte",
  "support": "suporte-quickler",
- "security": "seguranca-e-dados"
+ "security": "seguranca-e-dados",
+ "help-getting-started": "ajuda-primeiros-passos-no-quickler",
+ "help-troubleshooting": "ajuda-resolucao-de-problemas-quickler",
+ "help-workflows": "ajuda-como-funcionam-os-checks",
+ "help-engineers": "ajuda-adicionar-pessoas-ao-quickler",
+ "help-team": "ajuda-funcoes-da-equipa-e-convites",
+ "help-plans": "ajuda-planos-e-faturacao"
 }

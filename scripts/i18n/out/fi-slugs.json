@@ -32,5 +32,11 @@
  "feature-your-own-format": "oma-raporttimuoto-taytettyna-whatsappista",
  "contact": "yhteystiedot-ja-tuki",
  "support": "tuki-quickler",
- "security": "turvallisuus-ja-tiedot"
+ "security": "turvallisuus-ja-tiedot",
+ "help-getting-started": "ohje-quicklerin-aloittaminen",
+ "help-troubleshooting": "ohje-quicklerin-vianetsinta",
+ "help-workflows": "ohje-miten-checkit-toimivat",
+ "help-engineers": "ohje-ihmisten-lisaaminen-quickleriin",
+ "help-team": "ohje-tiimin-roolit-ja-kutsut",
+ "help-plans": "ohje-hinnoittelu-ja-laskutus"
 }

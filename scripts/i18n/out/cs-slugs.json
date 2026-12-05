@@ -32,5 +32,11 @@
  "feature-your-own-format": "vlastni-format-zpravy-vyplneny-z-whatsappu",
  "contact": "kontakt-quickler",
  "support": "podpora-quickler",
- "security": "zabezpeceni-a-data"
+ "security": "zabezpeceni-a-data",
+ "help-getting-started": "jak-zacit-s-quicklerem",
+ "help-troubleshooting": "reseni-problemu-s-quicklerem",
+ "help-workflows": "jak-funguji-checky-v-quickleru",
+ "help-engineers": "pridani-lidi-do-quickleru",
+ "help-team": "role-v-tymu-a-pozvanky",
+ "help-plans": "tarify-a-fakturace-quickleru"
 }

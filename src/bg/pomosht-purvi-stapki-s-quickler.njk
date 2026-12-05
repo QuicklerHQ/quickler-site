@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/bg/pomosht-purvi-stapki-s-quickler/index.html",
+  "seo": {
+    "title": "Помощ: Първи стъпки | Quickler",
+    "description": "Как да се регистрирате в Quickler, да дадете име на фирмата си, да създадете първия си Check, да добавите човек и да получите първия си отчет.",
+    "canonical": "https://quickler.co/bg/pomosht-purvi-stapki-s-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Помощ: Първи стъпки | Quickler",
+    "twitterDescription": "Как да се регистрирате в Quickler, да дадете име на фирмата си, да създадете първия си Check, да добавите човек и да получите първия си отчет.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "bg",
+    "jsonld": "",
+    "ogLocale": "bg_BG",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Как да се регистрирате", "Ръководство на Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("От регистрацията до първия отчет", "Опитайте го на следващата си обиколка. Екипът Ви може да се присъедини по-късно.") }}
+
+{{ todo([
+  { html: 'Регистрирайте се с мобилния си номер на <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler пише на него в WhatsApp. После добавете имейла си и парола от поне 10 знака.' },
+  { html: 'Дайте име на фирмата си. Задайте търговското си наименование. То е на всеки отчет.' },
+  { html: 'Създайте Check. Check е набор от въпроси и отчетът, който те дават. Започнете с 4 до 6 въпроса: номер на задачата, място, снимки, Дефекти, подпис.' },
+  { html: 'Опитайте го на собствения си телефон. Щракнете върху Добави в Контакти и въведете собственото си име и мобилен номер. Получавате поздрав в WhatsApp. Когато отговорите, изпратете си Check-а. Обиколете обекта, кажете done и Quickler пише уеб отчет и Ви го изпраща по имейл.' }
+]) }}
+
+{{ answers([
+  { q: "Първата Ви седмица", a: "Започнете с малко. После растете.", note: "Ден 1: регистрирайте се, създайте един Check, добавете собствения си номер.\nДни 2 и 3: пуснете го на следващата си истинска обиколка. Поправете въпросите според PDF-а.\nКогато Ви хареса, добавете екипа си. Тази стъпка не е задължителна и може да изчака колкото искате." },
+  { q: "Не става?", a: '<a href="/pages/help/#contact-form-section">Пишете ни</a> или вижте <a href="/pages/help/">всички ръководства</a>.' }
+]) }}
+</div>

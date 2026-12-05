@@ -32,5 +32,11 @@
  "feature-your-own-format": "i-diki-sas-morfi-anaforas-sympliromeni-apo-to-whatsapp",
  "contact": "epikoinonia-kai-ypostirixi",
  "support": "ypostirixi-quickler",
- "security": "asfaleia-kai-dedomena"
+ "security": "asfaleia-kai-dedomena",
+ "help-getting-started": "proti-xekinima-me-to-quickler",
+ "help-troubleshooting": "antimetopisi-provlimaton-quickler",
+ "help-workflows": "pos-leitourgoun-ta-check-quickler",
+ "help-engineers": "prosthiki-atomon-sto-quickler",
+ "help-team": "rolloi-omadas-kai-prosklisis",
+ "help-plans": "programmata-kai-chreoseis-quickler"
 }

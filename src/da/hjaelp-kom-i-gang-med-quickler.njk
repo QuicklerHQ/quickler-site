@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/da/hjaelp-kom-i-gang-med-quickler/index.html",
+  "seo": {
+    "title": "Hjælp: Kom i gang | Quickler",
+    "description": "Sådan tilmelder du dig Quickler, giver din virksomhed et navn, opretter dit første Check, tilføjer en person og får din første rapport.",
+    "canonical": "https://quickler.co/da/hjaelp-kom-i-gang-med-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Hjælp: Kom i gang | Quickler",
+    "twitterDescription": "Sådan tilmelder du dig Quickler, giver din virksomhed et navn, opretter dit første Check, tilføjer en person og får din første rapport.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "da",
+    "jsonld": "",
+    "ogLocale": "da_DK",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Sådan tilmelder du dig", "Quickler-guide", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Fra tilmelding til første rapport", "Prøv det på din egen næste runde. Dit team kan komme med senere.") }}
+
+{{ todo([
+  { html: 'Tilmeld dig med dit mobilnummer på <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler skriver til det på WhatsApp. Tilføj derefter din e-mail og en adgangskode på mindst 10 tegn.' },
+  { html: 'Giv din virksomhed et navn. Angiv dit firmanavn. Det står på hver rapport.' },
+  { html: 'Opret et Check. Et Check er et sæt spørgsmål og den rapport, de danner. Start med 4 til 6 spørgsmål: jobreference, sted, fotos, Mangler, underskrift.' },
+  { html: 'Prøv det på din egen telefon. Klik på Tilføj under Kontakter, og skriv dit eget navn og mobilnummer. Du får en hilsen på WhatsApp. Når du svarer, sender du dig selv Checket. Gå din runde, sig done, og Quickler skriver en webrapport og mailer den til dig.' }
+]) }}
+
+{{ answers([
+  { q: "Din første uge", a: "Start småt. Byg så videre.", note: "Dag 1: tilmeld dig, opret ét Check, tilføj dit eget nummer.\nDag 2 og 3: kør det på din næste rigtige runde. Ret spørgsmålene ud fra PDF'en.\nNår du kan lide det, så tilføj dit team. Det trin er valgfrit og kan vente, så længe du vil." },
+  { q: "Sidder du fast?", a: '<a href="/pages/help/#contact-form-section">Skriv til os</a>, eller se <a href="/pages/help/">alle guider</a>.' }
+]) }}
+</div>

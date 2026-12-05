@@ -32,5 +32,11 @@
  "feature-your-own-format": "vlastny-format-spravy-vyplneny-z-whatsappu",
  "contact": "kontakt-quickler",
  "support": "podpora-quickler",
- "security": "bezpecnost-a-udaje"
+ "security": "bezpecnost-a-udaje",
+ "help-getting-started": "pomoc-zaciname-s-quicklerom",
+ "help-troubleshooting": "pomoc-riesenie-problemov-v-quickleri",
+ "help-workflows": "pomoc-ako-funguju-checky",
+ "help-engineers": "pomoc-pridavanie-ludi-do-quickleru",
+ "help-team": "pomoc-role-v-time-a-pozvanky",
+ "help-plans": "pomoc-plany-a-fakturacia"
 }

@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/hr/pomoc-kako-poceti-s-quicklerom/index.html",
+  "seo": {
+    "title": "Pomoć: početak rada | Quickler",
+    "description": "Kako se registrirati u Quickleru, imenovati tvrtku, izraditi prvi Check, dodati osobu i dobiti prvo izvješće.",
+    "canonical": "https://quickler.co/hr/pomoc-kako-poceti-s-quicklerom/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Pomoć: početak rada | Quickler",
+    "twitterDescription": "Kako se registrirati u Quickleru, imenovati tvrtku, izraditi prvi Check, dodati osobu i dobiti prvo izvješće.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "hr",
+    "jsonld": "",
+    "ogLocale": "hr_HR",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Kako se registrirati", "Quickler vodič", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Od registracije do prvog izvješća", "Isprobajte na vlastitom sljedećem obilasku. Tim može doći kasnije.") }}
+
+{{ todo([
+  { html: 'Registrirajte se svojim mobilnim brojem na <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler vam šalje poruku na WhatsApp. Zatim dodajte e-adresu i lozinku od najmanje 10 znakova.' },
+  { html: 'Imenujte tvrtku. Upišite trgovački naziv. Ide na svako izvješće.' },
+  { html: 'Izradite Check. Check je skup pitanja i izvješće koje iz njih nastaje. Počnite s 4 do 6 pitanja: oznaka posla, mjesto, fotografije, Nedostaci, potpis.' },
+  { html: 'Isprobajte na vlastitom telefonu. Kliknite Dodaj u Kontaktima i unesite svoje ime i broj mobitela. Na WhatsAppu dobijete pozdrav. Kad odgovorite, pošaljite sami sebi Check. Obiđite objekt, recite done, a Quickler napiše web izvješće i pošalje vam ga e-poštom.' }
+]) }}
+
+{{ answers([
+  { q: "Vaš prvi tjedan", a: "Počnite malo. Zatim rastite.", note: "1. dan: registrirajte se, izradite jedan Check, dodajte vlastiti broj.\n2. i 3. dan: pokrenite ga na sljedećem pravom obilasku. Ispravite pitanja prema PDF-u.\nKad vam se svidi, dodajte tim. Taj je korak neobavezan i može čekati koliko god želite." },
+  { q: "Zapeli ste?", a: '<a href="/pages/help/#contact-form-section">Javite nam se</a>, ili pogledajte <a href="/pages/help/">sve vodiče</a>.' }
+]) }}
+</div>

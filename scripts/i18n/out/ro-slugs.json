@@ -32,5 +32,11 @@
  "feature-your-own-format": "propriul-format-de-raport",
  "contact": "contact-quickler",
  "support": "asistenta-quickler",
- "security": "securitate-si-date"
+ "security": "securitate-si-date",
+ "help-getting-started": "ajutor-primii-pasi-in-quickler",
+ "help-troubleshooting": "ajutor-depanare-quickler",
+ "help-workflows": "cum-functioneaza-check-urile-quickler",
+ "help-engineers": "adaugarea-persoanelor-in-quickler",
+ "help-team": "roluri-in-echipa-si-invitatii",
+ "help-plans": "planuri-si-facturare-quickler"
 }

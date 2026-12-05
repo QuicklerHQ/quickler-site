@@ -32,5 +32,11 @@
  "feature-your-own-format": "ditt-eget-rapportformat-ifyllt-fran-whatsapp",
  "contact": "kontakt-och-support",
  "support": "quickler-support",
- "security": "sakerhet-och-data"
+ "security": "sakerhet-och-data",
+ "help-getting-started": "kom-igang-med-quickler",
+ "help-troubleshooting": "felsokning-av-quickler",
+ "help-workflows": "sa-fungerar-checks-i-quickler",
+ "help-engineers": "lagga-till-personer-i-quickler",
+ "help-team": "teamroller-och-inbjudningar",
+ "help-plans": "planer-och-fakturering-quickler"
 }

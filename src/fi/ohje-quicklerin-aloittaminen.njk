@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/fi/ohje-quicklerin-aloittaminen/index.html",
+  "seo": {
+    "title": "Ohje: Aloittaminen | Quickler",
+    "description": "Näin rekisteröidyt Quicklerin käyttäjäksi, nimeät yrityksesi, rakennat ensimmäisen Checkin, lisäät henkilön ja saat ensimmäisen raporttisi.",
+    "canonical": "https://quickler.co/fi/ohje-quicklerin-aloittaminen/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Ohje: Aloittaminen | Quickler",
+    "twitterDescription": "Näin rekisteröidyt Quicklerin käyttäjäksi, nimeät yrityksesi, rakennat ensimmäisen Checkin, lisäät henkilön ja saat ensimmäisen raporttisi.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "fi",
+    "jsonld": "",
+    "ogLocale": "fi_FI",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Näin rekisteröidyt", "Quickler-opas", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Rekisteröitymisestä ensimmäiseen raporttiin", "Kokeile omalla seuraavalla kierroksellasi. Tiimisi voi tulla mukaan myöhemmin.") }}
+
+{{ todo([
+  { html: 'Rekisteröidy matkapuhelinnumerollasi osoitteessa <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler lähettää siihen viestin WhatsAppissa. Lisää sitten sähköpostiosoitteesi ja vähintään 10 merkin salasana.' },
+  { html: 'Anna yrityksellesi nimi. Aseta kauppanimesi. Se näkyy jokaisessa raportissa.' },
+  { html: 'Rakenna Check. Check on kysymyssarja ja raportti, jonka se tuottaa. Aloita neljästä kuuteen kysymyksestä: työn viite, paikka, kuvat, Puutteet, hyväksyntä.' },
+  { html: 'Kokeile omalla puhelimellasi. Klikkaa Yhteystiedot-sivulla Lisää ja kirjoita oma nimesi ja matkapuhelinnumerosi. Saat tervehdyksen WhatsAppiin. Kun vastaat, lähetät Checkin itsellesi. Kierrä paikka, sano done, niin Quickler kirjoittaa verkkoraportin ja lähettää sen sinulle sähköpostilla.' }
+]) }}
+
+{{ answers([
+  { q: "Ensimmäinen viikkosi", a: "Aloita pienestä. Kasvata sitten.", note: "Päivä 1: rekisteröidy, rakenna yksi Check, lisää oma numerosi.\nPäivät 2 ja 3: aja se seuraavalla oikealla kierroksella. Korjaa kysymykset PDF:n perusteella.\nKun pidät siitä, lisää tiimisi. Tämä vaihe on vapaaehtoinen ja voi odottaa niin kauan kuin haluat." },
+  { q: "Jumissa?", a: '<a href="/pages/help/#contact-form-section">Lähetä meille viesti</a> tai katso <a href="/pages/help/">kaikki oppaat</a>.' }
+]) }}
+</div>

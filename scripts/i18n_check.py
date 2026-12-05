@@ -5,7 +5,7 @@ import json, re, sys, os, glob
 lang = sys.argv[1]; bad = 0
 def tags(s): return sorted(re.findall(r'<[^>]+>', s))
 def hrefs(s): return sorted(re.findall(r'href="([^"]*)"', s))
-for n in range(1, 6):
+for n in range(1, 7):
     ef, of = f'scripts/i18n/work/chunk-{n}.json', f'scripts/i18n/out/{lang}-{n}.json'
     if not os.path.exists(of): print('MISSING', of); bad += 1; continue
     en = json.load(open(ef)); tr = json.load(open(of))

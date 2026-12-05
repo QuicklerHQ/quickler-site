@@ -32,5 +32,11 @@
  "feature-your-own-format": "Your Own Report Format, Filled In from WhatsApp",
  "contact": "Contact Quickler",
  "support": "Quickler Support",
- "security": "Security and data"
+ "security": "Security and data",
+ "help-getting-started": "Getting started with Quickler",
+ "help-troubleshooting": "Troubleshooting Quickler",
+ "help-workflows": "How Checks work",
+ "help-engineers": "Adding people to Quickler",
+ "help-team": "Team roles and invites",
+ "help-plans": "Plans and billing"
 }

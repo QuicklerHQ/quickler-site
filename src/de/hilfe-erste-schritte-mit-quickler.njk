@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/de/hilfe-erste-schritte-mit-quickler/index.html",
+  "seo": {
+    "title": "Hilfe: Erste Schritte | Quickler",
+    "description": "So melden Sie sich bei Quickler an, geben Ihrer Firma einen Namen, erstellen Ihren ersten Check, fügen eine Person hinzu und bekommen Ihren ersten Bericht.",
+    "canonical": "https://quickler.co/de/hilfe-erste-schritte-mit-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Hilfe: Erste Schritte | Quickler",
+    "twitterDescription": "So melden Sie sich bei Quickler an, geben Ihrer Firma einen Namen, erstellen Ihren ersten Check, fügen eine Person hinzu und bekommen Ihren ersten Bericht.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "de",
+    "jsonld": "",
+    "ogLocale": "de_DE",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("So melden Sie sich an", "Quickler-Anleitung", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Von der Anmeldung zum ersten Bericht", "Probieren Sie es bei Ihrem nächsten Rundgang selbst aus. Ihr Team kann später dazukommen.") }}
+
+{{ todo([
+  { html: 'Melden Sie sich mit Ihrer Handynummer unter <a href="https://app.quickler.co/signup">app.quickler.co/signup</a> an. Quickler schreibt Ihnen dort in WhatsApp. Dann tragen Sie Ihre E-Mail-Adresse und ein Passwort mit mindestens 10 Zeichen ein.' },
+  { html: 'Geben Sie Ihrer Firma einen Namen. Legen Sie Ihren Firmennamen fest. Er steht auf jedem Bericht.' },
+  { html: 'Erstellen Sie einen Check. Ein Check ist eine Reihe von Fragen und der Bericht, der daraus entsteht. Beginnen Sie mit 4 bis 6 Fragen: Auftragsnummer, Ort, Fotos, Mängel, Unterschrift.' },
+  { html: 'Probieren Sie es auf Ihrem eigenen Handy aus. Klicken Sie unter Kontakte auf Hinzufügen und geben Sie Ihren eigenen Namen und Ihre Handynummer ein. Sie bekommen eine Begrüßung in WhatsApp. Wenn Sie antworten, schicken Sie sich den Check selbst. Gehen Sie Ihren Rundgang, sagen Sie „done“, und Quickler schreibt einen Webbericht und schickt ihn Ihnen per E-Mail.' }
+]) }}
+
+{{ answers([
+  { q: "Ihre erste Woche", a: "Fangen Sie klein an. Dann wachsen Sie.", note: "Tag 1: anmelden, einen Check erstellen, die eigene Nummer hinzufügen.\nTag 2 und 3: beim nächsten echten Rundgang durchlaufen lassen. Die Fragen anhand des PDFs verbessern.\nWenn Ihnen der Check gefällt, fügen Sie Ihr Team hinzu. Dieser Schritt ist freiwillig und kann so lange warten, wie Sie möchten." },
+  { q: "Hängen Sie fest?", a: '<a href="/pages/help/#contact-form-section">Schreiben Sie uns</a> oder sehen Sie sich <a href="/pages/help/">alle Anleitungen</a> an.' }
+]) }}
+</div>

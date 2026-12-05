@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/ro/ajutor-primii-pasi-in-quickler/index.html",
+  "seo": {
+    "title": "Ajutor: Primii pași | Quickler",
+    "description": "Cum vă înscrieți în Quickler, dați un nume firmei, construiți primul Check, adăugați o persoană și primiți primul raport.",
+    "canonical": "https://quickler.co/ro/ajutor-primii-pasi-in-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Ajutor: Primii pași | Quickler",
+    "twitterDescription": "Cum vă înscrieți în Quickler, dați un nume firmei, construiți primul Check, adăugați o persoană și primiți primul raport.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "ro",
+    "jsonld": "",
+    "ogLocale": "ro_RO",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Cum vă înregistrați", "Ghid Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("De la înscriere la primul raport", "Încercați la următorul dumneavoastră tur. Echipa poate veni mai târziu.") }}
+
+{{ todo([
+  { html: 'Înscrieți-vă cu numărul dumneavoastră de mobil pe <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler vă scrie pe WhatsApp. Apoi adăugați adresa de e-mail și o parolă de cel puțin 10 caractere.' },
+  { html: 'Dați un nume firmei. Setați denumirea comercială. Apare pe fiecare raport.' },
+  { html: 'Construiți un Check. Un Check este un set de întrebări și raportul care rezultă din ele. Începeți cu 4 până la 6 întrebări: referința lucrării, locul, fotografii, Defecte, semnătura.' },
+  { html: 'Încercați pe telefonul dumneavoastră. Faceți clic pe Adaugă la Contacte și introduceți propriul nume și număr de mobil. Primiți un salut pe WhatsApp. Când răspundeți, trimiteți-vă Check-ul. Faceți turul, spuneți done, iar Quickler scrie un raport web și vi-l trimite pe e-mail.' }
+]) }}
+
+{{ answers([
+  { q: "Prima dumneavoastră săptămână", a: "Începeți mic. Apoi creșteți.", note: "Ziua 1: înscrieți-vă, construiți un Check, adăugați propriul număr.\nZilele 2 și 3: folosiți-l la următorul tur real. Îmbunătățiți întrebările pornind de la PDF.\nCând vă place, adăugați echipa. Acest pas este opțional și poate aștepta cât doriți." },
+  { q: "Vă blocați?", a: '<a href="/pages/help/#contact-form-section">Scrieți-ne</a> sau vedeți <a href="/pages/help/">toate ghidurile</a>.' }
+]) }}
+</div>

@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/pl/pomoc-pierwsze-kroki-z-quickler/index.html",
+  "seo": {
+    "title": "Pomoc: Pierwsze kroki | Quickler",
+    "description": "Jak zarejestrować się w Quickler, nazwać firmę, zbudować pierwszy Check, dodać osobę i dostać pierwszy raport.",
+    "canonical": "https://quickler.co/pl/pomoc-pierwsze-kroki-z-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Pomoc: Pierwsze kroki | Quickler",
+    "twitterDescription": "Jak zarejestrować się w Quickler, nazwać firmę, zbudować pierwszy Check, dodać osobę i dostać pierwszy raport.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "pl",
+    "jsonld": "",
+    "ogLocale": "pl_PL",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Jak się zarejestrować", "Poradnik Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Od rejestracji do pierwszego raportu", "Wypróbuj to na własnym obchodzie. Zespół możesz dodać później.") }}
+
+{{ todo([
+  { html: 'Zarejestruj się swoim numerem komórkowym na <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler napisze do niego na WhatsAppie. Potem podaj swój adres e-mail i hasło, które ma co najmniej 10 znaków.' },
+  { html: 'Nazwij swoją firmę. Ustaw nazwę handlową. Trafia na każdy raport.' },
+  { html: 'Zbuduj Check. Check to zestaw pytań i raport, który z nich powstaje. Zacznij od 4 do 6 pytań: numer zlecenia, miejsce, zdjęcia, Usterki, podpis.' },
+  { html: 'Wypróbuj to na własnym telefonie. Kliknij Dodaj w Kontaktach i wpisz swoje imię i numer komórkowy. Dostaniesz powitanie na WhatsAppie. Gdy odpiszesz, wyślij sobie Check. Zrób obchód, napisz done, a Quickler przygotuje raport w sieci i wyśle go do ciebie e-mailem.' }
+]) }}
+
+{{ answers([
+  { q: "Twój pierwszy tydzień", a: "Zacznij od małego kroku. Potem rośnij.", note: "Dzień 1: rejestracja, jeden Check, dodanie własnego numeru.\nDni 2 i 3: uruchom go na następnym prawdziwym obchodzie. Popraw pytania na podstawie PDF-a.\nGdy ci się spodoba, dodaj zespół. Ten krok jest opcjonalny i może poczekać, jak długo chcesz." },
+  { q: "Nie możesz ruszyć dalej?", a: '<a href="/pages/help/#contact-form-section">Napisz do nas</a> albo zobacz <a href="/pages/help/">wszystkie poradniki</a>.' }
+]) }}
+</div>

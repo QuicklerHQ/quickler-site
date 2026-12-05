@@ -32,5 +32,11 @@
  "feature-your-own-format": "vashiyat-format-popalnen-ot-whatsapp",
  "contact": "kontakti-i-poddrazhka",
  "support": "poddrazhka-quickler",
- "security": "sigurnost-i-danni"
+ "security": "sigurnost-i-danni",
+ "help-getting-started": "pomosht-purvi-stapki-s-quickler",
+ "help-troubleshooting": "pomosht-otstranyavane-na-problemi-v-quickler",
+ "help-workflows": "pomosht-kak-rabotyat-check-ovete",
+ "help-engineers": "pomosht-dobavyane-na-hora-v-quickler",
+ "help-team": "pomosht-roli-v-ekipa-i-pokani",
+ "help-plans": "pomosht-planove-i-fakturirane"
 }

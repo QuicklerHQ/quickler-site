@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/es/ayuda-primeros-pasos-con-quickler/index.html",
+  "seo": {
+    "title": "Ayuda: primeros pasos | Quickler",
+    "description": "Cómo registrarse en Quickler, poner nombre a su empresa, crear su primer Check, añadir a una persona y recibir su primer informe.",
+    "canonical": "https://quickler.co/es/ayuda-primeros-pasos-con-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Ayuda: primeros pasos | Quickler",
+    "twitterDescription": "Cómo registrarse en Quickler, poner nombre a su empresa, crear su primer Check, añadir a una persona y recibir su primer informe.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "es",
+    "jsonld": "",
+    "ogLocale": "es_ES",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Cómo registrarse", "Guía de Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Del registro al primer informe", "Pruébelo en su próxima ronda. Su equipo puede venir después.") }}
+
+{{ todo([
+  { html: 'Regístrese con su número de móvil en <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler le escribe por WhatsApp. Después añada su correo y una contraseña de al menos 10 caracteres.' },
+  { html: 'Ponga nombre a su empresa. Indique su nombre comercial. Aparece en todos los informes.' },
+  { html: 'Cree un Check. Un Check es un conjunto de preguntas y el informe que generan. Empiece con 4 a 6 preguntas: referencia del trabajo, lugar, fotos, Fallos, firma.' },
+  { html: 'Pruébelo en su propio teléfono. Pulse Añadir en Contactos e introduzca su nombre y su número de móvil. Recibirá un saludo en WhatsApp. Cuando responda, envíese el Check. Haga la ronda, diga done y Quickler escribe un informe web y se lo envía por correo.' }
+]) }}
+
+{{ answers([
+  { q: "Su primera semana", a: "Empiece poco a poco. Después crezca.", note: "Día 1: regístrese, cree un Check y añada su propio número.\nDías 2 y 3: úselo en su próxima ronda real. Corrija las preguntas a partir del PDF.\nCuando le guste, añada a su equipo. Ese paso es opcional y puede esperar todo lo que quiera." },
+  { q: "¿Atascado?", a: '<a href="/pages/help/#contact-form-section">Escríbanos</a>, o vea <a href="/pages/help/">todas las guías</a>.' }
+]) }}
+</div>

@@ -1,0 +1,42 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/mt/kif-tibda-b-quickler-pass-pass/index.html",
+  "seo": {
+    "title": "Għajnuna: Kif tibda | Quickler",
+    "description": "Kif tirreġistra ma’ Quickler, tagħti isem lid-ditta tiegħek, tibni l-ewwel Check, iżżid persuna u tieħu l-ewwel rapport.",
+    "canonical": "https://quickler.co/mt/kif-tibda-b-quickler-pass-pass/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Għajnuna: Kif tibda | Quickler",
+    "twitterDescription": "Kif tirreġistra ma’ Quickler, tagħti isem lid-ditta tiegħek, tibni l-ewwel Check, iżżid persuna u tieħu l-ewwel rapport.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "mt",
+    "jsonld": "",
+    "ogLocale": "mt_MT",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Kif tirreġistra", "Gwida ta’ Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Mir-reġistrazzjoni sal-ewwel rapport", "Ipprovah fuq il-mixja li jmiss tiegħek. It-tim tiegħek jista’ jiġi aktar tard.") }}
+
+{{ todo([
+  { html: 'Irreġistra bin-numru tal-mowbajl tiegħek fuq <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler jibgħatlek messaġġ fuq WhatsApp. Imbagħad żid l-email tiegħek u password ta’ mill-inqas 10 karattri.' },
+  { html: 'Agħti isem lid-ditta tiegħek. Issettja l-isem kummerċjali. Jidher fuq kull rapport.' },
+  { html: 'Ibni Check. Check huwa sett ta’ mistoqsijiet u r-rapport li jagħmlu. Ibda b’4 sa 6 mistoqsijiet: referenza tax-xogħol, post, ritratti, Difetti, firma.' },
+  { html: 'Ipprovah fuq it-telefon tiegħek. Ikklikkja Żid fuq Kuntatti u daħħal ismek u n-numru tal-mowbajl tiegħek. Tieħu merħba fuq WhatsApp. Meta twieġeb, ibgħat iċ-Check lilek innifsek. Mur madwar, għid "done", u Quickler jikteb rapport web u jibgħatlek bl-email.' }
+]) }}
+
+{{ answers([
+  { q: "L-ewwel ġimgħa tiegħek", a: "Ibda żgħir. Imbagħad kibbru.", note: "Jum 1: irreġistra, ibni Check wieħed, żid in-numru tiegħek.\nJiem 2 u 3: mexxih fuq il-mixja reali li jmiss tiegħek. Irranġa l-mistoqsijiet skont il-PDF.\nMeta togħġbok, żid it-tim tiegħek. Dan il-pass mhuwiex obbligatorju u jista’ jistenna kemm trid." },
+  { q: "Imwaħħal?", a: '<a href="/pages/help/#contact-form-section">Ibgħatilna messaġġ</a>, jew ara <a href="/pages/help/">il-gwidi kollha</a>.' }
+]) }}
+</div>
+

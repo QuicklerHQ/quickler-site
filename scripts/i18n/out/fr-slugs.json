@@ -32,5 +32,11 @@
  "feature-your-own-format": "votre-propre-format-de-rapport",
  "contact": "contact-et-assistance",
  "support": "assistance-quickler",
- "security": "securite-et-donnees"
+ "security": "securite-et-donnees",
+ "help-getting-started": "aide-premiers-pas-avec-quickler",
+ "help-troubleshooting": "aide-depannage-quickler",
+ "help-workflows": "aide-comment-fonctionnent-les-checks",
+ "help-engineers": "aide-ajouter-des-personnes-a-quickler",
+ "help-team": "aide-roles-equipe-et-invitations",
+ "help-plans": "aide-offres-et-facturation"
 }

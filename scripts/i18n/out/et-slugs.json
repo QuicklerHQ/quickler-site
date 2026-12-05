@@ -32,5 +32,11 @@
  "feature-your-own-format": "teie-enda-aruandevorming-whatsappist",
  "contact": "abi-kontakt-ja-tugi",
  "support": "quickleri-tugi",
- "security": "turvalisus-ja-andmed"
+ "security": "turvalisus-ja-andmed",
+ "help-getting-started": "abi-quickleriga-alustamine",
+ "help-troubleshooting": "quickleri-torkeotsing-ja-kiired-lahendused",
+ "help-workflows": "kuidas-checkid-quicklers-tootavad",
+ "help-engineers": "inimeste-lisamine-quicklerisse",
+ "help-team": "meeskonna-rollid-ja-kutsed",
+ "help-plans": "paketid-ja-arveldus-quicklerit"
 }

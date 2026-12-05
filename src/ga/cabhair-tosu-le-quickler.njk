@@ -1,0 +1,42 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/ga/cabhair-tosu-le-quickler/index.html",
+  "seo": {
+    "title": "Cabhair: Tús a chur | Quickler",
+    "description": "Conas clárú le Quickler, ainm a chur ar do ghnólacht, do chéad Check a thógáil, duine a chur leis agus do chéad tuarascáil a fháil.",
+    "canonical": "https://quickler.co/ga/cabhair-tosu-le-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Cabhair: Tús a chur | Quickler",
+    "twitterDescription": "Conas clárú le Quickler, ainm a chur ar do ghnólacht, do chéad Check a thógáil, duine a chur leis agus do chéad tuarascáil a fháil.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "ga",
+    "jsonld": "",
+    "ogLocale": "ga_IE",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Conas clárú", "Treoir Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Ón gclárú go dtí do chéad tuarascáil", "Bain triail as ar do chéad siúl eile. Is féidir le d’fhoireann teacht níos déanaí.") }}
+
+{{ todo([
+  { html: 'Cláraigh le d’uimhir ghutháin phóca ag <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Seolann Quickler teachtaireacht chuici ar WhatsApp. Ansin cuir do ríomhphost agus focal faire de 10 gcarachtar ar a laghad leis.' },
+  { html: 'Ainmnigh do ghnólacht. Socraigh d’ainm trádála. Tá sé le feiceáil ar gach tuarascáil.' },
+  { html: 'Tóg Check. Is éard is Check ann ná sraith ceisteanna agus an tuarascáil a dhéanann siad. Tosaigh le 4 go 6 cheist: tagairt na hoibre, áit, grianghraif, Lochtanna, síniú.' },
+  { html: 'Bain triail as ar do ghuthán féin. Cliceáil Cuir leis ar Theagmhálacha agus cuir isteach d’ainm agus d’uimhir ghutháin phóca. Faigheann tú beannú ar WhatsApp. Nuair a fhreagraíonn tú, seol an Check chugat féin. Siúil timpeall, abair "done", agus scríobhann Quickler tuarascáil ghréasáin agus seolann sé ríomhphost chugat í.' }
+]) }}
+
+{{ answers([
+  { q: "Do chéad sheachtain", a: "Tosaigh beag. Ansin fás.", note: "Lá 1: cláraigh, tóg Check amháin, cuir d’uimhir féin leis.\nLáethanta 2 agus 3: rith é ar do chéad siúl fíor eile. Ceartaigh na ceisteanna ón PDF.\nNuair is maith leat é, cuir d’fhoireann leis. Is roghnach an chéim sin agus is féidir léi fanacht chomh fada agus is mian leat." },
+  { q: "I sáinn?", a: '<a href="/pages/help/#contact-form-section">Seol teachtaireacht chugainn</a>, nó féach ar <a href="/pages/help/">na treoracha go léir</a>.' }
+]) }}
+</div>
+

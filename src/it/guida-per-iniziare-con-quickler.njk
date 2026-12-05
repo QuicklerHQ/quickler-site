@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/it/guida-per-iniziare-con-quickler/index.html",
+  "seo": {
+    "title": "Aiuto: per iniziare | Quickler",
+    "description": "Come registrarsi a Quickler, dare un nome alla vostra azienda, creare il primo Check, aggiungere una persona e ottenere il primo rapporto.",
+    "canonical": "https://quickler.co/it/guida-per-iniziare-con-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Aiuto: per iniziare | Quickler",
+    "twitterDescription": "Come registrarsi a Quickler, dare un nome alla vostra azienda, creare il primo Check, aggiungere una persona e ottenere il primo rapporto.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "it",
+    "jsonld": "",
+    "ogLocale": "it_IT",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Come registrarsi", "Guida a Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Dalla registrazione al primo rapporto", "Provatelo nel vostro prossimo giro. Il team può arrivare dopo.") }}
+
+{{ todo([
+  { html: 'Registratevi con il vostro numero di cellulare su <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler vi scrive su WhatsApp. Poi aggiungete la vostra email e una password di almeno 10 caratteri.' },
+  { html: 'Date un nome alla vostra azienda. Indicate la ragione commerciale. Compare in ogni rapporto.' },
+  { html: 'Create un Check. Un Check è un insieme di domande e il rapporto che ne nasce. Partite con 4-6 domande: riferimento del lavoro, luogo, foto, Difetti, firma.' },
+  { html: 'Provatelo sul vostro telefono. Premete Aggiungi in Contatti e inserite il vostro nome e il vostro numero di cellulare. Ricevete un saluto su WhatsApp. Quando rispondete, inviatevi il Check. Fate il giro, scrivete done e Quickler scrive un rapporto web e ve lo manda per email.' }
+]) }}
+
+{{ answers([
+  { q: "La vostra prima settimana", a: "Partite in piccolo. Poi crescete.", note: "Giorno 1: registratevi, create un Check, aggiungete il vostro numero.\nGiorni 2 e 3: usatelo nel vostro prossimo giro vero. Correggete le domande guardando il PDF.\nQuando vi convince, aggiungete il team. Questo passo è facoltativo e può aspettare quanto volete." },
+  { q: "Bloccati?", a: '<a href="/pages/help/#contact-form-section">Scriveteci</a>, oppure guardate <a href="/pages/help/">tutte le guide</a>.' }
+]) }}
+</div>

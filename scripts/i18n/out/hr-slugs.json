@@ -32,5 +32,11 @@
  "feature-your-own-format": "vlastiti-format-izvjesca-popunjen-s-whatsappa",
  "contact": "kontakt-i-podrska",
  "support": "podrska",
- "security": "sigurnost-i-podaci"
+ "security": "sigurnost-i-podaci",
+ "help-getting-started": "pomoc-kako-poceti-s-quicklerom",
+ "help-troubleshooting": "pomoc-otklanjanje-problema",
+ "help-workflows": "pomoc-kako-rade-checkovi",
+ "help-engineers": "pomoc-dodavanje-osoba",
+ "help-team": "pomoc-uloge-i-pozivnice-tima",
+ "help-plans": "pomoc-planovi-i-naplata"
 }

@@ -32,5 +32,11 @@
  "feature-your-own-format": "il-vostro-formato-di-rapporto-da-whatsapp",
  "contact": "contatti-e-assistenza",
  "support": "assistenza-quickler",
- "security": "sicurezza-e-dati"
+ "security": "sicurezza-e-dati",
+ "help-getting-started": "guida-per-iniziare-con-quickler",
+ "help-troubleshooting": "guida-risoluzione-problemi-quickler",
+ "help-workflows": "guida-come-funzionano-i-check",
+ "help-engineers": "guida-aggiungere-persone-a-quickler",
+ "help-team": "guida-ruoli-del-team-e-inviti",
+ "help-plans": "guida-piani-e-fatturazione"
 }

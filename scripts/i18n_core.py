@@ -18,6 +18,12 @@ PAGES = {
  'contact': ('src/pages/help/contact.njk', '/pages/help/contact.html'),
  'support': ('src/pages/help/index.njk', '/pages/help/'),
  'security': ('src/pages/security.njk', '/pages/security.html'),
+ 'help-getting-started': ('src/pages/help/getting-started.njk', '/pages/help/getting-started.html'),
+ 'help-troubleshooting': ('src/pages/help/troubleshooting.njk', '/pages/help/troubleshooting.html'),
+ 'help-workflows': ('src/pages/help/workflows.njk', '/pages/help/workflows.html'),
+ 'help-engineers': ('src/pages/help/engineers.njk', '/pages/help/engineers.html'),
+ 'help-team': ('src/pages/help/team.njk', '/pages/help/team.html'),
+ 'help-plans': ('src/pages/help/plans.njk', '/pages/help/plans.html'),
 }
 for p in sorted(glob.glob('src/pages/feature-*.njk')):
     s = p.split('/')[-1][:-4]

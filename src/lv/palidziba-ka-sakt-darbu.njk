@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/lv/palidziba-ka-sakt-darbu/index.html",
+  "seo": {
+    "title": "Palīdzība: darba sākšana | Quickler",
+    "description": "Kā reģistrēties Quickler, nosaukt uzņēmumu, izveidot pirmo Check, pievienot cilvēku un saņemt pirmo atskaiti.",
+    "canonical": "https://quickler.co/lv/palidziba-ka-sakt-darbu/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Palīdzība: darba sākšana | Quickler",
+    "twitterDescription": "Kā reģistrēties Quickler, nosaukt uzņēmumu, izveidot pirmo Check, pievienot cilvēku un saņemt pirmo atskaiti.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "lv",
+    "jsonld": "",
+    "ogLocale": "lv_LV",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Kā reģistrēties", "Quickler ceļvedis", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("No reģistrācijas līdz pirmajai atskaitei", "Izmēģiniet savā nākamajā apgaitā. Komanda var pievienoties vēlāk.") }}
+
+{{ todo([
+  { html: 'Reģistrējieties ar savu mobilā tālruņa numuru vietnē <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler jums raksta WhatsApp. Pēc tam pievienojiet e-pastu un paroli, kas ir vismaz 10 rakstzīmju gara.' },
+  { html: 'Nosauciet uzņēmumu. Iestatiet tirdzniecības nosaukumu. Tas parādās katrā atskaitē.' },
+  { html: 'Izveidojiet Check. Check ir jautājumu kopa un atskaite, ko tā rada. Sāciet ar 4 līdz 6 jautājumiem: darba atsauce, vieta, foto, Defekti, paraksts.' },
+  { html: 'Izmēģiniet savā tālrunī. Sadaļā Kontakti noklikšķiniet uz Pievienot un ievadiet savu vārdu un mobilā tālruņa numuru. WhatsApp saņemat sveicienu. Kad atbildat, nosūtiet Check sev. Veiciet apgaitu, sakiet done, un Quickler uzraksta tīmekļa atskaiti un nosūta to jums e-pastā.' }
+]) }}
+
+{{ answers([
+  { q: "Jūsu pirmā nedēļa", a: "Sāciet pamazām. Pēc tam augiet.", note: "1. diena: reģistrējieties, izveidojiet vienu Check, pievienojiet savu numuru.\n2. un 3. diena: palaidiet to nākamajā īstajā apgaitā. Izlabojiet jautājumus pēc PDF.\nKad tas patiks, pievienojiet komandu. Šis solis nav obligāts un var pagaidīt, cik vēlaties." },
+  { q: "Iestrēdzāt?", a: '<a href="/pages/help/#contact-form-section">Uzrakstiet mums</a> vai skatiet <a href="/pages/help/">visus ceļvežus</a>.' }
+]) }}
+</div>

@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/sl/pomoc-prvi-koraki/index.html",
+  "seo": {
+    "title": "Pomoč: prvi koraki | Quickler",
+    "description": "Kako se registrirati v Quicklerju, poimenovati podjetje, ustvariti prvi Check, dodati osebo in dobiti prvo poročilo.",
+    "canonical": "https://quickler.co/sl/pomoc-prvi-koraki/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Pomoč: prvi koraki | Quickler",
+    "twitterDescription": "Kako se registrirati v Quicklerju, poimenovati podjetje, ustvariti prvi Check, dodati osebo in dobiti prvo poročilo.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "sl",
+    "jsonld": "",
+    "ogLocale": "sl_SI",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Kako se registrirati", "Vodnik Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Od registracije do prvega poročila", "Preizkusite na svojem naslednjem obhodu. Ekipa lahko pride pozneje.") }}
+
+{{ todo([
+  { html: 'Registrirajte se s številko mobilnega telefona na <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler vam piše v WhatsApp. Nato dodajte e-pošto in geslo z vsaj 10 znaki.' },
+  { html: 'Poimenujte podjetje. Nastavite poslovno ime. Prikaže se na vsakem poročilu.' },
+  { html: 'Ustvarite Check. Check je nabor vprašanj in poročilo, ki iz njih nastane. Začnite s 4 do 6 vprašanji: oznaka dela, kraj, fotografije, Pomanjkljivosti, podpis.' },
+  { html: 'Preizkusite na svojem telefonu. Pri Stikih kliknite Dodaj in vnesite svoje ime ter številko mobilnega telefona. V WhatsApp dobite pozdrav. Ko odgovorite, si pošljite Check. Obhodite objekt, recite done, Quickler pa napiše spletno poročilo in vam ga pošlje po e-pošti.' }
+]) }}
+
+{{ answers([
+  { q: "Vaš prvi teden", a: "Začnite z majhnim. Nato rastite.", note: "1. dan: registrirajte se, ustvarite en Check, dodajte svojo številko.\n2. in 3. dan: zaženite ga na naslednjem pravem obhodu. Popravite vprašanja glede na PDF.\nKo vam bo všeč, dodajte ekipo. Ta korak ni obvezen in lahko počaka, kolikor želite." },
+  { q: "Se zatika?", a: '<a href="/pages/help/#contact-form-section">Pišite nam</a> ali si oglejte <a href="/pages/help/">vse vodnike</a>.' }
+]) }}
+</div>

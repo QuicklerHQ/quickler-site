@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/sv/kom-igang-med-quickler/index.html",
+  "seo": {
+    "title": "Hjälp: Kom igång | Quickler",
+    "description": "Så registrerar du dig för Quickler, namnger ditt företag, bygger din första Check, lägger till en person och får din första rapport.",
+    "canonical": "https://quickler.co/sv/kom-igang-med-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Hjälp: Kom igång | Quickler",
+    "twitterDescription": "Så registrerar du dig för Quickler, namnger ditt företag, bygger din första Check, lägger till en person och får din första rapport.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "sv",
+    "jsonld": "",
+    "ogLocale": "sv_SE",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Så registrerar du dig", "Quickler-guide", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Från registrering till första rapporten", "Testa på din egen nästa runda. Teamet kan komma senare.") }}
+
+{{ todo([
+  { html: 'Registrera dig med ditt mobilnummer på <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler skickar ett meddelande till det i WhatsApp. Lägg sedan till din e-postadress och ett lösenord på minst 10 tecken.' },
+  { html: 'Namnge ditt företag. Ange ditt firmanamn. Det står på varje rapport.' },
+  { html: 'Bygg en Check. En Check är en uppsättning frågor och rapporten de ger. Börja med 4 till 6 frågor: jobbreferens, plats, foton, Brister, signering.' },
+  { html: 'Testa på din egen telefon. Klicka på Lägg till under Kontakter och ange ditt eget namn och mobilnummer. Du får en hälsning i WhatsApp. När du svarar skickar du Checken till dig själv. Gå runt, säg done, så skriver Quickler en webbrapport och mejlar den till dig.' }
+]) }}
+
+{{ answers([
+  { q: "Din första vecka", a: "Börja smått. Bygg sedan ut.", note: "Dag 1: registrera dig, bygg en Check, lägg till ditt eget nummer.\nDag 2 och 3: kör den på din nästa riktiga runda. Justera frågorna utifrån PDF:en.\nNär du gillar den lägger du till ditt team. Det steget är valfritt och kan vänta hur länge du vill." },
+  { q: "Kör du fast?", a: '<a href="/pages/help/#contact-form-section">Skriv till oss</a> eller se <a href="/pages/help/">alla guider</a>.' }
+]) }}
+</div>

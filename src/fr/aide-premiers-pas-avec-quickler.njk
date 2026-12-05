@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/fr/aide-premiers-pas-avec-quickler/index.html",
+  "seo": {
+    "title": "Aide : premiers pas | Quickler",
+    "description": "Comment s'inscrire à Quickler, nommer votre entreprise, créer votre premier Check, ajouter une personne et obtenir votre premier rapport.",
+    "canonical": "https://quickler.co/fr/aide-premiers-pas-avec-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Aide : premiers pas | Quickler",
+    "twitterDescription": "Comment s'inscrire à Quickler, nommer votre entreprise, créer votre premier Check, ajouter une personne et obtenir votre premier rapport.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "fr",
+    "jsonld": "",
+    "ogLocale": "fr_FR",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Comment s’inscrire", "Guide Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("De l’inscription au premier rapport", "Essayez-le lors de votre prochain tour. Votre équipe viendra plus tard.") }}
+
+{{ todo([
+  { html: 'Inscrivez-vous avec votre numéro de mobile sur <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler vous écrit sur WhatsApp. Ajoutez ensuite votre e-mail et un mot de passe d’au moins 10 caractères.' },
+  { html: 'Nommez votre entreprise. Indiquez votre nom commercial. Il figure sur chaque rapport.' },
+  { html: 'Créez un Check. Un Check est un ensemble de questions et le rapport qu’elles produisent. Commencez par 4 à 6 questions : référence du chantier, lieu, photos, Défauts, signature.' },
+  { html: 'Essayez-le sur votre propre téléphone. Cliquez sur Ajouter dans Contacts et saisissez votre nom et votre numéro de mobile. Vous recevez un message de bienvenue dans WhatsApp. Quand vous répondez, envoyez-vous le Check. Faites votre tour, dites done, et Quickler rédige un rapport web et vous l’envoie par e-mail.' }
+]) }}
+
+{{ answers([
+  { q: "Votre première semaine", a: "Commencez petit. Puis développez.", note: "Jour 1 : inscrivez-vous, créez un Check, ajoutez votre propre numéro.\nJours 2 et 3 : utilisez-le lors de votre prochain vrai tour. Corrigez les questions à partir du PDF.\nQuand il vous convient, ajoutez votre équipe. Cette étape est facultative et peut attendre aussi longtemps que vous voulez." },
+  { q: "Bloqué ?", a: '<a href="/pages/help/#contact-form-section">Écrivez-nous</a>, ou consultez <a href="/pages/help/">tous les guides</a>.' }
+]) }}
+</div>

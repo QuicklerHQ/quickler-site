@@ -1,0 +1,42 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/et/abi-quickleriga-alustamine/index.html",
+  "seo": {
+    "title": "Abi: alustamine | Quickler",
+    "description": "Kuidas Quicklerisse registreeruda, oma firmale nimi panna, esimene Check luua, inimene lisada ja esimene aruanne saada.",
+    "canonical": "https://quickler.co/et/abi-quickleriga-alustamine/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Abi: alustamine | Quickler",
+    "twitterDescription": "Kuidas Quicklerisse registreeruda, oma firmale nimi panna, esimene Check luua, inimene lisada ja esimene aruanne saada.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "et",
+    "jsonld": "",
+    "ogLocale": "et_EE",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Kuidas registreeruda", "Quickleri juhend", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Registreerumisest esimese aruandeni", "Proovige oma järgmisel ringkäigul. Meeskond saab liituda hiljem.") }}
+
+{{ todo([
+  { html: 'Registreeruge oma mobiilinumbriga aadressil <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler kirjutab sellele WhatsAppis. Seejärel lisage oma e-post ja vähemalt 10 tähemärgi pikkune parool.' },
+  { html: 'Pange oma firmale nimi. Määrake ärinimi. See jõuab igale aruandele.' },
+  { html: 'Looge Check. Check on küsimuste kogum ja aruanne, mille need annavad. Alustage 4 kuni 6 küsimusega: töö viide, koht, fotod, Puudused, allkiri.' },
+  { html: 'Proovige oma telefonis. Vajutage jaotises Kontaktid nuppu Lisa ning sisestage oma nimi ja mobiilinumber. Saate WhatsAppis tervituse. Kui vastate, saatke endale Check. Käige ringi, öelge „done“ ning Quickler koostab veebiaruande ja saadab selle teile e-postiga.' }
+]) }}
+
+{{ answers([
+  { q: "Teie esimene nädal", a: "Alustage väikeselt. Siis kasvage.", note: "1. päev: registreeruge, looge üks Check, lisage oma number.\n2. ja 3. päev: kasutage seda oma järgmisel päris ringkäigul. Parandage küsimusi PDF-i põhjal.\nKui see teile meeldib, lisage meeskond. See samm on valikuline ja võib oodata nii kaua, kui soovite." },
+  { q: "Hätta jäänud?", a: '<a href="/pages/help/#contact-form-section">Kirjutage meile</a> või vaadake <a href="/pages/help/">kõiki juhendeid</a>.' }
+]) }}
+</div>
+

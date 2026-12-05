@@ -32,5 +32,11 @@
  "feature-your-own-format": "jusu-pacio-ataskaitos-formatas",
  "contact": "kontaktai-ir-palaikymas",
  "support": "palaikymas",
- "security": "sauga-ir-duomenys"
+ "security": "sauga-ir-duomenys",
+ "help-getting-started": "pagalba-darbo-pradzia",
+ "help-troubleshooting": "pagalba-problemu-sprendimas",
+ "help-workflows": "pagalba-kaip-veikia-check",
+ "help-engineers": "pagalba-zmoniu-pridejimas",
+ "help-team": "pagalba-komandos-vaidmenys-ir-kvietimai",
+ "help-plans": "pagalba-planai-ir-saskaitos"
 }

@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/hu/elso-lepesek-a-quicklerrel/index.html",
+  "seo": {
+    "title": "Súgó: Első lépések | Quickler",
+    "description": "Hogyan regisztráljon a Quicklerre, nevezze el a cégét, hozza létre az első Checket, adjon hozzá egy személyt, és kapja meg az első jelentését.",
+    "canonical": "https://quickler.co/hu/elso-lepesek-a-quicklerrel/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Súgó: Első lépések | Quickler",
+    "twitterDescription": "Hogyan regisztráljon a Quicklerre, nevezze el a cégét, hozza létre az első Checket, adjon hozzá egy személyt, és kapja meg az első jelentését.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "hu",
+    "jsonld": "",
+    "ogLocale": "hu_HU",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Hogyan regisztráljon", "Quickler útmutató", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("A regisztrációtól az első jelentésig", "Próbálja ki a saját következő bejárásán. A csapata később is jöhet.") }}
+
+{{ todo([
+  { html: 'Regisztráljon a mobilszámával az <a href="https://app.quickler.co/signup">app.quickler.co/signup</a> oldalon. A Quickler üzenetet küld rá WhatsAppon. Ezután adja meg az e-mail-címét és egy legalább 10 karakteres jelszót.' },
+  { html: 'Nevezze el a cégét. Adja meg a cégnevét. Ez minden jelentésen szerepel.' },
+  { html: 'Hozzon létre egy Checket. A Check kérdések sora és az ezekből készülő jelentés. Kezdje 4-6 kérdéssel: munkaszám, hely, fotók, Hibák, aláírás.' },
+  { html: 'Próbálja ki a saját telefonján. Kattintson a Kapcsolatok oldalon a Hozzáadás gombra, és adja meg a saját nevét és mobilszámát. WhatsAppon üdvözlést kap. Amikor válaszol, küldje el magának a Checket. Járja végig a helyszínt, mondja ki, hogy done, és a Quickler webes jelentést ír, majd e-mailben elküldi Önnek.' }
+]) }}
+
+{{ answers([
+  { q: "Az első hete", a: "Kezdje kicsiben. Aztán bővítsen.", note: "1. nap: regisztráljon, hozzon létre egy Checket, adja hozzá a saját számát.\n2. és 3. nap: futtassa a következő igazi bejáráson. A PDF alapján javítsa a kérdéseket.\nHa tetszik, adja hozzá a csapatát. Ez a lépés nem kötelező, és bármeddig várhat." },
+  { q: "Elakadt?", a: '<a href="/pages/help/#contact-form-section">Írjon nekünk</a>, vagy nézze meg az <a href="/pages/help/">összes útmutatót</a>.' }
+]) }}
+</div>

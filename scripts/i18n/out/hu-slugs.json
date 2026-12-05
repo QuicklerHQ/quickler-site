@@ -32,5 +32,11 @@
  "feature-your-own-format": "sajat-jelentesformatum",
  "contact": "kapcsolat-es-tamogatas",
  "support": "tamogatas",
- "security": "biztonsag-es-adatok"
+ "security": "biztonsag-es-adatok",
+ "help-getting-started": "elso-lepesek-a-quicklerrel",
+ "help-troubleshooting": "quickler-hibaelharitas",
+ "help-workflows": "hogyan-mukodnek-a-checkek",
+ "help-engineers": "emberek-hozzaadasa-a-quicklerhez",
+ "help-team": "csapat-szerepkorok-es-meghivok",
+ "help-plans": "csomagok-es-szamlazas-quickler"
 }

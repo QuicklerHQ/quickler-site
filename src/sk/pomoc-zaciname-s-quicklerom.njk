@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/sk/pomoc-zaciname-s-quicklerom/index.html",
+  "seo": {
+    "title": "Pomoc: Začíname | Quickler",
+    "description": "Ako sa zaregistrovať v Quickleri, pomenovať firmu, vytvoriť prvý Check, pridať osobu a získať prvú správu.",
+    "canonical": "https://quickler.co/sk/pomoc-zaciname-s-quicklerom/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Pomoc: Začíname | Quickler",
+    "twitterDescription": "Ako sa zaregistrovať v Quickleri, pomenovať firmu, vytvoriť prvý Check, pridať osobu a získať prvú správu.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "sk",
+    "jsonld": "",
+    "ogLocale": "sk_SK",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Ako sa zaregistrovať", "Príručka Quickler", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Od registrácie po prvú správu", "Vyskúšajte to na svojej najbližšej obchôdzke. Tím môže pribudnúť neskôr.") }}
+
+{{ todo([
+  { html: 'Zaregistrujte sa mobilným číslom na <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler naň napíše vo WhatsAppe. Potom pridajte svoj e-mail a heslo s aspoň 10 znakmi.' },
+  { html: 'Pomenujte svoju firmu. Nastavte obchodný názov. Objaví sa na každej správe.' },
+  { html: 'Vytvorte Check. Check je súbor otázok a správa, ktorá z nich vznikne. Začnite so 4 až 6 otázkami: referencia zákazky, miesto, fotky, Nedostatky, podpis.' },
+  { html: 'Vyskúšajte to na vlastnom telefóne. Kliknite na Pridať v Kontaktoch a zadajte svoje meno a mobilné číslo. Dostanete pozdrav vo WhatsAppe. Keď odpoviete, pošlete si Check. Prejdite obchôdzku, povedzte done a Quickler napíše webovú správu a pošle vám ju e-mailom.' }
+]) }}
+
+{{ answers([
+  { q: "Váš prvý týždeň", a: "Začnite v malom. Potom rastite.", note: "1. deň: zaregistrujte sa, vytvorte jeden Check, pridajte svoje číslo.\n2. a 3. deň: spustite ho na najbližšej skutočnej obchôdzke. Podľa PDF opravte otázky.\nKeď sa vám zapáči, pridajte svoj tím. Tento krok je voliteľný a môže počkať, ako dlho chcete." },
+  { q: "Nedarí sa vám?", a: '<a href="/pages/help/#contact-form-section">Napíšte nám</a> alebo si pozrite <a href="/pages/help/">všetky príručky</a>.' }
+]) }}
+</div>

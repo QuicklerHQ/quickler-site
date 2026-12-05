@@ -1,0 +1,41 @@
+---json
+{
+  "layout": "layouts/record.njk",
+  "permalink": "/nl/hulp-aan-de-slag-met-quickler/index.html",
+  "seo": {
+    "title": "Hulp: Aan de slag | Quickler",
+    "description": "Aanmelden bij Quickler, uw bedrijf een naam geven, uw eerste Check bouwen, een persoon toevoegen en uw eerste rapport krijgen.",
+    "canonical": "https://quickler.co/nl/hulp-aan-de-slag-met-quickler/",
+    "hasAuthor": true,
+    "hasTwitterDesc": true,
+    "hasTwitter": true,
+    "hasOg": true,
+    "twitterTitle": "Hulp: Aan de slag | Quickler",
+    "twitterDescription": "Aanmelden bij Quickler, uw bedrijf een naam geven, uw eerste Check bouwen, een persoon toevoegen en uw eerste rapport krijgen.",
+    "ogType": "article",
+    "hasMetaTitle": false,
+    "lang": "nl",
+    "jsonld": "",
+    "ogLocale": "nl_NL",
+    "keywords": ""
+  }
+}
+---
+{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{{ head("Zo meldt u zich aan", "Quickler-gids", "", "Quickler") }}
+
+<div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
+{{ titleCard("Van aanmelden tot uw eerste rapport", "Probeer het op uw eigen ronde. Uw team kan later volgen.") }}
+
+{{ todo([
+  { html: 'Meld u aan met uw mobiele nummer op <a href="https://app.quickler.co/signup">app.quickler.co/signup</a>. Quickler stuurt u daar een bericht op WhatsApp. Voeg daarna uw e-mailadres toe en een wachtwoord van minstens 10 tekens.' },
+  { html: 'Geef uw bedrijf een naam. Stel uw handelsnaam in. Die staat op elk rapport.' },
+  { html: 'Bouw een Check. Een Check is een reeks vragen en het rapport dat daaruit komt. Begin met 4 tot 6 vragen: werkreferentie, plaats, foto’s, Gebreken, handtekening.' },
+  { html: 'Probeer het op uw eigen telefoon. Klik op Toevoegen bij Contacten en vul uw eigen naam en mobiele nummer in. U krijgt een hallo in WhatsApp. Als u antwoordt, stuurt u uzelf de Check. Loop uw ronde, zeg done, en Quickler schrijft een webrapport en mailt het naar u.' }
+]) }}
+
+{{ answers([
+  { q: "Uw eerste week", a: "Begin klein. Groei dan door.", note: "Dag 1: aanmelden, één Check bouwen, uw eigen nummer toevoegen.\nDag 2 en 3: gebruik hem op uw volgende echte ronde. Verbeter de vragen aan de hand van de PDF.\nAls u tevreden bent, voegt u uw team toe. Die stap is optioneel en kan zo lang wachten als u wilt." },
+  { q: "Komt u er niet uit?", a: '<a href="/pages/help/#contact-form-section">Stuur ons een bericht</a>, of bekijk <a href="/pages/help/">alle handleidingen</a>.' }
+]) }}
+</div>

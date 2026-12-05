@@ -32,5 +32,11 @@
  "feature-your-own-format": "vasa-lastna-oblika-porocila",
  "contact": "stik-in-podpora",
  "support": "podpora",
- "security": "varnost-in-podatki"
+ "security": "varnost-in-podatki",
+ "help-getting-started": "pomoc-prvi-koraki",
+ "help-troubleshooting": "pomoc-odpravljanje-tezav",
+ "help-workflows": "pomoc-kako-delujejo-checki",
+ "help-engineers": "pomoc-dodajanje-oseb",
+ "help-team": "pomoc-vloge-in-vabila-ekipe",
+ "help-plans": "pomoc-nacrti-in-obracun"
 }

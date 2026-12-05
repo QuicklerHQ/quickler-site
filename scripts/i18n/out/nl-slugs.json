@@ -32,5 +32,11 @@
  "feature-your-own-format": "uw-eigen-rapportformaat-ingevuld-vanuit-whatsapp",
  "contact": "contact-en-ondersteuning",
  "support": "quickler-ondersteuning",
- "security": "beveiliging-en-gegevens"
+ "security": "beveiliging-en-gegevens",
+ "help-getting-started": "hulp-aan-de-slag-met-quickler",
+ "help-troubleshooting": "hulp-problemen-oplossen-in-quickler",
+ "help-workflows": "zo-werken-checks-in-quickler",
+ "help-engineers": "mensen-toevoegen-aan-quickler",
+ "help-team": "teamrollen-en-uitnodigingen",
+ "help-plans": "abonnementen-en-facturering-quickler"
 }

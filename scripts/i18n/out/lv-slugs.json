@@ -32,5 +32,11 @@
  "feature-your-own-format": "jusu-pasu-atskaites-formats-no-whatsapp",
  "contact": "kontakti-un-atbalsts",
  "support": "atbalsts",
- "security": "drosiba-un-dati"
+ "security": "drosiba-un-dati",
+ "help-getting-started": "palidziba-ka-sakt-darbu",
+ "help-troubleshooting": "palidziba-problemu-noversana",
+ "help-workflows": "palidziba-ka-darbojas-check",
+ "help-engineers": "palidziba-ka-pievienot-cilvekus",
+ "help-team": "palidziba-komandas-lomas-un-uzaicinajumi",
+ "help-plans": "palidziba-plani-un-norekini"
 }
