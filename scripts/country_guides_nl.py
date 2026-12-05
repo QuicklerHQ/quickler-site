@@ -12,6 +12,7 @@ KVK = a('https://www.kvk.nl/veilig-zakendoen/verplichte-rie-beschermt-je-werknem
 KVK2 = a('https://www.kvk.nl/personeel/risico-inventarisatie-evaluatie-breng-je-arbeidsrisicos-in-kaart', 'KvK, arbeidsrisico\'s in kaart brengen')
 ARBO = a('https://www.arboportaal.nl/onderwerpen/arbowet--en--regelgeving/risico-inventarisatie---evaluatie', 'Arboportaal, RI&E')
 RIJK = a('https://www.rijksoverheid.nl/onderwerpen/arbeidsomstandigheden/vraag-en-antwoord/risico-inventarisatie-en-evaluatie-ondernemer', 'Rijksoverheid, vraag en antwoord RI&E')
+BEL = a('https://wetten.overheid.nl/BWBR0032326/2025-02-11', 'Beleidsregel boeteoplegging arbeidsomstandighedenwetgeving')
 SC19 = a('https://zoek.officielebekendmakingen.nl/stcrt-2019-40497.html', 'Staatscourant 2019, 40497')
 SC22 = a('https://zoek.officielebekendmakingen.nl/stcrt-2022-3848.html', 'Staatscourant 2022, 3848')
 VCA = a('https://ondernemersplein.overheid.nl/vca-certificaat-voor-veilig-werken/', 'Ondernemersplein, VCA-certificaat')
@@ -19,7 +20,7 @@ VCA = a('https://ondernemersplein.overheid.nl/vca-certificaat-voor-veilig-werken
 NL = dict(
  slug='rie-risico-inventarisatie-en-evaluatie', locale='nl_NL', htmllang='nl', home='/nl/',
  homeLabel='Terug naar de startpagina van Quickler', tg='/nl/', tgLabel='WhatsApp of Telegram',
- day='Bijgewerkt op 4 december 2026', eyebrow='Gids · Arbo', inshort='Kort samengevat', guide='De volledige gids',
+ day='Bijgewerkt op 5 december 2026', modified='2026-12-05', eyebrow='Gids · Arbo', inshort='Kort samengevat', guide='De volledige gids',
  faqlabel='Veelgestelde vragen', ledeQ='Het antwoord', introQ='Over deze pagina', takeQ='Te doen',
  title='RI&E: de complete gids voor kleine werkgevers (Arbowet) | Quickler',
  desc='Wie een RI&E moet hebben, wat erin hoort, het plan van aanpak, toetsing en de vrijstelling, bijwerken, wat de Arbeidsinspectie wil zien en wat een boete betekent. Met bronnen en 26 veelgestelde vragen.',
@@ -133,16 +134,24 @@ NL = dict(
     '<strong>Waarschuwen of beboeten.</strong> Ondernemersplein: zijn de RI&E of het plan van aanpak niet goed, dan kan de inspectie waarschuwen, verbetering eisen of een boete opleggen. Heeft u helemaal geen RI&E of plan van aanpak, dan kan de inspectie direct een boete geven.']),
     p('Een bruikbare map voor een bezoek: de RI&E, het plan van aanpak met termijnen en status, het bewijs van toetsing of van het erkende instrument (naam, versie, datum), de aanwijzing van de preventiemedewerker en het bewijs dat medewerkers de RI&E kunnen inzien.',
       'Bronnen: ' + RIJK + '; ' + RIE + '; ' + OP + '.')),
-  ('Boetes volgens het officiële beleid', p('De Arbeidsinspectie legt boetes op volgens de Beleidsregel boeteoplegging arbeidsomstandighedenwetgeving. Dit staat in de officiële Staatscourant-teksten die wij lazen:'),
-    ul(['<strong>Geen (schriftelijke) RI&E hebben</strong> (artikel 5 Arbowet) is een overtreding met directe boete (ODB). In de tekst van 2022: "Het niet hebben van een RI&E is een ODB met boetenormbedrag categorie 5." De wijziging van 2019 verhoogde de boete van categorie 4 naar categorie 5.',
-      '<strong>Geen plan van aanpak</strong> (artikel 5, derde lid): het boetenormbedrag ging in 2019 twee categorieën omhoog.',
+  ('Boetes volgens het officiële beleid', p('De Arbeidsinspectie legt boetes op volgens de ' + BEL + ' (versie van 11 februari 2025, artikel 1 en de tarieflijst) en artikel 34 van de Arbowet. Het type overtreding bepaalt of u direct een boete krijgt: bij een <strong>ODB</strong> (overtreding met directe boete) of een <strong>ZO</strong> (zware overtreding) volgt direct een boete, bij een <strong>OO</strong> (overige overtreding) eerst een waarschuwing of eis tot naleving en pas een boete als het opnieuw wordt geconstateerd.'),
+    ul(['<strong>Geen RI&E</strong> (Arbowet artikel 5, lid 1): categorie 5, ODB. Het normbedrag is 4.500 euro en u krijgt direct een boete.',
+      '<strong>Geen stoffendeel in de RI&E, of niet vastgesteld aan welke stoffen uw mensen worden blootgesteld</strong> (Arbobesluit artikel 4.2, lid 1 tot en met 5): categorie 5, 4.500 euro, direct een boete.',
+      '<strong>Geen plan van aanpak</strong> (artikel 5, derde lid): in de toelichting bij de wijziging van 2019 ging het normbedrag twee categorieën omhoog, van 750 naar 3.000 euro (categorie 4). Het huidige bedrag in de tarieflijst hebben wij niet zelf kunnen nalezen; controleer dat in de tarieflijst bij de Beleidsregel.',
       '<strong>Geen RI&E en geen plan van aanpak</strong> telt als één overtreding: het niet beschikken over een RI&E.',
-      '<strong>Tekortkomingen in een bestaande RI&E of plan van aanpak:</strong> eerst een waarschuwing of eis, daarna pas een boete.',
-      '<strong>Geen "stoffendeel" van de RI&E</strong> (artikel 4.2 Arbobesluit): in 2022 gekwalificeerd als ODB met categorie 5. Daarvoor werd eerst gewaarschuwd (categorie 4).']),
-    p('Uitleg van de termen uit de beleidsregel van 2022: bij een OO moet eerst een waarschuwing of eis worden gegeven en kan pas bij een volgende overtreding een bestuurlijke boete worden opgelegd. Bij een ODB kan direct beboet worden.',
+      '<strong>Tekortkomingen in een bestaande RI&E of plan van aanpak:</strong> eerst een waarschuwing of eis, daarna pas een boete.']),
+    p('<strong>Kleinere bedrijven betalen een deel</strong> (Beleidsregel, artikel 1, lid 8). De normbedragen gelden voor bedrijven met 500 of meer werknemers. Kleinere bedrijven betalen een percentage:'),
+    ul(['minder dan 5 werknemers: 10 procent (een ontbrekende RI&E: 450 euro)',
+      '5 tot en met 9 werknemers: 20 procent (900 euro)',
+      '10 tot en met 39 werknemers: 30 procent (1.350 euro)',
+      '40 tot en met 99 werknemers: 50 procent (2.250 euro)',
+      '100 tot en met 249 werknemers: 60 procent (2.700 euro)',
+      '250 tot en met 499 werknemers: 80 procent (3.600 euro)']),
+    p('Het aantal werknemers is dat van de hele juridische eenheid, ook als de overtreding op één locatie of in één filiaal is gevonden (lid 9). De bedragen hierboven zijn het normbedrag voor een ontbrekende RI&E (4.500 euro) maal het percentage, voor eventuele verhogingen en verlagingen.',
+      '<strong>Hoger of lager.</strong> Een ZO wordt vermenigvuldigd met twee (lid 10, onder e). Een ontbrekende RI&E is zelf een ODB en geen ZO, dus die verdubbeling geldt alleen voor een overtreding die in de tarieflijst als ZO staat. Voor een overtreding die de directe aanleiding was voor een arbeidsongeval gelden andere factoren (lid 10) en zij telt als ODB. Kunt u aantonen dat u de overtreding probeerde te voorkomen, dan gaat er 25 procent af per onderdeel (lid 11); snelle, passende maatregelen daarna geven 12,5 procent korting (lid 12).',
+      '<strong>Herhaling en ernstige overtredingen tellen dubbel</strong> (Arbowet artikel 34). Was er binnen vijf jaar al een onherroepelijke boete voor dezelfde of een soortgelijke overtreding, dan gaat de boete 100 procent omhoog. Dat wordt 200 procent als beide overtredingen als ernstig zijn aangewezen, of als er binnen vijf jaar al twee eerdere onherroepelijke boetes waren. Bij aangewezen ernstige overtredingen is de termijn tien jaar in plaats van vijf.',
       'KvK noemt daarnaast dat verzekeraars minder of geen dekking kunnen bieden als u geen RI&E heeft of u zich er niet aan houdt.',
-      '<strong>Het eurobedrag.</strong> Een actueel bedrag voor uw bedrijf noemen wij hier niet, omdat wij de geldende tarieflijst niet konden bevestigen. Vraag het na bij de Nederlandse Arbeidsinspectie of lees de geconsolideerde Beleidsregel boeteoplegging arbeidsomstandighedenwetgeving op wetten.overheid.nl.',
-      'Bronnen: ' + SC22 + '; ' + SC19 + '; ' + KVK + '.')),
+      'Bronnen: ' + BEL + '; ' + a('https://wetten.overheid.nl/jci1.3:c:BWBR0010346&artikel=34', 'Arbowet, artikel 34') + '; ' + SC22 + '; ' + SC19 + '; ' + KVK + '.')),
   ('Veelgemaakte fouten', ol([
     '<strong>Geen RI&E hebben.</strong> Direct beboetbaar.',
     '<strong>Wel een RI&E, maar geen plan van aanpak.</strong> Het plan is een verplicht onderdeel.',
@@ -186,8 +195,8 @@ NL = dict(
   ('Moet ik de RI&E aan mijn personeel laten zien?', 'Ja. Iedere werknemer moet er kennis van kunnen nemen (artikel 5, lid 6), en ze moeten weten hoe ze een preventiemedewerker of arbodeskundige kunnen bereiken (Ondernemersplein).'),
   ('Moet ik een preventiemedewerker aanwijzen?', 'De wet spreekt van deskundige werknemers (artikel 13). Bij maximaal 25 werknemers mag de werkgever of directeur de taken zelf uitvoeren, als die persoon voldoende deskundig is (artikel 13, lid 10).'),
   ('Wat vraagt de Arbeidsinspectie bij een bezoek?', 'De RI&E en het plan van aanpak (Rijksoverheid, rie.nl). In sectoronderzoeken ook het basiscontract, en de inspectie keek of de RI&E getoetst was en of het plan realistische termijnen heeft.'),
-  ('Kan ik direct een boete krijgen als ik geen RI&E heb?', 'Ja. Het ontbreken van een RI&E is een overtreding met directe boete, met boetenormbedrag categorie 5 (Staatscourant 2022, 3848).'),
-  ('Hoe hoog is die boete?', 'Dat bedrag noemen wij niet, omdat wij de geldende tarieflijst niet konden bevestigen. Het boetenormbedrag is categorie 5. Vraag het bedrag voor uw situatie na bij de Nederlandse Arbeidsinspectie.'),
+  ('Kan ik direct een boete krijgen als ik geen RI&E heb?', 'Ja. Het ontbreken van een RI&E is een overtreding met directe boete, met boetenormbedrag categorie 5, 4.500 euro voor 500 of meer werknemers (Beleidsregel, tarieflijst; Staatscourant 2022, 3848).'),
+  ('Hoe hoog is die boete?', 'Het normbedrag voor een ontbrekende RI&E is 4.500 euro (categorie 5) voor bedrijven met 500 of meer werknemers. Kleinere bedrijven betalen een percentage (Beleidsregel, artikel 1, lid 8): minder dan 5 werknemers 10 procent (450 euro), 5 tot en met 9 20 procent (900 euro), 10 tot en met 39 30 procent (1.350 euro), 40 tot en met 99 50 procent, 100 tot en met 249 60 procent, 250 tot en met 499 80 procent. Een herhaling binnen vijf jaar na een onherroepelijke boete kost 100 procent extra, bij ernstige overtredingen of herhaald 200 procent (Arbowet artikel 34).'),
   ('Krijg ik eerst een waarschuwing?', 'Alleen bij tekortkomingen in een bestaande RI&E of plan van aanpak. Heeft u helemaal geen RI&E, dan kan direct een boete volgen (Staatscourant 2019, 40497; Ondernemersplein).'),
   ('Wat als ik werknemers inhuur via een uitzendbureau?', 'Stuur een kopie van uw RI&E naar het bedrijf dat de werknemers aan u uitleent (Ondernemersplein; artikel 5, lid 5).'),
   ('Moet ik de RI&E ook met de OR of PVT bespreken?', 'Ja, als u een OR of PVT heeft: overleg over het arbeidsomstandighedenbeleid (artikel 12, lid 2) en een kopie van het toetsadvies (artikel 14, lid 3). Heeft u minder dan 10 werknemers en geen OR of PVT, dan overlegt u met de betrokken werknemers (artikel 12, lid 3).'),
