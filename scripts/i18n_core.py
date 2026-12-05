@@ -30,7 +30,16 @@ for p in sorted(glob.glob('src/pages/feature-*.njk')):
     PAGES[s] = (p, '/pages/' + s + '.html')
 LANGS = ['es', 'it', 'pt', 'fr', 'de', 'nl', 'pl', 'ro', 'cs', 'sv', 'el', 'hu', 'da', 'fi', 'sk', 'bg', 'hr', 'lt', 'lv', 'sl', 'et', 'mt', 'ga']
 BIG = ['es', 'it', 'pt', 'fr', 'de', 'nl']
-def sid(s): return hashlib.sha1(s.encode()).hexdigest()[:8]
+def _legacy_price(m):
+    """Keys were made when prices were typed as pounds (75 and 750). Price tokens are read back
+    to that English text only for hashing, so every saved translation key stays valid."""
+    v = {'month': 75, 'year': 750}[m.group(1)]
+    for op, n in re.findall(r'([*/])([0-9.]+)', m.group(2)): v = v * float(n) if op == '*' else v / float(n)
+    v = int(v) if v == int(v) else int(v * 100 + 0.5 + 1e-9) / 100
+    return '\u00a3%d' % v if v == int(v) else '\u00a3%.2f' % v
+def sid(s):
+    s = re.sub(r'\[\[price:(month|year)((?:[*/][0-9.]+)*)\]\]', _legacy_price, s)
+    return hashlib.sha1(s.encode()).hexdigest()[:8]
 def load(path):
     raw = open(path).read(); head, body = raw.split('\n---\n', 1)
     return json.loads(head[len('---json\n'):]), body
