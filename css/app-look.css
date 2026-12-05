@@ -19,7 +19,7 @@
 html, body { background: #ffffff !important; color: var(--app-ink); }
 
 /* Top bar: the app's white pill. */
-body nav[aria-label="Primary"] {
+body nav:is([aria-label="Primary"],.nav-primary) {
     position: sticky;
     top: max(10px, env(safe-area-inset-top, 0px));
     z-index: 100;
@@ -32,36 +32,36 @@ body nav[aria-label="Primary"] {
     border-radius: 999px;
     box-shadow: 0 2px 12px rgba(18, 41, 111, 0.08) !important;
 }
-body nav[aria-label="Primary"] .nav-name {
+body nav:is([aria-label="Primary"],.nav-primary) .nav-name {
     background: none !important; box-shadow: none !important;
     padding: 0 !important; border-radius: 0 !important; height: auto !important;
 }
-body nav[aria-label="Primary"] .nav-name img { height: 38px; width: auto; }
-body nav[aria-label="Primary"] .nav-menu a {
+body nav:is([aria-label="Primary"],.nav-primary) .nav-name img { height: 38px; width: auto; }
+body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a {
     color: var(--app-ink-soft) !important;
     font-size: 0.92rem; font-weight: 600;
     padding: 10px 12px; border-radius: 999px;
     background: none !important; text-shadow: none !important;
 }
-body nav[aria-label="Primary"] .nav-menu a:hover,
-body nav[aria-label="Primary"] .nav-menu a:focus-visible,
-body nav[aria-label="Primary"] .nav-menu a[aria-current="page"] {
+body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a:hover,
+body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a:focus-visible,
+body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a[aria-current="page"] {
     background: var(--app-tint) !important; color: var(--app-accent) !important;
 }
-body nav[aria-label="Primary"] .nav-menu a.nav-cta-pill {
+body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-cta-pill {
     background: var(--app-accent) !important; color: #ffffff !important;
     border: 1px solid var(--app-accent) !important; padding: 9px 18px;
     box-shadow: none !important;
 }
-body nav[aria-label="Primary"] .nav-menu a.nav-cta-pill:hover { background: var(--app-accent-hover) !important; }
-body nav[aria-label="Primary"] .nav-toggle {
+body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-cta-pill:hover { background: var(--app-accent-hover) !important; }
+body nav:is([aria-label="Primary"],.nav-primary) .nav-toggle {
     background: #ffffff !important; border: 1px solid var(--app-line-strong) !important;
 }
-body nav[aria-label="Primary"] .hamburger-line { background: var(--app-accent) !important; }
+body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: var(--app-accent) !important; }
 @media (max-width: 900px) {
-    body nav[aria-label="Primary"] { border-radius: 22px; padding: 10px 12px; }
-    body nav[aria-label="Primary"] .nav-name img { height: 28px; }
-    body nav[aria-label="Primary"].nav-open .nav-menu {
+    body nav:is([aria-label="Primary"],.nav-primary) { border-radius: 22px; padding: 10px 12px; }
+    body nav:is([aria-label="Primary"],.nav-primary) .nav-name img { height: 28px; }
+    body nav:is([aria-label="Primary"],.nav-primary).nav-open .nav-menu {
         background: #ffffff !important; border: 1px solid var(--app-line) !important;
         border-radius: 18px; box-shadow: 0 8px 32px rgba(18, 41, 111, 0.1) !important;
     }
@@ -162,7 +162,7 @@ body.page-story { height: auto !important; min-height: 100vh; overflow: visible 
 .story { height: auto !important; scroll-snap-align: none !important; scroll-snap-stop: normal !important; justify-content: flex-start !important; }
 .story .story-inner { max-height: none !important; overflow: visible !important; }
 [class*="scroll-arrow"], [class*="story-arrow"], .story-next, .scroll-cue { display: none !important; }
-body nav[aria-label="Primary"] { position: sticky !important; left: auto !important; right: auto !important; }
+body nav:is([aria-label="Primary"],.nav-primary) { position: sticky !important; left: auto !important; right: auto !important; }
 
 /* Split panels get the same card as every other panel; cards sit two to a row
    so the words have room. */
@@ -216,7 +216,7 @@ body nav[aria-label="Primary"] { position: sticky !important; left: auto !import
 /* Simpler, clearer, whiter (Philip 4 Nov 2026 23:07). No shadows anywhere,
    lighter lines, every line of text left-aligned. */
 .story-scroll, .story .story-inner, .story .story-article-inner, .story .story-split,
-.story .story-card, .story .story-step, body nav[aria-label="Primary"] { box-shadow: none !important; }
+.story .story-card, .story .story-step, body nav:is([aria-label="Primary"],.nav-primary) { box-shadow: none !important; }
 .story-scroll { border-color: rgba(24, 52, 132, 0.14) !important; }
 .story .story-inner, .story .story-article-inner, .story .story-split,
 .story .story-card, .story .story-step { border-color: rgba(24, 52, 132, 0.14) !important; }

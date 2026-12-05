@@ -1,6 +1,6 @@
 {%- set _lg = seo.lang or 'en' %}
 <a class="skip-link" href="#main-content">{{ "Skip to main content" | tr(_lg) | safe }}</a>
-<nav aria-label="{{ "Primary" | tr(_lg) | safe }}">
+<nav class="nav-primary" aria-label="{{ "Primary" | tr(_lg) | safe }}">
   <a href="{{ _lg | homeOf }}" class="nav-name">
     <img src="/assets/logos/quickler-logo.svg" alt="quickler" width="179" height="42">
   </a>
