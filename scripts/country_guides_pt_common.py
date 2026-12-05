@@ -44,6 +44,10 @@ GUIDES = {
  'movimentacao-manual-de-cargas': 'Movimentação manual de cargas: avaliação do risco, medidas e formação (Decreto-Lei n.º 330/93)',
  'registo-tempos-de-trabalho': 'Registo dos tempos de trabalho e isenção de horário (Código do Trabalho, art. 202.º)',
  'relatorio-unico': 'Relatório único: quem entrega, o que contém e prazo (Lei n.º 105/2009)',
+ 'agentes-quimicos-dl-24-2012': 'Agentes químicos no trabalho: avaliação e deveres do empregador (Decreto-Lei n.º 24/2012)',
+ 'coimas-laborais-contraordenacoes': 'Coimas laborais: contraordenações leves, graves e muito graves (Código do Trabalho)',
+ 'inspecao-periodica-veiculos': 'Inspeção periódica de veículos: prazos e obrigações (Decreto-Lei n.º 144/2012)',
+ 'elevadores-manutencao-inspecao': 'Elevadores: manutenção e inspeção periódica (Decreto-Lei n.º 320/2002)',
 }
 def gl(slug, label=None): return il(f'/pt/{slug}/', label or GUIDES[slug])
 
