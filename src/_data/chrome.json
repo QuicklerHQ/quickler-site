@@ -63,7 +63,8 @@
     "In short": "En bref",
     "At a glance": "En un coup d'œil",
     "The guide": "Le guide",
-    "More detail": "Plus de détails"
+    "More detail": "Plus de détails",
+    "Close menu": "Fermer le menu"
   },
   "de": {
     "Skip to main content": "Zum Hauptinhalt springen",
@@ -129,7 +130,8 @@
     "In short": "Kurz gesagt",
     "At a glance": "Auf einen Blick",
     "The guide": "Der Leitfaden",
-    "More detail": "Mehr Details"
+    "More detail": "Mehr Details",
+    "Close menu": "Menü schließen"
   },
   "it": {
     "Templates": "Modelli",
@@ -196,7 +198,8 @@
     "In short": "In breve",
     "At a glance": "A colpo d'occhio",
     "The guide": "La guida",
-    "More detail": "Più dettagli"
+    "More detail": "Più dettagli",
+    "Close menu": "Chiudi il menu"
   },
   "es": {
     "Templates": "Plantillas",
@@ -263,7 +266,8 @@
     "In short": "En resumen",
     "At a glance": "De un vistazo",
     "The guide": "La guía",
-    "More detail": "Más detalle"
+    "More detail": "Más detalle",
+    "Close menu": "Cerrar el menú"
   },
   "pt": {
     "Skip to main content": "Saltar para o conteúdo principal",
@@ -329,7 +333,8 @@
     "In short": "Em resumo",
     "At a glance": "Num relance",
     "The guide": "O guia",
-    "More detail": "Mais detalhes"
+    "More detail": "Mais detalhes",
+    "Close menu": "Fechar o menu"
   },
   "nl": {
     "Templates": "Sjablonen",
@@ -396,7 +401,8 @@
     "In short": "Kort gezegd",
     "At a glance": "In één oogopslag",
     "The guide": "De gids",
-    "More detail": "Meer details"
+    "More detail": "Meer details",
+    "Close menu": "Menu sluiten"
   },
   "pl": {
     "Skip to main content": "Przejdź do głównej treści",
@@ -462,7 +468,8 @@
     "In short": "W skrócie",
     "At a glance": "W pigułce",
     "The guide": "Przewodnik",
-    "More detail": "Więcej szczegółów"
+    "More detail": "Więcej szczegółów",
+    "Close menu": "Zamknij menu"
   },
   "ro": {
     "Skip to main content": "Treceți la conținutul principal",
@@ -528,7 +535,8 @@
     "In short": "Pe scurt",
     "At a glance": "Dintr-o privire",
     "The guide": "Ghidul",
-    "More detail": "Mai multe detalii"
+    "More detail": "Mai multe detalii",
+    "Close menu": "Închide meniul"
   },
   "cs": {
     "Skip to main content": "Přeskočit na hlavní obsah",
@@ -594,7 +602,8 @@
     "In short": "Ve zkratce",
     "At a glance": "Na první pohled",
     "The guide": "Průvodce",
-    "More detail": "Více podrobností"
+    "More detail": "Více podrobností",
+    "Close menu": "Zavřít nabídku"
   },
   "sv": {
     "Skip to main content": "Hoppa till huvudinnehållet",
@@ -660,7 +669,8 @@
     "In short": "Kort sagt",
     "At a glance": "I korthet",
     "The guide": "Guiden",
-    "More detail": "Mer information"
+    "More detail": "Mer information",
+    "Close menu": "Stäng menyn"
   },
   "el": {
     "Skip to main content": "Μετάβαση στο κύριο περιεχόμενο",
@@ -726,7 +736,8 @@
     "In short": "Εν συντομία",
     "At a glance": "Με μια ματιά",
     "The guide": "Ο οδηγός",
-    "More detail": "Περισσότερες λεπτομέρειες"
+    "More detail": "Περισσότερες λεπτομέρειες",
+    "Close menu": "Κλείσιμο μενού"
   },
   "hu": {
     "Skip to main content": "Ugrás a fő tartalomra",
@@ -792,7 +803,8 @@
     "In short": "Röviden",
     "At a glance": "Egy pillantásra",
     "The guide": "Az útmutató",
-    "More detail": "További részletek"
+    "More detail": "További részletek",
+    "Close menu": "Menü bezárása"
   },
   "da": {
     "Skip to main content": "Gå til hovedindholdet",
@@ -858,7 +870,8 @@
     "In short": "Kort sagt",
     "At a glance": "Med et blik",
     "The guide": "Guiden",
-    "More detail": "Flere detaljer"
+    "More detail": "Flere detaljer",
+    "Close menu": "Luk menuen"
   },
   "fi": {
     "Skip to main content": "Siirry pääsisältöön",
@@ -924,7 +937,8 @@
     "In short": "Lyhyesti",
     "At a glance": "Yhdellä silmäyksellä",
     "The guide": "Opas",
-    "More detail": "Lisätietoja"
+    "More detail": "Lisätietoja",
+    "Close menu": "Sulje valikko"
   },
   "sk": {
     "Skip to main content": "Preskočiť na hlavný obsah",
@@ -990,7 +1004,8 @@
     "In short": "V skratke",
     "At a glance": "Na prvý pohľad",
     "The guide": "Sprievodca",
-    "More detail": "Viac podrobností"
+    "More detail": "Viac podrobností",
+    "Close menu": "Zavrieť ponuku"
   },
   "lt": {
     "Skip to main content": "Pereiti prie pagrindinio turinio",
@@ -1056,7 +1071,8 @@
     "In short": "Trumpai",
     "At a glance": "Iš pirmo žvilgsnio",
     "The guide": "Vadovas",
-    "More detail": "Daugiau informacijos"
+    "More detail": "Daugiau informacijos",
+    "Close menu": "Uždaryti meniu"
   },
   "sl": {
     "Skip to main content": "Preskoči na glavno vsebino",
@@ -1122,7 +1138,8 @@
     "In short": "Na kratko",
     "At a glance": "Na prvi pogled",
     "The guide": "Vodnik",
-    "More detail": "Več podrobnosti"
+    "More detail": "Več podrobnosti",
+    "Close menu": "Zapri meni"
   },
   "lv": {
     "Skip to main content": "Pāriet uz galveno saturu",
@@ -1188,7 +1205,8 @@
     "In short": "Īsumā",
     "At a glance": "Ar acu uzmetienu",
     "The guide": "Ceļvedis",
-    "More detail": "Sīkāka informācija"
+    "More detail": "Sīkāka informācija",
+    "Close menu": "Aizvērt izvēlni"
   },
   "et": {
     "Skip to main content": "Liigu põhisisu juurde",
@@ -1254,7 +1272,8 @@
     "In short": "Lühidalt",
     "At a glance": "Ühe pilguga",
     "The guide": "Juhend",
-    "More detail": "Rohkem üksikasju"
+    "More detail": "Rohkem üksikasju",
+    "Close menu": "Sulge menüü"
   },
   "mt": {
     "Skip to main content": "Aqbeż għall-kontenut ewlieni",
@@ -1320,7 +1339,8 @@
     "In short": "Fil-qosor",
     "At a glance": "Ħarsa ħafifa",
     "The guide": "Il-gwida",
-    "More detail": "Aktar dettalji"
+    "More detail": "Aktar dettalji",
+    "Close menu": "Agħlaq il-menu"
   },
   "ga": {
     "Skip to main content": "Léim go dtí an príomhábhar",
@@ -1386,7 +1406,8 @@
     "In short": "Go achomair",
     "At a glance": "Ar aon amharc",
     "The guide": "An treoir",
-    "More detail": "Tuilleadh sonraí"
+    "More detail": "Tuilleadh sonraí",
+    "Close menu": "Dún an roghchlár"
   },
   "bg": {
     "Skip to main content": "Към основното съдържание",
@@ -1452,7 +1473,8 @@
     "In short": "Накратко",
     "At a glance": "С един поглед",
     "The guide": "Ръководството",
-    "More detail": "Повече подробности"
+    "More detail": "Повече подробности",
+    "Close menu": "Затвори менюто"
   },
   "hr": {
     "Skip to main content": "Preskoči na glavni sadržaj",
@@ -1518,6 +1540,7 @@
     "In short": "Ukratko",
     "At a glance": "Na prvi pogled",
     "The guide": "Vodič",
-    "More detail": "Više pojedinosti"
+    "More detail": "Više pojedinosti",
+    "Close menu": "Zatvori izbornik"
   }
 }

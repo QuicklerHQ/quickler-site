@@ -251,7 +251,10 @@
             function syncState() {
                 const isOpen = nav.classList.contains("nav-open");
                 toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
-                toggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+                const d = toggle.dataset;
+                toggle.setAttribute("aria-label", isOpen ? (d.labelClose || "Close menu") : (d.labelOpen || "Open menu"));
+                if (d.textMenu && d.textClose) toggle.textContent = isOpen ? d.textClose : d.textMenu;
+                document.body.classList.toggle("nav-page-open", isOpen);
             }
 
             function closeMenu() {
