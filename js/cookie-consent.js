@@ -174,7 +174,7 @@
         de: ["Cookies", "Analyse-Cookies erlauben, damit wir die Website verbessern können? Anonyme Nutzungsstatistiken werden in jedem Fall erfasst.", "Datenschutz", "Ja", "Nein"],
         it: ["Cookie", "Consentire i cookie di analisi per aiutarci a migliorare il sito? Statistiche d'uso anonime vengono comunque raccolte.", "Privacy", "Sì", "No"],
         es: ["Cookies", "¿Permitir las cookies de analítica para ayudarnos a mejorar el sitio? De todos modos se recogen estadísticas de uso anónimas.", "Privacidad", "Sí", "No"],
-        pt: ["Cookies", "Permitir cookies de análise para nos ajudar a melhorar o site? Estatísticas de uso anônimas são coletadas de qualquer forma.", "Privacidade", "Sim", "Não"],
+        pt: ["Cookies", "Permitir cookies de análise para nos ajudar a melhorar o site? Recolhemos sempre estatísticas de utilização anónimas.", "Privacidade", "Sim", "Não"],
         nl: ["Cookies", "Analytische cookies toestaan, zodat wij de site kunnen verbeteren? Anonieme gebruiksstatistieken worden in elk geval verzameld.", "Privacy", "Ja", "Nee"],
         pl: ["Cookies", "Zezwolić na analityczne pliki cookie, aby pomóc nam ulepszać stronę? Anonimowe statystyki użycia są zbierane w każdym przypadku.", "Prywatność", "Tak", "Nie"],
         ro: ["Cookie-uri", "Permiteți cookie-urile de analiză pentru a ne ajuta să îmbunătățim site-ul? Statisticile anonime de utilizare sunt colectate oricum.", "Confidențialitate", "Da", "Nu"],

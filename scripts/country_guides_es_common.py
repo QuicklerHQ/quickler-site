@@ -20,7 +20,7 @@ GUIDES = {
 }
 def gl(slug, label=None): return il(f'/es/{slug}/', label or GUIDES[slug])
 PRL = gl('evaluacion-de-riesgos-laborales-prl', 'nuestra guía de evaluación de riesgos laborales')
-QUIM = il('/es/registro-coshh-desde-ficha-de-seguridad/', 'registro de productos químicos desde la ficha de datos de seguridad')
+QUIM = il('/es/evaluacion-riesgo-quimico-desde-ficha-de-seguridad/', 'registro de productos químicos desde la ficha de datos de seguridad')
 
 PRICE = '14 días gratis sin tarjeta, después £75 por número de teléfono al mes, o £750 al año por adelantado (2 meses gratis). Sin contrato.'
 

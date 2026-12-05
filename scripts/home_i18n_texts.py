@@ -151,7 +151,7 @@ T["it"] = dict(
     wall_sub="Lo usano consulenti di salute e sicurezza, ispettori e team interni di salute e sicurezza, e anche team di case di cura.",
     wall=[
         dict(who="Graeme Clark, Direttore, Ethos Safety", quote="Forse impieghiamo solo un quinto, se non un sesto del tempo per svolgere davvero il compito.", bold="un quinto, se non un sesto del tempo", big="14 minuti", text="Il tempo per scrivere i suoi rapporti è sceso in media da 1 o 2 ore a 14 minuti."),
-        dict(who="Consulente di salute e sicurezza, Scozia", quote="Non avete idea di quanto sarà più facile, perché trovo il COSHH incredibilmente faticoso.", bold="quanto sarà più facile"),
+        dict(who="Consulente di salute e sicurezza, Scozia", quote="Non avete idea di quanto sarà più facile, perché trovo le valutazioni del rischio chimico incredibilmente faticose.", bold="quanto sarà più facile"),
         dict(who="Consulente della sicurezza", quote="Molto più veloce."),
         dict(who="Ispettore di cantiere", quote="È fantastico, mi piace molto quello che fate."),
         dict(who="Team di una casa di cura", quote="Un grande aiuto, ci ha fatto risparmiare molto tempo a scrivere."),
@@ -211,7 +211,7 @@ T["es"] = dict(
     wall_sub="Lo usan consultores de salud y seguridad, inspectores y equipos internos de salud y seguridad, y también equipos de residencias.",
     wall=[
         dict(who="Graeme Clark, Director, Ethos Safety", quote="Quizá solo dedicamos una quinta parte, si no una sexta, del tiempo a hacer realmente la tarea.", bold="una quinta parte, si no una sexta, del tiempo", big="14 minutos", text="Su tiempo de redacción bajó de 1 a 2 horas a 14 minutos de media."),
-        dict(who="Consultor de salud y seguridad, Escocia", quote="No se imagina lo mucho más fácil que será, porque el COSHH me parece increíblemente penoso.", bold="lo mucho más fácil que será"),
+        dict(who="Consultor de salud y seguridad, Escocia", quote="No se imagina lo mucho más fácil que será, porque las evaluaciones de riesgo químico me parecen increíblemente penosas.", bold="lo mucho más fácil que será"),
         dict(who="Consultor de seguridad", quote="Muchísimo más rápido."),
         dict(who="Inspector de obra", quote="Es genial, me encanta lo que hacen."),
         dict(who="Equipo de una residencia", quote="Una gran ayuda, nos ha ahorrado mucho tiempo tecleando."),
@@ -271,7 +271,7 @@ T["pt"] = dict(
     wall_sub="Usam-no consultores e inspetores de saúde e segurança, equipas internas de saúde e segurança e também equipas de lares.",
     wall=[
         dict(who="Graeme Clark, Diretor, Ethos Safety", quote="Se calhar, só gastamos um quinto, ou até um sexto, do tempo a fazer a tarefa propriamente dita.", bold="um quinto, ou até um sexto, do tempo", big="14 minutos", text="A redação dos relatórios dele passou de 1 a 2 horas para 14 minutos, em média."),
-        dict(who="Consultor de saúde e segurança, Escócia", quote="Não imagina como isto me vai facilitar a vida, porque acho o COSHH incrivelmente penoso.", bold="como isto me vai facilitar a vida"),
+        dict(who="Consultor de saúde e segurança, Escócia", quote="Não imagina como isto me vai facilitar a vida, porque acho as avaliações de riscos químicos incrivelmente penosas.", bold="como isto me vai facilitar a vida"),
         dict(who="Consultor de segurança", quote="Muito mais rápido."),
         dict(who="Inspetor de obra", quote="É ótimo, adoro o que estão a fazer."),
         dict(who="Equipa de um lar", quote="Uma grande ajuda, poupou-nos muito tempo a escrever."),
