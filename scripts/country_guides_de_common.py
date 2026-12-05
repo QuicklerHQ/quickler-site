@@ -33,7 +33,15 @@ GUIDES_L3 = {
  'haccp-temperaturkontrolle-lebensmittelhygiene': 'HACCP und Temperaturkontrolle in der Lebensmittelhygiene',
  'belehrung-infektionsschutzgesetz-43': 'Belehrung nach § 43 Infektionsschutzgesetz',
 }
-ALL_GUIDES = {**GUIDES, **GUIDES_L2, **GUIDES_L3}
+# Batch 4 (5 Dec 2026, review log de-l4-review.md).
+GUIDES_L4 = {
+ 'aufzugsanlagen-pruefung-betrsichv': 'Aufzugsanlagen prüfen nach Betriebssicherheitsverordnung',
+ 'mutterschutz-gefaehrdungsbeurteilung': 'Mutterschutz im Betrieb: Gefährdungsbeurteilung, Meldung und Fristen',
+ 'baustellenverordnung-sige-plan-vorankuendigung': 'Baustellenverordnung: Vorankündigung, SiGe-Plan und Koordinator',
+ 'regalpruefung-lagereinrichtungen': 'Regalprüfung: Regale und Lagereinrichtungen prüfen',
+ 'arbeitsmedizinische-vorsorge-arbmedvv': 'Arbeitsmedizinische Vorsorge nach ArbMedVV',
+}
+ALL_GUIDES = {**GUIDES, **GUIDES_L2, **GUIDES_L3, **GUIDES_L4}
 def gl(slug, label=None): return il(f'/de/{slug}/', label or ALL_GUIDES[slug])
 
 PRICE = '14 Tage kostenlos testen, ohne Karte. Danach £75 pro Telefonnummer und Monat oder £750 pro Jahr im Voraus (2 Monate geschenkt). Kein Vertrag.'
