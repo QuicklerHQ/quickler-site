@@ -1,0 +1,512 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.680
+Morda ste slišali, da umetna inteligenca
+(UI) dela napake,
+
+2
+00:00:03.680 --> 00:00:05.080
+in se moti.
+
+3
+00:00:05.080 --> 00:00:06.120
+Zakaj je tako?
+
+4
+00:00:06.820 --> 00:00:11.920
+Do konca videa boste razumeli, zakaj,
+in kako jo pravilno usmerjati.
+
+5
+00:00:11.920 --> 00:00:14.980
+Najprej se pogovorimo o stikalu za luč.
+
+6
+00:00:15.760 --> 00:00:18.500
+Povsem preprosta in znana stvar.
+
+7
+00:00:18.500 --> 00:00:20.840
+Pritisnete ga in luč se prižge.
+
+8
+00:00:21.580 --> 00:00:24.540
+Tako deluje staromodna računalniška koda.
+
+9
+00:00:24.540 --> 00:00:27.560
+Isto dejanje da isti rezultat,
+brez presenečenj.
+
+10
+00:00:28.200 --> 00:00:30.680
+UI pa je drugačna.
+
+11
+00:00:30.680 --> 00:00:32.240
+Bolj je podobna metu kocke.
+
+12
+00:00:32.940 --> 00:00:35.620
+Ni čarovnija, ni človek in ne misli.
+
+13
+00:00:36.260 --> 00:00:37.080
+Je stroj.
+
+14
+00:00:37.940 --> 00:00:42.260
+S pametno matematiko izračuna
+verjetnosti in potem
+
+15
+00:00:42.260 --> 00:00:44.220
+izbere enega najverjetnejših odgovorov.
+
+16
+00:00:45.220 --> 00:00:48.040
+Vzemimo kocko in želimo vreči šestico.
+
+17
+00:00:48.920 --> 00:00:52.000
+Z navadno kocko vržemo in upamo.
+
+18
+00:00:52.000 --> 00:00:55.340
+Večinoma ne pade šestica, občasno pa pade.
+
+19
+00:00:55.340 --> 00:01:01.540
+Prava UI je veliko boljša od tega,
+a se še vedno lahko moti podobno.
+
+20
+00:01:02.420 --> 00:01:05.460
+In v tem je izvor tega, kako UI dela napake.
+
+21
+00:01:05.460 --> 00:01:09.380
+Ne zato, ker je pokvarjena, ampak ker
+je kocka padla na napačno stran.
+
+22
+00:01:10.140 --> 00:01:13.300
+Zdaj si predstavljajte trgovino
+s posebnimi kockami.
+
+23
+00:01:14.260 --> 00:01:16.100
+Kocke s šestico na vsaki strani.
+
+24
+00:01:16.900 --> 00:01:20.000
+Če jo vržete, lahko pade samo šestica.
+
+25
+00:01:20.000 --> 00:01:23.400
+To počnete, ko UI jasno poveste, kaj želite.
+
+26
+00:01:23.400 --> 00:01:27.680
+Vsaka jasna in ustrezna stvar, ki jo
+poveste, na eno stran naslika šestico.
+
+27
+00:01:28.940 --> 00:01:33.875
+Naša prava UI kocka nima šestih strani,
+ampak sto
+
+28
+00:01:33.875 --> 00:01:35.000
+tisoč ali več.
+
+29
+00:01:36.020 --> 00:01:39.540
+Za vsako besedo, ki jo napiše, ali
+celo del besede, ki jo
+
+30
+00:01:39.540 --> 00:01:41.020
+napiše, spet vrže.
+
+31
+00:01:41.840 --> 00:01:46.320
+Nikoli ne boste naslikali šestic
+na vse strani,
+
+32
+00:01:46.320 --> 00:01:50.220
+a več ko jih naslikate, boljše so
+možnosti za šestico.
+
+33
+00:01:51.200 --> 00:01:52.180
+A obstaja ulov.
+
+34
+00:01:52.180 --> 00:01:55.060
+Recimo, da ste odraščali na samotnem otoku.
+
+35
+00:01:55.740 --> 00:01:59.620
+Ves vaš svet so palme, sonce in ribe.
+
+36
+00:01:59.620 --> 00:02:02.860
+Imate pa eno knjigo, ki je vsa
+o polarnih medvedih.
+
+37
+00:02:03.760 --> 00:02:06.500
+Nekega dne vas nekdo vpraša
+o Severnem tečaju.
+
+38
+00:02:07.360 --> 00:02:12.620
+Nekaj stvari zagotovo veste, a nimate
+pravega pojma, kako je tam.
+
+39
+00:02:12.620 --> 00:02:17.620
+Predstavljate si samo hladen samotni otok
+z velikimi, belimi,
+
+40
+00:02:17.620 --> 00:02:19.220
+zelo lačnimi, puhastimi sesalci.
+
+41
+00:02:20.020 --> 00:02:21.320
+UI ima enak problem.
+
+42
+00:02:21.320 --> 00:02:25.760
+Če ji nekaj ni povedano, vrzel zapolni
+s tem, kar se zdi verjetno.
+
+43
+00:02:26.380 --> 00:02:28.440
+In ne bo rekla »ne vem«.
+
+44
+00:02:28.440 --> 00:02:32.500
+Namesto tega bo ugibala, kot da je to
+pravilen odgovor, ker
+
+45
+00:02:32.500 --> 00:02:34.480
+ne ve dovolj, da bi vedela, da se moti.
+
+46
+00:02:35.240 --> 00:02:38.700
+Predstavljajte si dva inšpektorja, ki
+hodita po isti stavbi,
+
+47
+00:02:38.700 --> 00:02:41.240
+z istim seznamom in istim sistemom UI.
+
+48
+00:02:42.000 --> 00:02:44.900
+Eden dobi poročilo, ki je takoj popolno.
+
+49
+00:02:45.660 --> 00:02:47.940
+Drugi ga pol ure popravlja.
+
+50
+00:02:47.940 --> 00:02:49.500
+Razlika ni v UI.
+
+51
+00:02:49.500 --> 00:02:51.220
+Ampak v tem, kako govorita.
+
+52
+00:02:52.300 --> 00:02:54.620
+Eden reče: »Zapiralo vrat je pokvarjeno.«
+
+53
+00:02:55.560 --> 00:02:56.040
+Katerih?
+
+54
+00:02:56.900 --> 00:02:58.160
+UI mora ugibati.
+
+55
+00:02:58.160 --> 00:03:02.800
+Drugi reče: »Kuhinja, druga požarna vrata,
+tretje nadstropje, zapiralo vrat
+
+56
+00:03:02.800 --> 00:03:03.520
+je pokvarjeno.«
+
+57
+00:03:04.440 --> 00:03:05.980
+Nič ni treba ugibati.
+
+58
+00:03:05.980 --> 00:03:06.580
+Jasno je.
+
+59
+00:03:07.540 --> 00:03:10.800
+Tri navade, zaradi katerih
+Quickler deluje bolje.
+
+60
+00:03:10.800 --> 00:03:15.440
+To je v bistvu enako kot slikanje
+šestic na naše kocke.
+
+61
+00:03:15.440 --> 00:03:17.840
+Prvi dve sta za čas nastavitve.
+
+62
+00:03:17.840 --> 00:03:22.160
+Prvič poskrbite, da so vprašanja
+natančna in ločena.
+
+63
+00:03:22.940 --> 00:03:26.820
+Če dve vprašanji sprašujeta skoraj isto,
+bi tudi človek
+
+64
+00:03:26.820 --> 00:03:29.960
+težko vedel, v katero polje sodi odgovor.
+
+65
+00:03:29.960 --> 00:03:31.640
+Tudi UI se tu spotika.
+
+66
+00:03:32.660 --> 00:03:37.680
+Drugič lahko naslove razdelkov uporabimo
+kot kažipote, na primer Požarna vrata,
+
+67
+00:03:37.680 --> 00:03:39.500
+Razsvetljava in Kuhinja.
+
+68
+00:03:39.500 --> 00:03:44.220
+Pomagajo UI, tako kot bi človeku, da
+ugotovi, kam kaj spada.
+
+69
+00:03:44.920 --> 00:03:48.300
+Tretja je za čas na terenu in je glavna.
+
+70
+00:03:49.040 --> 00:03:53.120
+Med obhodom govorite o tem, kar vidite,
+in bodite natančni.
+
+71
+00:03:53.120 --> 00:03:56.260
+Ne pošiljajte samo fotografij
+ali podatkov brez besed.
+
+72
+00:03:56.260 --> 00:03:59.880
+Nekaj takega kot »Gasilnik ob glavnem
+stopnišču je veljaven,
+
+73
+00:03:59.880 --> 00:04:03.220
+zatič in plomba sta v dobrem stanju«
+zelo pomaga.
+
+74
+00:04:03.960 --> 00:04:07.220
+Če pošljete fotografijo, ni mogoče vedeti,
+kaj pomeni, niti za
+
+75
+00:04:07.220 --> 00:04:11.060
+človeka, razen če je na fotografiji
+berljivo besedilo.
+
+76
+00:04:11.060 --> 00:04:14.880
+V naših podatkih približno tretjina
+fotografij prispe brez besed.
+
+77
+00:04:15.840 --> 00:04:20.600
+Predstavljajte si novega vajenca prvi dan,
+ki mu rečete »pojdi
+
+78
+00:04:20.600 --> 00:04:23.980
+in uredi to«, in nobeden od vaju ne ve,
+kaj se bo zgodilo
+
+79
+00:04:23.980 --> 00:04:28.880
+potem, ker nihče ne ve povsem, kaj to je.
+
+80
+00:04:28.880 --> 00:04:32.640
+Če pa vajencu rečemo »zamenjaj počeno
+ploščico pri vratih
+
+81
+00:04:32.640 --> 00:04:37.140
+številka tri«, boste dobili zamenjano
+počeno ploščico pri vratih številka tri.
+
+82
+00:04:37.140 --> 00:04:38.260
+Z UI je enako.
+
+83
+00:04:38.920 --> 00:04:41.740
+Najprej povejte, kje ste, in kaj vidite.
+
+84
+00:04:41.740 --> 00:04:44.940
+»Soba šestnajst, okna imajo
+poškodovana tesnila.«
+
+85
+00:04:45.860 --> 00:04:49.680
+Če bi nekam vstopili in rekli samo
+»poškodovana tesnila«,
+
+86
+00:04:49.680 --> 00:04:53.700
+ni konteksta; ni mogoče vedeti, ali gre
+za tesnilo okna,
+
+87
+00:04:53.700 --> 00:04:57.460
+tesnilo vrat ali tjulnja.
+
+88
+00:04:57.460 --> 00:05:00.260
+To je zato, ker UI ne nadomešča
+vašega znanja.
+
+89
+00:05:00.900 --> 00:05:04.340
+To znanje je v vaši glavi in edini
+način, da pride iz
+
+90
+00:05:04.340 --> 00:05:06.140
+glave, je da jasno govorite.
+
+91
+00:05:06.840 --> 00:05:10.620
+Vse to vam omogoča, da hodite naokrog in
+opravite svoj
+
+92
+00:05:10.620 --> 00:05:11.700
+pregled naravno.
+
+93
+00:05:12.340 --> 00:05:15.740
+Večina aplikacij za preglede je kot
+dvigalo: iz nadstropja v
+
+94
+00:05:15.740 --> 00:05:17.560
+nadstropje po vrstnem redu.
+
+95
+00:05:17.560 --> 00:05:20.440
+Vprašanje ena, vprašanje dve, vprašanje tri.
+
+96
+00:05:20.440 --> 00:05:22.620
+Po vrsti, eno za drugim.
+
+97
+00:05:22.620 --> 00:05:24.140
+A to ni naravno.
+
+98
+00:05:24.140 --> 00:05:28.340
+V resnici stopite v učilnico in vidite
+tla, stene
+
+99
+00:05:28.340 --> 00:05:30.530
+in javljalnike požara naenkrat.
+
+100
+00:05:30.530 --> 00:05:32.440
+Quickler dopušča tak način dela.
+
+101
+00:05:33.240 --> 00:05:35.060
+Deluje nekoliko kot poštna soba.
+
+102
+00:05:35.060 --> 00:05:39.620
+Iztrese celotno vrečo, to je vsa vaša
+sporočila,
+
+103
+00:05:40.220 --> 00:05:44.480
+prebere vsak naslov in vsako pismo
+da v pravi predalček.
+
+104
+00:05:44.480 --> 00:05:48.600
+Z dodatno prednostjo: če ste pri kombijih
+rekli »brez napak«,
+
+105
+00:05:48.600 --> 00:05:52.200
+in deset minut pozneje opazite počeno
+ogledalo, to preprosto povejte,
+
+106
+00:05:52.200 --> 00:05:54.460
+in velja zadnji odgovor.
+
+107
+00:05:55.180 --> 00:05:59.360
+Seveda obstajajo stvari, ki jih ne smemo
+nikoli prepustiti UI, in
+
+108
+00:05:59.360 --> 00:06:01.020
+Quickler ne prepusti vsega UI.
+
+109
+00:06:01.720 --> 00:06:05.640
+Mnogo stvari urejajo naša stikala za luč,
+
+110
+00:06:05.640 --> 00:06:07.100
+ki vedno delujejo enako.
+
+111
+00:06:08.240 --> 00:06:12.540
+Ko boste naslednjič na terenu, povejte,
+kar vidite, bodite natančni in govorite
+
+112
+00:06:12.540 --> 00:06:13.860
+o svojih fotografijah.
+
+113
+00:06:13.860 --> 00:06:16.840
+Bodite inšpektor, ki je natančen v jeziku.
+
+114
+00:06:16.840 --> 00:06:21.100
+In tako svoje kocke poslikate s šesticami in
+
+115
+00:06:21.100 --> 00:06:22.160
+boste vrgli šestico.
