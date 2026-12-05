@@ -14,11 +14,11 @@ SOURCES = ('<p>Textos oficiais (Diário da República, lidos a 5 de dezembro de 
  'Esta página é uma explicação prática, não aconselhamento jurídico.</p>')
 
 FINES = ('<p>O art. 11.º do texto original atribui a fiscalização ao "Instituto de Desenvolvimento e Inspecção das Condições de Trabalho" (nome do organismo à data). '
- 'O Acórdão do Tribunal Constitucional 964/2025 descreve uma coima laboral aplicada pela Autoridade para as Condições do Trabalho (ACT); a orgânica atual não foi lida (o portal act.gov.pt não respondeu), por isso não a descrevemos. '
+ 'O Acórdão do Tribunal Constitucional 964/2025 descreve uma coima laboral aplicada pela Autoridade para as Condições do Trabalho (ACT); a orgânica atual não foi lida, por isso não a descrevemos. '
  'O art. 12.º do texto original fixava coimas em escudos; a versão consolidada diz: "Constitui contra-ordenação grave a violação dos artigos 6.º, 9.º e 10.º" (redação do art. 9.º da Lei 113/99, em vigor desde 1999-12-01).</p>'
  '<p>Contraordenação grave: a violação dos arts. 6.º (fornecer, informar, formar), 9.º (informação) e 10.º (consulta). Os arts. 4.º, 5.º e 8.º não estão no art. 12.º: a violação do art. 5.º (EPI desadequado, sem marcação ou incompatível) não tem, no texto lido, classificação própria. '
  'É leitura nossa que o EPI inadequado seja sancionado por via do art. 6.º alínea a) ("Fornecer equipamento de protecção individual e garantir o seu bom funcionamento") ou do art. 15.º n.º 1 da Lei 102/2009 (muito grave, n.º 14); qual se aplica: não foi confirmado.</p>'
- '<p>A Lei 102/2009 aplica o regime geral do Código do Trabalho (arts. 548.º a 566.º; art. 115.º n.º 1). Os valores estão em UC, fixados na lei.</p>'
+ '<p>A Lei 102/2009 aplica o regime geral do Código do Trabalho (arts. 548.º a 566.º; art. 115.º n.º 1).</p>'
  '<p>' + UCNOTE + ' Os limites em UC são os que a lei fixa.</p>'
  '<p><strong>Leve</strong> (CT art. 554.º n.º 2). O DL 348/93 não tem infrações leves; este escalão serve, por exemplo, para não apresentar documentos à inspeção (art. 552.º).</p>'
  '<table><thead><tr><th>Volume de negócios</th><th>Negligência</th><th>Dolo</th></tr></thead><tbody>'
@@ -34,7 +34,7 @@ FINES = ('<p>O art. 11.º do texto original atribui a fiscalização ao "Institu
  '<p>O dobro do art. 556.º n.º 1 só abrange as muito graves; não se aplica às graves. Cada trabalhador afetado conta como uma contraordenação, com coima única até ao dobro do máximo concreto (art. 558.º).</p>')
 
 GUIDE = base('equipamentos-de-protecao-individual-epi',
- title='EPI no trabalho: o que o empregador tem de fornecer, explicar e registar (DL 348/93)',
+ title='EPI no trabalho: o que o empregador tem de fornecer, explicar e registar (DL 348/93) | Quickler',
  desc='Quando o empregador tem de fornecer EPI, que informação, formação e consulta a lei exige, o que a Portaria 988/93 lista e que coima se arrisca, com 22 perguntas respondidas com o texto da lei.',
  h1='EPI no trabalho: o que o empregador tem de fornecer, explicar e registar',
  lede='O Decreto-Lei n.º 348/93 manda o empregador fornecer o equipamento de proteção individual (EPI), garantir o seu bom funcionamento, informar sobre cada EPI e sobre os riscos que cobre, assegurar a formação sobre a sua utilização e consultar os trabalhadores sobre a escolha. O EPI é a última linha: só entra quando a proteção coletiva e a organização do trabalho não bastam. O decreto-lei não impõe um registo de entrega nem prazos de substituição, mas a prova de que cumpriu é sua. Este guia explica, artigo a artigo, o que dizem o Decreto-Lei n.º 348/93, a Portaria n.º 988/93 e a Lei n.º 102/2009, e que coima grave se arrisca.',
@@ -80,7 +80,7 @@ GUIDE = base('equipamentos-de-protecao-individual-epi',
    '<ol><li>A avaliação de riscos conclui que, mesmo com diluição automática, resta o risco de salpicos de produto concentrado nos olhos e nas mãos ao encher os depósitos. Medida coletiva: dosagem fechada. Risco restante: EPI (art. 4.º).</li>'
    '<li>Escolha: luvas de proteção química e óculos de proteção, compatíveis entre si (art. 5.º n.º 2), segundo a ficha técnica do fabricante (art. 5.º n.º 6). A empresa consulta as trabalhadoras sobre o modelo de luva (art. 10.º) e regista a consulta.</li>'
    '<li>Entrega: cada trabalhadora recebe luvas e óculos pessoais, sem custo (art. 6.º a); Lei 102/2009 art. 15.º n.º 12), e assina a ficha com a data (boa prática nossa).</li>'
-   '<li>Informação e formação: a chefe de equipa explica contra que riscos protegem, como colocar e retirar, quando substituir e a quem participar uma avaliação (art. 6.º alíneas b), c) e d); art. 8.º c)).</li>'
+   '<li>Informação e formação: a chefe de equipa explica contra que riscos protegem, como colocar e retirar, quando substituir e a quem participar uma avaria (art. 6.º alíneas b), c) e d); art. 8.º c)).</li>'
    '<li>Em inspeção, a empresa mostra avaliação de riscos, ficha técnica, ficha de entrega, folha de presenças da formação e ata da consulta.</li>'
    '<li>Se não tivesse fornecido luvas: grave (art. 12.º). Para 480 000 euros de volume de negócios, por negligência, 6 a 12 UC por trabalhadora afetada, com teto do art. 558.º n.º 3.</li></ol>'
    '<p>A empresa, os nomes e os números do exemplo são inventados por nós. O exemplo não prova que uma inspeção peça exatamente estes documentos, que a coima seja aplicada no valor mínimo ou máximo, nem que o EPI escolhido sirva em outra empresa: depende da avaliação de riscos de cada uma.</p>'),
@@ -91,8 +91,6 @@ GUIDE = base('equipamentos-de-protecao-individual-epi',
    '<li>Entregar o EPI sem explicar o risco e o uso (art. 6.º c) e d)).</li>'
    '<li>Esquecer que uniformes não são EPI (art. 3.º n.º 2 a)).</li>'
    '<li>Passar o mesmo EPI de mão em mão sem higiene (art. 5.º n.º 4).</li></ul>'),
-  ('10. Valor da UC',
-   '<p>A coima laboral exprime-se em UC (CT art. 554.º n.º 9). O Decreto-Lei 164/2026, em vigor desde 1 de dezembro de 2026, revoga o n.º 2 do art. 5.º do Regulamento das Custas Processuais (a atualização automática da UC). O diploma, lido por inteiro, não fixa novo valor; o RCP consolidado diz só que "A taxa de justiça é expressa com recurso à unidade de conta processual (UC)" (art. 5.º n.º 1). Por isso esta página indica os limites das coimas só em UC.</p>'),
   ('Fontes oficiais', SOURCES),
  ],
  faq=[

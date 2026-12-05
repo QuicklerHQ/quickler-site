@@ -6,10 +6,9 @@ from country_guides_pt_common import base, PRICE, DL164, UCNOTE, CT, LEI102, dr,
 LEI105 = dr('legislacao-consolidada/lei/2009-34514275', 'Lei n.º 105/2009 (versão consolidada)')
 PORT55 = dr('detalhe/portaria/55-2010-616793', 'Portaria n.º 55/2010, de 21 de janeiro')
 PORT55M = dr('analise-juridica/modificacoes/portaria/55-2010-616793', 'Portaria n.º 55/2010, página de modificações')
-LEI73A = dr('detalhe/lei/73-a-2025-993270096', 'Lei n.º 73-A/2025 (Orçamento do Estado para 2026), art. 242.º')
 RCP = dr('legislacao-consolidada/decreto-lei/2008-34454975', 'Regulamento das Custas Processuais (versão consolidada)')
 
-SOURCES = '<p>Textos oficiais (Diário da República, lidos a 5 de dezembro de 2026): ' + ', '.join([DL164, LEI105, PORT55, PORT55M, LEI102, CT, LEI73A, RCP]) + '. Esta página é uma explicação prática, não aconselhamento jurídico.</p>'
+SOURCES = '<p>Textos oficiais (Diário da República, lidos a 5 de dezembro de 2026): ' + ', '.join([DL164, LEI105, PORT55, PORT55M, LEI102, CT, RCP]) + '. Esta página é uma explicação prática, não aconselhamento jurídico.</p>'
 
 def tbl(head, rows):
     h = ''.join(f'<th>{x}</th>' for x in head)
@@ -27,7 +26,7 @@ P_CONTEM = p('O art. 32.º, n.º 1, lista: remunerações, duração do trabalho
  '<strong>Formação contínua:</strong> "O empregador deve incluir os elementos sobre a formação contínua assegurada em cada ano no quadro da informação sobre a actividade social da empresa" (Lei 105/2009, art. 15.º). A Portaria 55/2010, art. 4.º, n.º 3, refere o "anexo C do relatório único, sobre formação contínua".',
  '<strong>Segurança e saúde no trabalho:</strong> "informação sobre a actividade anual desenvolvida pelo serviço de segurança e de saúde no trabalho em cada estabelecimento" (Lei 102/2009, art. 112.º).',
  '<strong>Prestadores de serviço:</strong> a portaria refere a informação sobre quem esteja vinculado por contrato de prestação de serviço, "incluído no anexo F" (Portaria, art. 5.º, texto original de 2010). A redação dada pela Portaria 108-A/2011 não foi lida: não foi confirmada.',
- '<strong>Contratos a termo:</strong> o Código do Trabalho, art. 144.º, n.º 2, manda comunicar à inspeção, "nos termos previstos em portaria", o motivo justificativo da celebração e a cessação (leve, n.º 5). A portaria do relatório único diz que o relatório substitui a comunicação trimestral (preâmbulo); a portaria específica de comunicação de contratos a termo não foi lida.']) + p(
+ '<strong>Contratos a termo:</strong> o Código do Trabalho, art. 144.º, n.º 2, manda comunicar à inspeção, "nos termos previstos em portaria", o motivo justificativo da celebração e a cessação (leve, n.º 5). O preâmbulo da portaria do relatório único (que não é norma) diz que o relatório reúne informações até agora dispersas, entre elas a comunicação trimestral de contratos a termo; não afirmamos que a substitua, e a portaria específica de comunicação de contratos a termo não foi lida.']) + p(
  'O conteúdo exato (quadros, campos, anexos A a F) está no anexo da Portaria 55/2010, mostrado no Diário da República como "(ver documento original)": não foi lido. Das letras dos anexos, só C (formação contínua) e F (prestadores de serviço) aparecem no texto da portaria que lemos; não afirmamos o que contém cada um dos outros.',
  'O art. 2.º, n.os 2 e 3, da portaria diz que o conteúdo pode ser desenvolvido por decisão do serviço com competência inspetiva (com o organismo da saúde quanto ao serviço de SST) e que o conteúdo desenvolvido, as instruções e os elementos auxiliares são disponibilizados "no sítio" desse serviço. Esses elementos não foram lidos.')
 
@@ -38,7 +37,7 @@ P_QUANDO = tbl(['Passo', 'Regra', 'Fonte'], [
  ['Visto do trabalho suplementar', 'antes de entregar, "promover o visto da relação nominal"', 'Portaria, art. 3.º; Código do Trabalho, art. 231.º, n.º 7'],
  ['Conhecimento prévio', 'à comissão de trabalhadores ou, na falta, comissão intersindical ou sindical; 15 dias para corrigir', 'Lei 105/2009, art. 32.º, n.º 3'],
  ['Informação individualizada', 'dada a conhecer aos trabalhadores em causa, 15 dias para corrigir', 'art. 32.º, n.º 4'],
- ['Disponibilizar e enviar', 'aos trabalhadores e, no prazo da portaria, ao serviço inspetivo; aos sindicatos, comissão de trabalhadores e representantes de SST (na parte das suas matérias) que o solicitem; às associações de empregadores na Concertação Social que o solicitem', 'art. 32.º, n.º 5'],
+ ['Disponibilizar e enviar', 'aos trabalhadores e, no prazo da portaria, ao serviço inspetivo; aos sindicatos representativos que o solicitem, à comissão de trabalhadores e aos representantes dos trabalhadores para a SST (estes na parte das suas matérias); às associações de empregadores na Concertação Social que o solicitem', 'art. 32.º, n.º 5'],
  ['Pedidos de sindicatos e associações', 'até 10 dias antes do início do prazo', 'art. 32.º, n.º 6'],
  ['Dados nominativos', 'a informação prestada aos representantes dos empregadores ou dos trabalhadores é expurgada de elementos nominativos, "excluindo o sexo"; o n.º 8 excetua "as remunerações em relação aos sindicatos e ao serviço competente para proceder ao apuramento estatístico" (a leitura exata desta exceção não foi confirmada)', 'art. 32.º, n.º 8'],
  ['Conservação', 'cinco anos', 'art. 32.º, n.º 9'],
@@ -62,7 +61,7 @@ P_COIMAS = p(
  'O art. 32.º, n.º 10, da Lei 105/2009: "Constitui contra-ordenação muito grave a violação do disposto no n.º 8, na parte respeitante ao empregador, contra-ordenação grave a violação do disposto no n.º 5 e contra-ordenação leve a violação do disposto nos n.os 3, 4 e 9." Assim:') + ul([
  'não entregar (ou não enviar às entidades do n.º 5): <strong>grave</strong>;',
  'não dar conhecimento prévio à comissão de trabalhadores ou aos trabalhadores, ou não conservar cinco anos: <strong>leve</strong>;',
- 'não expurgar elementos nominativos na informação dada aos representantes dos empregadores ou dos trabalhadores: <strong>muito grave</strong> ("na parte respeitante ao empregador").']) + p(
+ 'não expurgar elementos nominativos na informação dada aos representantes dos empregadores ou dos trabalhadores: <strong>muito grave</strong> ("na parte respeitante ao empregador"; salvo a exceção do próprio n.º 8).']) + p(
  UCNOTE + ' Os valores são os do Código do Trabalho, art. 554.º. O dobro do art. 556.º, n.º 1, não se aplica porque o relatório único não é norma de segurança e saúde, de menores, de estruturas de representação ou de greve (leitura nossa).',
  '<strong>Leve</strong> (Código do Trabalho, art. 554.º, n.º 2)') + tbl(TH, [
  ['inferior a 10 000 000', '2 a 5 UC', '6 a 9 UC'],
@@ -83,12 +82,12 @@ P_COIMAS = p(
  'A comunicação dos contratos a termo à inspeção (Código do Trabalho, art. 144.º, n.º 2) é contraordenação leve (n.º 5). A falta de comunicação à inspeção da relação nominal de trabalho suplementar, visada (art. 231.º, n.º 7), é grave (n.º 9). A falta do visto previsto no art. 3.º da portaria não tem classificação própria no texto lido.')
 
 P_EXEMPLO = p(
- 'Empresa inventada para o exemplo: "Serralharia Pinto, Lda.", 18 trabalhadores, volume de negócios de 1 400 000 euros no ano passado, sem comissão de trabalhadores, com dois delegados sindicais.') + '<ol>' + ''.join(f'<li>{x}</li>' for x in [
+ 'Empresa inventada para o exemplo: "Serralharia Pinto, Lda.", 18 trabalhadores, volume de negócios de 1 400 000 euros no ano passado, sem comissão de trabalhadores e com comissão sindical.') + '<ol>' + ''.join(f'<li>{x}</li>' for x in [
  'Fevereiro: o gestor reúne quadro de pessoal, remunerações de 2026, relação de trabalho suplementar do ano (registo do art. 231.º), certificados de formação e relatório do serviço de SST.',
- 'Antes de 16 de março: dá conhecimento da informação aos delegados sindicais (na falta de comissão de trabalhadores: comissão intersindical ou sindical; art. 32.º, n.º 3), que têm 15 dias para pedir correções. Dá a conhecer aos trabalhadores a parte individual (n.º 4).',
+ 'Antes de 16 de março: como não tem comissão de trabalhadores, dá conhecimento da informação à comissão intersindical ou sindical (art. 32.º, n.º 3), que têm 15 dias para pedir correções. Dá a conhecer aos trabalhadores a parte individual (n.º 4).',
  'Promove o visto da relação nominal de trabalho suplementar (Portaria, art. 3.º).',
  'Entre 16 de março e 15 de abril de 2027: entrega o relatório por via informática (Portaria, art. 4.º, n.º 1), tendo confirmado o prazo desse ano.',
- 'Envia, a pedido, à associação sindical e às associações de empregadores; as versões enviadas a representantes vão sem elementos nominativos (art. 32.º, n.º 8).',
+ 'Envia, a pedido, à associação sindical e às associações de empregadores; a informação dada a representantes é expurgada de elementos nominativos, salvo a exceção do próprio n.º 8 (art. 32.º, n.º 8).',
  'Guarda a informação enviada cinco anos (n.º 9).',
  'Se não entregasse: grave (n.º 10). Para 1 400 000 euros de volume de negócios, por negligência, 7 a 14 UC (Código do Trabalho, art. 554.º, n.º 3, alínea b)).']) + '</ol>' + p(
  'O que este exemplo não prova: não é um caso real, não diz que a empresa ou o prazo de 2027 estejam confirmados, e não decide se a empresa está obrigada nem que coima seria aplicada.')
@@ -96,16 +95,10 @@ P_EXEMPLO = p(
 P_ERROS = ul([
  'Entregar na última hora sem ter dado conhecimento prévio à comissão de trabalhadores ou aos delegados (n.os 3 e 4).',
  'Entregar sem o visto da relação nominal de trabalho suplementar (Portaria, art. 3.º).',
- 'Enviar a versão com nomes e remunerações a sindicatos e associações (n.º 8).',
+ 'Enviar a sindicatos ou associações uma versão com elementos nominativos sem ver o que a exceção do n.º 8 permite.',
  'Não guardar cópia do que enviou durante cinco anos (n.º 9).',
  'Supor que a falta de trabalhadores a tempo inteiro dispensa: o texto lido não cria essa isenção.',
  'Usar o prazo de um ano passado sem confirmar o prazo do ano em curso.'])
-
-P_UC = p(
- 'As coimas laborais exprimem-se em UC: "A sigla UC corresponde à unidade de conta processual" (Código do Trabalho, art. 554.º, n.º 9).') + ul([
- '<strong>Até 30 de novembro de 2026:</strong> a Lei 73-A/2025 (Orçamento do Estado para 2026), art. 242.º, diz: "Mantém-se a suspensão da atualização automática da unidade de conta processual prevista no n.º 2 do artigo 5.º do Regulamento das Custas Processuais [...] mantendo-se em vigor o valor das custas vigente em 2025, até à entrada em vigor do novo regulamento".',
- '<strong>Desde 1 de dezembro de 2026:</strong> o Decreto-Lei 164/2026, de 6 de agosto, art. 7.º, alínea a), revoga "O n.º 2 do artigo 5.º" do Regulamento das Custas Processuais e "entra em vigor em 1 de dezembro de 2026" (art. 9.º). No texto consolidado do Regulamento lido a 5 de dezembro de 2026, o art. 5.º, n.º 2, aparece "(Revogado)" e nenhum número do art. 5.º dá um valor em euros.']) + p(
- 'Por isso esta página dá as coimas em UC. O valor da UC em euros a partir de 1 de dezembro de 2026 não foi confirmado.')
 
 FAQ = [
  ('O que é o relatório único?', 'O modelo da informação anual sobre a atividade social da empresa que o empregador entrega ao serviço com competência inspetiva (Portaria 55/2010, arts. 1.º e 2.º, n.º 1; Lei 105/2009, art. 32.º).'),
@@ -115,8 +108,8 @@ FAQ = [
  ('O que tem de conter?', 'Remunerações, duração do trabalho, trabalho suplementar, contratação a termo, formação profissional, SST e quadro de pessoal (art. 32.º, n.º 1). O detalhe está no anexo da portaria, que não foi lido.'),
  ('O que é o visto do trabalho suplementar?', 'Antes de entregar, o empregador "deve promover o visto da relação nominal dos trabalhadores que prestaram trabalho suplementar durante o ano civil anterior" (Portaria, art. 3.º). O Código do Trabalho, art. 231.º, n.º 7, diz que a relação é visada pela comissão de trabalhadores ou, na sua falta, pelo sindicato em caso de trabalhador filiado.'),
  ('Tenho de mostrar o relatório aos trabalhadores antes?', 'À comissão de trabalhadores (ou comissão intersindical ou sindical), antes do prazo, para correções em 15 dias (art. 32.º, n.º 3); e aos trabalhadores em causa, quanto à informação individualizada (n.º 4).'),
- ('Quem recebe cópia?', 'Os trabalhadores (disponibilização), o serviço inspetivo e, a pedido, sindicatos, comissão de trabalhadores, representantes de SST (matérias da sua competência) e associações de empregadores na Concertação Social (art. 32.º, n.º 5).'),
- ('Posso enviar o relatório completo a um sindicato?', 'Não: a informação prestada aos representantes dos empregadores ou dos trabalhadores é expurgada de elementos nominativos, "excluindo o sexo"; o n.º 8 excetua "as remunerações em relação aos sindicatos e ao serviço competente para proceder ao apuramento estatístico" (a leitura exata desta exceção não foi confirmada) (art. 32.º, n.º 8). Violação: muito grave (n.º 10).'),
+ ('Quem recebe cópia?', 'Os trabalhadores (disponibilização), o serviço inspetivo e ainda os sindicatos representativos (a pedido), a comissão de trabalhadores, os representantes de SST (matérias da sua competência) e, a pedido, as associações de empregadores na Concertação Social (art. 32.º, n.º 5).'),
+ ('Posso enviar o relatório completo a um sindicato?', 'Não sem cuidado: a informação prestada aos representantes dos empregadores ou dos trabalhadores é expurgada de elementos nominativos, "excluindo o sexo"; o n.º 8 excetua "as remunerações em relação aos sindicatos e ao serviço competente para proceder ao apuramento estatístico" (a leitura exata desta exceção não foi confirmada) (art. 32.º, n.º 8). Violação: muito grave (n.º 10).'),
  ('Quanto tempo guardo a informação enviada?', 'Cinco anos (art. 32.º, n.º 9). Violação: leve.'),
  ('Que coima arrisco por não entregar?', 'Violação do n.º 5: grave. Para menos de 500 000 euros de volume de negócios, por negligência, 6 a 12 UC; por dolo, 13 a 26 UC (Código do Trabalho, art. 554.º, n.º 3, alínea a)). Outros escalões na secção Coimas. O valor da UC em euros depois de 1 de dezembro de 2026 não foi confirmado.'),
  ('E se não der conhecimento prévio aos representantes?', 'Leve (n.º 10), 2 a 5 UC por negligência, para menos de 10 000 000 euros de volume de negócios (Código do Trabalho, art. 554.º, n.º 2, alínea a)).'),
@@ -135,7 +128,7 @@ FAQ = [
 ]
 
 GUIDE = base('relatorio-unico',
- title='Relatório único: o que é, quem entrega, quando e o que deve ter à mão antes de 16 de março',
+ title='Relatório único: quem entrega, o que contém e o prazo | Quickler',
  desc='O relatório único (Lei 105/2009, art. 32.º, e Portaria 55/2010): informação anual do empregador à inspeção do trabalho, prazo de 16 de março a 15 de abril, partilha com trabalhadores e sindicatos, conservação por cinco anos e coimas, com 24 perguntas respondidas com o texto da lei.',
  h1='Relatório único: o que é, quem entrega, quando e o que deve ter à mão antes de 16 de março',
  lede='Todos os anos o empregador tem de prestar informação sobre a atividade social da empresa: remunerações, duração do trabalho, trabalho suplementar, contratação a termo, formação, segurança e saúde no trabalho e quadro de pessoal. O modelo chama-se relatório único e entrega-se por meio informático, de 16 de março a 15 de abril do ano seguinte àquele a que respeita. Este guia explica, com o texto da Lei n.º 105/2009 e da Portaria n.º 55/2010, quem entrega, o que reúne, a quem se dá a conhecer, quanto tempo se guarda e o que custa falhar.',
@@ -144,7 +137,7 @@ GUIDE = base('relatorio-unico',
   'Antes de entregar, é preciso promover o visto da relação nominal dos trabalhadores que fizeram trabalho suplementar no ano anterior (Portaria, art. 3.º; Código do Trabalho, art. 231.º, n.º 7).',
   'Antes do prazo, o empregador dá a conhecer a informação à comissão de trabalhadores (ou, na falta, comissão intersindical ou sindical), que tem 15 dias para pedir correção de irregularidades (Lei 105/2009, art. 32.º, n.º 3). A informação individualizada é dada a conhecer aos trabalhadores em causa, com os mesmos 15 dias (n.º 4).',
   'Guarda-se a informação enviada cinco anos (art. 32.º, n.º 9).',
-  'Coimas (art. 32.º, n.º 10): grave se não enviar a informação às entidades do n.º 5; leve se não der conhecimento prévio (n.os 3 e 4) ou não conservar (n.º 9); muito grave, na parte respeitante ao empregador, se não expurgar elementos nominativos da informação dada aos representantes dos empregadores ou dos trabalhadores (n.º 8).'],
+  'Coimas (art. 32.º, n.º 10): grave se não enviar a informação às entidades do n.º 5; leve se não der conhecimento prévio (n.os 3 e 4) ou não conservar (n.º 9); muito grave, na parte respeitante ao empregador, se não expurgar elementos nominativos da informação dada aos representantes dos empregadores ou dos trabalhadores, salvo a exceção do próprio n.º 8 (n.º 8).'],
  panels=[
   ('Quem é obrigado', P_QUEM),
   ('O que a lei diz que contém', P_CONTEM),
@@ -154,7 +147,6 @@ GUIDE = base('relatorio-unico',
   ('Coimas', P_COIMAS),
   ('Exemplo prático (exemplo ilustrativo, nosso)', P_EXEMPLO),
   ('Erros frequentes', P_ERROS),
-  ('Valor da UC', P_UC),
   ('Fontes oficiais', SOURCES),
  ],
  faq=FAQ)
