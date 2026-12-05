@@ -4,11 +4,6 @@
 (function () {
   var LANGS = ['en', 'fr', 'de', 'it', 'es', 'pt', 'nl', 'pl', 'ro', 'cs', 'sv', 'el', 'hu', 'da', 'fi', 'sk', 'bg', 'hr', 'lt', 'sl', 'lv', 'et', 'mt', 'ga'];
   var sel = document.querySelector('[data-lang-select]');
-  function readCookie() {
-    try { var m = document.cookie.match(/(?:^|;\s*)qk_lang=([a-z]{2})/); if (m) return m[1]; } catch (e) {}
-    try { return localStorage.getItem('qk_lang') || ''; } catch (e) {}
-    return '';
-  }
   function save(l) {
     var host = location.hostname, dom = /(^|\.)quickler\.co$/.test(host) ? '; Domain=.quickler.co' : '';
     try {
@@ -19,8 +14,16 @@
     try { if (l === 'en') localStorage.removeItem('qk_lang'); else localStorage.setItem('qk_lang', l); } catch (e) {}
   }
   var pm = location.pathname.match(/^\/(fr|de|it|es|pt|nl|pl|ro|cs|sv|el|hu|da|fi|sk|bg|hr|lt|sl|lv|et|mt|ga)(?:\/|$)/);
-  var pageLang = pm ? pm[1] : (/^\/(?:index\.html)?$/.test(location.pathname) ? 'en' : '');
-  function current() { var l = pageLang || readCookie(); return LANGS.indexOf(l) > -1 ? l : 'en'; }
+  // The picker always shows the language of the page being read (Philip 5 Dec 2026: an English guide showed
+  // "Français" from a remembered choice). Path prefix first, then <html lang>, else English.
+  var htmlLang = ((document.documentElement.getAttribute('lang') || 'en').slice(0, 2)).toLowerCase();
+  var pageLang = pm ? pm[1] : (LANGS.indexOf(htmlLang) > -1 ? htmlLang : 'en');
+  function current() { return pageLang; }
+  function target(l) {
+    var alt = document.querySelector('link[rel="alternate"][hreflang="' + l + '"], link[rel="alternate"][hreflang^="' + l + '-"]');
+    if (alt && alt.getAttribute('href')) return alt.getAttribute('href');
+    return l === 'en' ? '/' : '/' + l + '/';
+  }
   function tagLinks(l) {
     var links = document.querySelectorAll('a[href^="https://app.quickler.co"]');
     for (var i = 0; i < links.length; i++) {
@@ -38,7 +41,7 @@
   if (sel) sel.addEventListener('change', function () {
     var l = sel.value; if (LANGS.indexOf(l) < 0) return;
     save(l);
-    if (pageLang) { location.href = l === 'en' ? '/' : '/' + l + '/'; return; }
-    tagLinks(l);
+    if (l === pageLang) return;
+    location.href = target(l);
   });
 })();
