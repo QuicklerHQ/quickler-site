@@ -1,0 +1,35 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.280
+Käynnillä mainitset yleensä vain sen,
+mikä on vialla.
+
+2
+00:00:03.280 --> 00:00:07.770
+Siksi Quickler olettaa automaattisesti,
+että kaikki mainitsematon on kunnossa.
+
+3
+00:00:07.770 --> 00:00:11.500
+Quickler lukee jokaisen kysymyksen ja
+selvittää, voiko paikasta puuttua
+
+4
+00:00:11.500 --> 00:00:12.840
+se kokonaan.
+
+5
+00:00:12.840 --> 00:00:16.840
+Jos raportti kysyy aurinkopaneeleista,
+useimmissa rakennuksissa niitä
+
+6
+00:00:16.840 --> 00:00:21.600
+ei ole, joten ellei niitä mainita,
+Quickler merkitsee ne N/A:ksi.
+
+7
+00:00:21.600 --> 00:00:25.520
+Ja voit tietysti muuttaa mitä tahansa
+vastausta pöytäkirjassa jälkeenpäin.
