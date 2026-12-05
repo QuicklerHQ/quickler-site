@@ -31,7 +31,7 @@
         bar.appendChild(pp); bar.appendChild(seek);
         // Captions control (Philip 23 Nov 2026): CC button on and off, the active cue shown
         // in a band just below the video; the native track stays in the video (hidden mode)
-        // for assistive technology. Choice is remembered; off unless the video autoplays muted.
+        // for assistive technology. Choice is remembered; on unless the viewer turned it off.
         var track = v.querySelector("track");
         if (track) {
             var cc = el("button", "qp-btn qp-cc", "CC");
@@ -43,7 +43,7 @@
             var capOn = false;
             var saved = null;
             try { saved = localStorage.getItem("qp-captions"); } catch (e) {}
-            var wantOn = saved === "on" ? true : saved === "off" ? false : (v.autoplay && v.muted);
+            var wantOn = saved !== "off"; // on by default (Philip 5 Dec 2026: subtitles automatically on); a viewer's CC off is remembered
             var paintCue = function () {
                 var c = tt && tt.activeCues && tt.activeCues[0], s = "";
                 if (c) { var a = tt.activeCues; for (var i = 0; i < a.length; i++) s += (s ? " " : "") + a[i].text.replace(/<[^>]+>/g, ""); }
