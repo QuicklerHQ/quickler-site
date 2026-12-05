@@ -13,7 +13,7 @@ NRM = 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:'
 def nrm(urn, label): return a(NRM + urn, label)
 def d81(n, label=None): return nrm(f'stato:decreto.legislativo:2008-04-09;81~art{n}', label or f'art. {n} D.Lgs. 81/2008')
 
-# The live DVR guide plus the law guides (batches 2, 3 and 4 added 5 Dec 2026, it-l2-review.md, it-l3-review.md) (slug -> link text). Cross-links use these only.
+# The live DVR guide plus the law guides (batches 2, 3, 4 and 5 added 5 Dec 2026, it-l2-review.md, it-l3-review.md) (slug -> link text). Cross-links use these only.
 GUIDES = {
  'dvr-documento-valutazione-rischi': 'DVR, documento di valutazione dei rischi',
  'verifica-impianti-messa-a-terra-dpr-462': 'Verifica degli impianti di messa a terra (D.P.R. 462/2001)',
@@ -35,6 +35,11 @@ GUIDES = {
  'movimentazione-manuale-dei-carichi-art-167-171': 'Movimentazione manuale dei carichi (art. 167-171)',
  'videoterminali-art-172-178': 'Videoterminali (art. 172-178)',
  'rifiuti-registro-carico-scarico-fir-rentri': 'Rifiuti: registro di carico e scarico, FIR e RENTRI',
+ 'spazi-confinati-dpr-177-2011': 'Spazi confinati e ambienti sospetti di inquinamento (D.P.R. 177/2011)',
+ 'lavori-in-quota-ponteggi-pimus-art-107-140': 'Lavori in quota, scale e ponteggi: PiMUS e verifiche (art. 105-140)',
+ 'ascensori-verifica-biennale-dpr-162-1999': 'Ascensori e montacarichi: verifica biennale e libretto (D.P.R. 162/1999)',
+ 'impianti-termici-controllo-manutenzione-dpr-74-2013': 'Impianti termici: libretto, controlli e rapporto di efficienza (D.P.R. 74/2013)',
+ 'riunione-periodica-sicurezza-art-35': 'Riunione periodica di prevenzione e protezione (art. 35)',
 }
 def gl(slug, label=None): return il(f'/it/{slug}/', label or GUIDES[slug])
 DVR = gl('dvr-documento-valutazione-rischi', 'la nostra guida al DVR')
