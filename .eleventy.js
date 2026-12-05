@@ -15,6 +15,16 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addGlobalData("featureVideos", () => _videos().filter((v) => v.feature && v.page));
   // Videos that have a caption file in src/captions/<slug>.vtt get the CC control (23 Nov 2026).
   eleventyConfig.addGlobalData("captioned", () => require("fs").readdirSync(__dirname + "/src/captions").filter((n) => n.endsWith(".vtt")).map((n) => n.slice(0, -4)));
+  // Translated captions live in src/captions/<lang>/<slug>.vtt (5 Dec 2026). captionLangs maps a slug to the
+  // languages that really have a file, so a page only makes its own language the default when the file exists.
+  eleventyConfig.addGlobalData("captionLangs", () => {
+    const fs = require("fs"), dir = __dirname + "/src/captions", out = {};
+    fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory()).forEach((d) => {
+      fs.readdirSync(dir + "/" + d.name).filter((n) => n.endsWith(".vtt")).forEach((n) => { (out[n.slice(0, -4)] = out[n.slice(0, -4)] || []).push(d.name); });
+    });
+    return out;
+  });
+  eleventyConfig.addGlobalData("captionLangNames", () => ({ bg: "Български", cs: "Čeština", da: "Dansk", de: "Deutsch", el: "Ελληνικά", es: "Español", et: "Eesti", fi: "Suomi", fr: "Français", ga: "Gaeilge", hr: "Hrvatski", hu: "Magyar", it: "Italiano", lt: "Lietuvių", lv: "Latviešu", mt: "Malti", nl: "Nederlands", pl: "Polski", pt: "Português", ro: "Română", sk: "Slovenčina", sl: "Slovenščina", sv: "Svenska" }));
   eleventyConfig.addGlobalData("watchVideos", () => _videos().filter((v) => !v.page));
   // Complete index of every content page (reel pages under /pages/), so the
   // guides/all-articles page can list ALL articles and none get orphaned.
