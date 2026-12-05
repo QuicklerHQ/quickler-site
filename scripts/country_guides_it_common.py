@@ -13,7 +13,7 @@ NRM = 'https://www.normattiva.it/uri-res/N2Ls?urn:nir:'
 def nrm(urn, label): return a(NRM + urn, label)
 def d81(n, label=None): return nrm(f'stato:decreto.legislativo:2008-04-09;81~art{n}', label or f'art. {n} D.Lgs. 81/2008')
 
-# The live DVR guide plus the law guides (batch 2 and batch 3 added 5 Dec 2026, it-l2-review.md, it-l3-review.md) (slug -> link text). Cross-links use these only.
+# The live DVR guide plus the law guides (batches 2, 3 and 4 added 5 Dec 2026, it-l2-review.md, it-l3-review.md) (slug -> link text). Cross-links use these only.
 GUIDES = {
  'dvr-documento-valutazione-rischi': 'DVR, documento di valutazione dei rischi',
  'verifica-impianti-messa-a-terra-dpr-462': 'Verifica degli impianti di messa a terra (D.P.R. 462/2001)',
@@ -31,6 +31,10 @@ GUIDES = {
  'denuncia-infortunio-inail-dpr-1124-art-53': 'Denuncia di infortunio all\'INAIL (D.P.R. 1124/1965, art. 53)',
  'veicoli-aziendali-revisione-controlli-codice-della-strada': 'Veicoli aziendali: revisione e controlli (Codice della strada)',
  'dpi-dispositivi-protezione-individuale-art-74-79': 'DPI, dispositivi di protezione individuale (art. 74-79)',
+ 'rumore-e-vibrazioni-art-187-205': 'Rumore e vibrazioni (art. 180-205)',
+ 'movimentazione-manuale-dei-carichi-art-167-171': 'Movimentazione manuale dei carichi (art. 167-171)',
+ 'videoterminali-art-172-178': 'Videoterminali (art. 172-178)',
+ 'rifiuti-registro-carico-scarico-fir-rentri': 'Rifiuti: registro di carico e scarico, FIR e RENTRI',
 }
 def gl(slug, label=None): return il(f'/it/{slug}/', label or GUIDES[slug])
 DVR = gl('dvr-documento-valutazione-rischi', 'la nostra guida al DVR')
