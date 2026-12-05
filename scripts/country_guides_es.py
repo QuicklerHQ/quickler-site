@@ -6,6 +6,7 @@ def a(href, label): return f'<a href="{href}" rel="noopener">{label}</a>'
 LEY = a('https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292', 'Ley 31/1995')
 RD = a('https://www.boe.es/buscar/act.php?id=BOE-A-1997-1853', 'Real Decreto 39/1997')
 LISOS = a('https://www.boe.es/buscar/act.php?id=BOE-A-2000-15060', 'Ley sobre Infracciones y Sanciones en el Orden Social (texto refundido, Real Decreto Legislativo 5/2000)')
+from country_guides_es_common import more  # list every Spanish guide under Más en español (5 Dec 2026)
 EST = a('https://www.boe.es/buscar/act.php?id=BOE-A-2007-13409', 'Estatuto del Trabajo Autónomo (Ley 20/2007)')
 
 ES = dict(
@@ -31,7 +32,7 @@ ES = dict(
   ('Quién está obligado a hacerla', p(
      'La obligación es del empresario. La Ley 31/1995 se aplica a las relaciones laborales del Estatuto de los Trabajadores, al personal de las Administraciones públicas y, según su artículo 3.1, también a los socios de las cooperativas y a las propias cooperativas en los términos que ese artículo establece. Es decir: toda empresa con trabajadores, del tamaño que sea.'),
      ul(['<strong>Empresas pequeñas.</strong> No hay un tamaño mínimo para evaluar. Lo que cambia con el tamaño es cómo se organiza la prevención y cómo se documenta (véanse los apartados sobre modalidades y plan simplificado).',
-      '<strong>Autónomos sin trabajadores.</strong> En los textos que hemos leído, el deber de elaborar plan, evaluación y planificación (artículos 16 y 23 de la Ley) recae en el empresario respecto de sus trabajadores. El artículo 3.1 de la Ley deja a salvo los derechos y obligaciones de los trabajadores autónomos, y el artículo 8 del ' + EST + ' prevé deberes de cooperación e información cuando varias empresas o autónomos coinciden en un mismo centro, y el derecho del autónomo a interrumpir su actividad ante un riesgo grave e inminente. Si es autónomo y dudas de su caso concreto, consulte a la Inspección de Trabajo o a un servicio de prevención.',
+      '<strong>Autónomos sin trabajadores.</strong> En los textos que hemos leído, el deber de elaborar plan, evaluación y planificación (artículos 16 y 23 de la Ley) recae en el empresario respecto de sus trabajadores. El artículo 3.1 de la Ley deja a salvo los derechos y obligaciones de los trabajadores autónomos, y el artículo 8 del ' + EST + ' prevé deberes de cooperación e información cuando varias empresas o autónomos coinciden en un mismo centro, y el derecho del autónomo a interrumpir su actividad ante un riesgo grave e inminente. Si es autónomo y duda de su caso concreto, consulte a la Inspección de Trabajo o a un servicio de prevención.',
       '<strong>Hogar familiar.</strong> La Ley no se aplica a la relación laboral especial del servicio del hogar familiar, pero el titular del hogar está obligado a cuidar de que el trabajo de sus empleados se realice en las debidas condiciones de seguridad e higiene (artículo 3.4).',
       '<strong>Administraciones públicas.</strong> También están dentro de la Ley, con las peculiaridades que esta contempla (artículo 3.1).']),
      p('Fuentes: ' + LEY + ' (artículo 3) y ' + EST + ' (artículo 8).')),
@@ -168,4 +169,4 @@ ES = dict(
   ('¿Se puede hacer la evaluación por WhatsApp o Telegram?', 'Quickler permite recoger la ronda por WhatsApp o Telegram con notas de voz, texto y fotos, y recibir el informe en su formato en PDF o Word. La ley no exige un formato concreto. La evaluación sigue siendo responsabilidad del empresario, que debe contar con personal competente.'),
   ('¿Cuánto cuesta Quickler?', '14 días gratis sin tarjeta, después £75 por número de teléfono al mes, o £750 al año por adelantado (2 meses gratis). Sin contrato.'),
  ],
- more=None)
+ more=more('evaluacion-de-riesgos-laborales-prl'))
