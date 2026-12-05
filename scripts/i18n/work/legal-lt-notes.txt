@@ -1,0 +1,20 @@
+UK GDPR -> JK BDAR (BDAR = official LT short form of the GDPR); alternative "UK GDPR" unchanged; why: standard Lithuanian rendering with JK = Jungtinė Karalystė
+controller / processor / sub-processor -> duomenų valdytojas / duomenų tvarkytojas / subtvarkytojas; alternative "kitas duomenų tvarkytojas" (the GDPR Art. 28(2) wording); why: subtvarkytojas is the usual short term in LT practice
+Data Protection Lead -> Duomenų apsaugos atsakingasis asmuo; alternative "duomenų apsaugos vadovas"; why: avoids confusion with the statutory duomenų apsaugos pareigūnas (DPO, Art. 37)
+Record -> Įrašas, Check -> Check'as (declined with apostrophe), Fault -> Defektas, Contacts -> Kontaktai, Dashboard -> skydelis (same as existing LT pages and dashboard glossary)
+people on the job / person on the job -> darbą atliekantis asmuo; alternative "darbuotojas"; why: the person need not be an employee
+workflow product -> darbo eigos produktas; alternative "darbo srautų"; why: closest to workflow
+Schedule 1 -> 1 priedas; alternative "1 priedėlis"; why: usual for contract annex
+Information Commission (UK Information Commission) -> unchanged English name, as on existing LT pages
+indemnify -> atlygins nuostolius (12. Nuostolių atlyginimas); alternative "apsaugos nuo nuostolių"; why: LT law has no exact indemnity term, nuostolių atlyginimas is nearest
+force majeure -> nenugalima jėga (force majeure); why: standard LT term, English kept in brackets
+Scottish courts / law of Scotland -> Škotijos teismai / Škotijos teisė (not Lithuanian law); "submit to exclusive jurisdiction" -> pasitiki išimtine ... jurisdikcija
+cure period -> pažeidimo ištaisymo terminas; alternative "pataisymo terminas"
+warranties -> garantijos; "implied by statute, common law" -> pagal įstatymą, bendrąją teisę (common law); common law kept in brackets (no LT equivalent)
+as-is -> tokia, kokia yra ("as-is"); English kept in brackets
+the responsible person -> atsakingas asmuo; alternative "atsakingasis asmuo"
+loss of goodwill -> gero vardo ar reputacijos praradimas; alternative "prekės vardo (goodwill) praradimas"
+adequacy decision -> sprendimas dėl tinkamumo (GDPR Art. 45 LT: "sprendimas dėl tinkamumo")
+special-category data -> ypatingų kategorijų asmens duomenys (GDPR Art. 9 LT)
+personal data breach -> asmens duomenų saugumo pažeidimas (GDPR Art. 4(12) LT)
+Contract (Third Party Rights) (Scotland) Act 2017 and UK statute names -> kept in English

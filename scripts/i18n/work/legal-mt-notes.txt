@@ -1,0 +1,23 @@
+GENERAL: Maltese register is second person singular (tiegħek), as the core pages. Record -> Rekord/Rekords (as dashboard glossary); Check/Checks kept; Dashboard kept; Contacts -> Kuntatti.
+data (personal data, generally) -> "data" / "data personali" (official GDPR Maltese), alternative "dejta" as used on core pages; chosen to match Regulation 2016/679. Core pages say "dejta", so the legal pages differ; native reader to decide whether to unify. Note "data" also means "date" in Maltese.
+UK GDPR -> GDPR tar-Renju Unit; alternative "Regolament Ġenerali dwar il-Protezzjoni tad-Data tar-Renju Unit"; short form kept for readability.
+controller / processor / sub-processor -> kontrollur / proċessur / sottoproċessur (official GDPR terms)
+data subject -> suġġett tad-data (official)
+special-category data -> kategoriji speċjali ta' data (official); "health data" -> data dwar is-saħħa
+supervisory/UK Information Commission -> Il-Kummissjoni tal-Informazzjoni tar-Renju Unit (formal rendering, not "awtorità superviżorja" since it is a proper name)
+legitimate interests -> interessi leġittimi; legal basis -> bażi legali; performance of contract -> eżekuzzjoni ta' kuntratt (alternative "twettiq")
+Data Protection Lead -> Responsabbli għall-Protezzjoni tad-Data (alternative "Kap tal-Protezzjoni tad-Data"); statutory DPO -> Uffiċjal tal-Protezzjoni tad-Data (official)
+Schedule 1 -> Skeda 1; Order -> Ordni; Customer -> Klijent; Service -> Servizz
+indemnity -> Indennizz (alternative "Garanzija ta' kumpens"); force majeure -> Forza maġġuri
+warranties -> Garanziji; "as-is" -> "kif inhu"; liability cap -> responsabbiltà aggregata totali ... limitata
+cure period -> perjodu ta' rimedju (alternative "perjodu biex jiġi rrimedjat il-ksur")
+material breach -> ksur materjali; insolvent -> insolventi; assign -> tassenja
+exclusive jurisdiction of the Scottish courts -> ġurisdizzjoni esklussiva tal-qrati Skoċċiżi
+Governing law -> Liġi applikabbli
+UK-US Data Bridge, UK IDTA, UK Addendum -> kept "UK-US Data Bridge" in English; IDTA rendered Ftehim tar-Renju Unit dwar it-Trasferiment Internazzjonali tad-Data; Addendum rendered "Addendum" (alternative "Anness"). Native read advised.
+Statute names (Building Safety Act 2022, Contract (Third Party Rights) (Scotland) Act 2017 etc.) left in English as proper titles.
+List markers: Maltese letter (ċ) used for English (c) in lists in clauses 3, 11, 12; clause cross-reference text unchanged. Check this suits the owner (alternative keep (c)).
+Technical English words kept: backup, dashboard, sign-in, heatmaps, session replay, stack traces, workflow, server, check-ins, software, prompts, templates, layout, spam, reverse-engineering, seats, uploads (common in Maltese IT usage); native may prefer Maltese equivalents.
+"person on the job" -> persuna fuq ix-xogħol (as core pages)
+Dates: 24 ta' Ottubru 2026, 9 ta' Novembru 2026, 12 ta' Ottubru 2023.
+Slugs: politika-tal-privatezza, politika-tal-cookies, termini-tas-sit-tal-web, termini-tal-klijent

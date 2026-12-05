@@ -1058,7 +1058,12 @@
   "hr": "/hr/politika-privatnosti/",
   "da": "/da/privatlivspolitik/",
   "fi": "/fi/tietosuojaseloste/",
-  "et": "/et/privaatsuspoliitika/"
+  "et": "/et/privaatsuspoliitika/",
+  "lt": "/lt/privatumo-politika/",
+  "lv": "/lv/privatuma-politika/",
+  "sl": "/sl/pravilnik-o-zasebnosti/",
+  "mt": "/mt/politika-tal-privatezza/",
+  "ga": "/ga/polasai-priobhaideachta/"
  },
  "cookies": {
   "en": "/pages/cookies.html",
@@ -1079,7 +1084,12 @@
   "hr": "/hr/politika-kolacica/",
   "da": "/da/cookiepolitik/",
   "fi": "/fi/evastekaytanto/",
-  "et": "/et/kupsisepoliitika/"
+  "et": "/et/kupsisepoliitika/",
+  "lt": "/lt/slapuku-politika/",
+  "lv": "/lv/sikdatnu-politika/",
+  "sl": "/sl/politika-piskotkov/",
+  "mt": "/mt/politika-tal-cookies/",
+  "ga": "/ga/polasai-fianan/"
  },
  "terms": {
   "en": "/pages/terms.html",
@@ -1100,7 +1110,12 @@
   "hr": "/hr/uvjeti-koristenja-web-stranice/",
   "da": "/da/vilkaar-for-hjemmesiden/",
   "fi": "/fi/verkkosivuston-kayttoehdot/",
-  "et": "/et/veebisaidi-kasutustingimused/"
+  "et": "/et/veebisaidi-kasutustingimused/",
+  "lt": "/lt/svetaines-salygos/",
+  "lv": "/lv/vietnes-noteikumi/",
+  "sl": "/sl/pogoji-spletnega-mesta/",
+  "mt": "/mt/termini-tas-sit-tal-web/",
+  "ga": "/ga/tearmai-an-laithreain-ghreasain/"
  },
  "customer-terms": {
   "en": "/pages/customer-terms.html",
@@ -1121,6 +1136,11 @@
   "hr": "/hr/uvjeti-za-klijente/",
   "da": "/da/kundevilkaar/",
   "fi": "/fi/asiakasehdot/",
-  "et": "/et/kliendi-tingimused/"
+  "et": "/et/kliendi-tingimused/",
+  "lt": "/lt/klientu-salygos/",
+  "lv": "/lv/klientu-noteikumi/",
+  "sl": "/sl/pogoji-za-stranke/",
+  "mt": "/mt/termini-tal-klijent/",
+  "ga": "/ga/tearmai-custaimeara/"
  }
 }

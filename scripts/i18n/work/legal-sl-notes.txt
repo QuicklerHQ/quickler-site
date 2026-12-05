@@ -1,0 +1,24 @@
+UK GDPR -> UK GDPR unchanged (articles cited as "členi" / "člen UK GDPR"); alternative "uredba GDPR Združenega kraljestva"; why: Slovene uses GDPR as the common name, and the UK prefix keeps it clearly the British law
+controller / processor / sub-processor -> upravljavec / obdelovalec / podobdelovalec (Art. 4 and 28 SL wording)
+data subject -> posameznik, na katerega se nanašajo osebni podatki (Art. 4 SL wording)
+Data Protection Lead -> Odgovorna oseba za varstvo podatkov; alternative "vodja varstva podatkov"; why: avoids confusion with the statutory pooblaščena oseba za varstvo podatkov (DPO, Art. 37)
+Record -> Zapisnik, Check -> Check (declined without hyphen: Checka, as on existing SL marketing pages), Fault -> Pomanjkljivost, Contacts -> Stiki, Dashboard -> nadzorna plošča (same as existing SL pages and dashboard glossary)
+people on the job / person on the job -> oseba, ki opravlja delo; alternative "delavec"; why: the person need not be an employee
+workflow product -> izdelek za delovne tokove; alternative "izdelek za poteke dela"
+Operator (website terms) -> Upravitelj / upravitelj spletnega mesta; alternative "izvajalec"; why: upravljavec is already the GDPR controller
+operator of WhatsApp service -> izvajalec storitve sporočanja; why: not upravljavec (controller)
+Schedule 1 -> Priloga 1; alternative "Dodatek 1"; why: Priloga is usual for a contract annex
+Information Commission (UK Information Commission) -> unchanged English name, as on existing SL pages
+indemnify -> povrnila škodo (12. Povračilo škode); alternative "zaščitila pred škodo"; why: Slovene law has no exact indemnity term, povračilo škode is nearest
+force majeure -> višja sila; why: standard Slovene term
+Scottish courts / law of Scotland -> škotska sodišča / škotsko pravo (not Slovene law); "submit to exclusive jurisdiction" -> se podrejata izključni pristojnosti škotskih sodišč
+cure period -> rok za odpravo kršitve; alternative "odpravni rok"
+warranties -> jamstva; "implied by statute, common law" -> impliciran z zakonom, običajnim pravom (common law); common law kept in brackets (no exact SL equivalent)
+as-is -> takšna, kakršna je ("as-is"); English kept in brackets
+the responsible person -> odgovorna oseba
+loss of goodwill -> izguba dobrega imena ali ugleda; alternative "izguba blagovne vrednosti (goodwill)"
+adequacy decision -> sklep o ustreznosti (GDPR Art. 45 SL)
+special-category data -> posebne vrste osebnih podatkov (GDPR Art. 9 SL)
+personal data breach -> kršitev varstva osebnih podatkov (GDPR Art. 4(12) SL)
+standard contractual clauses -> standardne pogodbene klavzule; alternative "standardne pogodbene določbe"
+cookies -> piškotki; Contract (Third Party Rights) (Scotland) Act 2017 and UK statute names kept in English

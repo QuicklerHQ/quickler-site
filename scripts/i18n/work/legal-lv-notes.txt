@@ -1,0 +1,20 @@
+UK GDPR -> Apvienotās Karalistes VDAR (VDAR = Vispārīgā datu aizsardzības regula, official LV name); alternative "UK GDPR" unchanged or "AK VDAR"; why: full standard rendering, no abbreviation the reader must guess
+controller / processor / sub-processor -> pārzinis / apstrādātājs / apakšapstrādātājs (Art. 4 and 28 LV wording; apakšapstrādātājs is the usual term for sub-processor)
+Data Protection Lead -> Datu aizsardzības atbildīgā persona; alternative "datu aizsardzības vadītājs"; why: avoids confusion with statutory datu aizsardzības speciālists (DPO, Art. 37)
+Record -> Ieraksts, Check -> Check (not declined, as on the existing LV pages), Fault -> Defekts, Contacts -> Kontakti, Dashboard -> Infopanelis (same as existing LV pages and dashboard glossary)
+people on the job / person on the job -> darba veicējs; alternative "darbinieks"; why: the person need not be an employee
+workflow product -> darbplūsmas produkts; alternative "darba procesa produkts"
+Schedule 1 -> 1. pielikums; alternative "1. pielikums" is the only usual LV form for a contract annex
+Information Commission (UK Information Commission) -> unchanged English name, as on existing LV pages
+indemnify -> atlīdzinās zaudējumus (12. Zaudējumu atlīdzināšana); alternative "garantēs atbrīvošanu no atbildības"; why: LV law has no exact indemnity term, zaudējumu atlīdzināšana is nearest
+force majeure -> nepārvarama vara (force majeure); English kept in brackets
+Scottish courts / law of Scotland -> Skotijas tiesas / Skotijas tiesības (not Latvian law); "submit to exclusive jurisdiction" -> piekrīt Skotijas tiesu ekskluzīvai jurisdikcijai
+cure period -> pārkāpuma novēršanas termiņš; alternative "labošanas termiņš"
+warranties -> garantijas; "implied by statute, common law" -> izrietoši no likuma, vispārējām tiesībām (common law); common law kept in brackets (no LV equivalent)
+as-is -> tādā stāvoklī, kādā tas ir ("as-is"); English kept in brackets
+the responsible person -> atbildīgā persona
+loss of goodwill -> labas reputācijas vai goda zaudējums; alternative "labās gribas (goodwill) zaudējums"
+adequacy decision -> lēmums par aizsardzības līmeņa pietiekamību (GDPR Art. 45 LV)
+special-category data -> īpašu kategoriju personas dati (GDPR Art. 9 LV)
+personal data breach -> personas datu aizsardzības pārkāpums (GDPR Art. 4(12) LV)
+cookies -> sīkdatnes; Contract (Third Party Rights) (Scotland) Act 2017 and UK statute names kept in English

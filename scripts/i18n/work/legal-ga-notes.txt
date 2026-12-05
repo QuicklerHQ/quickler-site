@@ -1,0 +1,21 @@
+GENERAL: Irish register is second person singular (tú, do), as the core pages. Record -> Taifead, plural Taifid (as core pages; dashboard glossary has Taifeadtaí for the plural, core pages Taifid); Check/Checks kept in English; Dashboard kept; Contacts -> Teagmhálacha. Mutations and genitives need a native read throughout, especially the customer terms.
+UK GDPR -> RGCS na Ríochta Aontaithe (Irish abbreviation of Rialachán Ginearálta maidir le Cosaint Sonraí); alternative "GDPR an RA" as English abbreviation; core pages use "an RA".
+controller / processor / sub-processor -> rialaitheoir (sonraí) / próiseálaí (sonraí) / fo-phróiseálaí (official GDPR Irish terms)
+data subject -> ábhar sonraí; personal data -> sonraí pearsanta; breach -> sáruithe sonraí pearsanta; special categories -> catagóirí speisialta sonraí (official)
+erasure -> léirscriosadh (official GDPR term) used for "erasure" ; ordinary "delete" -> scriosadh
+legitimate interests -> leasanna dlisteanacha; legal basis -> bunús dlíthiúil; performance of contract -> comhlíonadh conartha
+UK Information Commission -> Coimisiún Faisnéise na Ríochta Aontaithe (later "an Coimisiún Faisnéise"); alternative "Coimisinéir"
+Data Protection Lead -> Ceannasaí Cosanta Sonraí; statutory DPO -> oifigeach reachtúil cosanta sonraí
+Order -> Ordú; Customer -> Custaiméir; Service -> Seirbhís; Schedule -> Sceideal
+indemnity -> slánaíocht (alternative "slánú"); warranties -> barántais (barántaíonn); liability -> dliteanas
+force majeure -> left as "Force majeure" in English: I was not sure of a standard Irish legal term (alternative "fórsa tubaisteach"). Needs native/legal advice.
+cure period -> tréimhse leighis (alternative "tréimhse leasaithe"); material breach -> sárú ábhartha
+exclusive jurisdiction -> dlínse eisiach; Scottish courts -> cúirteanna na hAlban; governing law -> an dlí rialaithe
+state of the art -> úrscothacht (official GDPR); data-subject categories -> catagóirí ábhar sonraí
+cookies -> fianáin; footer -> brollach; sign-in kept English (core pages use Sign isteach / Sign-in mix)
+UK-US Data Bridge kept in English; IDTA -> Comhaontú Idirnáisiúnta um Aistriú Sonraí an RA; UK Addendum -> Breisiú RA (alternative "Aguisín")
+Statute names left in English. Standard Contractual Clauses -> Clásail Chonarthacha Chaighdeánacha (official: gnáthchlásail chonarthacha, check)
+EEA -> Limistéar Eacnamaíoch Eorpach (LEE); EU -> AE; US -> na Stáit Aontaithe
+Technical English words kept: workflow, dashboard, sign-in, heatmaps/session replay translated as mapaí teasa/athsheinm seisiún, stack traces, check-ins, PDF.
+Dates: 24 Deireadh Fómhair 2026, 9 Samhain 2026, 12 Deireadh Fómhair 2023.
+Slugs: polasai-priobhaideachta, polasai-fianan, tearmai-an-laithreain-ghreasain, tearmai-custaimeara
