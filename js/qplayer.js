@@ -57,6 +57,33 @@
                 paintCue();
             };
             if (tt) { tt.mode = "hidden"; tt.addEventListener("cuechange", paintCue); }
+            // Subtitles in the viewer's language on every video (Philip 5 Dec 2026): the page's own
+            // language first, else the browser's languages, from the list of translations that exist
+            // (/captions/langs.json, written at build). No new control: CC still turns them on and off.
+            var enSrc = null, tracks = v.querySelectorAll("track");
+            for (var ti = 0; ti < tracks.length; ti++) if (tracks[ti].getAttribute("srclang") === "en") enSrc = tracks[ti].getAttribute("src");
+            var slugM = enSrc && enSrc.match(/^\/captions\/([a-z0-9-]+)\.vtt$/);
+            var hasLang = function (l) { for (var i = 0; i < tracks.length; i++) if (tracks[i].getAttribute("srclang") === l) return tracks[i]; return null; };
+            if (slugM && (track.getAttribute("srclang") || "en") === "en") {
+                langsList(function (map) {
+                    var have = map[slugM[1]] || [], want = [], pl = (document.documentElement.getAttribute("lang") || "en").slice(0, 2).toLowerCase();
+                    if (pl !== "en") want.push(pl);
+                    var nl = navigator.languages || [navigator.language || ""];
+                    for (var i = 0; i < nl.length; i++) want.push(String(nl[i]).slice(0, 2).toLowerCase());
+                    var pick = null;
+                    for (var j = 0; j < want.length; j++) { if (want[j] === "en") break; if (have.indexOf(want[j]) > -1) { pick = want[j]; break; } }
+                    if (!pick) return;
+                    var t = hasLang(pick);
+                    if (!t) {
+                        t = document.createElement("track");
+                        t.kind = "captions"; t.srclang = pick; t.label = pick;
+                        t.src = "/captions/" + pick + "/" + slugM[1] + ".vtt";
+                        v.appendChild(t);
+                    }
+                    if (tt) { tt.removeEventListener("cuechange", paintCue); tt.mode = "disabled"; }
+                    tt = t.track; tt.mode = "hidden"; tt.addEventListener("cuechange", paintCue); paintCue();
+                });
+            }
             cc.addEventListener("click", function () { setCap(!capOn, true); });
             bar.appendChild(cc);
             setCap(wantOn, false);
@@ -123,6 +150,17 @@
         v.addEventListener("ended", function () { clearTimeout(idleT); wrap.classList.remove("qp-idle"); });
         sync(); paint();
     };
+    var langsCb = null, langsMap = null;
+    function langsList(cb) {
+        if (langsMap) return cb(langsMap);
+        if (langsCb) return langsCb.push(cb);
+        langsCb = [cb];
+        try {
+            fetch("/captions/langs.json", { credentials: "omit" }).then(function (r) { return r.ok ? r.json() : {}; })
+                .then(function (m) { langsMap = m || {}; var c = langsCb; langsCb = null; c.forEach(function (f) { f(langsMap); }); })
+                .catch(function () { langsMap = {}; });
+        } catch (e) { langsMap = {}; }
+    }
     // Only one video plays at a time.
     document.addEventListener("play", function (e) {
         var vids = document.querySelectorAll(".qp-wrap video");
