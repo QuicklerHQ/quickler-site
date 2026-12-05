@@ -16,15 +16,24 @@ try:
 except ImportError:
     pass
 PUBLISH = ('es', 'it', 'nl')
+EXTRA = []  # more generic [G] pages per language: (lang, texts)
+try:
+    from country_guides_nl_g1_a import INSPECTIE
+    from country_guides_nl_g1_b import VGM
+    from country_guides_nl_g1_c import DAG
+    from country_guides_nl_g1_d import OPL
+    from country_guides_nl_g1_e import VOER
+    EXTRA += [('nl', x) for x in (INSPECTIE, VGM, DAG, OPL, VOER)]
+except ImportError:
+    pass
 
 strip = lambda s: re.sub('<[^>]+>', '', s)
-for l, t in G.items():
-    if l not in PUBLISH: continue
+for l, t in [(l, t) for l, t in G.items() if l in PUBLISH] + EXTRA:
     url = f"https://quickler.co/{l}/{t['slug']}/"
     ap = [{'kind': 'lede', 'html': f'<p>{t["lede"]}</p>'}, {'kind': 'takeaways', 'heading': t['takeQ'], 'html': ul(t['take'])}]
     ap += [{'kind': 'default', 'heading': x[0], 'html': ''.join(x[1:])} for x in t['panels']]
     ap.append({'kind': 'default', 'heading': {'fr': 'Aller plus loin', 'de': 'Weiter', 'es': 'Más', 'it': 'Altro', 'pt': 'Mais', 'nl': 'Verder'}[l],
-               'html': f'<p><a href="{t["home"]}">{t["homeLabel"]}</a>.</p>'})
+               'html': t.get('more') or f'<p><a href="{t["home"]}">{t["homeLabel"]}</a>.</p>'})
     ap.append({'kind': 'faq', 'heading': t['faqlabel'], 'html': ''.join(f'<h3>{q}</h3><p>{a}</p>' for q, a in t['faq'])})
     ld = {'@context': 'https://schema.org', '@graph': [
       {'@type': 'Article', 'headline': t['title'], 'description': t['desc'], 'inLanguage': t['htmllang'],
