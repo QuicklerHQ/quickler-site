@@ -46,9 +46,12 @@
      "source": ""
     },
     {
-     "label": "¿La empresa realiza alguna actividad del anexo I del Real Decreto 39/1997 (por ejemplo obras con riesgo de caída de altura, radiaciones ionizantes o agentes biológicos)?",
-     "type": "yes_no",
-     "options": [],
+     "label": "¿La empresa realiza alguna actividad del anexo I del Real Decreto 39/1997 (por ejemplo, obras con riesgo de caída de altura, radiaciones ionizantes o agentes biológicos)?",
+     "type": "choice",
+     "options": [
+      "Sí, hay actividades del anexo I",
+      "No, ninguna"
+     ],
      "help": "",
      "source": ""
     },
@@ -77,7 +80,7 @@
      "source": ""
     },
     {
-     "label": "¿Puede enseñar la formación o acreditación de la persona que evalúa (nivel básico, intermedio o superior)?",
+     "label": "¿Puede enseñar la formación o acreditación de la persona que hace la evaluación (nivel básico, intermedio o superior)?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -91,7 +94,7 @@
      "source": ""
     },
     {
-     "label": "¿La vigilancia de la salud está cubierta por una modalidad distinta de la asunción personal del empresario?",
+     "label": "¿La vigilancia de la salud la cubre un servicio de prevención y no el propio empresario?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -124,14 +127,14 @@
      "source": ""
     },
     {
-     "label": "¿Hay en este puesto alguna persona especialmente sensible por sus características personales o su estado biológico conocido?",
+     "label": "Si hay en este puesto una persona especialmente sensible por sus características personales o su estado biológico conocido, ¿se ha tenido en cuenta en la evaluación? (marque N/A si no la hay)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "¿Hay trabajadoras embarazadas o en período de lactancia en este puesto?",
+     "label": "Si hay trabajadoras embarazadas o en período de lactancia en este puesto, ¿se han evaluado los riesgos para ellas? (marque N/A si no las hay)",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -164,42 +167,42 @@
      "source": ""
     },
     {
-     "label": "¿Hay equipos de trabajo, escaleras o máquinas en este puesto que se deban revisar?",
+     "label": "Si hay equipos de trabajo, escaleras o máquinas en este puesto, ¿están revisados y en buen estado? (marque N/A si no los hay)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "¿Se usan productos químicos? ¿Hay fichas de datos de seguridad a mano?",
+     "label": "Si se usan productos químicos, ¿hay a mano la ficha de datos de seguridad de cada uno? (marque N/A si no se usan)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "¿Se mueven cargas a mano en este puesto?",
+     "label": "Si se mueven cargas a mano en este puesto, ¿se ha evaluado el riesgo conforme al Real Decreto 487/1997? (marque N/A si no se mueven)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "¿Se trabaja con pantallas de visualización?",
+     "label": "Si se trabaja con pantallas de visualización, ¿se ha evaluado el puesto conforme al Real Decreto 488/1997? (marque N/A si no se usan)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "¿Hay ruido o vibraciones que obliguen a medir?",
+     "label": "Si hay ruido o vibraciones, ¿se han medido como exigen sus normas? (marque N/A si no los hay)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "¿Se entregan equipos de protección individual a los trabajadores de este puesto?",
+     "label": "¿Los equipos de protección individual entregados son los adecuados y están en buen estado? (marque N/A si no se usan)",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -213,7 +216,7 @@
      "source": ""
     },
     {
-     "label": "¿Trabajan en el mismo centro otras empresas o autónomos?",
+     "label": "Si trabajan en el mismo centro otras empresas o autónomos, ¿se han coordinado las actividades? (marque N/A si no los hay)",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -300,7 +303,7 @@
      "source": ""
     },
     {
-     "label": "¿Alguna medida la paga el trabajador?",
+     "label": "¿Corren todas las medidas a cargo de la empresa, sin coste para los trabajadores?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -326,7 +329,7 @@
      "source": ""
     },
     {
-     "label": "¿Pudo acompañar un delegado de prevención en la ronda?",
+     "label": "¿Pudo acompañarle un delegado de prevención en la ronda?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -345,14 +348,14 @@
    "title": "Revisión y registro",
    "questions": [
     {
-     "label": "¿Ha cambiado algo desde la última evaluación (producto, equipo, organización, una persona sensible)?",
+     "label": "¿Sigue todo igual que en la última evaluación (producto, equipo, organización, personas sensibles)?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "¿Ha habido daños para la salud o un accidente en este puesto desde la última evaluación?",
+     "label": "Si ha habido daños para la salud o un accidente en este puesto desde la última evaluación, ¿se han investigado sus causas y revisado la evaluación? (marque N/A si no los ha habido)",
      "type": "yes_no",
      "options": [],
      "help": "",

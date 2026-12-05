@@ -39,9 +39,12 @@
      "source": ""
     },
     {
-     "label": "Does this person use a screen daily, as a significant part of their work, for an hour or more at a time?",
-     "type": "yes_no",
-     "options": [],
+     "label": "Is this person a DSE user (daily, as part of normal work, continuously for an hour or more)?",
+     "type": "choice",
+     "options": [
+      "Yes, a DSE user",
+      "No, occasional use only"
+     ],
      "help": "",
      "source": ""
     },
@@ -118,14 +121,21 @@
      "source": ""
     },
     {
-     "label": "Is the screen image sharp and steady, with brightness adjusted?",
+     "label": "Is the screen image sharp and steady?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Are there bright reflections on the screen, or is the user facing a window or bright light?",
+     "label": "Can the brightness and contrast be adjusted, and are they set comfortably?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the screen free of glare and bright reflections?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -151,7 +161,21 @@
    "title": "Chair, desk and environment",
    "questions": [
     {
-     "label": "Does the chair adjust, with forearms about level and feet flat or on a footrest?",
+     "label": "Can the user adjust the chair easily (seat height and back)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "With the user seated, are the forearms about level when typing?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the feet flat on the floor, or on a footrest?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -165,14 +189,42 @@
      "source": ""
     },
     {
-     "label": "Are light, heat and noise comfortable, with room to move?",
+     "label": "Is the lighting comfortable to work in?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Does the software suit the task, and does the user know how to use it?",
+     "label": "Is the temperature comfortable?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the noise level comfortable?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is there enough room to move and change position?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the software suit the task?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the user know how to use the software for the task?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -212,7 +264,7 @@
      "source": ""
     },
     {
-     "label": "Does the user have any pain or discomfort to report?",
+     "label": "Is the user free of pain or discomfort from using this workstation?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -240,7 +292,7 @@
      "source": ""
     },
     {
-     "label": "Has anything changed since the last assessment (user, equipment, layout)?",
+     "label": "Is everything the same as at the last assessment (user, equipment, layout)?",
      "type": "yes_no",
      "options": [],
      "help": "",

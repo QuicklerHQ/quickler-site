@@ -36,14 +36,17 @@
      "source": ""
     },
     {
-     "label": "Is this a notifiable project (over 30 working days with more than 20 workers at once, or over 500 person-days)?",
-     "type": "yes_no",
-     "options": [],
+     "label": "Is this a notifiable project (over 30 working days with more than 20 workers at once at any point, or over 500 person-days)?",
+     "type": "choice",
+     "options": [
+      "Notifiable",
+      "Not notifiable"
+     ],
      "help": "",
      "source": ""
     },
     {
-     "label": "If notifiable, is the F10 notice displayed in the site office?",
+     "label": "If notifiable, is the F10 notice clearly displayed in the construction site office where workers can read it?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -57,7 +60,7 @@
      "source": ""
     },
     {
-     "label": "Is the construction phase plan on site, and reviewed or updated since the last visit?",
+     "label": "Is the construction phase plan on site and kept up to date?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -76,7 +79,14 @@
    "title": "Access, site order and security",
    "questions": [
     {
-     "label": "Is the edge of the site signed or fenced where the risk needs it, and is anyone on site who should not be?",
+     "label": "Is the site perimeter identified by signs or fenced off, as the risk needs?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the site free of anyone who should not be there?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -163,21 +173,49 @@
      "source": ""
     },
     {
-     "label": "Is plant in good condition, with operator certificates and exclusion zones?",
+     "label": "Is the plant in good condition?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Are temporary electrics, cables and RCDs in good order and in use?",
+     "label": "Are plant operators trained and authorised for the plant they use?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Are extinguishers, escape routes and hot work controls in place?",
+     "label": "Are exclusion zones set round moving plant?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are temporary electrics and cables in good order?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are RCDs fitted and in use on temporary supplies?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are extinguishers in place and escape routes clear?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are hot work controls in place where hot work is done?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -191,7 +229,7 @@
      "source": ""
     },
     {
-     "label": "Are waste and materials stored and routes kept clear?",
+     "label": "Are waste and materials stored so routes stay clear?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -217,21 +255,14 @@
    "title": "Excavations",
    "questions": [
     {
-     "label": "Is there a supported excavation on site?",
+     "label": "Where an excavation has supports or battering, was it inspected by a competent person at the start of the shift and after any event or fall of material?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Was it inspected by a competent person at the start of the shift and after any event or fall of material?",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
-    {
-     "label": "Was an excavation report written and passed on where the inspector was not satisfied?",
+     "label": "If the inspector was not satisfied, was a report written and passed on within 24 hours?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -243,7 +274,7 @@
    "title": "Scaffold inspection (Work at Height Regulations 2005)",
    "questions": [
     {
-     "label": "Is there a scaffold or working platform from which a person could fall 2 metres or more?",
+     "label": "Where a person could fall 2 metres or more from a scaffold or working platform, has it been inspected in its current position within the previous 7 days?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -257,7 +288,7 @@
      "source": ""
     },
     {
-     "label": "Has anything happened since (high wind, vehicle impact) that could affect it?",
+     "label": "If anything has happened since the last inspection that could affect the scaffold (high wind, vehicle impact), was it inspected again afterwards?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -292,7 +323,21 @@
      "source": ""
     },
     {
-     "label": "Is the report on site, and was a copy given within 24 hours?",
+     "label": "Was the report written before the end of the working period of the inspection?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was a copy of the report given to the person for whom the inspection was done within 24 hours?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the report kept on site until the construction work is completed?",
      "type": "yes_no",
      "options": [],
      "help": "",

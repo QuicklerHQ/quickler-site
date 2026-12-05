@@ -83,14 +83,5 @@ const FIXES = {
     rename(spec, "Dry chemical stored pressure on a 12-year test: date last emptied and maintained",
       "Stored-pressure dry chemical extinguisher that needs a 12-year hydrostatic test: date it was last emptied and maintained (every 6 years)");
   },
-  "lone-worker-check-in-software-uk"(spec) {
-    rename(spec, "Any incident or near miss, including abuse or violence, since the last record?", "Free of any incident or near miss, including abuse or violence, since the last record?");
-  },
-  "legionella-water-check-schools-uk"(spec) {
-    rename(spec, "Any outlet that is too cool, stagnant or not working?", "Free of outlets that are too cool, stagnant or not working?");
-  },
-  "cqc-compliance-audit-checklist-uk"(spec) {
-    rename(spec, "Are there any wet floors, obstructions or unsafe areas?", "Free of wet floors, obstructions and unsafe areas?");
-  },
 };
 module.exports = (spec) => { if (FIXES[spec.slug]) FIXES[spec.slug](spec); return spec; };

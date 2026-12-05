@@ -46,13 +46,6 @@
      ],
      "help": "",
      "source": ""
-    },
-    {
-     "label": "Which version of the CQC framework are you using?",
-     "type": "text",
-     "options": [],
-     "help": "",
-     "source": ""
     }
    ]
   },
@@ -60,7 +53,14 @@
    "title": "Safe",
    "questions": [
     {
-     "label": "Are fire exits and fire doors clear and shut?",
+     "label": "Are fire exits and escape routes clear?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are fire doors closed and not wedged open?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -74,8 +74,15 @@
      "source": ""
     },
     {
-     "label": "Are call bells within reach of each person, and how long did one take to be answered?",
+     "label": "Are call bells within reach of each person?",
      "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "How many minutes did one call bell take to be answered?",
+     "type": "number",
      "options": [],
      "help": "",
      "source": ""
@@ -109,21 +116,35 @@
      "source": ""
     },
     {
-     "label": "Are rooms, equipment and laundry visibly clean, and is the cleaning schedule signed?",
+     "label": "Are rooms, equipment and laundry visibly clean?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Free of wet floors, obstructions and unsafe areas?",
+     "label": "Is the cleaning schedule up to date and signed?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Does equipment in use look safe and have its servicing date in range?",
+     "label": "Are floors dry and routes free of obstructions, with no unsafe areas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the equipment in use look safe?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the servicing date on each piece of equipment in date?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -144,8 +165,15 @@
      "source": ""
     },
     {
-     "label": "How many staff are on the floor now, and does that match the rota?",
+     "label": "How many staff are on the floor now?",
      "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does that match the rota for the shift?",
+     "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
@@ -262,7 +290,7 @@
      "source": ""
     },
     {
-     "label": "Date of the last notification and who sent it",
+     "label": "Date of the last notification sent to CQC",
      "type": "text",
      "options": [],
      "help": "",

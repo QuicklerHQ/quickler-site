@@ -45,9 +45,12 @@
      "source": ""
     },
     {
-     "label": "Is this the start of the working day, or has something changed since the last check?",
-     "type": "yes_no",
-     "options": [],
+     "label": "Why is this check being done?",
+     "type": "choice",
+     "options": [
+      "Start of the working day",
+      "After something changed (dropped, or moved to different ground)"
+     ],
      "help": "",
      "source": ""
     }
@@ -71,7 +74,7 @@
      "source": ""
     },
     {
-     "label": "Are the feet all present, not worn or damaged, and in contact with the ground?",
+     "label": "Are the feet all present, free of wear and damage, and making contact with the ground (not dirt or stones)?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -85,7 +88,14 @@
      "source": ""
     },
     {
-     "label": "Do the locking mechanism and fixings work, with locking bars fully engaged?",
+     "label": "Does the locking mechanism work, with fixings undamaged?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are all locking bars fully engaged?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -168,7 +178,7 @@
      "source": ""
     },
     {
-     "label": "Who did the last detailed inspection, and are they competent?",
+     "label": "Name of the competent person who did the last detailed inspection",
      "type": "text",
      "options": [],
      "help": "",
@@ -182,21 +192,21 @@
      "source": ""
     },
     {
-     "label": "Are the stability devices and accessories inspected the same way?",
+     "label": "Are stability devices and accessories inspected and checked as the maker's instructions say?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Is the record of detailed inspections up to date?",
+     "label": "Is there an up-to-date record of detailed inspections for this ladder?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Is this ladder part of a scaffold, and was it inspected within the last seven days?",
+     "label": "If this ladder is part of a scaffold, was it inspected within the last seven days?",
      "type": "yes_no",
      "options": [],
      "help": "",

@@ -41,14 +41,21 @@
      "source": ""
     },
     {
-     "label": "Is the worker trained for the task and for working alone?",
+     "label": "Is the worker experienced and trained for this task?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Is there anything that makes this worker more vulnerable (young, pregnant, disabled, trainee)?",
+     "label": "Is the worker trained and experienced for working alone?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Has the assessment considered anything that makes this worker more vulnerable (young, pregnant, disabled, trainee)?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -62,7 +69,7 @@
      "source": ""
     },
     {
-     "label": "Does any part of the job need a second person (for example a confined space or live electrical work)?",
+     "label": "If any part of the job needs a second person (for example a confined space or work near live electrical conductors), is one arranged?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -74,7 +81,7 @@
    "title": "The place",
    "questions": [
     {
-     "label": "Is the place isolated, rural or someone else's premises?",
+     "label": "If the place is isolated, rural or someone else's premises, have the extra risks been planned for?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -88,14 +95,21 @@
      "source": ""
     },
     {
-     "label": "Is there a reliable way to call for help, and has the signal been checked on site?",
+     "label": "Does the worker have a reliable way to call for help?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Is anything on site too heavy or awkward for one person?",
+     "label": "Has the phone or radio signal been checked on site?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is everything the worker must lift or operate manageable by one person?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -114,14 +128,14 @@
    "title": "The work and the risk to the person",
    "questions": [
     {
-     "label": "Does the job involve cash, taking payment or removing goods?",
+     "label": "Where the job involves cash, taking payment or removing goods, are the violence risks planned for?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Is any work early, late, or with the public who may be drunk or on drugs?",
+     "label": "Where work is early, late or with the public who may be drunk or on drugs, are the risks planned for?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -154,7 +168,14 @@
      "source": ""
     },
     {
-     "label": "Is it written down what happens after a missed check-in, and does the worker know it?",
+     "label": "Is the procedure after a missed check-in written down?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Does the worker know what happens after a missed check-in?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -208,7 +229,7 @@
      "source": ""
     },
     {
-     "label": "Free of any incident or near miss, including abuse or violence, since the last record?",
+     "label": "Since the last record, has every incident or near miss, including abuse or violence, been written down and followed up?",
      "type": "yes_no",
      "options": [],
      "help": "",

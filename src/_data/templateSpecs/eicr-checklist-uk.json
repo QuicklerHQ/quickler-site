@@ -5,7 +5,7 @@
  "country": "GB",
  "kind": "check",
  "law": {
-  "name": "Electrical Safety Standards in the Private Rented Sector (England) Regulations 2020; BS 7671 and IET Guidance Note 3 (industry standards)",
+  "name": "Electrical Safety Standards in the Private Rented Sector and Social Rented Sector (England) Regulations 2020, as amended; BS 7671 and IET Guidance Note 3 (industry standards)",
   "sources": [
    "https://www.legislation.gov.uk/uksi/2020/312",
    "https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance"
@@ -25,8 +25,12 @@
     },
     {
      "label": "Is this a rented home in England?",
-     "type": "yes_no",
-     "options": [],
+     "type": "choice",
+     "options": [
+      "Private rented home in England",
+      "Social rented home in England",
+      "Not a rented home in England"
+     ],
      "help": "",
      "source": ""
     },
@@ -41,8 +45,8 @@
      "source": ""
     },
     {
-     "label": "Any part you could not see or reach (hidden wiring, locked areas)?",
-     "type": "text",
+     "label": "Was every part of the installation visible and reachable (nothing hidden or locked away)?",
+     "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
@@ -114,7 +118,7 @@
      "source": ""
     },
     {
-     "label": "Is any heat damage visible around sockets (colour change, burn marks, melted insulation)?",
+     "label": "Are the sockets free of heat damage (colour change, burn marks, melted insulation)?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -189,7 +193,14 @@
      "source": ""
     },
     {
-     "label": "Is there a caution notice on any dual supply, and an RCD test notice?",
+     "label": "Is a caution notice fitted where there is more than one supply (dual supply)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the RCD test notice in place?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -228,6 +239,16 @@
      "source": ""
     },
     {
+     "label": "Overall, is the installation satisfactory or unsatisfactory?",
+     "type": "choice",
+     "options": [
+      "Satisfactory",
+      "Unsatisfactory"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
      "label": "Date of the inspection",
      "type": "text",
      "options": [],
@@ -240,7 +261,7 @@
    "title": "Landlord follow-up (rented homes in England)",
    "questions": [
     {
-     "label": "Is the installation inspected at least every 5 years by a qualified person?",
+     "label": "Is the installation inspected and tested by a qualified person at least every 5 years?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -261,14 +282,21 @@
      "source": ""
     },
     {
-     "label": "Is there a C1 or C2? Date the remedial work is due",
+     "label": "Is the installation free of C1 and C2 observations?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Date the remedial work for any C1 or C2 is due",
      "type": "text",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Was written confirmation of the work given to the tenant and council within 28 days of finishing?",
+     "label": "Was the report and written confirmation of the remedial work given to the tenant and the council within 28 days of finishing?",
      "type": "yes_no",
      "options": [],
      "help": "",

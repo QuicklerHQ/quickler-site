@@ -38,7 +38,7 @@
      "source": ""
     },
     {
-     "label": "Was it built with a competent person, and is it the current version?",
+     "label": "Are the written procedures and records up to date?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -78,7 +78,7 @@
      "source": ""
     },
     {
-     "label": "Is the reading within the limit?",
+     "label": "Is the chilled food at 8 degrees Celsius or below?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -118,8 +118,22 @@
      "source": ""
     },
     {
+     "label": "Did the core reach 70 degrees Celsius for 2 minutes, or an equal time and temperature?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
      "label": "Hot-held food temperature in degrees Celsius",
      "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the hot-held food at or above 63 degrees Celsius?",
+     "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
@@ -179,14 +193,14 @@
      "source": ""
     },
     {
-     "label": "Is cooking oil shared between gluten-free food and food such as battered fish?",
+     "label": "Is separate cooking oil used for gluten-free food, never oil shared with battered food?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Date allergen training was last recorded for staff",
+     "label": "Date allergen training was last given to staff",
      "type": "text",
      "options": [],
      "help": "",
@@ -198,7 +212,14 @@
    "title": "Gas in the kitchen",
    "questions": [
     {
-     "label": "Are appliances, pipework and flues free of damage, with no smell of gas?",
+     "label": "Are gas appliances, pipework and flues free of damage?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the kitchen free of any smell of gas?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -212,14 +233,21 @@
      "source": ""
     },
     {
-     "label": "Does mechanical ventilation work, with the gas interlock in place and not bypassed?",
+     "label": "Does the mechanical ventilation work?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Is the notice up saying appliances must not be used without the ventilation running?",
+     "label": "Is the ventilation gas interlock fitted and free of any bypass?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Where there is no interlock, is there a clear permanent notice that appliances must not be used without the ventilation running?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -233,7 +261,14 @@
      "source": ""
     },
     {
-     "label": "Date of the last gas inspection or service, and the engineer's Gas Safe number",
+     "label": "Date of the last gas inspection or service",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Gas Safe registration number of the engineer who did it",
      "type": "text",
      "options": [],
      "help": "",
@@ -245,14 +280,14 @@
    "title": "Corrective action and sign-off",
    "questions": [
     {
-     "label": "Anything found out of limit today?",
+     "label": "Was everything within its limit today?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "What was done, and by whom?",
+     "label": "If anything was out of limit, what was done and by whom?",
      "type": "text",
      "options": [],
      "help": "",

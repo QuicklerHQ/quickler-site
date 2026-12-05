@@ -55,7 +55,7 @@
      "source": ""
     },
     {
-     "label": "Tutti i lavoratori hanno lo stesso tipo di contratto?",
+     "label": "La valutazione tiene conto della tipologia contrattuale dei lavoratori (tempo determinato, somministrazione, collaborazioni)?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -81,21 +81,35 @@
      "source": ""
     },
     {
-     "label": "Chi è l'RSPP e ha l'attestato di formazione?",
+     "label": "Nome e cognome dell'RSPP",
      "type": "text",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Se l'RSPP è il datore di lavoro, ha fatto il corso (da 16 a 48 ore) e informato l'RLS?",
+     "label": "L'RSPP ha l'attestato di formazione richiesto?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "È nominato il medico competente, dove la sorveglianza sanitaria è prevista?",
+     "label": "Se l'RSPP è il datore di lavoro, ha frequentato il corso previsto (da 16 a 48 ore secondo il rischio)? (N/A se l'RSPP è un'altra persona)",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Se l'RSPP è il datore di lavoro, l'RLS è stato informato preventivamente? (N/A se l'RSPP è un'altra persona)",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Dove la sorveglianza sanitaria è prevista, è stato nominato il medico competente? (N/A se non è prevista)",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -121,7 +135,7 @@
      "source": ""
     },
     {
-     "label": "L'RLS ha ricevuto copia del DVR quando l'ha chiesta?",
+     "label": "Se l'RLS ha chiesto copia del DVR, l'ha ricevuta tempestivamente? (N/A se non l'ha chiesta)",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -161,7 +175,7 @@
      "source": ""
     },
     {
-     "label": "Ci sono lavoratrici in gravidanza in questa mansione?",
+     "label": "Se ci sono lavoratrici in gravidanza in questa mansione, la valutazione le considera? (N/A se non ce ne sono)",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -175,42 +189,42 @@
      "source": ""
     },
     {
-     "label": "Si usano prodotti chimici? Le schede di sicurezza del fornitore sono a portata di mano?",
+     "label": "Se si usano prodotti chimici, le schede di sicurezza del fornitore sono a portata di mano? (N/A se non se ne usano)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Si lavora in quota o con scale e attrezzature di lavoro?",
+     "label": "Se si lavora in quota o con scale e attrezzature di lavoro, i rischi sono valutati secondo le norme specifiche? (N/A se non si fa)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Si lavora nei locali di un'altra azienda o si danno lavori in appalto?",
+     "label": "Se si lavora nei locali di un'altra azienda o si danno lavori in appalto, sono stati valutati i rischi da interferenze? (N/A se non succede)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Il documento sui rischi da interferenze è presente e custodito in sede?",
+     "label": "Il documento sui rischi da interferenze è presente e custodito in sede? (N/A se non serve)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Ci sono mansioni che richiedono capacità professionale riconosciuta, esperienza specifica o addestramento?",
+     "label": "Le mansioni che richiedono capacità professionale riconosciuta, esperienza specifica o addestramento sono indicate nel DVR? (N/A se non ce ne sono)",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Ci sono rischi dell'art. 223, rischi biologici, cancerogeni o amianto?",
+     "label": "Se ci sono rischi chimici, biologici, cancerogeni, mutageni, da sostanze tossiche per la riproduzione, da atmosfere esplosive o da amianto, la valutazione è stata fatta senza le procedure standardizzate? (N/A se non ci sono)",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -290,21 +304,7 @@
      "source": ""
     },
     {
-     "label": "Il DVR è stato rielaborato entro 30 giorni da modifiche significative, infortuni significativi o esiti della sorveglianza sanitaria?",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
-    {
-     "label": "Dall'ultimo DVR è cambiato il processo produttivo o l'organizzazione del lavoro?",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
-    {
-     "label": "C'è stato un infortunio significativo dall'ultimo DVR?",
+     "label": "Se ci sono state modifiche significative del processo produttivo o dell'organizzazione del lavoro, infortuni significativi o esiti della sorveglianza sanitaria, il DVR è stato rielaborato entro 30 giorni? (N/A se non ci sono state)",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -318,7 +318,7 @@
      "source": ""
     },
     {
-     "label": "Se l'azienda ha più di 15 lavoratori, si è tenuta la riunione periodica nell'anno?",
+     "label": "Se l'azienda ha più di 15 lavoratori, si è tenuta la riunione periodica nell'anno? (N/A se ne ha 15 o meno)",
      "type": "yes_no",
      "options": [],
      "help": "",

@@ -5,7 +5,7 @@
  "country": "GB",
  "kind": "check",
  "law": {
-  "name": "COSHH Regulations 2002; HSE L8 (fourth edition, 2013) and HSG274 (second edition, March 2024)",
+  "name": "COSHH Regulations 2002; HSE L8 (fourth edition, 2013) and HSG274 Part 2 (second edition, March 2024)",
   "sources": [
    "https://www.hse.gov.uk/legionnaires/",
    "https://www.hse.gov.uk/pubns/books/l8.htm",
@@ -54,7 +54,14 @@
      "source": ""
     },
     {
-     "label": "Are records kept for at least two years, and monitoring records for at least five?",
+     "label": "Are the records of the precautions kept for at least two years after they stop being current?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are the monitoring, inspection and test records and their dates kept for at least five years?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -63,24 +70,38 @@
    ]
   },
   {
-   "title": "Hot water at sentinel outlets (monthly)",
+   "title": "Hot water (monthly)",
    "questions": [
     {
-     "label": "Which sentinel outlet are you testing (room and tap)?",
+     "label": "Is the calorifier or water heater flow temperature at least 60 degrees Celsius?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the calorifier return temperature at least 50 degrees Celsius?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Which sentinel hot tap are you testing (room and tap)?",
      "type": "text",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Hot water temperature after one minute running, in degrees Celsius",
+     "label": "Hot water temperature at that tap after one minute running, in degrees Celsius",
      "type": "number",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Is the reading in the range your scheme sets?",
+     "label": "Is the hot water at least 50 degrees Celsius within one minute?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -89,6 +110,32 @@
     {
      "label": "Photo of the thermometer reading",
      "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Cold water (monthly)",
+   "questions": [
+    {
+     "label": "Which sentinel cold tap are you testing (nearest or furthest from the cold tank)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Cold water temperature after two minutes running, in degrees Celsius",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is the cold water below 20 degrees Celsius within two minutes?",
+     "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
@@ -106,7 +153,7 @@
      "source": ""
     },
     {
-     "label": "Has it been flushed this week?",
+     "label": "Has it been flushed in the last seven days?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -120,7 +167,7 @@
      "source": ""
     },
     {
-     "label": "Are there thermostatic mixing valves, and are they on the checking schedule?",
+     "label": "Are the thermostatic mixing valves on the maintenance schedule?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -131,13 +178,6 @@
   {
    "title": "Holidays",
    "questions": [
-    {
-     "label": "Is it before or after a school holiday (summer, Christmas, Easter)?",
-     "type": "yes_no",
-     "options": [],
-     "help": "",
-     "source": ""
-    },
     {
      "label": "Is flushing planned for the holiday and for the first days back?",
      "type": "yes_no",
@@ -151,14 +191,14 @@
    "title": "Faults and sign-off",
    "questions": [
     {
-     "label": "Free of outlets that are too cool, stagnant or not working?",
+     "label": "Are all outlets free of faults (too cool, stagnant or not working)?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Faults found, with the place of each",
+     "label": "If not, which outlets, with the place of each",
      "type": "text",
      "options": [],
      "help": "",

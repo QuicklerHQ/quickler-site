@@ -37,14 +37,14 @@
      "source": ""
     },
     {
-     "label": "Does anyone else share responsibility for the building, and do you have their contact details?",
+     "label": "If someone else shares responsibility for the building, do you co-operate and share risk information with them?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Does the building contain two or more homes?",
+     "label": "If the building contains two or more homes, does the assessment also cover the structure, external walls, common parts and flat entrance doors?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -70,7 +70,7 @@
      "source": ""
     },
     {
-     "label": "Has anything significant changed since then (layout, use, staff, equipment)?",
+     "label": "Has the assessment been reviewed after any significant change (layout, use, staff, equipment)?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -157,14 +157,21 @@
      "source": ""
     },
     {
-     "label": "Do all exit doors open in the direction of escape and open easily and immediately?",
+     "label": "Do all emergency exit doors open in the direction of escape?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Are any bolts or padlocks on fire exits?",
+     "label": "Can every fire exit be opened easily and immediately, without a key, by anyone who needs to?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are all fire exits free of bolts, padlocks and other locking devices that need a key?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -211,7 +218,14 @@
    "title": "Fire doors and extinguishers",
    "questions": [
     {
-     "label": "Do fire doors close fully on their own and are none wedged open?",
+     "label": "Do fire doors close fully on their own?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are all fire doors free of wedges and door stops holding them open?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -225,14 +239,14 @@
      "source": ""
     },
     {
-     "label": "Are extinguishers in place, on their brackets, signed and easy to reach?",
+     "label": "Are all extinguishers on their brackets or stands, signed and easy to reach?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Is each extinguisher the right type for what is nearby?",
+     "label": "Is each extinguisher the right type for what is kept nearby (for example water, foam, CO2)?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -258,7 +272,14 @@
    "title": "What could start or feed a fire",
    "questions": [
     {
-     "label": "Is the electrical installation inspected and are portable appliances checked?",
+     "label": "Is the fixed electrical installation inspected and tested at least every five years?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Are portable electrical appliances periodically inspected and tested?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -286,14 +307,14 @@
      "source": ""
     },
     {
-     "label": "Is smoking controlled?",
+     "label": "Are adequate measures in place to stop people smoking on the premises where it is not allowed?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Is any hot work such as welding or grinding taken into account?",
+     "label": "Where hot work such as welding or grinding is done, is it controlled so it cannot start a fire?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -312,7 +333,7 @@
      "source": ""
     },
     {
-     "label": "Are there enough named wardens and do they know it?",
+     "label": "Are enough competent people named to run an evacuation?",
      "type": "yes_no",
      "options": [],
      "help": "",

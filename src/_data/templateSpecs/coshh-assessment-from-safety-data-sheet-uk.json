@@ -106,8 +106,8 @@
      "source": ""
     },
     {
-     "label": "Is anyone else near it (contractors, visitors, other staff)?",
-     "type": "yes_no",
+     "label": "Who else could be exposed (maintenance workers, contractors, visitors, other staff)? Write \"nobody\" if no one.",
+     "type": "text",
      "options": [],
      "help": "",
      "source": ""
@@ -118,14 +118,14 @@
    "title": "Limits and controls",
    "questions": [
     {
-     "label": "Does the sheet give a workplace exposure limit?",
-     "type": "yes_no",
+     "label": "Workplace exposure limit given on the sheet (write \"none given\" if it has none)",
+     "type": "text",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Can the product be eliminated or replaced with a less hazardous one?",
+     "label": "Have you checked that no safer product or process could do the job instead?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -139,7 +139,14 @@
      "source": ""
     },
     {
-     "label": "Is PPE used, and is it only a last resort?",
+     "label": "If local exhaust ventilation is used, was it examined and tested by a competent person within the last 14 months?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is PPE used only to back up other controls, not instead of them?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -212,7 +219,7 @@
      "source": ""
     },
     {
-     "label": "Is health surveillance needed for this product?",
+     "label": "If health surveillance is needed for this product, is it in place?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -240,14 +247,14 @@
      "source": ""
     },
     {
-     "label": "Has anything changed (product, quantity, process, people) since the last assessment?",
+     "label": "Is everything still the same as at the last assessment (product, quantity, process, people)?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": ""
     },
     {
-     "label": "Are significant findings recorded and available to safety representatives?",
+     "label": "Are the significant findings recorded and available to safety representatives?",
      "type": "yes_no",
      "options": [],
      "help": "",
