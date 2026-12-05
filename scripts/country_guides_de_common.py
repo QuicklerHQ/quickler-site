@@ -16,13 +16,23 @@ GUIDES = {
  'dguv-v3-pruefung-elektrische-anlagen': 'Prüfung elektrischer Anlagen und Betriebsmittel nach DGUV Vorschrift 3',
  'ortsveraenderliche-elektrische-geraete-pruefen': 'Ortsveränderliche elektrische Geräte prüfen',
 }
-def gl(slug, label=None): return il(f'/de/{slug}/', label or GUIDES[slug])
+# Batch 2 (5 Dec 2026, review log de-l2-review.md). Kept apart so the batch 1 pages stay unchanged;
+# batch 2 pages list all ten guides under "Mehr auf Deutsch".
+GUIDES_L2 = {
+ 'unterweisung-arbeitsschutz': 'Unterweisung der Beschäftigten im Arbeitsschutz',
+ 'pruefung-von-arbeitsmitteln-betrsichv': 'Prüfung von Arbeitsmitteln nach Betriebssicherheitsverordnung',
+ 'brandschutz-checkliste': 'Brandschutz im Betrieb: Checkliste',
+ 'erste-hilfe-im-betrieb-ersthelfer': 'Erste Hilfe im Betrieb: Ersthelfer, Verbandkasten, Verbandbuch',
+ 'leitern-und-tritte-pruefen': 'Leitern und Tritte prüfen',
+}
+ALL_GUIDES = {**GUIDES, **GUIDES_L2}
+def gl(slug, label=None): return il(f'/de/{slug}/', label or ALL_GUIDES[slug])
 
 PRICE = '14 Tage kostenlos testen, ohne Karte. Danach £75 pro Telefonnummer und Monat oder £750 pro Jahr im Voraus (2 Monate geschenkt). Kein Vertrag.'
 
 def more(me):
     items = [il('/de/', 'Zurück zur Startseite von Quickler'), il('/de/leitfaeden/', 'Alle Leitfäden auf Deutsch')]
-    items += [gl(s) for s in GUIDES if s != me]
+    items += [gl(s) for s in (ALL_GUIDES if me in GUIDES_L2 else GUIDES) if s != me]
     return '<p>Mehr auf Deutsch:</p>' + ul(items)
 
 def base(slug, **kw):
