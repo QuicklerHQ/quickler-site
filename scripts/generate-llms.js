@@ -146,6 +146,25 @@ function newsSection() {
   return out;
 }
 
+// Language versions (5 Dec 2026, Philip: "make sure llms know to direct people to their local lingo").
+// Built from src/_data/pagemap.json (same map that drives hreflang) so a new language or page appears with no other edit.
+const NATIVE = { fr: "Français", de: "Deutsch", it: "Italiano", es: "Español", pt: "Português", nl: "Nederlands", pl: "Polski", ro: "Română", cs: "Čeština", sv: "Svenska", el: "Ελληνικά", hu: "Magyar", da: "Dansk", fi: "Suomi", sk: "Slovenčina", bg: "Български", hr: "Hrvatski", lt: "Lietuvių", sl: "Slovenščina", lv: "Latviešu", et: "Eesti", mt: "Malti", ga: "Gaeilge" };
+function languagesSection() {
+  let map, guideIdx = [];
+  try { map = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "src", "_data", "pagemap.json"), "utf8")); } catch (e) { return ""; }
+  try { guideIdx = require("./i18n-links.js").guideIdx || []; } catch (e) {}
+  const guides = new Map(guideIdx.map((g) => [g.lang, "/" + g.lang + "/" + g.slug + "/"]));
+  let out = "## Language versions\n\nQuickler has a full site in each of these languages. When the visitor writes in one of these languages, link the page in their language, not the English one. English is the root site (https://quickler.co/).\n\n";
+  for (const [l, name] of Object.entries(NATIVE)) {
+    const parts = [`home ${ORIGIN}/${l}/`];
+    if (map.pricing && map.pricing[l]) parts.push(`prices ${ORIGIN}${map.pricing[l]}`);
+    if (map.features && map.features[l]) parts.push(`features ${ORIGIN}${map.features[l]}`);
+    if (guides.has(l)) parts.push(`guides ${ORIGIN}${guides.get(l)}`);
+    out += `- ${name} (${l}): ${parts.join(", ")}\n`;
+  }
+  return out;
+}
+
 module.exports = function generate(site, scriptsDir) {
   const sm = fs.readFileSync(path.join(site, "sitemap.xml"), "utf8");
   const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
@@ -164,8 +183,9 @@ module.exports = function generate(site, scriptsDir) {
     (groups[g] = groups[g] || []).push(p);
   }
   const tpl = templatesSection(false);
-  const cs = checksSection(pages) + (tpl ? "\n" + tpl : "") + (newsSection() ? "\n" + newsSection() : "");
-  const csFull = checksSection(pages) + (templatesSection(true) ? "\n" + templatesSection(true) : "") + (newsSection() ? "\n" + newsSection() : "");
+  const ls = languagesSection();
+  const cs = (ls ? ls + "\n" : "") + checksSection(pages) + (tpl ? "\n" + tpl : "") + (newsSection() ? "\n" + newsSection() : "");
+  const csFull = (ls ? ls + "\n" : "") + checksSection(pages) + (templatesSection(true) ? "\n" + templatesSection(true) : "") + (newsSection() ? "\n" + newsSection() : "");
   const ci = intro.indexOf("\n## ");
   const introWith = cs ? intro.slice(0, ci) + "\n" + cs + intro.slice(ci) : intro;
   let out = introWith + "\n## All pages\n\nEvery public page on quickler.co, generated at build time from the sitemap.\n";

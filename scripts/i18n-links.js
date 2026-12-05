@@ -65,6 +65,11 @@ function transform(content, outputPath) {
   const m = /^\/(\w\w)\//.exec(this.page && this.page.url || "");
   if (!m || !has(m[1]) || !(outputPath || "").endsWith(".html")) return content;
   const l = m[1];
-  return content.replace(/(<a\b[^>]*?\bhref=")(\/[^"]*)(")/g, (all, a, h, z) => a + lurl(h, l) + z);
+  // Sign-up links carry the page's language (lang=xx) so the app opens in it; any existing query (?check=slug) is kept.
+  // src and cta are added in the browser by js/signup-src.js, same as on English pages.
+  const tag = (h) => /[?&]lang=/.test(h) ? h : h + (h.includes("?") ? "&" : "?") + "lang=" + l;
+  return content
+    .replace(/(<a\b[^>]*?\bhref=")(\/[^"]*)(")/g, (all, a, h, z) => a + lurl(h, l) + z)
+    .replace(/(<a\b[^>]*?\bhref=")(https:\/\/app\.quickler\.co\/signup[^"#]*)(#[^"]*)?(")/g, (all, a, h, f, z) => a + tag(h) + (f || "") + z);
 }
 module.exports = { lurl, hreflangs, altsFor, transform, guideIdx };
