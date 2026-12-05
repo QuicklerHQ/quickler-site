@@ -512,6 +512,7 @@ module.exports = function (eleventyConfig) {
   const i18nLinks = require("./scripts/i18n-links.js");
   eleventyConfig.addFilter("lurl", i18nLinks.lurl);
   eleventyConfig.addFilter("hreflangs", i18nLinks.hreflangs);
+  eleventyConfig.addFilter("altsFor", i18nLinks.altsFor);
   eleventyConfig.addTransform("langLinks", i18nLinks.transform);
 
   return {

@@ -29,6 +29,8 @@ function localGuides() {
 const guideIdx = localGuides();
 if (!map.guides) map.guides = { en: "/pages/guides.html" };
 for (const g of guideIdx) map.guides[g.lang] = "/" + g.lang + "/" + g.slug + "/";
+// Home pages: English "/" and each language home (they were an explicit list in each home's front matter; now one set, same as every other page).
+if (!map.home) { map.home = { en: "/" }; for (const l of Object.keys(chrome)) if (l !== "en") map.home[l] = "/" + l + "/"; }
 const rev = {}; // any url -> key
 for (const [key, v] of Object.entries(map)) for (const u of Object.values(v)) rev[u] = key;
 const ASSET = /^\/(assets|css|js|appui|print|twiml|captions|videos-files)\//;
@@ -53,10 +55,16 @@ function hreflangs(url) {
   out.push({ lang: "x-default", href: "https://quickler.co" + v.en });
   return out;
 }
+// Same set for a full URL (sitemap.xml xhtml:link alternates). Empty when the page has no translations.
+function altsFor(loc) {
+  const u = String(loc || "").replace("https://quickler.co", "") || "/";
+  const a = hreflangs(u);
+  return a.length > 1 ? a : [];
+}
 function transform(content, outputPath) {
   const m = /^\/(\w\w)\//.exec(this.page && this.page.url || "");
   if (!m || !has(m[1]) || !(outputPath || "").endsWith(".html")) return content;
   const l = m[1];
   return content.replace(/(<a\b[^>]*?\bhref=")(\/[^"]*)(")/g, (all, a, h, z) => a + lurl(h, l) + z);
 }
-module.exports = { lurl, hreflangs, transform, guideIdx };
+module.exports = { lurl, hreflangs, altsFor, transform, guideIdx };
