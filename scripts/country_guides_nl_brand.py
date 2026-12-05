@@ -38,7 +38,7 @@ LEGGIDS = a('/nl/legionellapreventie/', 'onze gids over legionellapreventie')
 GUIDE = dict(
  slug='brandveiligheid-checklist', locale='nl_NL', htmllang='nl', home='/nl/',
  homeLabel='Terug naar de startpagina van Quickler', tg='/nl/', tgLabel='WhatsApp of Telegram',
- day='Bijgewerkt op 5 december 2026', eyebrow='Gids · Brandveiligheid', inshort='Kort samengevat', guide='De volledige gids',
+ day='Bijgewerkt op 5 december 2026', modified='2026-12-05', eyebrow='Gids · Brandveiligheid', inshort='Kort samengevat', guide='De volledige gids',
  faqlabel='Veelgestelde vragen', ledeQ='Het antwoord', introQ='Over deze pagina', takeQ='Te doen',
  title='Brandveiligheid van een bedrijfspand: de complete gids en checklist voor kleine werkgevers | Quickler',
  desc='Gebruiksmelding en drempels per gebruiksfunctie, zorgplicht, vluchtroutes, brandmeldinstallatie, blusmiddelen, ontruimingsplan en BHV, boetes van gemeente en Arbeidsinspectie, en een checklist van 42 vragen. Met bronnen en 32 veelgestelde vragen.',

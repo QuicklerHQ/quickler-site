@@ -26,7 +26,7 @@ PRICE = '14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand
 GUIDE = dict(
  slug='stoffenbeoordeling-veiligheidsinformatieblad', locale='nl_NL', htmllang='nl', home='/nl/',
  homeLabel='Terug naar de startpagina van Quickler', tg='/nl/', tgLabel='WhatsApp of Telegram',
- day='Bijgewerkt op 5 december 2026', eyebrow='Gids · Gevaarlijke stoffen', inshort='Kort samengevat', guide='De volledige gids',
+ day='Bijgewerkt op 5 december 2026', modified='2026-12-05', eyebrow='Gids · Gevaarlijke stoffen', inshort='Kort samengevat', guide='De volledige gids',
  faqlabel='Veelgestelde vragen', ledeQ='Het antwoord', introQ='Over deze pagina', takeQ='Te doen',
  title='Veiligheidsinformatieblad (VIB): lezen, controleren en een stoffenbeoordeling doen | Quickler',
  desc='Wanneer de leverancier een VIB moet leveren, in welke taal, de 16 rubrieken, hoe u een VIB controleert en hoe u ermee een stoffenbeoordeling doet voor uw eigen werk. Met de artikelen uit REACH en het Arbobesluit, een checklist van 31 vragen per product en 20 veelgestelde vragen.',

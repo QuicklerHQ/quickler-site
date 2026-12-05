@@ -137,7 +137,7 @@ FAQ = [
 GUIDE = dict(
  slug='haccp-hygienecode', locale='nl_NL', htmllang='nl', home='/nl/',
  homeLabel='Terug naar de startpagina van Quickler', tg='/nl/', tgLabel='WhatsApp of Telegram',
- day='Bijgewerkt op 5 december 2026', eyebrow='Gids · Voedselveiligheid', inshort='Kort samengevat', guide='De volledige gids',
+ day='Bijgewerkt op 5 december 2026', modified='2026-12-05', eyebrow='Gids · Voedselveiligheid', inshort='Kort samengevat', guide='De volledige gids',
  faqlabel='Veelgestelde vragen', ledeQ='Het antwoord', introQ='Over deze pagina', takeQ='Te doen',
  title='HACCP en hygiënecode voor keukens: de complete gids (horeca, zorg, kinderopvang) | Quickler',
  desc=f'Wie met HACCP of een hygiënecode moet werken, wat Verordening 852/2004 van uw keuken vraagt, registratie bij de NVWA, temperaturen (7 °C, 60 °C, terugkoelen), allergenen, opleiding, de inspectie, boetebedragen en een checklist van {NQ} vragen. Met {len(FAQ)} veelgestelde vragen.',

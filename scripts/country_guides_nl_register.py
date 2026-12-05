@@ -34,7 +34,7 @@ PRICE = '14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand
 GUIDE = dict(
  slug='register-gevaarlijke-stoffen', locale='nl_NL', htmllang='nl', home='/nl/',
  homeLabel='Terug naar de startpagina van Quickler', tg='/nl/', tgLabel='WhatsApp of Telegram',
- day='Bijgewerkt op 5 december 2026', eyebrow='Gids · Arbo', inshort='Kort samengevat', guide='De volledige gids',
+ day='Bijgewerkt op 5 december 2026', modified='2026-12-05', eyebrow='Gids · Arbo', inshort='Kort samengevat', guide='De volledige gids',
  faqlabel='Veelgestelde vragen', ledeQ='Het antwoord', introQ='Over deze pagina', takeQ='Te doen',
  title='Register gevaarlijke stoffen: wat erin moet en hoe u het bijhoudt | Quickler',
  desc='Wat in het register van gevaarlijke stoffen hoort volgens artikel 4.2 van het Arbobesluit, hoe u de blootstelling beoordeelt, de volgorde van maatregelen, CMR-stoffen, wat de Arbeidsinspectie wil zien en wat een boete kost. Met een checklist van 40 vragen en 20 veelgestelde vragen.',
