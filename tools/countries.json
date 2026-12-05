@@ -1,0 +1,478 @@
+{
+"IN": {
+"cur": "INR",
+"name": "India"
+},
+"US": {
+"cur": "USD",
+"name": "United States"
+},
+"ID": {
+"cur": "IDR",
+"name": "Indonesia"
+},
+"BR": {
+"cur": "BRL",
+"name": "Brazil"
+},
+"MX": {
+"cur": "MXN",
+"name": "Mexico"
+},
+"JP": {
+"cur": "JPY",
+"name": "Japan"
+},
+"PH": {
+"cur": "PHP",
+"name": "Philippines"
+},
+"VN": {
+"cur": "VND",
+"name": "Viet Nam"
+},
+"TR": {
+"cur": "TRY",
+"name": "Turkiye"
+},
+"DE": {
+"cur": "EUR",
+"name": "Germany"
+},
+"TH": {
+"cur": "THB",
+"name": "Thailand"
+},
+"GB": {
+"cur": "GBP",
+"name": "United Kingdom"
+},
+"FR": {
+"cur": "EUR",
+"name": "France"
+},
+"ZA": {
+"cur": "ZAR",
+"name": "South Africa"
+},
+"IT": {
+"cur": "EUR",
+"name": "Italy"
+},
+"CO": {
+"cur": "COP",
+"name": "Colombia"
+},
+"KR": {
+"cur": "KRW",
+"name": "Korea"
+},
+"ES": {
+"cur": "EUR",
+"name": "Spain"
+},
+"CA": {
+"cur": "CAD",
+"name": "Canada"
+},
+"MA": {
+"cur": "MAD",
+"name": "Morocco"
+},
+"UA": {
+"cur": "UAH",
+"name": "Ukraine"
+},
+"PL": {
+"cur": "PLN",
+"name": "Poland"
+},
+"MY": {
+"cur": "MYR",
+"name": "Malaysia"
+},
+"SA": {
+"cur": "SAR",
+"name": "Saudi Arabia"
+},
+"GH": {
+"cur": "GHS",
+"name": "Ghana"
+},
+"PE": {
+"cur": "PEN",
+"name": "Peru"
+},
+"CI": {
+"cur": "XOF",
+"name": "Cote d'Ivoire"
+},
+"AU": {
+"cur": "AUD",
+"name": "Australia"
+},
+"KZ": {
+"cur": "KZT",
+"name": "Kazakhstan"
+},
+"CL": {
+"cur": "CLP",
+"name": "Chile"
+},
+"RO": {
+"cur": "RON",
+"name": "Romania"
+},
+"NL": {
+"cur": "EUR",
+"name": "Netherlands"
+},
+"BE": {
+"cur": "EUR",
+"name": "Belgium"
+},
+"JO": {
+"cur": "JOD",
+"name": "Jordan"
+},
+"DO": {
+"cur": "DOP",
+"name": "Dominican Republic"
+},
+"AE": {
+"cur": "AED",
+"name": "United Arab Emirates"
+},
+"CZ": {
+"cur": "CZK",
+"name": "Czechia"
+},
+"PT": {
+"cur": "EUR",
+"name": "Portugal"
+},
+"SE": {
+"cur": "SEK",
+"name": "Sweden"
+},
+"GR": {
+"cur": "EUR",
+"name": "Greece"
+},
+"AZ": {
+"cur": "AZN",
+"name": "Azerbaijan"
+},
+"IL": {
+"cur": "ILS",
+"name": "Israel"
+},
+"HU": {
+"cur": "HUF",
+"name": "Hungary"
+},
+"AT": {
+"cur": "EUR",
+"name": "Austria"
+},
+"CH": {
+"cur": "CHF",
+"name": "Switzerland"
+},
+"HK": {
+"cur": "HKD",
+"name": "Hong Kong"
+},
+"PY": {
+"cur": "PYG",
+"name": "Paraguay"
+},
+"RS": {
+"cur": "RSD",
+"name": "Serbia"
+},
+"BG": {
+"cur": "EUR",
+"name": "Bulgaria"
+},
+"SV": {
+"cur": "USD",
+"name": "El Salvador"
+},
+"SG": {
+"cur": "SGD",
+"name": "Singapore"
+},
+"DK": {
+"cur": "DKK",
+"name": "Denmark"
+},
+"FI": {
+"cur": "EUR",
+"name": "Finland"
+},
+"NO": {
+"cur": "NOK",
+"name": "Norway"
+},
+"SK": {
+"cur": "EUR",
+"name": "Slovakia"
+},
+"IE": {
+"cur": "EUR",
+"name": "Ireland"
+},
+"NZ": {
+"cur": "NZD",
+"name": "New Zealand"
+},
+"PS": {
+"cur": "ILS",
+"name": "West Bank and Gaza"
+},
+"OM": {
+"cur": "OMR",
+"name": "Oman"
+},
+"CR": {
+"cur": "CRC",
+"name": "Costa Rica"
+},
+"KW": {
+"cur": "KWD",
+"name": "Kuwait"
+},
+"PA": {
+"cur": "USD",
+"name": "Panama"
+},
+"HR": {
+"cur": "EUR",
+"name": "Croatia"
+},
+"GE": {
+"cur": "GEL",
+"name": "Georgia"
+},
+"MN": {
+"cur": "MNT",
+"name": "Mongolia"
+},
+"UY": {
+"cur": "UYU",
+"name": "Uruguay"
+},
+"PR": {
+"cur": "USD",
+"name": "Puerto Rico"
+},
+"AM": {
+"cur": "AMD",
+"name": "Armenia"
+},
+"NA": {
+"cur": "NAD",
+"name": "Namibia"
+},
+"LT": {
+"cur": "EUR",
+"name": "Lithuania"
+},
+"QA": {
+"cur": "QAR",
+"name": "Qatar"
+},
+"JM": {
+"cur": "JMD",
+"name": "Jamaica"
+},
+"BW": {
+"cur": "BWP",
+"name": "Botswana"
+},
+"MD": {
+"cur": "MDL",
+"name": "Moldova"
+},
+"AL": {
+"cur": "ALL",
+"name": "Albania"
+},
+"SI": {
+"cur": "EUR",
+"name": "Slovenia"
+},
+"LV": {
+"cur": "EUR",
+"name": "Latvia"
+},
+"MK": {
+"cur": "MKD",
+"name": "North Macedonia"
+},
+"BH": {
+"cur": "BHD",
+"name": "Bahrain"
+},
+"EE": {
+"cur": "EUR",
+"name": "Estonia"
+},
+"TT": {
+"cur": "TTD",
+"name": "Trinidad and Tobago"
+},
+"CY": {
+"cur": "EUR",
+"name": "Cyprus"
+},
+"MU": {
+"cur": "MUR",
+"name": "Mauritius"
+},
+"FJ": {
+"cur": "FJD",
+"name": "Fiji"
+},
+"BT": {
+"cur": "BTN",
+"name": "Bhutan"
+},
+"MO": {
+"cur": "MOP",
+"name": "Macao"
+},
+"LU": {
+"cur": "EUR",
+"name": "Luxembourg"
+},
+"ME": {
+"cur": "EUR",
+"name": "Montenegro"
+},
+"MT": {
+"cur": "EUR",
+"name": "Malta"
+},
+"CV": {
+"cur": "CVE",
+"name": "Cabo Verde"
+},
+"BN": {
+"cur": "BND",
+"name": "Brunei"
+},
+"BS": {
+"cur": "BSD",
+"name": "Bahamas"
+},
+"IS": {
+"cur": "ISK",
+"name": "Iceland"
+},
+"BB": {
+"cur": "BBD",
+"name": "Barbados"
+},
+"WS": {
+"cur": "WST",
+"name": "Samoa"
+},
+"LC": {
+"cur": "XCD",
+"name": "St Lucia"
+},
+"SC": {
+"cur": "SCR",
+"name": "Seychelles"
+},
+"GD": {
+"cur": "XCD",
+"name": "Grenada"
+},
+"AW": {
+"cur": "AWG",
+"name": "Aruba"
+},
+"TO": {
+"cur": "TOP",
+"name": "Tonga"
+},
+"VC": {
+"cur": "XCD",
+"name": "St Vincent"
+},
+"AG": {
+"cur": "XCD",
+"name": "Antigua and Barbuda"
+},
+"AD": {
+"cur": "EUR",
+"name": "Andorra"
+},
+"KY": {
+"cur": "KYD",
+"name": "Cayman Islands"
+},
+"DM": {
+"cur": "XCD",
+"name": "Dominica"
+},
+"BM": {
+"cur": "BMD",
+"name": "Bermuda"
+},
+"KN": {
+"cur": "XCD",
+"name": "St Kitts and Nevis"
+},
+"LI": {
+"cur": "CHF",
+"name": "Liechtenstein"
+},
+"MC": {
+"cur": "EUR",
+"name": "Monaco"
+},
+"PW": {
+"cur": "USD",
+"name": "Palau"
+},
+"AR": {
+"cur": "ARS",
+"name": "Argentina"
+},
+"EC": {
+"cur": "USD",
+"name": "Ecuador"
+},
+"BO": {
+"cur": "BOB",
+"name": "Bolivia"
+},
+"GG": {
+"cur": "GBP",
+"name": "Guernsey"
+},
+"JE": {
+"cur": "GBP",
+"name": "Jersey"
+},
+"IM": {
+"cur": "GBP",
+"name": "Isle of Man"
+},
+"XK": {
+"cur": "EUR",
+"name": "Kosovo"
+},
+"SM": {
+"cur": "EUR",
+"name": "San Marino"
+},
+"VA": {
+"cur": "EUR",
+"name": "Vatican City"
+}
+}

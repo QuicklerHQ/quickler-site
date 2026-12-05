@@ -11,8 +11,8 @@
 //   [[priceCur]]               EUR / GBP (ISO code, for schema.org)
 //   [[priceWords:month]]       "Seventy-five pounds" (English/GBP), else same as price
 //
-// Rates: src/_data/fxrates.json (ECB reference rates, committed; refreshed by
-// tools/update-fx.py). The build never uses the network.
+// Rates: src/_data/fxrates.json (units per 1 GBP, committed; refreshed by
+// tools/update-fx.py from a CC0 daily source, cross-checked). The build never uses the network.
 const path = require("path");
 const fs = require("fs");
 
@@ -31,36 +31,31 @@ const LANGS = {
   sv: ["SEK", "sv-SE"], da: ["DKK", "da-DK"], pl: ["PLN", "pl-PL"], cs: ["CZK", "cs-CZ"],
   hu: ["HUF", "hu-HU"], ro: ["RON", "ro-RO"],
 };
-// Round the local monthly price to this step (a clean marketing number).
-const STEP = { GBP: 1, EUR: 1, SEK: 10, DKK: 5, PLN: 5, RON: 5, CZK: 10, HUF: 100,
-  CHF: 1, NOK: 10, ISK: 100, TRY: 50, USD: 1, CAD: 1, AUD: 1, NZD: 1, SGD: 1, JPY: 100, INR: 50, ZAR: 10,
-  ILS: 5, BRL: 5, MXN: 10, AED: 5, SAR: 5 };
-// Pegged currencies: units per 1 USD (fixed by the central banks), so they follow the ECB USD rate.
-const PEG_USD = { AED: 3.6725, SAR: 3.75 };
-// Decimals shown on derived (per-report) figures that are not whole.
-const DECIMALS = { CZK: 0, HUF: 0, JPY: 0, ISK: 0, INR: 0 };
+// The local monthly price is rounded to a clean step: the largest of 1, 5, 10, 50, 100, 500, 1000,
+// 5000, 10000, 50000 that is at most 1.5% of the price (EUR 90, SEK 1 010, HUF 33 200, IDR 1 500 000).
+const STEPS = [1, 5, 10, 50, 100, 500, 1000, 5000, 10000, 50000];
+const stepFor = (raw) => STEPS.filter((x) => x <= raw * 0.015).pop() || 1;
+// Derived (per-report) figures that are not whole show 2 decimals, or none when the monthly price is 500+.
+const BIG = 500;
 
 const langOf = (lg) => (LANGS[lg] ? lg : "en");
 const currencyOf = (lg) => LANGS[langOf(lg)][0];
 
-function rate(cur) {
-  if (PEG_USD[cur]) return rate("USD") * PEG_USD[cur] / 1; // per EUR: (USD per EUR) x (cur per USD)
-  const r = fx.rates[cur];
-  if (!(r > 0)) throw new Error("price: no rate for " + cur);
-  return r;
-}
-// Monthly price in `cur`: GBP as set, others converted via the euro and rounded to the step.
+// Monthly price in `cur`: GBP as set, others converted at the committed rate and rounded to a step.
+// null when there is no rate for it (its countries then show US dollars).
 function monthIn(cur) {
   if (cur === "GBP") return setting.gbp_month;
-  const raw = (setting.gbp_month / rate("GBP")) * rate(cur);
-  const step = STEP[cur] || 1;
+  const r = fx.rates[cur];
+  if (!(r > 0)) return null;
+  const raw = setting.gbp_month * r;
+  const step = stepFor(raw);
   return Math.round(raw / step) * step;
 }
 function baseIn(cur, which) {
   if (which === "month") return monthIn(cur);
   return cur === "GBP" ? setting.gbp_year : monthIn(cur) * 10; // 2 months free stays true
 }
-const r2 = (v) => Math.round((v + Number.EPSILON) * 100) / 100;
+const r2 = (v) => Math.round((v + 1e-9) * 100) / 100; // half up; the browser script uses the same
 
 // Numeric value of an expression like month, year/12/20, month*5 in `cur`.
 function value(cur, which, ops) {
@@ -71,7 +66,7 @@ function value(cur, which, ops) {
 function shown(cur, which, ops) {
   const v = value(cur, which, ops);
   if (Number.isInteger(v)) return v;
-  return DECIMALS[cur] === 0 ? Math.round(v) : r2(v);
+  return monthIn(cur) >= BIG ? Math.round(v) : r2(v);
 }
 function fmt(n, cur, lg) {
   const dec = Number.isInteger(n) ? 0 : 2;
@@ -118,17 +113,10 @@ function priceWords(expr, lg) {
 const EXPR = /^(month|year)((?:[*/][0-9.]+)*)$/;
 
 // ---- Visitor country -> currency (used by the browser script, no network) ----
-// Countries whose currency we can price from the ECB rates (or a USD peg).
-// ARS, CLP, COP and PEN are not ECB currencies; Argentina, Chile, Colombia, Peru
-// (and Uruguay, Paraguay, Bolivia) are shown in US dollars instead.
+// Every country in tools/countries.json gets its own currency; one with no trusted rate shows US dollars.
+const COUNTRIES = JSON.parse(fs.readFileSync(path.join(__dirname, "countries.json"), "utf8"));
 const COUNTRY_CUR = {};
-const put = (cur, list) => list.split(" ").forEach((c) => (COUNTRY_CUR[c] = cur));
-put("EUR", "AT BE HR CY EE FI FR DE GR IE IT LV LT LU MT NL PT SK SI ES BG AD MC SM VA ME XK");
-put("GBP", "GB GG JE IM"); put("SEK", "SE"); put("DKK", "DK"); put("PLN", "PL"); put("CZK", "CZ");
-put("HUF", "HU"); put("RON", "RO"); put("CHF", "CH LI"); put("NOK", "NO"); put("ISK", "IS");
-put("TRY", "TR"); put("USD", "US PR EC PA SV AR CL CO PE UY PY BO"); put("CAD", "CA"); put("AUD", "AU");
-put("NZD", "NZ"); put("SGD", "SG"); put("JPY", "JP"); put("INR", "IN"); put("ZAR", "ZA");
-put("ILS", "IL"); put("BRL", "BR"); put("MXN", "MX"); put("AED", "AE"); put("SAR", "SA");
+for (const [c, v] of Object.entries(COUNTRIES)) COUNTRY_CUR[c] = monthIn(v.cur) == null ? "USD" : v.cur;
 
 // IANA time zone -> country, from the system tz database (zone.tab + aliases).
 function zoneCountries() {
@@ -151,30 +139,26 @@ function note(lg, e) { (USED[lg] = USED[lg] || new Set()).add(e); }
 // visitor-currency strings, and the time zones that differ from the default.
 function writeGeoScripts(outDir) {
   const zc = zoneCountries();
-  const all = {};
+  const runtime = fs.readFileSync(path.join(__dirname, "price-runtime.js"), "utf8")
+    .replace(/^\s*\/\/.*$/gm, "").replace(/\n\s*/g, " ").trim();
+  const M = {};
+  for (const cur of new Set(Object.values(COUNTRY_CUR))) M[cur] = monthIn(cur);
+  fs.mkdirSync(outDir, { recursive: true });
   for (const lg of Object.keys(LANGS)) {
     const exprs = [...(USED[lg] || [])].sort();
     if (!exprs.length) continue;
-    const defCur = currencyOf(lg), d = {}, s = {}, z = {};
+    const defCur = currencyOf(lg), d = {}, z = {};
     exprs.forEach((e) => (d[e] = price(e, lg)));
-    const curs = new Set(Object.values(COUNTRY_CUR));
-    for (const cur of curs) {
-      if (cur === defCur) continue;
-      s[cur] = {}; exprs.forEach((e) => (s[cur][e] = priceIn(e, lg, cur)));
-    }
     for (const [zone, c] of Object.entries(zc)) {
       const cur = COUNTRY_CUR[c];
       if (cur && cur !== defCur) z[zone] = cur;
     }
     // Two expressions with the same default text must also read the same in every other currency.
     for (const e1 of exprs) for (const e2 of exprs) if (e1 < e2 && d[e1] === d[e2])
-      for (const cur of Object.keys(s)) if (s[cur][e1] !== s[cur][e2]) throw new Error(`price: ${lg} "${d[e1]}" is both ${e1} and ${e2}, which differ in ${cur}`);
-    all[lg] = { d, s, z };
-    const js = "(function(d,s,z){var t;try{t=Intl.DateTimeFormat().resolvedOptions().timeZone}catch(e){return}var c=z[t];if(!c)return;var m=s[c],k=Object.keys(d).filter(function(e){return d[e]}).sort(function(a,b){return d[b].length-d[a].length}),r=new RegExp('(^|[^\\\\d.,])('+k.map(function(e){return d[e].replace(/[.*+?^${}()|[\\]\\\\]/g,'\\\\$&')}).join('|')+')(?!\\\\d)','g'),inv={};k.forEach(function(e){inv[d[e]]=e});function f(x){return x.replace(r,function(_,a,b){return a+m[inv[b]]})}function go(){var w=document.createTreeWalker(document.body,4,{acceptNode:function(n){var p=n.parentNode.nodeName;return p=='SCRIPT'||p=='STYLE'||p=='TEXTAREA'?2:1}}),n,v;while(n=w.nextNode()){v=f(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v}document.title=f(document.title)}document.readyState=='loading'?document.addEventListener('DOMContentLoaded',go):go()})(" + JSON.stringify(d) + "," + JSON.stringify(s) + "," + JSON.stringify(z) + ");\n";
-    require("fs").mkdirSync(outDir, { recursive: true });
-    require("fs").writeFileSync(require("path").join(outDir, "price-" + lg + ".js"), js);
+      for (const cur of Object.keys(M)) if (priceIn(e1, lg, cur) !== priceIn(e2, lg, cur)) throw new Error(`price: ${lg} "${d[e1]}" is both ${e1} and ${e2}, which differ in ${cur}`);
+    const data = { l: LANGS[lg][1], g: [setting.gbp_month, setting.gbp_year, !!setting.show_gbp_note], d, m: M, z };
+    fs.writeFileSync(path.join(outDir, "price-" + lg + ".js"), "(" + runtime + ")(" + JSON.stringify(data) + ",window);\n");
   }
-  return all;
 }
 
 // Replace every token in `text` for page language `lg`.
@@ -199,4 +183,4 @@ if (Math.abs(setting.gbp_year - setting.gbp_month * 10) > 1e-9) {
   console.warn("[price] WARNING: gbp_year is not gbp_month x 10, so '2 months free' is not true in GBP");
 }
 
-module.exports = { COUNTRY_CUR, zoneCountries, writeGeoScripts, priceIn, PEG_USD, setting, fx, LANGS, price, priceNum, priceWords, resolve, langFromUrl, currencyOf, monthIn, baseIn };
+module.exports = { COUNTRY_CUR, zoneCountries, writeGeoScripts, priceIn, setting, fx, LANGS, price, priceNum, priceWords, resolve, langFromUrl, currencyOf, monthIn, baseIn };
