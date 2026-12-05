@@ -14,6 +14,15 @@ DL273 = dr('detalhe/decreto-lei/273-2003-466181', 'Decreto-Lei n.º 273/2003')
 DL220 = dr('legislacao-consolidada/decreto-lei/2008-72828985', 'Decreto-Lei n.º 220/2008 (versão consolidada)')
 RJCE = dr('detalhe/decreto-lei/9-2021-155732595', 'Decreto-Lei n.º 9/2021 (Regime Jurídico das Contraordenações Económicas)')
 RTSCIE = dr('legislacao-consolidada/portaria/2008-135056016', 'Portaria n.º 1532/2008 (versão consolidada)')
+# Batch 2 (read 5 Dec 2026).
+DL96 = dr('legislacao-consolidada/decreto-lei/2017-107989053', 'Decreto-Lei n.º 96/2017 (versão consolidada)')
+LEI52 = dr('legislacao-consolidada/lei/2018-116125843', 'Lei n.º 52/2018 (versão consolidada)')
+P25 = dr('legislacao-consolidada/portaria/2021-158240102', 'Portaria n.º 25/2021 (versão consolidada)')
+D1547 = dr('detalhe/despacho/1547-2022-178809170', 'Despacho n.º 1547/2022')
+LEI98 = dr('legislacao-consolidada/lei/2009-58661980', 'Lei n.º 98/2009 (versão consolidada)')
+P71 = dr('detalhe/portaria/71-2015-66702118', 'Portaria n.º 71/2015 (modelo de ficha de aptidão)')
+DL113 = dr('legislacao-consolidada/decreto-lei/2006-157237016', 'Decreto-Lei n.º 113/2006 (versão consolidada)')
+REG852 = a('https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02004R0852-20210324', 'Regulamento (CE) n.º 852/2004 (versão consolidada, EUR-Lex)')
 
 # Every Portuguese law guide (slug -> link text). Cross-links use these only.
 GUIDES = {
@@ -22,6 +31,11 @@ GUIDES = {
  'seguranca-contra-incendio-scie': 'Segurança contra incêndio em edifícios (SCIE): medidas de autoproteção e registos',
  'equipamentos-de-trabalho-verificacoes': 'Equipamentos de trabalho: verificações e relatórios (Decreto-Lei n.º 50/2005)',
  'estaleiros-plano-seguranca-saude': 'Estaleiros temporários ou móveis: plano de segurança e saúde (Decreto-Lei n.º 273/2003)',
+ 'exames-de-saude-ocupacional': 'Exames de saúde no trabalho: admissão, periódicos, ocasionais e ficha de aptidão',
+ 'inspecao-instalacoes-eletricas': 'Instalações elétricas de serviço particular: inspeção e técnico responsável (Decreto-Lei n.º 96/2017)',
+ 'legionela-lei-52-2018': 'Legionela: prevenção e controlo (Lei n.º 52/2018)',
+ 'acidentes-de-trabalho-comunicacao-e-seguro': 'Acidentes de trabalho: comunicações, prazos e seguro obrigatório (Lei n.º 98/2009)',
+ 'haccp-higiene-alimentar': 'HACCP e higiene dos géneros alimentícios (Regulamento (CE) n.º 852/2004)',
 }
 def gl(slug, label=None): return il(f'/pt/{slug}/', label or GUIDES[slug])
 
