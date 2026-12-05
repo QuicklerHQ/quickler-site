@@ -14,6 +14,7 @@ DL273 = dr('detalhe/decreto-lei/273-2003-466181', 'Decreto-Lei n.º 273/2003')
 DL220 = dr('legislacao-consolidada/decreto-lei/2008-72828985', 'Decreto-Lei n.º 220/2008 (versão consolidada)')
 RJCE = dr('detalhe/decreto-lei/9-2021-155732595', 'Decreto-Lei n.º 9/2021 (Regime Jurídico das Contraordenações Económicas)')
 RTSCIE = dr('legislacao-consolidada/portaria/2008-135056016', 'Portaria n.º 1532/2008 (versão consolidada)')
+DL164 = dr('detalhe/decreto-lei/164-2026-1154555254', 'Decreto-Lei n.º 164/2026 (revoga a atualização automática da UC)')  # 5 Dec 2026
 # Batch 2 (read 5 Dec 2026).
 DL96 = dr('legislacao-consolidada/decreto-lei/2017-107989053', 'Decreto-Lei n.º 96/2017 (versão consolidada)')
 LEI52 = dr('legislacao-consolidada/lei/2018-116125843', 'Lei n.º 52/2018 (versão consolidada)')
