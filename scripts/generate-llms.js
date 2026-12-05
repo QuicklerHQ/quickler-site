@@ -150,8 +150,9 @@ module.exports = function generate(site, scriptsDir) {
   const sm = fs.readFileSync(path.join(site, "sitemap.xml"), "utf8");
   const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
   const pages = locs.map((l) => readPage(site, l)).filter(Boolean);
-  const intro = fs.readFileSync(path.join(scriptsDir, "llms-intro.txt"), "utf8").replace(/\s+$/, "") + "\n";
-  const fullIntro = fs.readFileSync(path.join(scriptsDir, "llms-full-intro.txt"), "utf8").replace(/\s+$/, "") + "\n";
+  const _p = require("../tools/price.js"); // prices come from the one setting (English / GBP)
+  const intro = _p.resolve(fs.readFileSync(path.join(scriptsDir, "llms-intro.txt"), "utf8"), "en").replace(/\s+$/, "") + "\n";
+  const fullIntro = _p.resolve(fs.readFileSync(path.join(scriptsDir, "llms-full-intro.txt"), "utf8"), "en").replace(/\s+$/, "") + "\n";
 
   const norm = (u) => u.replace(/[)>\].,;]+$/, "").replace(/\/$/, "");
   const linked = new Set((intro.match(/https:\/\/quickler\.co[^\s)>\]]*/g) || []).map(norm));

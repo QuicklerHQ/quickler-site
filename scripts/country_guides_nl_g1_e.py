@@ -204,5 +204,5 @@ VOER = base('voertuigcontrole-bedrijfsauto-sjabloon', eyebrow='Sjabloon · Voert
   ('Mag ik de bestuurder volgen met GPS?', 'Daarvoor gelden privacyregels. De Autoriteit Persoonsgegevens legt uit wat een werkgever mag bij het controleren van personeel. Dit sjabloon volgt niemand en vraagt alleen de kilometerstand bij de controle.'),
   ('Hoe controleer ik AdBlue?', 'Kijk op het dashboard of in het menu naar de AdBlue-indicator, en vul tijdig bij. Hoe het bij uw voertuig werkt, staat in het instructieboekje.'),
   ('Wat doe ik bij nieuw geluid of een trilling?', 'Noteer wanneer het gebeurt (remmen, optrekken, op snelheid) en meld het aan de planner. Een nieuw geluid is net zo goed een melding als een lampje.'),
-  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'),
+  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'),
  ])

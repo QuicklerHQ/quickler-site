@@ -131,7 +131,7 @@ FAQ = [
  ('Moet ik mijn eigen plan laten goedkeuren?', 'De NVWA beoordeelt een eigen plan als zij langskomt voor een inspectie of audit, en keurt het goed als het aan de wettelijke eisen voldoet. Het plan moet in ieder geval de zeven HACCP-beginselen volgen.'),
  ('Belt of appt de NVWA?', 'Nee. De NVWA neemt over inspecties alleen per brief of e-mail contact op en stuurt geen WhatsApp-berichten. Twijfelt u, neem dan zelf contact op met de NVWA.'),
  ('Kan ik de keukenronde met WhatsApp of Telegram doen?', 'Ja, met Quickler legt u de ronde vast via WhatsApp of Telegram, met spraakberichten, tekst en foto\'s, en krijgt u het rapport in uw eigen format als PDF of Word. Quickler is geen hygiënecode en vervangt uw plan niet.'),
- ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'),
+ ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'),
 ]
 
 GUIDE = dict(
@@ -299,7 +299,7 @@ GUIDE = dict(
     'Het lastige aan voedselveiligheid is zelden de regel zelf. Het is het elke dag opschrijven en netjes bewaren. Met Quickler loopt u de ronde en antwoordt u via WhatsApp of Telegram, met spraakberichten, tekst of foto\'s. Quickler zet alles op zijn plek, in uw eigen format, en u krijgt het rapport als PDF of Word.',
     'Wat u niet zegt, verzint Quickler niet. Wie de ronde loopt, hoeft geen nieuwe app te installeren. Elke wijziging die u in het rapport maakt, staat ook in de downloads.',
     'Bij een keukenronde als in het voorbeeld zegt u de temperaturen en maakt u een foto van de lijst, de thermometer of de datumstickers. Wat goed of fout is en welke maatregel u neemt, blijft uw beslissing. Quickler is een manier om de ronde vast te leggen, geen goedgekeurde hygiënecode.',
-    '14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.')),
+    '14 dagen gratis, zonder kaart. Daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.')),
   ('Wat Quickler niet doet', p('Quickler vervangt uw oordeel niet en bepaalt niet voor u wat veilig is. Het voedselveiligheidsplan, de code en de verantwoordelijkheid blijven bij uw bedrijf. Quickler bespaart u het opnieuw uitschrijven van wat u al gezegd en gefotografeerd heeft.')),
  ],
  faq=FAQ,

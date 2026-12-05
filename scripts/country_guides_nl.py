@@ -175,7 +175,7 @@ NL = dict(
     'Het langzame aan een RI&E is niet de wet, maar het uitwerken van uw aantekeningen. Met Quickler loopt u de ronde en antwoordt u via WhatsApp of Telegram, met spraakberichten, tekst of foto\'s. Quickler zet alles op zijn plek, in uw eigen format, en u krijgt het rapport als PDF of Word.',
     'Wat u niet zegt, verzint Quickler niet. Wie de ronde loopt, hoeft geen nieuwe app te installeren. Elke wijziging die u in het rapport maakt, staat ook in de downloads.',
     'Bij een RI&E als in het voorbeeld legt u per werkplek de risico\'s, de betrokken mensen en foto\'s vast door te praten. Wat een risico is en welke maatregel u neemt, blijft uw beslissing. Quickler is een manier om de rondgang vast te leggen, geen erkend branche-instrument.',
-    '14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.')),
+    '14 dagen gratis, zonder kaart. Daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.')),
   ('Wat Quickler niet doet', p('Quickler vervangt uw oordeel niet en bepaalt niet voor u wat een risico is. De RI&E en de verantwoordelijkheid blijven bij uw bedrijf. Quickler bespaart u het opnieuw uitschrijven van wat u al gezegd en gefotografeerd heeft.')),
  ],
  faq=[
@@ -204,6 +204,6 @@ NL = dict(
   ('Kan mijn verzekeraar iets doen als ik geen RI&E heb?', 'KvK zegt dat verzekeraars minder of geen dekking kunnen bieden als u geen RI&E heeft of u zich er niet aan houdt.'),
   ('Is een VCA-certificaat een vervanging van de RI&E?', 'Nee. Een VCA-certificaat is niet verplicht, opdrachtgevers kunnen er wel om vragen (Ondernemersplein). Dat het de RI&E niet vervangt, is onze conclusie uit de wettelijke plicht in artikel 5; een bron die het letterlijk zegt lazen wij niet.'),
   ('Kan ik de rondgang voor mijn RI&E met WhatsApp of Telegram doen?', 'Met Quickler legt u de rondgang vast via WhatsApp of Telegram, met spraakberichten, tekst en foto\'s, en krijgt u het rapport in uw eigen format als PDF of Word. Quickler is geen erkend branche-instrument.'),
-  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'),
+  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'),
  ],
  more=None)

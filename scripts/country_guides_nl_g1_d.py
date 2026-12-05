@@ -218,5 +218,5 @@ OPL = base('opleverpuntenlijst', eyebrow='Oplevering · Bouw',
   ('Wat zijn revisietekeningen?', 'Tekeningen van het gebouw zoals het uiteindelijk is gebouwd, met alle wijzigingen. Ze horen vaak bij de documenten die de aannemer bij de oplevering overhandigt.'),
   ('Hoe lang duurt een oplevering?', 'Voor een woning meestal een tot twee uur. Voor een groter gebouw of een kantoor kan het een halve dag tot meerdere dagen duren, vaak in fases.'),
   ('Moet de aannemer bij de oplevering aanwezig zijn?', 'Het is gebruikelijk en verstandig. Dan kan hij punten direct toelichten en een planning afspreken. Wie er precies bij moet zijn, hangt af van uw overeenkomst.'),
-  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'),
+  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'),
  ])

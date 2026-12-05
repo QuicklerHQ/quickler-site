@@ -244,7 +244,7 @@ GUIDE = dict(
     'Het lastige aan brandveiligheid is niet de wet, maar het uitwerken van uw aantekeningen. Met Quickler loopt u de ronde en antwoordt u via WhatsApp of Telegram, met spraakberichten, tekst of foto\'s. Quickler zet alles op zijn plek, in uw eigen format, en u krijgt het rapport als PDF of Word.',
     'Wat u niet zegt, verzint Quickler niet. Wie de ronde loopt, hoeft geen nieuwe app te installeren. Elke wijziging die u in het rapport maakt, staat ook in de downloads.',
     'Bij een ronde zoals in het voorbeeld zegt u per ruimte of de vluchtroute vrij is, of de nooduitgang opengaat en wanneer de blusser voor het laatst is nagekeken, met een foto van de sticker. Wat een gevaar is en welke maatregel u neemt, blijft uw beslissing.',
-    '14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.')),
+    '14 dagen gratis, zonder kaart. Daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.')),
   ('Wat Quickler niet doet', p('Quickler vervangt uw oordeel niet en bepaalt niet voor u wat veilig is of wat de wet van u vraagt. De gebruiksmelding, het onderhoud en de verantwoordelijkheid blijven bij uw bedrijf. Quickler bespaart u het opnieuw uitschrijven van wat u al gezegd en gefotografeerd heeft.')),
  ],
  faq=[
@@ -279,6 +279,6 @@ GUIDE = dict(
   ('Kan ik meerdere gebouwen met één melding doen?', 'Ja, als ze op hetzelfde terrein of op samenhangende terreinen staan (artikel 6.8 lid 3 Bbl).'),
   ('Hoe lang moet ik certificaten en onderhoudsbewijzen bewaren?', 'Het Bbl noemt alleen voor stookinstallaties een termijn: 6 jaar (artikel 6.41). Voor de rest moet u het geldige certificaat en het laatste onderhoud kunnen laten zien; bewaar oudere bewijzen ook.'),
   ('Kan ik de rondgang voor mijn brandveiligheid met WhatsApp of Telegram doen?', 'Met Quickler legt u de ronde vast via WhatsApp of Telegram, met spraakberichten, tekst en foto\'s, en krijgt u het rapport in uw eigen format als PDF of Word. Quickler vervangt de gebruiksmelding, het onderhoud door een vakbedrijf en uw eigen oordeel niet.'),
-  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'),
+  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'),
  ],
  more=None)

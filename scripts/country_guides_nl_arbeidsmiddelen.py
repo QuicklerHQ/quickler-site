@@ -238,7 +238,7 @@ GUIDE = dict(
     'Het lastige aan keuren is niet de wet, maar het bijhouden van de lijst: welk middel, wanneer gekeurd, door wie, wat de uitkomst was. Met Quickler loopt u de ronde en antwoordt u via WhatsApp of Telegram, met spraakberichten, tekst of foto\'s. Quickler zet alles op zijn plek, in uw eigen format, en u krijgt het overzicht als PDF of Word.',
     'Wat u niet zegt, verzint Quickler niet. Wie de ronde loopt, hoeft geen nieuwe app te installeren. Elke wijziging die u in het rapport maakt, staat ook in de downloads.',
     'Per middel legt u vast wat u ziet en weet, en een foto van de sticker of het keuringsbewijs voegt u zo toe. Welke middelen gekeurd moeten worden en hoe vaak, blijft uw beslissing. Quickler is een manier om de registratie vast te leggen, geen keurder.',
-    '14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.')),
+    '14 dagen gratis, zonder kaart. Daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.')),
   ('Wat Quickler niet doet', p('Quickler vervangt uw oordeel niet en bepaalt niet voor u welke middelen gekeurd moeten worden. De keuring zelf doet een deskundige. De verantwoordelijkheid blijft bij uw bedrijf. Quickler bespaart u het opnieuw uitschrijven van wat u al gezegd en gefotografeerd heeft.')),
  ],
  faq=[
@@ -270,6 +270,6 @@ GUIDE = dict(
   ('Hoe hoog is de boete als ik niet keur?', 'Artikel 7.4a, lid 1 tot en met 5 is categorie 4, een overige overtreding: eerst een waarschuwing, bij herhaling een boete. Het normbedrag is 3.000 euro voor 500 of meer werknemers. Met 5 tot en met 9 werknemers is het 600 euro, met minder dan 5 werknemers 300 euro, voor verhogingen en verlagingen (Beleidsregel, artikel 1 en tarieflijst).'),
   ('Is er een directe boete voor ladders?', 'Ja. Artikel 7.23a (stabiliteit en houvast) is een zware overtreding, categorie 6: direct een boete, maal twee voor een zware overtreding. Bij 8 werknemers: 9.000 euro maal 20 procent maal twee is 3.600 euro.'),
   ('Kan ik de registratie van mijn keuringen met WhatsApp of Telegram bijhouden?', 'Met Quickler legt u de ronde vast via WhatsApp of Telegram, met spraakberichten, tekst en foto\'s, en krijgt u het overzicht in uw eigen format als PDF of Word. De keuring zelf blijft werk voor een deskundige.'),
-  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.'),
+  ('Wat kost Quickler?', '14 dagen gratis zonder kaart, daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.'),
  ],
  more=None)

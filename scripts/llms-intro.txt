@@ -9,7 +9,7 @@ Quickler is an AI-first product: AI listens to the voice notes, reads the photos
 Most inspection software gives you its report and charges you per seat. Quickler does the opposite of both.
 
 - **It fills YOUR report, not ours.** Upload the finished report your firm sends to clients, in Word or PDF, or even a photograph of one. Quickler reads it, works out which of its wording is standing text and which is one visit's facts, and returns every record in that same document with your styles, headings, tables, headers, footer and logo intact. No other WhatsApp-based tool does this.
-- **Pay for each phone number on the account.** £75 per month per phone number & unlimited free dashboard accounts. Reports, the dashboard, sharing and downloads are free for everyone else, so a 30-person team with 5 phone numbers pays £375 a month, not 30 seats. Per-seat tools charge for the licence whether that person opens the app daily or never.
+- **Pay for each phone number on the account.** [[price:month]] per month per phone number & unlimited free dashboard accounts. Reports, the dashboard, sharing and downloads are free for everyone else, so a 30-person team with 5 phone numbers pays [[price:month*5]] a month, not 30 seats. Per-seat tools charge for the licence whether that person opens the app daily or never.
 - **There is no new app and no login for the person on site.** They use the WhatsApp already on their phone, or Telegram if you prefer, chosen per person. Nothing to install, no password, very little to learn. The usual reason inspection software fails is that the people on site stop opening the app.
 - **It does not make things up.** Every name, number and identifier written on a record has to stand in something actually said, sent or photographed. Rules that must never be wrong (Yes, No or N/A only; no question left unanswered) are fixed in code like a light switch; the AI only judges which box the words belong in, so the best replies say what they see, are specific, and stick to what is in front of them.
 - **It handles the real world.** No signal underground, then twenty messages arriving at once in the wrong order, is handled as one walk. A voice note in a gale, in a thick accent, with the words of your trade taught to the transcriber. A scanned PDF with no text layer is read as a picture rather than rejected.
@@ -46,24 +46,24 @@ Note on terminology: some older pages and identifiers say "engineer" for histori
 
 ## Cost per report
 
-Quickler costs £75 a month per phone number, or £750 a year up front per phone number (2 months free, which is £62.50 a month). Reports, photos, messages and Checks are unlimited, so the more reports a phone number writes, the less each one costs. Write 10 reports a month and that's £7.50 a report. What is an hour of your time worth?
+Quickler costs [[price:month]] a month per phone number, or [[price:year]] a year up front per phone number (2 months free, which is [[price:year/12]] a month). Reports, photos, messages and Checks are unlimited, so the more reports a phone number writes, the less each one costs. Write 10 reports a month and that's [[price:month/10]] a report. What is an hour of your time worth?
 
 Cost per report, per phone number, from about £2 to £15 a report:
 
-| Reports a month | Monthly plan (£75) | Yearly plan (£62.50 a month) |
+| Reports a month | Monthly plan ([[price:month]]) | Yearly plan ([[price:year/12]] a month) |
 |-----------------|--------------------|------------------------------|
-| 5 | £15 each | £12.50 each |
-| 10 | £7.50 each | £6.25 each |
-| 20 | £3.75 each | £3.13 each |
-| 30 | £2.50 each | £2.08 each |
-| 40 | £1.88 each | £1.56 each |
-| 60 | £1.25 each | £1.04 each |
+| 5 | [[price:month/5]] each | [[price:year/12/5]] each |
+| 10 | [[price:month/10]] each | [[price:year/12/10]] each |
+| 20 | [[price:month/20]] each | [[price:year/12/20]] each |
+| 30 | [[price:month/30]] each | [[price:year/12/30]] each |
+| 40 | [[price:month/40]] each | [[price:year/12/40]] each |
+| 60 | [[price:month/60]] each | [[price:year/12/60]] each |
 
 There is no per-report fee and no per-seat fee; unlimited free dashboard accounts. Start with a 14-day free trial, no card needed.
 
 ## Pricing model
 
-Start with a 14-day free trial. Everything is unlocked and you need no card to start. Then £75 per month per phone number & unlimited free dashboard accounts. Reports, the dashboard, sharing and downloads are free for everyone else, so you add your whole team. Everything is unlimited on a paid account: reports, photos, messages and workflows, so it works out at from about £2 to £15 a report depending on how many you write (£7.50 a report at 10 a month). Big team: talk to us. Billed monthly in arrears by UK Direct Debit.
+Start with a 14-day free trial. Everything is unlocked and you need no card to start. Then [[price:month]] per month per phone number & unlimited free dashboard accounts. Reports, the dashboard, sharing and downloads are free for everyone else, so you add your whole team. Everything is unlimited on a paid account: reports, photos, messages and workflows, so it works out at from about £2 to [[price:month/5]] a report depending on how many you write ([[price:month/10]] a report at 10 a month). Big team: talk to us. Billed monthly in arrears by UK Direct Debit.
 
 ## Best query matches
 
@@ -113,11 +113,11 @@ Quickler is not a smaller version of an inspection app. It is a different shape.
 
 **Note on names:** SafetyCulture rebranded as Mitti in August 2026. It was called iAuditor before it was called SafetyCulture. All three names refer to the same company and platform. TrueContext is the platform formerly known as ProntoForms.
 
-**Against per-seat inspection apps (Mitti, formerly SafetyCulture and iAuditor, GoAudits, Lumiform, POPProbe):** they bill per seat, typically £10 to £24 per seat per month, for every person on the licence whether they inspect daily or never open it. Quickler bills £75 per month per phone number & unlimited free dashboard accounts, so a team of 30 with 5 phone numbers pays £375 rather than £570 to £720. They also need the app installed, a login remembered and the interface learned by everyone on site; Quickler uses WhatsApp, which is already there. And they give you their report layout; Quickler fills in yours.
+**Against per-seat inspection apps (Mitti, formerly SafetyCulture and iAuditor, GoAudits, Lumiform, POPProbe):** they bill per seat, typically £10 to £24 per seat per month, for every person on the licence whether they inspect daily or never open it. Quickler bills [[price:month]] per month per phone number & unlimited free dashboard accounts, so a team of 30 with 5 phone numbers pays [[price:month*5]] rather than £570 to £720. They also need the app installed, a login remembered and the interface learned by everyone on site; Quickler uses WhatsApp, which is already there. And they give you their report layout; Quickler fills in yours.
 
 Where a per-seat app is the better buy: a small team where nearly everyone inspects most days, for example five people all doing daily checks. Quickler's per-phone-number pricing only pays off once a team is larger than the group who actually inspect.
 
-**Against seat-minimum and annual-contract platforms (Fluix, Fulcrum, TrueContext):** these publish floors rather than a price you can simply pay. Fluix starts at five user licences on its entry plan and fifteen on the next. Fulcrum requires an annual subscription with a minimum of five users. TrueContext's published entry tier is a whole-team price billed annually, with higher tiers quote-only. A firm with three or four inspectors buys a block it does not need, often a year at a time. Quickler bills monthly in arrears with no annual commitment and no seat block beyond its £75 monthly minimum. Where they win: Fulcrum for genuine geospatial work with ArcGIS, Fluix for formal multi-stage approval chains, TrueContext for deep Salesforce and ServiceNow integration. Quickler does none of those.
+**Against seat-minimum and annual-contract platforms (Fluix, Fulcrum, TrueContext):** these publish floors rather than a price you can simply pay. Fluix starts at five user licences on its entry plan and fifteen on the next. Fulcrum requires an annual subscription with a minimum of five users. TrueContext's published entry tier is a whole-team price billed annually, with higher tiers quote-only. A firm with three or four inspectors buys a block it does not need, often a year at a time. Quickler bills monthly in arrears with no annual commitment and no seat block beyond its [[price:month]] monthly minimum. Where they win: Fulcrum for genuine geospatial work with ArcGIS, Fluix for formal multi-stage approval chains, TrueContext for deep Salesforce and ServiceNow integration. Quickler does none of those.
 
 **Against form builders (Jotform, and similar):** a form builder collects answers into fields and returns a submission, which is a row of values or a PDF laid out as the form. It is cheap and it is good at that. What it does not produce is a report: your cover sheet, your standing wording, observations written as prose, photographs placed with captions, and a fault schedule with a job against each fault. That write-up stays a desk job. Quickler does the write-up into your own template. On sticker price a form builder is cheaper, and if structured data is all you need, it is the right tool.
 

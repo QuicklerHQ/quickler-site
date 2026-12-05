@@ -1,0 +1,32 @@
+{
+  "source": "ECB euro foreign exchange reference rates",
+  "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+  "date": "2026-12-04",
+  "base": "EUR",
+  "note": "Units of each currency per 1 EUR. Refreshed by tools/update-fx.py. The build reads this file only.",
+  "rates": {
+    "EUR": 1.0,
+    "GBP": 0.83413,
+    "SEK": 11.236,
+    "DKK": 7.4731,
+    "PLN": 4.449,
+    "CZK": 24.398,
+    "HUF": 369.65,
+    "RON": 5.3496,
+    "CHF": 0.9223,
+    "NOK": 10.7485,
+    "ISK": 137.0,
+    "TRY": 55.082,
+    "USD": 1.0801,
+    "CAD": 1.5412,
+    "AUD": 1.6444,
+    "NZD": 2.0117,
+    "SGD": 1.4002,
+    "JPY": 173.95,
+    "INR": 100.427,
+    "ZAR": 18.889,
+    "ILS": 3.5488,
+    "BRL": 6.1604,
+    "MXN": 21.3902
+  }
+}

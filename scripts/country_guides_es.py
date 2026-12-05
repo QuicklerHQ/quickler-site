@@ -144,7 +144,7 @@ ES = dict(
      'Lo lento de la evaluación no es la ley, es pasar las notas a limpio. Con Quickler recorre el centro y responde por WhatsApp o Telegram, con notas de voz, texto o fotos. Quickler coloca cada cosa en su sitio, en su propio diseño, y usted recibe el informe en PDF o Word. Vea también <a href="/es/telegram/">WhatsApp o Telegram</a>.',
      'Lo que usted no dice, Quickler no lo inventa. Quien hace la ronda no instala ninguna aplicación nueva. Cada edición que haga en el informe se refleja en las descargas.',
      'En una evaluación como la del ejemplo, la ronda por cada puesto (riesgos, personas afectadas, fotos) se recoge hablando, y el informe resultante sale con los campos que usted use en su propio formato. La decisión de qué es un riesgo y qué medida adoptar sigue siendo suya.',
-     '14 días gratis, sin tarjeta. Después, £75 por número de teléfono al mes, o £750 al año por adelantado (2 meses gratis). Sin contrato.')),
+     '14 días gratis, sin tarjeta. Después, [[price:month]] por número de teléfono al mes, o [[price:year]] al año por adelantado (2 meses gratis). Sin contrato.')),
   ('Lo que Quickler no hace', p('Quickler no sustituye su criterio ni decide por usted qué es un riesgo. La evaluación y la responsabilidad siguen siendo de la empresa, y debe hacerla personal con la competencia que exige el artículo 4.3 del Real Decreto 39/1997. Quickler le ahorra volver a escribir lo que ya dijo y fotografió.')),
  ],
  faq=[
@@ -167,6 +167,6 @@ ES = dict(
   ('¿Qué puede pedir la Inspección de Trabajo?', 'La documentación del artículo 23.1 de la Ley 31/1995. Si encuentra una infracción, requiere por escrito para subsanar con plazo y puede levantar acta si persiste; ante un riesgo grave e inminente puede paralizar los trabajos (artículos 43 y 44 de la Ley).'),
   ('¿Cómo se relaciona con los riesgos químicos, el ruido o los equipos de trabajo?', 'La evaluación general apunta el riesgo y las normas específicas (Real Decreto 374/2001 para agentes químicos, 286/2006 para ruido, 1215/1997 para equipos, 773/1997 para protección individual) dicen cómo evaluarlo y qué medidas llevan. Si existe norma específica, el procedimiento debe ajustarse a ella (artículo 5.2 del Real Decreto 39/1997).'),
   ('¿Se puede hacer la evaluación por WhatsApp o Telegram?', 'Quickler permite recoger la ronda por WhatsApp o Telegram con notas de voz, texto y fotos, y recibir el informe en su formato en PDF o Word. La ley no exige un formato concreto. La evaluación sigue siendo responsabilidad del empresario, que debe contar con personal competente.'),
-  ('¿Cuánto cuesta Quickler?', '14 días gratis sin tarjeta, después £75 por número de teléfono al mes, o £750 al año por adelantado (2 meses gratis). Sin contrato.'),
+  ('¿Cuánto cuesta Quickler?', '14 días gratis sin tarjeta, después [[price:month]] por número de teléfono al mes, o [[price:year]] al año por adelantado (2 meses gratis). Sin contrato.'),
  ],
  more=more('evaluacion-de-riesgos-laborales-prl'))

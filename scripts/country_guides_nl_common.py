@@ -10,7 +10,7 @@ PAGES = {
  'voertuigcontrole-bedrijfsauto-sjabloon': 'Voertuigcontrole bedrijfsauto sjabloon',
 }
 def lnk(slug): return a(f'/nl/{slug}/', PAGES[slug]).replace(' rel="noopener"', '')
-PRICE = '<p>14 dagen gratis, zonder kaart. Daarna £75 per telefoonnummer per maand, of £750 per jaar vooruit (2 maanden gratis). Geen contract.</p>'
+PRICE = '<p>14 dagen gratis, zonder kaart. Daarna [[price:month]] per telefoonnummer per maand, of [[price:year]] per jaar vooruit (2 maanden gratis). Geen contract.</p>'
 def more(me):
     items = [f'<a href="/nl/">Terug naar de startpagina van Quickler</a>', f'<a href="{RIE}">RI&E: de complete gids voor kleine werkgevers</a>']
     items += [lnk(s) for s in PAGES if s != me]
