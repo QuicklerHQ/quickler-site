@@ -32,6 +32,10 @@ for l in want:
         if key in OLD and l in TG: continue
         pagemap[key][l] = f'/{l}/{slugs[key]}/'
     done.append(l)
+try:  # legal pages (scripts/build-legal-i18n.py) live in the same map: keep them when this script rewrites it
+    for k, v in json.load(open('src/_data/pagemap.json')).items():
+        if k in ('privacy', 'cookies', 'terms', 'customer-terms'): pagemap[k] = v
+except Exception: pass
 json.dump(pagemap, open('src/_data/pagemap.json', 'w'), indent=1, ensure_ascii=False)
 
 def t_of(tr, s):
