@@ -1,0 +1,33 @@
+# Shared parts of the German law guides (5 Dec 2026). Each guide: scripts/country_guides_de_<key>.py exposing GUIDE.
+# Reviewed source notes: areas/website/country-notes/de-*.md and de-l1-review.md. Links on /de/ pages stay inside /de/
+# (official sources outside quickler.co are fine).
+from country_guides_texts import ul, p, a
+def ol(items, start=1): return (f'<ol start="{start}">' if start != 1 else '<ol>') + ''.join(f'<li>{i}</li>' for i in items) + '</ol>'
+def il(href, label): return f'<a href="{href}">{label}</a>'  # internal link, no rel
+
+GII = 'https://www.gesetze-im-internet.de'
+def gii(path, label): return a(f'{GII}/{path}', label)
+
+# The five guides (slug -> link text). Cross-links use these only.
+GUIDES = {
+ 'gefaehrdungsbeurteilung': 'Gefährdungsbeurteilung nach Arbeitsschutzgesetz',
+ 'gefaehrdungsbeurteilung-gefahrstoffe-sicherheitsdatenblatt': 'Gefährdungsbeurteilung für Gefahrstoffe mit dem Sicherheitsdatenblatt',
+ 'gefahrstoffverzeichnis': 'Gefahrstoffverzeichnis',
+ 'dguv-v3-pruefung-elektrische-anlagen': 'Prüfung elektrischer Anlagen und Betriebsmittel nach DGUV Vorschrift 3',
+ 'ortsveraenderliche-elektrische-geraete-pruefen': 'Ortsveränderliche elektrische Geräte prüfen',
+}
+def gl(slug, label=None): return il(f'/de/{slug}/', label or GUIDES[slug])
+
+PRICE = '14 Tage kostenlos testen, ohne Karte. Danach £75 pro Telefonnummer und Monat oder £750 pro Jahr im Voraus (2 Monate geschenkt). Kein Vertrag.'
+
+def more(me):
+    items = [il('/de/', 'Zurück zur Startseite von Quickler'), il('/de/leitfaeden/', 'Alle Leitfäden auf Deutsch')]
+    items += [gl(s) for s in GUIDES if s != me]
+    return '<p>Mehr auf Deutsch:</p>' + ul(items)
+
+def base(slug, **kw):
+    d = dict(slug=slug, locale='de_DE', htmllang='de', home='/de/', homeLabel='Zurück zur Startseite von Quickler',
+        tg='/de/', tgLabel='WhatsApp oder Telegram', day='Aktualisiert am 5. Dezember 2026', eyebrow='Leitfaden · Arbeitsschutz',
+        inshort='Kurz gesagt', guide='Der ausführliche Leitfaden', faqlabel='Häufige Fragen', ledeQ='Die Antwort',
+        introQ='Über diese Seite', takeQ='Zu erledigen', modified='2026-12-05', published='2026-12-05')
+    d['more'] = more(slug); d.update(kw); return d

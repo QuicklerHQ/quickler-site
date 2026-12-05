@@ -29,11 +29,16 @@ except ImportError:
 # Extra Dutch law guides: scripts/country_guides_nl_<key>.py, each exposing GUIDE (same keys as NL). (4 Dec 2026)
 import glob, importlib
 ONLY = os.environ.get('GUIDE_ONLY')  # build just one extra guide while writing it
-for f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), 'country_guides_nl_*.py'))):
-    if ONLY and not f.endswith(f'country_guides_nl_{ONLY}.py'): continue
-    mod = importlib.import_module(os.path.basename(f)[:-3])
-    if hasattr(mod, 'GUIDE'): EXTRA.append(('nl', mod.GUIDE))
-if ONLY: EXTRA = [e for e in EXTRA if e[1] is getattr(importlib.import_module(f'country_guides_nl_{ONLY}'), 'GUIDE', None)]
+# German law guides: scripts/country_guides_de_<key>.py, same shape (5 Dec 2026). GUIDE_ONLY=<lang>_<key> or <key> (nl).
+_only_mods = []
+for _l in ('nl', 'de'):
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), f'country_guides_{_l}_*.py'))):
+        name = os.path.basename(f)[:-3]
+        if ONLY and name not in (f'country_guides_nl_{ONLY}', f'country_guides_{ONLY}'): continue
+        mod = importlib.import_module(name)
+        if hasattr(mod, 'GUIDE'):
+            EXTRA.append((_l, mod.GUIDE)); _only_mods.append(mod.GUIDE)
+if ONLY: EXTRA = [e for e in EXTRA if any(e[1] is g for g in _only_mods)]
 
 strip = lambda s: re.sub('<[^>]+>', '', s)
 for l, t in ([] if ONLY else [(l, t) for l, t in G.items() if l in PUBLISH]) + EXTRA:
@@ -47,7 +52,7 @@ for l, t in ([] if ONLY else [(l, t) for l, t in G.items() if l in PUBLISH]) + E
       {'@type': 'Article', 'headline': t['title'], 'description': t['desc'], 'inLanguage': t['htmllang'],
        'author': {'@type': 'Organization', 'name': 'Quickler'},
        'publisher': {'@type': 'Organization', 'name': 'Quickler', 'url': 'https://quickler.co'},
-       'datePublished': '2026-12-04', 'dateModified': t.get('modified', '2026-12-04'), 'mainEntityOfPage': url},
+       'datePublished': t.get('published', '2026-12-04'), 'dateModified': t.get('modified', '2026-12-04'), 'mainEntityOfPage': url},
       {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip(a)}} for q, a in t['faq']]}]}
     fm = {
       'layout': 'layouts/story.njk', 'appMode': 'share',
