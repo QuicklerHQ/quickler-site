@@ -131,7 +131,7 @@ GUIDE = base('riunione-periodica-sicurezza-art-35',
     '<strong>Contratto collettivo:</strong> RLS e ore.',
     '<strong>Sistemi di gestione</strong> (comma 3, lettera b): le linee guida UNI-INAIL non sono state lette.'])),
   ('Come lo registrate con Quickler', p(
-    'Check "Riunione periodica": data, luogo, presenti (nome e ruolo), punti d\'ordine del giorno a, b, c, d (e d-bis), decisioni e responsabili, scadenze, motivo se è una riunione straordinaria, foto del foglio firme, verbale allegato. Un promemoria annuale usa il controllo programmato già esistente.',
+    'Un Check "Riunione periodica" può chiedere: data, luogo, presenti (nome e ruolo), punti d\'ordine del giorno a, b, c, d (e d-bis), decisioni e responsabili, scadenze, motivo se è una riunione straordinaria, foto del foglio firme, verbale allegato.',
     PRICE),
     ol(['L\'azienda o l\'unità produttiva ha più di 15 lavoratori secondo l\'art. 4?',
       'Data dell\'ultima riunione periodica? Entro l\'anno?',
