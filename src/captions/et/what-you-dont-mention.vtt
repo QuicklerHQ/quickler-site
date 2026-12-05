@@ -1,0 +1,35 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.280
+Külastusel mainite tavaliselt
+ainult seda, mis on valesti.
+
+2
+00:00:03.280 --> 00:00:07.770
+Seega eeldab Quickler automaatselt,
+et kõik mainimata on korras.
+
+3
+00:00:07.770 --> 00:00:11.500
+Quickler loeb iga küsimuse,
+et otsustada, kas kohal
+
+4
+00:00:11.500 --> 00:00:12.840
+lihtsalt ei pruugi seda olla.
+
+5
+00:00:12.840 --> 00:00:16.840
+Näiteks kui aruanne küsib
+päikesepaneelide kohta, enamikul hoonetel
+
+6
+00:00:16.840 --> 00:00:21.600
+neid pole, nii et kui neid ei mainita,
+märgib Quickler need kui ei kohaldu.
+
+7
+00:00:21.600 --> 00:00:25.520
+Ja muidugi saate hiljem alati
+Protokollis mis tahes vastust muuta.
