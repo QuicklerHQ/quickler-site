@@ -1,0 +1,512 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.680
+Sie haben sicher gehört, dass KI Dinge
+falsch macht und dann
+
+2
+00:00:03.680 --> 00:00:05.080
+Fehler macht.
+
+3
+00:00:05.080 --> 00:00:06.120
+Aber warum?
+
+4
+00:00:06.820 --> 00:00:11.920
+Am Ende des Videos wissen Sie, warum, und
+wie Sie sie richtig lenken.
+
+5
+00:00:11.920 --> 00:00:14.980
+Dazu beginnen wir mit einem Lichtschalter.
+
+6
+00:00:15.760 --> 00:00:18.500
+Ein einfaches, vertrautes Ding.
+
+7
+00:00:18.500 --> 00:00:20.840
+Sie schalten ein, das Licht geht an.
+
+8
+00:00:21.580 --> 00:00:24.540
+So funktioniert klassischer Computercode.
+
+9
+00:00:24.540 --> 00:00:27.560
+Gleiche Handlung, gleiches Ergebnis,
+keine Überraschungen.
+
+10
+00:00:28.200 --> 00:00:30.680
+Aber KI ist anders.
+
+11
+00:00:30.680 --> 00:00:32.240
+Sie ist eher wie Würfeln.
+
+12
+00:00:32.940 --> 00:00:35.620
+Keine Magie, kein Mensch, kein Denken.
+
+13
+00:00:36.260 --> 00:00:37.080
+Eine Maschine.
+
+14
+00:00:37.940 --> 00:00:42.260
+Sie berechnet mit cleverer Mathematik
+Wahrscheinlichkeiten und
+
+15
+00:00:42.260 --> 00:00:44.220
+wählt eine der wahrscheinlichsten.
+
+16
+00:00:45.220 --> 00:00:48.040
+Wir wollen mit einem Würfel eine Sechs.
+
+17
+00:00:48.920 --> 00:00:52.000
+Mit einem normalen Würfel würfeln wir
+und hoffen.
+
+18
+00:00:52.000 --> 00:00:55.340
+Meist keine Sechs, ab und zu aber schon.
+
+19
+00:00:55.340 --> 00:01:01.540
+Echte KI ist viel besser, kann sich aber
+ähnlich irren.
+
+20
+00:01:02.420 --> 00:01:05.460
+Genau daher kommen die Fehler der KI.
+
+21
+00:01:05.460 --> 00:01:09.380
+Nicht, weil sie kaputt ist, sondern weil der
+Würfel falsch fiel.
+
+22
+00:01:10.140 --> 00:01:13.300
+Stellen Sie sich einen Laden für
+Spezialwürfel vor.
+
+23
+00:01:14.260 --> 00:01:16.100
+Mit einer Sechs auf jeder Seite.
+
+24
+00:01:16.900 --> 00:01:20.000
+Wirft man einen, fällt nur eine Sechs.
+
+25
+00:01:20.000 --> 00:01:23.400
+So machen Sie es, wenn Sie einer KI klar
+sagen, was Sie wollen.
+
+26
+00:01:23.400 --> 00:01:27.680
+Jede klare, passende Aussage malt eine
+weitere Seite mit einer Sechs an.
+
+27
+00:01:28.940 --> 00:01:33.875
+Unser KI-Würfel hat nicht sechs Seiten,
+sondern hundert
+
+28
+00:01:33.875 --> 00:01:35.000
+tausend und mehr.
+
+29
+00:01:36.020 --> 00:01:39.540
+Für jedes Wort, das sie schreibt, oder sogar
+einen Wortteil,
+
+30
+00:01:39.540 --> 00:01:41.020
+würfelt sie neu.
+
+31
+00:01:41.840 --> 00:01:46.320
+Sie schaffen nie, jede Seite mit Ihren
+bildlichen Sechsen zu bemalen,
+
+32
+00:01:46.320 --> 00:01:50.220
+aber je mehr, desto besser Ihre Chance auf
+eine Sechs.
+
+33
+00:01:51.200 --> 00:01:52.180
+Aber ein Haken.
+
+34
+00:01:52.180 --> 00:01:55.060
+Sie sind auf einer einsamen Insel
+aufgewachsen.
+
+35
+00:01:55.740 --> 00:01:59.620
+Ihre Welt: Palmen, Sonne und Fisch.
+
+36
+00:01:59.620 --> 00:02:02.860
+Aber Sie haben ein Buch, nur über Eisbären.
+
+37
+00:02:03.760 --> 00:02:06.500
+Eines Tages fragt jemand nach dem Nordpol.
+
+38
+00:02:07.360 --> 00:02:12.620
+Nun, Sie wissen einiges, aber keine echte
+Vorstellung, wie es dort ist.
+
+39
+00:02:12.620 --> 00:02:17.620
+Sie sehen nur eine kalte Insel mit großen,
+weißen, extrem
+
+40
+00:02:17.620 --> 00:02:19.220
+hungrigen Fellknäueln.
+
+41
+00:02:20.020 --> 00:02:21.320
+KI hat dasselbe Problem.
+
+42
+00:02:21.320 --> 00:02:25.760
+Fehlt eine Info, füllt sie die Lücke mit
+dem, was wahrscheinlich klingt.
+
+43
+00:02:26.380 --> 00:02:28.440
+Und sie sagt nicht „Ich weiß es nicht“.
+
+44
+00:02:28.440 --> 00:02:32.500
+Sie rät stattdessen, als wäre es richtig,
+weil sie
+
+45
+00:02:32.500 --> 00:02:34.480
+zu wenig weiß, um den Fehler zu merken.
+
+46
+00:02:35.240 --> 00:02:38.700
+Stellen Sie sich zwei Prüfer vor, die durch
+dasselbe Gebäude gehen,
+
+47
+00:02:38.700 --> 00:02:41.240
+mit gleicher Checkliste und gleicher KI.
+
+48
+00:02:42.000 --> 00:02:44.900
+Einer erhält gleich einen perfekten Bericht.
+
+49
+00:02:45.660 --> 00:02:47.940
+Der andere korrigiert eine halbe Stunde.
+
+50
+00:02:47.940 --> 00:02:49.500
+Es liegt nicht an der KI.
+
+51
+00:02:49.500 --> 00:02:51.220
+Sondern daran, wie sie sprechen.
+
+52
+00:02:52.300 --> 00:02:54.620
+Einer sagt: „Der Türschließer ist kaputt.“
+
+53
+00:02:55.560 --> 00:02:56.040
+Welche Tür?
+
+54
+00:02:56.900 --> 00:02:58.160
+Die KI muss raten.
+
+55
+00:02:58.160 --> 00:03:02.800
+Der andere: „Küche, zweite Brandschutztür,
+dritter Stock, der Türschließer
+
+56
+00:03:02.800 --> 00:03:03.520
+ist kaputt.“
+
+57
+00:03:04.440 --> 00:03:05.980
+Da gibt es nichts zu raten.
+
+58
+00:03:05.980 --> 00:03:06.580
+Es ist klar.
+
+59
+00:03:07.540 --> 00:03:10.800
+Drei Gewohnheiten, mit denen Quickler besser
+funktioniert.
+
+60
+00:03:10.800 --> 00:03:15.440
+Sie gleichen im Kern dem Bemalen unserer
+Würfel mit Sechsen.
+
+61
+00:03:15.440 --> 00:03:17.840
+Die ersten zwei gelten bei der Einrichtung.
+
+62
+00:03:17.840 --> 00:03:22.160
+Erstens: Ihre Fragen sollten präzise und
+klar getrennt sein.
+
+63
+00:03:22.940 --> 00:03:26.820
+Fragen zwei Fragen fast dasselbe, würde
+selbst ein Mensch
+
+64
+00:03:26.820 --> 00:03:29.960
+kaum wissen, in welches Feld
+eine Antwort gehört.
+
+65
+00:03:29.960 --> 00:03:31.640
+Eine KI kämpft ebenso damit.
+
+66
+00:03:32.660 --> 00:03:37.680
+Zweitens dienen Abschnittsüberschriften als
+Wegweiser, wie Brandschutztüren,
+
+67
+00:03:37.680 --> 00:03:39.500
+Beleuchtung und Küche.
+
+68
+00:03:39.500 --> 00:03:44.220
+Sie helfen der KI, wie einem Menschen, zu
+erkennen, wohin etwas gehört.
+
+69
+00:03:44.920 --> 00:03:48.300
+Das Dritte gilt vor Ort, und es ist
+das wichtigste.
+
+70
+00:03:49.040 --> 00:03:53.120
+Sprechen Sie unterwegs über das, was Sie
+sehen, und werden Sie konkret.
+
+71
+00:03:53.120 --> 00:03:56.260
+Schicken Sie nicht nur Fotos oder Infos.
+
+72
+00:03:56.260 --> 00:03:59.880
+Zum Beispiel: „Der Feuerlöscher an der
+Haupttreppe ist geprüft,
+
+73
+00:03:59.880 --> 00:04:03.220
+und Stift und Plombe sind in Ordnung“
+hilft enorm.
+
+74
+00:04:03.960 --> 00:04:07.220
+Bei einem Foto weiß man nicht, was es
+bedeutet, selbst als
+
+75
+00:04:07.220 --> 00:04:11.060
+Mensch, außer lesbarer Text steht im Bild.
+
+76
+00:04:11.060 --> 00:04:14.880
+Bei uns kommt etwa ein Drittel der Fotos
+ganz ohne Worte.
+
+77
+00:04:15.840 --> 00:04:20.600
+Ein neuer Lehrling am ersten Tag, Sie sagen
+„Mach das mal in Ordnung“, und
+
+78
+00:04:20.600 --> 00:04:23.980
+keiner von Ihnen weiß wirklich, was dann
+
+79
+00:04:23.980 --> 00:04:28.880
+passiert, weil niemand ganz sicher ist,
+was das heißt.
+
+80
+00:04:28.880 --> 00:04:32.640
+Sagen wir dagegen „Ersetze die gesprungene
+Fliese an Tür drei“,
+
+81
+00:04:32.640 --> 00:04:37.140
+bekommen Sie genau das: Fliese an Tür drei.
+
+82
+00:04:37.140 --> 00:04:38.260
+Bei KI ist es genauso.
+
+83
+00:04:38.920 --> 00:04:41.740
+Sagen Sie erst, wo Sie sind, was Sie sehen.
+
+84
+00:04:41.740 --> 00:04:44.940
+„Raum sechzehn, die Fensterdichtungen sind
+beschädigt.“
+
+85
+00:04:45.860 --> 00:04:49.680
+Sagten wir irgendwo nur „beschädigte
+Dichtungen“,
+
+86
+00:04:49.680 --> 00:04:53.700
+gäbe es keinen Kontext; man wüsste nicht, ob
+es die Fensterdichtung,
+
+87
+00:04:53.700 --> 00:04:57.460
+eine Türdichtung oder eine Robbe ist.
+
+88
+00:04:57.460 --> 00:05:00.260
+Denn KI ersetzt nicht Ihr Fachwissen.
+
+89
+00:05:00.900 --> 00:05:04.340
+Das steckt in Ihrem Kopf, und es
+kommt nur heraus,
+
+90
+00:05:04.340 --> 00:05:06.140
+wenn Sie richtig sprechen.
+
+91
+00:05:06.840 --> 00:05:10.620
+Dadurch können Sie einfach herumgehen und
+
+92
+00:05:10.620 --> 00:05:11.700
+natürlich prüfen.
+
+93
+00:05:12.340 --> 00:05:15.740
+Die meisten Inspektions-Apps sind wie ein
+Aufzug, der Sie von Etage
+
+94
+00:05:15.740 --> 00:05:17.560
+zu Etage fährt, in fester Folge.
+
+95
+00:05:17.560 --> 00:05:20.440
+Frage eins, Frage zwei, Frage drei.
+
+96
+00:05:20.440 --> 00:05:22.620
+Der Reihe nach, eine nach der anderen.
+
+97
+00:05:22.620 --> 00:05:24.140
+Aber das ist nicht natürlich.
+
+98
+00:05:24.140 --> 00:05:28.340
+In echt betreten Sie ein Klassenzimmer
+und sehen Boden, Wände
+
+99
+00:05:28.340 --> 00:05:30.530
+und Handfeuermelder auf einmal.
+
+100
+00:05:30.530 --> 00:05:32.440
+Quickler lässt Sie so arbeiten.
+
+101
+00:05:33.240 --> 00:05:35.060
+Wie in einer Poststelle.
+
+102
+00:05:35.060 --> 00:05:39.620
+Es schüttet den ganzen Sack aus, also alle
+Ihre Nachrichten,
+
+103
+00:05:40.220 --> 00:05:44.480
+liest jede Adresse und legt jeden Brief ins
+richtige Fach.
+
+104
+00:05:44.480 --> 00:05:48.600
+Zusatznutzen: Sagten Sie „keine Mängel“ bei
+den Transportern,
+
+105
+00:05:48.600 --> 00:05:52.200
+und sehen zehn Minuten später einen defekten
+Außenspiegel, sagen Sie es
+
+106
+00:05:52.200 --> 00:05:54.460
+einfach, und die letzte Antwort gilt.
+
+107
+00:05:55.180 --> 00:05:59.360
+Manches darf nie allein der KI überlassen
+werden, und Quickler
+
+108
+00:05:59.360 --> 00:06:01.020
+überlässt nicht alles der KI.
+
+109
+00:06:01.720 --> 00:06:05.640
+Vieles deckt unser Lichtschalter-Prinzip ab,
+und es
+
+110
+00:06:05.640 --> 00:06:07.100
+funktioniert jedes Mal gleich.
+
+111
+00:06:08.240 --> 00:06:12.540
+Sagen Sie also vor Ort, was Sie sehen, seien
+Sie konkret und sprechen
+
+112
+00:06:12.540 --> 00:06:13.860
+über Ihre Fotos.
+
+113
+00:06:13.860 --> 00:06:16.840
+Seien Sie der Prüfer mit präziser Sprache.
+
+114
+00:06:16.840 --> 00:06:21.100
+So bemalen Sie Ihren Würfel mit Sechsen,
+und Sie
+
+115
+00:06:21.100 --> 00:06:22.160
+würfeln eine Sechs.
