@@ -31,7 +31,7 @@
  "922b4d23": "Saatke Word, PDF, Excel või foto pabervormist. Quickler kirjutab selle põhjal küsimused.",
  "b7152342": "Maht",
  "94f271d4": "Nii suur, kui vaja",
- "b4c2922d": "Lühike Check või pikk hindamine. Quickler saab mõlemaga hakkama. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH ohutuskaardist</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Hindamine ja hinded</a>.",
+ "b4c2922d": "Lühike Check või pikk hindamine. Quickler saab mõlemaga hakkama. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Kemikaalide riskianalüüs ohutuskaardist</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Hindamine ja hinded</a>.",
  "7ce48995": "Teie sõnad",
  "ab042029": "Laused, mida alati kirjutate",
  "838d4282": "Saatke lõigud, mida kasutate korduvalt. Need ilmuvad ainult siis, kui kontrollkäik neid nõuab. <a href=\"/pages/feature-learns-from-your-edits.html\">Kuidas Quickler teie muudatustest õpib</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Meeldetuletused",
  "b0469240": "Igaüks, kes pole vastanud, saab meeldetuletuse. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Kuidas ajakavad, Saada nüüd ja meeldetuletused töötavad</a>.",
  "cef76bdd": "Mitu Check'i järjest",
- "28c4f942": "Lõpetasite ühe? Saatke „new COSHH” või mis tahes Check'i nimi ja järgmine algab. Igaühel on oma Protokoll ning aruanded tulevad tagasi samas järjekorras, nagu te neid tegite.",
+ "28c4f942": "Lõpetasite ühe? Saatke „uus kemikaaliriski hindamine” või mis tahes Check'i nimi ja järgmine algab. Igaühel on oma Protokoll ning aruanded tulevad tagasi samas järjekorras, nagu te neid tegite.",
  "8c4e0e44": "Terve meeskond, üks Check",
  "7dfcb460": "Mitu inimest saab teha sama Check'i korraga, igaühel oma Protokoll. Teie valite, kes mis Check'i teeb ja millal. <a href=\"/pages/feature-client-accounts.html\">Hoolitsete teiste firmade eest? Kliendikontod</a>.",
  "ca103246": "Samuti kaasas",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Enne</th><th>Quicklerga</th></tr></thead><tbody><tr><td><strong>Objektil</strong></td><td>Klambrilaud, märkmed, fotosid täis telefon</td><td>Rääkige WhatsAppi käigu pealt</td></tr><tr><td><strong>Fotod</strong></td><td>Sorteeritakse hiljem, ükshaaval</td><td>Hoitakse koos vastusega, kuhu need kuuluvad</td></tr><tr><td><strong>Kirjutustöö</strong></td><td>1 kuni 2 tundi laua taga (üks klient, mõõdetud)</td><td>12 kuni 22 minutit kontrollimiseks ja saatmiseks</td></tr><tr><td><strong>Aruanne</strong></td><td>Ehitatakse igal korral Wordis uuesti</td><td>Tuleb tagasi teie enda kujundusega</td></tr><tr><td><strong>Puudused</strong></td><td>Kopeeritakse eraldi tegevusnimekirja</td><td>Iga Puudus muutub tööks Ülesannete loendis</td></tr><tr><td><strong>Meeskond</strong></td><td>Uus rakendus õppida, sageli jäetakse vahele</td><td>WhatsApp, mida nad juba kasutavad</td></tr></tbody></table></div>",
  "cc6d2e31": "Kõrvuti.",
  "bce12845": "Nende sõnad.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Nende sõnad.</h2><h3>Graeme Clark, Ethos Safety: objektide ohutusülevaatused</h3><p><strong>Enne:</strong> 1 kuni 2 tundi kirjutustööd pärast iga objektikülastust.</p><p><strong>Quicklerga:</strong> 12 kuni 22 minutit, eelmisel kuul keskmiselt 14 minutit. Tema sõnadega: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Lugege Graeme'i lugu\">„See on nii lihtne.”</a></p><h3>Kolleeg ohutusalases konsultatsioonifirmas: COSHH hindamised</h3><p><strong>Enne:</strong> „Võtab mul tõenäoliselt vähemalt 30 minutit, sest mulle meeldib kõik üle kontrollida.”</p><p><strong>Quicklerga:</strong> meie enda ajastatud test sama liiki hindamisega võttis 2 minutit 24 sekundit aktiivset tööd; Quickler kirjutab selle taustal üles. Tema enda ajad tulevad siis, kui ta seda päriselt kasutab.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Nende sõnad.</h2><h3>Graeme Clark, Ethos Safety: objektide ohutusülevaatused</h3><p><strong>Enne:</strong> 1 kuni 2 tundi kirjutustööd pärast iga objektikülastust.</p><p><strong>Quicklerga:</strong> 12 kuni 22 minutit, eelmisel kuul keskmiselt 14 minutit. Tema sõnadega: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Lugege Graeme'i lugu\">„See on nii lihtne.”</a></p><h3>Kolleeg ohutusalases konsultatsioonifirmas: kemikaalide riskianalüüsid</h3><p><strong>Enne:</strong> „Võtab mul tõenäoliselt vähemalt 30 minutit, sest mulle meeldib kõik üle kontrollida.”</p><p><strong>Quicklerga:</strong> meie enda ajastatud test sama liiki hindamisega võttis 2 minutit 24 sekundit aktiivset tööd; Quickler kirjutab selle taustal üles. Tema enda ajad tulevad siis, kui ta seda päriselt kasutab.</p></div>"
 }

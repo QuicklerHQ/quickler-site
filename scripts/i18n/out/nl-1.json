@@ -31,7 +31,7 @@
  "922b4d23": "Stuur Word, PDF, Excel of een foto van een papieren formulier. Quickler schrijft de vragen daaruit.",
  "b7152342": "Omvang",
  "94f271d4": "Zo groot als u nodig hebt",
- "b4c2922d": "Een korte controle of een lange beoordeling. Quickler kan beide aan. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH uit een veiligheidsinformatieblad</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Scores en beoordelingen</a>.",
+ "b4c2922d": "Een korte controle of een lange beoordeling. Quickler kan beide aan. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">RI&amp;E gevaarlijke stoffen uit een veiligheidsinformatieblad</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Scores en beoordelingen</a>.",
  "7ce48995": "Uw woorden",
  "ab042029": "De zinnen die u altijd schrijft",
  "838d4282": "Stuur de alinea's die u hergebruikt. Ze verschijnen alleen wanneer de ronde erom vraagt. <a href=\"/pages/feature-learns-from-your-edits.html\">Zo leert Quickler van uw aanpassingen</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Herinneringen",
  "b0469240": "Wie nog niet heeft geantwoord, krijgt een herinnering. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Zo werken planningen, Nu versturen en herinneringen</a>.",
  "cef76bdd": "Meerdere Checks achter elkaar",
- "28c4f942": "Klaar met een Check? Stuur “new COSHH” of de naam van een andere Check en de volgende begint. Elke Check krijgt zijn eigen Registratie, en de rapporten komen terug in de volgorde waarin u ze deed.",
+ "28c4f942": "Klaar met een Check? Stuur “nieuwe RI&E stoffen” of de naam van een andere Check en de volgende begint. Elke Check krijgt zijn eigen Registratie, en de rapporten komen terug in de volgorde waarin u ze deed.",
  "8c4e0e44": "Het hele team, één Check",
  "7dfcb460": "Meerdere mensen kunnen tegelijk dezelfde Check doen, elk met een eigen Registratie. U kiest wie welke Check doet, en wanneer. <a href=\"/pages/feature-client-accounts.html\">Beheert u andere bedrijven? Klantaccounts</a>.",
  "ca103246": "Ook inbegrepen",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Voor</th><th>Met Quickler</th></tr></thead><tbody><tr><td><strong>Op locatie</strong></td><td>Klembord, aantekeningen, een telefoon vol foto's</td><td>Praat in WhatsApp terwijl u loopt</td></tr><tr><td><strong>Foto's</strong></td><td>Later gesorteerd, een voor een</td><td>Bewaard bij het antwoord waar ze bij horen</td></tr><tr><td><strong>Het uitwerken</strong></td><td>1 tot 2 uur aan een bureau (een klant, gemeten)</td><td>12 tot 22 minuten om te controleren en te versturen</td></tr><tr><td><strong>Het rapport</strong></td><td>Elke keer opnieuw opgebouwd in Word</td><td>Komt terug in uw eigen opmaak</td></tr><tr><td><strong>Gebreken</strong></td><td>Overgetypt in een aparte actielijst</td><td>Elk Gebrek wordt een taak op de Taaklijst</td></tr><tr><td><strong>Het team</strong></td><td>Een nieuwe app om te leren, vaak overgeslagen</td><td>De WhatsApp die ze al gebruiken</td></tr></tbody></table></div>",
  "cc6d2e31": "Naast elkaar.",
  "bce12845": "Hun woorden.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Hun woorden.</h2><h3>Graeme Clark, Ethos Safety: veiligheidsinspecties op locatie</h3><p><strong>Voor:</strong> 1 tot 2 uur uitwerken na elk locatiebezoek.</p><p><strong>Met Quickler:</strong> 12 tot 22 minuten, gemiddeld 14 minuten vorige maand. In zijn woorden: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Lees het verhaal van Graeme\">“Het is zo makkelijk.”</a></p><h3>Een collega bij een veiligheidsadviesbureau: COSHH-beoordelingen</h3><p><strong>Voor:</strong> “Kost me waarschijnlijk minstens 30 minuten, omdat ik alles graag dubbel controleer.”</p><p><strong>Met Quickler:</strong> onze eigen tijdmeting van hetzelfde soort beoordeling gaf 2 minuten 24 seconden aan eigen handelingen; Quickler schrijft het op de achtergrond uit. Haar eigen tijden volgen zodra ze het echt gebruikt.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Hun woorden.</h2><h3>Graeme Clark, Ethos Safety: veiligheidsinspecties op locatie</h3><p><strong>Voor:</strong> 1 tot 2 uur uitwerken na elk locatiebezoek.</p><p><strong>Met Quickler:</strong> 12 tot 22 minuten, gemiddeld 14 minuten vorige maand. In zijn woorden: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Lees het verhaal van Graeme\">“Het is zo makkelijk.”</a></p><h3>Een collega bij een veiligheidsadviesbureau: RI&amp;E's voor gevaarlijke stoffen</h3><p><strong>Voor:</strong> “Kost me waarschijnlijk minstens 30 minuten, omdat ik alles graag dubbel controleer.”</p><p><strong>Met Quickler:</strong> onze eigen tijdmeting van hetzelfde soort beoordeling gaf 2 minuten 24 seconden aan eigen handelingen; Quickler schrijft het op de achtergrond uit. Haar eigen tijden volgen zodra ze het echt gebruikt.</p></div>"
 }

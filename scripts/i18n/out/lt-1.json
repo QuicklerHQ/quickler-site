@@ -31,7 +31,7 @@
  "922b4d23": "Atsiųskite Word, PDF, Excel arba popierinės formos nuotrauką. Quickler iš jos sukurs klausimus.",
  "b7152342": "Apimtis",
  "94f271d4": "Tokia didelė, kokios reikia",
- "b4c2922d": "Trumpa patikra ar ilgas vertinimas. Quickler susitvarko su abiem. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH pagal saugos duomenų lapą</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Vertinimas balais ir įvertinimai</a>.",
+ "b4c2922d": "Trumpa patikra ar ilgas vertinimas. Quickler susitvarko su abiem. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Cheminės rizikos vertinimas pagal saugos duomenų lapą</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Vertinimas balais ir įvertinimai</a>.",
  "7ce48995": "Jūsų žodžiai",
  "ab042029": "Sakiniai, kuriuos visada rašote",
  "838d4282": "Atsiųskite pastraipas, kurias naudojate dažnai. Jos atsiranda tik tada, kai apžiūra to reikalauja. <a href=\"/pages/feature-learns-from-your-edits.html\">Kaip Quickler mokosi iš Jūsų pataisymų</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Priminimai",
  "b0469240": "Kiekvienas, kuris neatsakė, gauna priminimą. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Kaip veikia tvarkaraščiai, Siųsti dabar ir priminimai</a>.",
  "cef76bdd": "Keli Check'ai iš eilės",
- "28c4f942": "Baigėte vieną? Siųskite „new COSHH“ arba bet kurio Check'o pavadinimą, ir prasidės kitas. Kiekvienas gauna savo Įrašą, o ataskaitos grįžta ta tvarka, kuria jas atlikote.",
+ "28c4f942": "Baigėte vieną? Siųskite „naujas cheminis vertinimas“ arba bet kurio Check'o pavadinimą, ir prasidės kitas. Kiekvienas gauna savo Įrašą, o ataskaitos grįžta ta tvarka, kuria jas atlikote.",
  "8c4e0e44": "Visa komanda, vienas Check'as",
  "7dfcb460": "Keli žmonės gali atlikti tą patį Check'ą tuo pačiu metu, kiekvienas su savo Įrašu. Jūs pasirenkate, kas kokį Check'ą atlieka ir kada. <a href=\"/pages/feature-client-accounts.html\">Prižiūrite kitas įmones? Klientų paskyros</a>.",
  "ca103246": "Taip pat įtraukta",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Prieš</th><th>Su Quickler</th></tr></thead><tbody><tr><td><strong>Objekte</strong></td><td>Užrašų lentelė, užrašai, telefonas pilnas nuotraukų</td><td>Kalbate į WhatsApp eidami</td></tr><tr><td><strong>Nuotraukos</strong></td><td>Rūšiuojamos vėliau, po vieną</td><td>Laikomos kartu su atsakymu, kuriam priklauso</td></tr><tr><td><strong>Ataskaitos rašymas</strong></td><td>1 ar 2 valandos prie stalo (vienas klientas, išmatuota)</td><td>12 ar 22 minutės patikrinti ir išsiųsti</td></tr><tr><td><strong>Ataskaita</strong></td><td>Kaskart perkuriama Word programoje</td><td>Grįžta Jūsų pačių maketu</td></tr><tr><td><strong>Defektai</strong></td><td>Perrašomi į atskirą veiksmų sąrašą</td><td>Kiekvienas Defektas tampa užduotimi Užduočių sąraše</td></tr><tr><td><strong>Komanda</strong></td><td>Nauja programėlė, kurią reikia išmokti, dažnai ignoruojama</td><td>WhatsApp, kurį jie jau naudoja</td></tr></tbody></table></div>",
  "cc6d2e31": "Palyginimas.",
  "bce12845": "Jų žodžiai.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Jų žodžiai.</h2><h3>Graeme Clark, Ethos Safety: objektų saugos apžiūros</h3><p><strong>Prieš:</strong> 1 ar 2 valandos ataskaitos rašymo po kiekvieno apsilankymo objekte.</p><p><strong>Su Quickler:</strong> 12 ar 22 minutės, praėjusį mėnesį vidutiniškai 14 minučių. Jo paties žodžiais: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Perskaitykite Graeme istoriją\">„Taip paprasta.“</a></p><h3>Kolegė iš saugos konsultacijų įmonės: COSHH vertinimai</h3><p><strong>Prieš:</strong> „Greičiausiai užtrunka bent 30 min., nes mėgstu viską dukart patikrinti.“</p><p><strong>Su Quickler:</strong> mūsų pačių laiko matavimo bandymas tokio paties vertinimo atveju užtruko 2 minutes 24 sekundes rankinio darbo, o Quickler jį surašo fone. Jos pačios laikai bus žinomi, kai ja naudosis tikrai.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Jų žodžiai.</h2><h3>Graeme Clark, Ethos Safety: objektų saugos apžiūros</h3><p><strong>Prieš:</strong> 1 ar 2 valandos ataskaitos rašymo po kiekvieno apsilankymo objekte.</p><p><strong>Su Quickler:</strong> 12 ar 22 minutės, praėjusį mėnesį vidutiniškai 14 minučių. Jo paties žodžiais: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Perskaitykite Graeme istoriją\">„Taip paprasta.“</a></p><h3>Kolegė iš saugos konsultacijų įmonės: cheminės rizikos vertinimai</h3><p><strong>Prieš:</strong> „Greičiausiai užtrunka bent 30 min., nes mėgstu viską dukart patikrinti.“</p><p><strong>Su Quickler:</strong> mūsų pačių laiko matavimo bandymas tokio paties vertinimo atveju užtruko 2 minutes 24 sekundes rankinio darbo, o Quickler jį surašo fone. Jos pačios laikai bus žinomi, kai ja naudosis tikrai.</p></div>"
 }

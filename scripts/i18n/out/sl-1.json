@@ -31,7 +31,7 @@
  "922b4d23": "Pošljite Word, PDF, Excel ali fotografijo papirnatega obrazca. Quickler iz njega napiše vprašanja.",
  "b7152342": "Obseg",
  "94f271d4": "Tako velik, kot ga potrebujete",
- "b4c2922d": "Kratek Check ali dolga ocena. Quickler zmore oboje. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH iz varnostnega lista</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Točkovanje in ocene</a>.",
+ "b4c2922d": "Kratek Check ali dolga ocena. Quickler zmore oboje. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Ocena kemijskega tveganja iz varnostnega lista</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Točkovanje in ocene</a>.",
  "7ce48995": "Vaše besede",
  "ab042029": "Stavki, ki jih vedno napišete",
  "838d4282": "Pošljite odstavke, ki jih ponovno uporabljate. Pojavijo se samo, kadar jih obhod zahteva. <a href=\"/pages/feature-learns-from-your-edits.html\">Kako se Quickler uči iz vaših popravkov</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Opomniki",
  "b0469240": "Vsak, ki ni odgovoril, prejme opomnik. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Kako delujejo urniki, Pošlji zdaj in opomniki</a>.",
  "cef76bdd": "Več Checkov zapored",
- "28c4f942": "Ste enega zaključili? Pošljite „new COSHH“ ali ime katerega koli Checka in začne se naslednji. Vsak dobi svoj Zapisnik, poročila pa se vrnejo v vrstnem redu, v katerem ste jih opravili.",
+ "28c4f942": "Ste enega zaključili? Pošljite „nova kemijska ocena“ ali ime katerega koli Checka in začne se naslednji. Vsak dobi svoj Zapisnik, poročila pa se vrnejo v vrstnem redu, v katerem ste jih opravili.",
  "8c4e0e44": "Cela ekipa, en Check",
  "7dfcb460": "Več ljudi lahko hkrati opravlja isti Check, vsak s svojim Zapisnikom. Vi izberete, kdo opravlja kateri Check in kdaj. <a href=\"/pages/feature-client-accounts.html\">Skrbite za druga podjetja? Računi strank</a>.",
  "ca103246": "Vključeno tudi",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Prej</th><th>S Quicklerjem</th></tr></thead><tbody><tr><td><strong>Na objektu</strong></td><td>Pisalna podloga, zapiski, telefon poln fotografij</td><td>Govorite v WhatsApp med hojo</td></tr><tr><td><strong>Fotografije</strong></td><td>Razvrščene pozneje, ena za drugo</td><td>Ohranjene pri odgovoru, kamor sodijo</td></tr><tr><td><strong>Pisanje</strong></td><td>1 do 2 uri za mizo (ena stranka, izmerjeno)</td><td>12 do 22 minut za pregled in pošiljanje</td></tr><tr><td><strong>Poročilo</strong></td><td>Vsakič znova sestavljeno v Wordu</td><td>Vrne se v vaši lastni obliki</td></tr><tr><td><strong>Pomanjkljivosti</strong></td><td>Prepisane na ločen seznam ukrepov</td><td>Vsaka Pomanjkljivost postane opravilo na Seznamu opravil</td></tr><tr><td><strong>Ekipa</strong></td><td>Nova aplikacija, ki se jo je treba naučiti, pogosto preskočena</td><td>WhatsApp, ki ga že uporabljajo</td></tr></tbody></table></div>",
  "cc6d2e31": "Drug ob drugem.",
  "bce12845": "Njihove besede.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Njihove besede.</h2><h3>Graeme Clark, Ethos Safety: varnostni pregledi objektov</h3><p><strong>Prej:</strong> 1 do 2 uri pisanja po vsakem obisku objekta.</p><p><strong>S Quicklerjem:</strong> 12 do 22 minut, prejšnji mesec povprečno 14 minut. Z njegovimi besedami: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Preberite Graemovo zgodbo\">„Tako preprosto je.“</a></p><h3>Kolegica v svetovalnem podjetju za varnost: ocene COSHH</h3><p><strong>Prej:</strong> „Verjetno mi vzame vsaj 30 minut, ker rada vse dvakrat preverim.“</p><p><strong>S Quicklerjem:</strong> naš lastni časovno merjeni preizkus iste vrste ocene je vzel 2 minuti in 24 sekund dejanskega dela z rokami, Quickler pa jo napiše v ozadju. Njene lastne čase bomo dobili, ko ga bo uporabljala zares.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Njihove besede.</h2><h3>Graeme Clark, Ethos Safety: varnostni pregledi objektov</h3><p><strong>Prej:</strong> 1 do 2 uri pisanja po vsakem obisku objekta.</p><p><strong>S Quicklerjem:</strong> 12 do 22 minut, prejšnji mesec povprečno 14 minut. Z njegovimi besedami: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Preberite Graemovo zgodbo\">„Tako preprosto je.“</a></p><h3>Kolegica v svetovalnem podjetju za varnost: ocene kemijskega tveganja</h3><p><strong>Prej:</strong> „Verjetno mi vzame vsaj 30 minut, ker rada vse dvakrat preverim.“</p><p><strong>S Quicklerjem:</strong> naš lastni časovno merjeni preizkus iste vrste ocene je vzel 2 minuti in 24 sekund dejanskega dela z rokami, Quickler pa jo napiše v ozadju. Njene lastne čase bomo dobili, ko ga bo uporabljala zares.</p></div>"
 }

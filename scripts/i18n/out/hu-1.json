@@ -31,7 +31,7 @@
  "922b4d23": "Küldjön Word-, PDF- vagy Excel-fájlt, esetleg egy papíralapú űrlap fényképét. A Quickler megírja belőle a kérdéseket.",
  "b7152342": "Méret",
  "94f271d4": "Akkora, amekkorára szüksége van",
- "b4c2922d": "Rövid ellenőrzés vagy hosszú felmérés: a Quickler mindkettővel megbirkózik. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH biztonsági adatlapból</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Pontozás és osztályzatok</a>.",
+ "b4c2922d": "Rövid ellenőrzés vagy hosszú felmérés: a Quickler mindkettővel megbirkózik. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Kémiai kockázatértékelés biztonsági adatlapból</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Pontozás és osztályzatok</a>.",
  "7ce48995": "Az Ön szavai",
  "ab042029": "A mondatok, amelyeket mindig leír",
  "838d4282": "Küldje el az újra felhasznált bekezdéseket. Csak akkor jelennek meg, ha a bejárás megkívánja őket. <a href=\"/pages/feature-learns-from-your-edits.html\">Hogyan tanul a Quickler a módosításaiból</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Emlékeztetők",
  "b0469240": "Aki még nem válaszolt, emlékeztetőt kap. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Hogyan működnek az ütemezések, a Küldés most és az emlékeztetők</a>.",
  "cef76bdd": "Több Check egymás után",
- "28c4f942": "Végzett az egyikkel? Küldje el, hogy „new COSHH”, vagy bármelyik Check nevét, és indul a következő. Mindegyik saját Jegyzőkönyvet kap, a jelentések pedig abban a sorrendben érkeznek vissza, ahogyan elvégezte őket.",
+ "28c4f942": "Végzett az egyikkel? Küldje el, hogy „új kémiai értékelés”, vagy bármelyik Check nevét, és indul a következő. Mindegyik saját Jegyzőkönyvet kap, a jelentések pedig abban a sorrendben érkeznek vissza, ahogyan elvégezte őket.",
  "8c4e0e44": "Az egész csapat, egy Check",
  "7dfcb460": "Több ember is végezheti ugyanazt a Checket egyszerre, mindenki a saját Jegyzőkönyvével. Ön választja ki, ki melyik Checket végzi, és mikor. <a href=\"/pages/feature-client-accounts.html\">Más cégeket is kiszolgál? Ügyfélfiókok</a>.",
  "ca103246": "Ez is benne van",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Előtte</th><th>Quicklerrel</th></tr></thead><tbody><tr><td><strong>A helyszínen</strong></td><td>Jegyzettömb, jegyzetek, fotókkal teli telefon</td><td>Beszéljen bele a WhatsAppba bejárás közben</td></tr><tr><td><strong>Fotók</strong></td><td>Később rendezve, egyenként</td><td>Ahhoz a válaszhoz kerülnek, amelyhez tartoznak</td></tr><tr><td><strong>A jelentésírás</strong></td><td>1-2 óra az íróasztalnál (egy ügyfél, lemérve)</td><td>12-22 perc az ellenőrzésre és elküldésre</td></tr><tr><td><strong>A jelentés</strong></td><td>Minden alkalommal újraépítve Wordben</td><td>Az Ön saját elrendezésében érkezik vissza</td></tr><tr><td><strong>Hibák</strong></td><td>Átmásolva egy külön intézkedési listára</td><td>Minden Hibából feladat lesz a Teendőlistán</td></tr><tr><td><strong>A csapat</strong></td><td>Egy új alkalmazás, amelyet meg kell tanulni, és gyakran kihagynak</td><td>A WhatsApp, amelyet már használnak</td></tr></tbody></table></div>",
  "cc6d2e31": "Egymás mellett.",
  "bce12845": "Az ő szavaik.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Az ő szavaik.</h2><h3>Graeme Clark, Ethos Safety: helyszíni biztonsági ellenőrzések</h3><p><strong>Előtte:</strong> 1-2 óra jelentésírás minden helyszíni látogatás után.</p><p><strong>Quicklerrel:</strong> 12-22 perc, a múlt hónapban átlagosan 14 perc. A saját szavaival: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Olvassa el Graeme történetét\">„Olyan könnyű.”</a></p><h3>Egy munkatárs egy munkavédelmi tanácsadó cégnél: COSHH-felmérések</h3><p><strong>Előtte:</strong> „Valószínűleg legalább 30 percet vesz igénybe, mert mindent szeretek kétszer ellenőrizni.”</p><p><strong>Quicklerrel:</strong> a saját, időmért tesztünk ugyanilyen felméréssel 2 perc 24 másodperc közvetlen munkaidőt vett igénybe; a Quickler a háttérben megírja. Az ő saját idői akkor lesznek meg, ha élesben használja.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Az ő szavaik.</h2><h3>Graeme Clark, Ethos Safety: helyszíni biztonsági ellenőrzések</h3><p><strong>Előtte:</strong> 1-2 óra jelentésírás minden helyszíni látogatás után.</p><p><strong>Quicklerrel:</strong> 12-22 perc, a múlt hónapban átlagosan 14 perc. A saját szavaival: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Olvassa el Graeme történetét\">„Olyan könnyű.”</a></p><h3>Egy munkatárs egy munkavédelmi tanácsadó cégnél: kémiai kockázatértékelések</h3><p><strong>Előtte:</strong> „Valószínűleg legalább 30 percet vesz igénybe, mert mindent szeretek kétszer ellenőrizni.”</p><p><strong>Quicklerrel:</strong> a saját, időmért tesztünk ugyanilyen felméréssel 2 perc 24 másodperc közvetlen munkaidőt vett igénybe; a Quickler a háttérben megírja. Az ő saját idői akkor lesznek meg, ha élesben használja.</p></div>"
 }

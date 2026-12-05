@@ -31,7 +31,7 @@
  "922b4d23": "Sūtiet Word, PDF, Excel vai papīra veidlapas foto. Quickler uzraksta jautājumus no tās.",
  "b7152342": "Apjoms",
  "94f271d4": "Tik liels, cik vajag",
- "b4c2922d": "Īsa pārbaude vai garš novērtējums. Quickler tiek galā ar abiem. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH no drošības datu lapas</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Vērtēšana un atzīmes</a>.",
+ "b4c2922d": "Īsa pārbaude vai garš novērtējums. Quickler tiek galā ar abiem. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Ķīmiskā riska novērtējums no drošības datu lapas</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Vērtēšana un atzīmes</a>.",
  "7ce48995": "Jūsu vārdi",
  "ab042029": "Teikumi, ko rakstāt vienmēr",
  "838d4282": "Sūtiet rindkopas, ko lietojat atkārtoti. Tās parādās tikai tad, kad apgaita to prasa. <a href=\"/pages/feature-learns-from-your-edits.html\">Kā Quickler mācās no jūsu labojumiem</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Atgādinājumi",
  "b0469240": "Ikviens, kas nav atbildējis, saņem atgādinājumu. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Kā darbojas grafiki, Sūtīt tagad un atgādinājumi</a>.",
  "cef76bdd": "Vairākas Check pēc kārtas",
- "28c4f942": "Pabeidzāt vienu? Nosūtiet „new COSHH“ vai jebkuras Check nosaukumu, un sākas nākamā. Katrai ir savs Ieraksts, un atskaites atgriežas tādā secībā, kādā tās veicāt.",
+ "28c4f942": "Pabeidzāt vienu? Nosūtiet „jauns ķīmiskais novērtējums“ vai jebkuras Check nosaukumu, un sākas nākamā. Katrai ir savs Ieraksts, un atskaites atgriežas tādā secībā, kādā tās veicāt.",
  "8c4e0e44": "Visa komanda, viena Check",
  "7dfcb460": "Vairāki cilvēki var veikt vienu un to pašu Check vienlaikus, katram savs Ieraksts. Jūs izvēlaties, kurš kuru Check veic un kad. <a href=\"/pages/feature-client-accounts.html\">Rūpējaties par citiem uzņēmumiem? Klientu konti</a>.",
  "ca103246": "Iekļauts arī",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Pirms</th><th>Ar Quickler</th></tr></thead><tbody><tr><td><strong>Objektā</strong></td><td>Planšete, piezīmes, tālrunis pilns ar foto</td><td>Runājiet WhatsApp, kamēr ejat</td></tr><tr><td><strong>Foto</strong></td><td>Kārto vēlāk, pa vienam</td><td>Glabājas kopā ar atbildi, pie kuras pieder</td></tr><tr><td><strong>Atskaites rakstīšana</strong></td><td>1 līdz 2 stundas pie galda (viens klients, izmērīts)</td><td>12 līdz 22 minūtes, lai pārbaudītu un nosūtītu</td></tr><tr><td><strong>Atskaite</strong></td><td>Katru reizi no jauna veidota Word</td><td>Atgriežas jūsu pašu izkārtojumā</td></tr><tr><td><strong>Defekti</strong></td><td>Pārkopēti atsevišķā darbību sarakstā</td><td>Katrs Defekts kļūst par darbu Uzdevumu sarakstā</td></tr><tr><td><strong>Komanda</strong></td><td>Jauna lietotne, kas jāapgūst, bieži tiek izlaista</td><td>WhatsApp, ko viņi jau lieto</td></tr></tbody></table></div>",
  "cc6d2e31": "Salīdzinājums.",
  "bce12845": "Viņu vārdiem.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Viņu vārdiem.</h2><h3>Graeme Clark, Ethos Safety: objektu drošības pārbaudes</h3><p><strong>Pirms:</strong> 1 līdz 2 stundas atskaites rakstīšanas pēc katra objekta apmeklējuma.</p><p><strong>Ar Quickler:</strong> 12 līdz 22 minūtes, pagājušajā mēnesī vidēji 14 minūtes. Viņa vārdiem: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Lasiet Graeme stāstu\">„Tas ir tik viegli.“</a></p><h3>Kolēģe darba drošības konsultāciju uzņēmumā: COSHH novērtējumi</h3><p><strong>Pirms:</strong> „Parasti man vajag vismaz 30 minūtes, jo man patīk visu divreiz pārbaudīt.“</p><p><strong>Ar Quickler:</strong> mūsu pašu laika mērījumā līdzīga novērtējuma veikšana prasīja 2 minūtes 24 sekundes pašas darbības laika; Quickler to uzraksta fonā. Viņas pašas laiki būs, kad viņa to lietos pa īstam.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Viņu vārdiem.</h2><h3>Graeme Clark, Ethos Safety: objektu drošības pārbaudes</h3><p><strong>Pirms:</strong> 1 līdz 2 stundas atskaites rakstīšanas pēc katra objekta apmeklējuma.</p><p><strong>Ar Quickler:</strong> 12 līdz 22 minūtes, pagājušajā mēnesī vidēji 14 minūtes. Viņa vārdiem: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Lasiet Graeme stāstu\">„Tas ir tik viegli.“</a></p><h3>Kolēģe darba drošības konsultāciju uzņēmumā: ķīmiskā riska novērtējumi</h3><p><strong>Pirms:</strong> „Parasti man vajag vismaz 30 minūtes, jo man patīk visu divreiz pārbaudīt.“</p><p><strong>Ar Quickler:</strong> mūsu pašu laika mērījumā līdzīga novērtējuma veikšana prasīja 2 minūtes 24 sekundes pašas darbības laika; Quickler to uzraksta fonā. Viņas pašas laiki būs, kad viņa to lietos pa īstam.</p></div>"
 }

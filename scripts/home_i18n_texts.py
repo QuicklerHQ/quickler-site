@@ -31,7 +31,7 @@ T["fr"] = dict(
     wall_sub="Des consultants en santé et sécurité, des inspecteurs et des équipes santé et sécurité internes l'utilisent, ainsi que des équipes de maisons de retraite.",
     wall=[
         dict(who="Graeme Clark, Directeur, Ethos Safety", quote="Nous ne passons peut-être qu'un cinquième, voire un sixième du temps à faire réellement la tâche.", bold="un cinquième, voire un sixième du temps", big="14 minutes", text="Son temps de rédaction est passé de 1 à 2 heures à 14 minutes en moyenne."),
-        dict(who="Consultant en santé et sécurité, Écosse", quote="Vous n'imaginez pas à quel point ce sera plus facile, car je trouve le COSHH incroyablement pénible.", bold="à quel point ce sera plus facile"),
+        dict(who="Consultant en santé et sécurité, Écosse", quote="Vous n'imaginez pas à quel point ce sera plus facile, car je trouve les évaluations du risque chimique incroyablement pénibles.", bold="à quel point ce sera plus facile"),
         dict(who="Consultant en sécurité", quote="Tellement plus rapide."),
         dict(who="Inspecteur de site", quote="C'est génial, j'adore ce que vous faites."),
         dict(who="Équipe de maison de retraite", quote="Une aide précieuse, qui a libéré beaucoup de temps de saisie."),
@@ -91,7 +91,7 @@ T["de"] = dict(
     wall_sub="Arbeitsschutzberater, Prüfer und interne Arbeitsschutzteams nutzen es, ebenso Teams in Pflegeheimen.",
     wall=[
         dict(who="Graeme Clark, Geschäftsführer, Ethos Safety", quote="Wir brauchen vielleicht nur noch ein Fünftel, wenn nicht ein Sechstel der Zeit für die eigentliche Aufgabe.", bold="ein Fünftel, wenn nicht ein Sechstel der Zeit", big="14 Minuten", text="Seine Zeit für die Berichte sank im Schnitt von 1 bis 2 Stunden auf 14 Minuten."),
-        dict(who="Arbeitsschutzberater, Schottland", quote="Sie haben keine Ahnung, wie viel einfacher das wird, denn COSHH finde ich unglaublich mühsam.", bold="wie viel einfacher das wird"),
+        dict(who="Arbeitsschutzberater, Schottland", quote="Sie haben keine Ahnung, wie viel einfacher das wird, denn Gefährdungsbeurteilungen für Gefahrstoffe finde ich unglaublich mühsam.", bold="wie viel einfacher das wird"),
         dict(who="Sicherheitsberater", quote="So viel schneller."),
         dict(who="Baustellenprüfer", quote="Es ist großartig, ich finde richtig gut, was Sie da machen."),
         dict(who="Pflegeheim-Team", quote="Eine große Hilfe, die uns viel Tipparbeit erspart hat."),
@@ -331,7 +331,7 @@ T["nl"] = dict(
     wall_sub="Arbo- en veiligheidsadviseurs, inspecteurs en interne arboteams gebruiken het, net als teams in zorginstellingen.",
     wall=[
         dict(who="Graeme Clark, Directeur, Ethos Safety", quote="Misschien besteden we nog maar een vijfde, of zelfs een zesde, van de tijd aan het eigenlijke werk.", bold="een vijfde, of zelfs een zesde, van de tijd", big="14 minuten", text="Zijn uitwerktijd ging van 1 tot 2 uur naar gemiddeld 14 minuten."),
-        dict(who="Arbo- en veiligheidsadviseur, Schotland", quote="Je hebt geen idee hoeveel makkelijker dit wordt, want ik vind COSHH-beoordelingen echt een kwelling.", bold="hoeveel makkelijker dit wordt"),
+        dict(who="Arbo- en veiligheidsadviseur, Schotland", quote="Je hebt geen idee hoeveel makkelijker dit wordt, want ik vind RI&E's voor gevaarlijke stoffen echt een kwelling.", bold="hoeveel makkelijker dit wordt"),
         dict(who="Veiligheidsadviseur", quote="Veel sneller."),
         dict(who="Inspecteur op locatie", quote="Geweldig, ik vind het echt mooi wat jullie doen."),
         dict(who="Team van een zorginstelling", quote="Een grote hulp, het heeft ons veel typtijd bespaard."),
@@ -391,7 +391,7 @@ T["pl"] = dict(
     wall_sub="Korzystają z niego konsultanci i inspektorzy BHP, wewnętrzne działy BHP, a także zespoły domów opieki.",
     wall=[
         dict(who="Graeme Clark, Dyrektor, Ethos Safety", quote="Na samą robotę poświęcamy może jedną piątą, jeśli nie jedną szóstą czasu.", bold="jedną piątą, jeśli nie jedną szóstą czasu", big="14 minut", text="Spisanie raportu zajmuje mu teraz średnio 14 minut zamiast 1-2 godzin."),
-        dict(who="Konsultant BHP, Szkocja", quote="Nie masz pojęcia, o ile to będzie łatwiejsze, bo oceny COSHH to dla mnie straszna męka.", bold="o ile to będzie łatwiejsze"),
+        dict(who="Konsultant BHP, Szkocja", quote="Nie masz pojęcia, o ile to będzie łatwiejsze, bo oceny ryzyka chemicznego to dla mnie straszna męka.", bold="o ile to będzie łatwiejsze"),
         dict(who="Doradca ds. bezpieczeństwa", quote="Dużo szybciej."),
         dict(who="Inspektor budowlany", quote="Świetna sprawa, naprawdę uwielbiam to, co robicie."),
         dict(who="Zespół domu opieki", quote="Ogromna pomoc, zaoszczędziła nam mnóstwo czasu na pisaniu."),
@@ -451,7 +451,7 @@ T["ro"] = dict(
     wall_sub="Îl folosesc consultanți și inspectori SSM, echipe SSM interne, precum și echipe din cămine de îngrijire.",
     wall=[
         dict(who="Graeme Clark, Director, Ethos Safety", quote="Poate că petrecem doar o cincime, dacă nu chiar o șesime din timp făcând efectiv treaba.", bold="o cincime, dacă nu chiar o șesime din timp", big="14 minute", text="Redactarea i-a scăzut de la 1 sau 2 ore la 14 minute, în medie."),
-        dict(who="Consultant SSM, Scoția", quote="Nici nu vă imaginați cât de mult mai ușor va fi, pentru că evaluările COSHH sunt un adevărat chin pentru mine.", bold="cât de mult mai ușor va fi"),
+        dict(who="Consultant SSM, Scoția", quote="Nici nu vă imaginați cât de mult mai ușor va fi, pentru că evaluările riscurilor chimice sunt un adevărat chin pentru mine.", bold="cât de mult mai ușor va fi"),
         dict(who="Consultant în securitate", quote="Mult mai rapid."),
         dict(who="Inspector de șantier", quote="E grozav, îmi place foarte mult ce faceți."),
         dict(who="Echipă dintr-un cămin de îngrijire", quote="Un ajutor uriaș, ne-a scutit de mult timp petrecut tastând."),
@@ -511,7 +511,7 @@ T["cs"] = dict(
     wall_sub="Používají ho konzultanti a inspektoři BOZP, interní týmy BOZP a také týmy pečovatelských domovů.",
     wall=[
         dict(who="Graeme Clark, ředitel, Ethos Safety", quote="Možná trávíme samotnou prací jen pětinu, ne-li šestinu času.", bold="pětinu, ne-li šestinu času", big="14 minut", text="Sepsání zprávy mu teď místo 1 až 2 hodin zabere v průměru 14 minut."),
-        dict(who="Konzultant BOZP, Skotsko", quote="Nedovedete si představit, o kolik to bude snazší, protože COSHH je pro mě neskutečné utrpení.", bold="o kolik to bude snazší"),
+        dict(who="Konzultant BOZP, Skotsko", quote="Nedovedete si představit, o kolik to bude snazší, protože posouzení chemických rizik je pro mě neskutečné utrpení.", bold="o kolik to bude snazší"),
         dict(who="Konzultant bezpečnosti", quote="Mnohem rychlejší."),
         dict(who="Inspektor staveb", quote="Je to skvělé, moc se mi líbí, co děláte."),
         dict(who="Tým pečovatelského domova", quote="Obrovská pomoc, ušetřila nám spoustu času s psaním."),
@@ -571,7 +571,7 @@ T["sv"] = dict(
     wall_sub="Arbetsmiljökonsulter, inspektörer och interna arbetsmiljöteam använder det, och team på vårdboenden också.",
     wall=[
         dict(who="Graeme Clark, direktör, Ethos Safety", quote="Vi lägger kanske bara en femtedel, om inte en sjättedel, av tiden på själva uppgiften.", bold="en femtedel, om inte en sjättedel, av tiden", big="14 minuter", text="Hans rapportskrivning gick från 1 till 2 timmar ner till 14 minuter i genomsnitt."),
-        dict(who="Arbetsmiljökonsult, Skottland", quote="Du anar inte hur mycket enklare det här kommer att bli, för jag tycker att COSHH är otroligt jobbigt.", bold="hur mycket enklare det här kommer att bli"),
+        dict(who="Arbetsmiljökonsult, Skottland", quote="Du anar inte hur mycket enklare det här kommer att bli, för jag tycker att kemiska riskbedömningar är otroligt jobbiga.", bold="hur mycket enklare det här kommer att bli"),
         dict(who="Säkerhetskonsult", quote="Mycket snabbare."),
         dict(who="Byggplatsinspektör", quote="Det är jättebra, jag älskar det ni gör."),
         dict(who="Team på ett vårdboende", quote="En stor hjälp som har frigjort mycket skrivtid."),
@@ -631,7 +631,7 @@ T["el"] = dict(
     wall_sub="Το χρησιμοποιούν σύμβουλοι υγείας και ασφάλειας, επιθεωρητές και εσωτερικές ομάδες υγείας και ασφάλειας, καθώς και ομάδες μονάδων φροντίδας ηλικιωμένων.",
     wall=[
         dict(who="Graeme Clark, Διευθυντής, Ethos Safety", quote="Ίσως ξοδεύουμε μόνο το ένα πέμπτο, ή και το ένα έκτο, του χρόνου για να κάνουμε πραγματικά τη δουλειά.", bold="το ένα πέμπτο, ή και το ένα έκτο, του χρόνου", big="14 λεπτά", text="Ο χρόνος συγγραφής των αναφορών του μειώθηκε από 1 έως 2 ώρες σε 14 λεπτά κατά μέσο όρο."),
-        dict(who="Σύμβουλος υγείας και ασφάλειας, Σκωτία", quote="Δεν φαντάζεστε πόσο πιο εύκολο θα γίνει αυτό, γιατί το COSHH το βρίσκω απίστευτα βασανιστικό.", bold="πόσο πιο εύκολο θα γίνει αυτό"),
+        dict(who="Σύμβουλος υγείας και ασφάλειας, Σκωτία", quote="Δεν φαντάζεστε πόσο πιο εύκολο θα γίνει αυτό, γιατί τις αξιολογήσεις χημικού κινδύνου τις βρίσκω απίστευτα βασανιστικές.", bold="πόσο πιο εύκολο θα γίνει αυτό"),
         dict(who="Σύμβουλος ασφάλειας", quote="Πολύ πιο γρήγορο."),
         dict(who="Επιθεωρητής εργοταξίου", quote="Είναι εξαιρετικό, μου αρέσει πολύ αυτό που κάνετε."),
         dict(who="Ομάδα μονάδας φροντίδας ηλικιωμένων", quote="Μεγάλη βοήθεια, μας γλίτωσε πολύ χρόνο πληκτρολόγησης."),
@@ -691,7 +691,7 @@ T["hu"] = dict(
     wall_sub="Munkavédelmi tanácsadók, ellenőrök és házon belüli munkavédelmi csapatok használják, és idősotthonok csapatai is.",
     wall=[
         dict(who="Graeme Clark, igazgató, Ethos Safety", quote="Lehet, hogy a feladat tényleges elvégzésére csak az idő ötödét, sőt hatodát fordítjuk.", bold="az idő ötödét, sőt hatodát", big="14 perc", text="A jelentésírása átlagosan 1-2 óráról 14 percre csökkent."),
-        dict(who="Munkavédelmi tanácsadó, Skócia", quote="El sem tudja képzelni, mennyivel könnyebb lesz ez, mert a COSHH nekem hihetetlen kínszenvedés.", bold="mennyivel könnyebb lesz ez"),
+        dict(who="Munkavédelmi tanácsadó, Skócia", quote="El sem tudja képzelni, mennyivel könnyebb lesz ez, mert a kémiai kockázatértékelés nekem hihetetlen kínszenvedés.", bold="mennyivel könnyebb lesz ez"),
         dict(who="Biztonsági tanácsadó", quote="Sokkal gyorsabb."),
         dict(who="Építési felügyelő", quote="Nagyszerű, nagyon szeretem, amit csináltok."),
         dict(who="Idősotthon csapata", quote="Nagy segítség, rengeteg gépelési időt spórolt meg nekünk."),
@@ -751,7 +751,7 @@ T["da"] = dict(
     wall_sub="Arbejdsmiljørådgivere, inspektører og interne arbejdsmiljøteams bruger det, og det gør plejehjemsteams også.",
     wall=[
         dict(who="Graeme Clark, direktør, Ethos Safety", quote="Vi bruger måske kun en femtedel, eller endda en sjettedel, af tiden på selve opgaven.", bold="en femtedel, eller endda en sjettedel, af tiden", big="14 minutter", text="Hans rapportskrivning gik fra 1 til 2 timer til 14 minutter i gennemsnit."),
-        dict(who="Arbejdsmiljørådgiver, Skotland", quote="Du aner ikke, hvor meget nemmere det her bliver, for jeg synes, COSHH er utroligt pinefuldt.", bold="hvor meget nemmere det her bliver"),
+        dict(who="Arbejdsmiljørådgiver, Skotland", quote="Du aner ikke, hvor meget nemmere det her bliver, for jeg synes, kemisk APV er utroligt pinefuldt.", bold="hvor meget nemmere det her bliver"),
         dict(who="Sikkerhedsrådgiver", quote="Så meget hurtigere."),
         dict(who="Byggepladsinspektør", quote="Det er fantastisk, jeg er virkelig glad for det, I laver."),
         dict(who="Plejehjemsteam", quote="En kæmpe hjælp, som har sparet os for en masse tid ved tastaturet."),
@@ -811,7 +811,7 @@ T["fi"] = dict(
     wall_sub="Sitä käyttävät työturvallisuuskonsultit, tarkastajat ja yritysten omat työturvallisuustiimit sekä hoivakotien tiimit.",
     wall=[
         dict(who="Graeme Clark, johtaja, Ethos Safety", quote="Ehkä käytämme enää vain viidenneksen tai jopa kuudenneksen ajasta itse tehtävään.", bold="viidenneksen tai jopa kuudenneksen ajasta", big="14 minuuttia", text="Hänen raporttiensa kirjoittaminen lyheni 1 tai 2 tunnista keskimäärin 14 minuuttiin."),
-        dict(who="Työturvallisuuskonsultti, Skotlanti", quote="Et arvaakaan, kuinka paljon helpompaa tästä tulee, koska COSHH on minusta uskomattoman tuskallista.", bold="kuinka paljon helpompaa tästä tulee"),
+        dict(who="Työturvallisuuskonsultti, Skotlanti", quote="Et arvaakaan, kuinka paljon helpompaa tästä tulee, koska kemiallisten tekijöiden riskinarviointi on minusta uskomattoman tuskallista.", bold="kuinka paljon helpompaa tästä tulee"),
         dict(who="Turvallisuuskonsultti", quote="Niin paljon nopeampaa."),
         dict(who="Työmaatarkastaja", quote="Tämä on loistava, pidän todella paljon siitä, mitä teette."),
         dict(who="Hoivakodin tiimi", quote="Suuri apu, joka säästi paljon kirjoittamiseen kuluvaa aikaa."),
@@ -871,7 +871,7 @@ T["sk"] = dict(
     wall_sub="Používajú ho konzultanti bezpečnosti a ochrany zdravia pri práci, inšpektori a interné tímy BOZP, ale aj tímy domovov sociálnej starostlivosti.",
     wall=[
         dict(who="Graeme Clark, riaditeľ, Ethos Safety", quote="Možno strávime iba pätinu, alebo dokonca šestinu času samotnou úlohou.", bold="pätinu, alebo dokonca šestinu času", big="14 minút", text="Písanie správ sa mu skrátilo z 1 až 2 hodín na priemerne 14 minút."),
-        dict(who="Konzultant bezpečnosti a ochrany zdravia, Škótsko", quote="Neviete si predstaviť, o koľko to bude jednoduchšie, pretože COSHH je pre mňa neuveriteľné trápenie.", bold="o koľko to bude jednoduchšie"),
+        dict(who="Konzultant bezpečnosti a ochrany zdravia, Škótsko", quote="Neviete si predstaviť, o koľko to bude jednoduchšie, pretože posúdenie chemických rizík je pre mňa neuveriteľné trápenie.", bold="o koľko to bude jednoduchšie"),
         dict(who="Konzultant bezpečnosti", quote="Oveľa rýchlejšie."),
         dict(who="Stavebný inšpektor", quote="Je to skvelé, veľmi sa mi páči, čo robíte."),
         dict(who="Tím domova sociálnej starostlivosti", quote="Veľká pomoc, ušetrila nám veľa času pri písaní."),
@@ -931,7 +931,7 @@ T["lt"] = dict(
     wall_sub="Juo naudojasi darbuotojų saugos ir sveikatos konsultantai, inspektoriai ir įmonių vidaus komandos, taip pat slaugos namų komandos.",
     wall=[
         dict(who="Graeme Clark, direktorius, Ethos Safety", quote="Galbūt darbui iš tikrųjų išleidžiame tik penktadalį, o gal net šeštadalį laiko.", bold="penktadalį, o gal net šeštadalį laiko", big="14 minučių", text="Jo ataskaitų rašymas sutrumpėjo nuo 1 ar 2 valandų iki vidutiniškai 14 minučių."),
-        dict(who="Darbuotojų saugos ir sveikatos konsultantas, Škotija", quote="Net neįsivaizduojate, kiek tai viską palengvins, nes COSHH man yra neįtikėtinai varginantis darbas.", bold="kiek tai viską palengvins"),
+        dict(who="Darbuotojų saugos ir sveikatos konsultantas, Škotija", quote="Net neįsivaizduojate, kiek tai viską palengvins, nes cheminės rizikos vertinimas man yra neįtikėtinai varginantis darbas.", bold="kiek tai viską palengvins"),
         dict(who="Saugos konsultantas", quote="Daug greičiau."),
         dict(who="Objektų inspektorius", quote="Puiku, man labai patinka, ką darote."),
         dict(who="Slaugos namų komanda", quote="Didžiulė pagalba, atlaisvino daug rašymo laiko."),
@@ -991,7 +991,7 @@ T["sl"] = dict(
     wall_sub="Uporabljajo ga svetovalci in inšpektorji za varnost in zdravje pri delu ter interne ekipe, pa tudi ekipe v domovih za ostarele.",
     wall=[
         dict(who="Graeme Clark, direktor, Ethos Safety", quote="Morda za samo delo porabimo le petino ali celo šestino časa.", bold="petino ali celo šestino časa", big="14 minut", text="Pisanje poročil se mu je skrajšalo z 1 do 2 ur na povprečno 14 minut."),
-        dict(who="Svetovalec za varnost in zdravje pri delu, Škotska", quote="Ne morete si predstavljati, koliko lažje bo to, ker se mi zdi COSHH neverjetno naporen.", bold="koliko lažje bo to"),
+        dict(who="Svetovalec za varnost in zdravje pri delu, Škotska", quote="Ne morete si predstavljati, koliko lažje bo to, ker se mi zdi ocena kemijskega tveganja neverjetno naporna.", bold="koliko lažje bo to"),
         dict(who="Svetovalec za varnost", quote="Veliko hitreje."),
         dict(who="Inšpektor na terenu", quote="Odlično, všeč mi je, kar počnete."),
         dict(who="Ekipa doma za ostarele", quote="Velika pomoč, prihranila je veliko časa za pisanje."),
@@ -1051,7 +1051,7 @@ T["lv"] = dict(
     wall_sub="To izmanto darba drošības konsultanti, inspektori un iekšējās darba drošības komandas, kā arī aprūpes namu komandas.",
     wall=[
         dict(who="Graeme Clark, direktors, Ethos Safety", quote="Iespējams, mēs pavadām tikai piekto vai pat sesto daļu laika, kas bija vajadzīgs paša darba veikšanai.", bold="piekto vai pat sesto daļu laika", big="14 minūtes", text="Viņa atskaišu rakstīšana saruka no 1 līdz 2 stundām līdz vidēji 14 minūtēm."),
-        dict(who="Darba drošības konsultants, Skotija", quote="Jūs pat neiedomājaties, cik tas man atvieglos darbu, jo COSHH man šķiet neticami nogurdinošs.", bold="cik tas man atvieglos darbu"),
+        dict(who="Darba drošības konsultants, Skotija", quote="Jūs pat neiedomājaties, cik tas man atvieglos darbu, jo ķīmiskā riska novērtējums man šķiet neticami nogurdinošs.", bold="cik tas man atvieglos darbu"),
         dict(who="Drošības konsultants", quote="Daudz ātrāk."),
         dict(who="Objektu inspektors", quote="Lieliski, man ļoti patīk, ko jūs darāt."),
         dict(who="Aprūpes nama komanda", quote="Liela palīdzība, ietaupīja daudz rakstīšanas laika."),
@@ -1111,7 +1111,7 @@ T["et"] = dict(
     wall_sub="Seda kasutavad töötervishoiu ja tööohutuse konsultandid, inspektorid ja ettevõtete oma tööohutusmeeskonnad, aga ka hooldekodude töötajad.",
     wall=[
         dict(who="Graeme Clark, direktor, Ethos Safety", quote="Võib-olla kulub meil tegelikule tööle nüüd vaid viiendik, kui mitte kuuendik ajast.", bold="viiendik, kui mitte kuuendik ajast", big="14 minutit", text="Tema aruande kirjutamine lühenes 1 kuni 2 tunnilt keskmiselt 14 minutile."),
-        dict(who="Töötervishoiu ja tööohutuse konsultant, Šotimaa", quote="Te ei kujuta ette, kui palju lihtsamaks see kõik läheb, sest COSHH on minu jaoks uskumatult piinarikas.", bold="kui palju lihtsamaks see kõik läheb"),
+        dict(who="Töötervishoiu ja tööohutuse konsultant, Šotimaa", quote="Te ei kujuta ette, kui palju lihtsamaks see kõik läheb, sest kemikaalide riskianalüüs on minu jaoks uskumatult piinarikas.", bold="kui palju lihtsamaks see kõik läheb"),
         dict(who="Ohutuskonsultant", quote="Nii palju kiirem."),
         dict(who="Ehitusplatsi inspektor", quote="Suurepärane, mulle väga meeldib see, mida te teete."),
         dict(who="Hooldekodu töötajad", quote="Suur abi, säästis palju kirjutamisaega."),
@@ -1162,7 +1162,7 @@ T["mt"] = dict(
     menu=[('Kif jaħdem', 'Mill-ewwel messaġġ sar-rapport iffirmat'), ('Funzjonijiet', 'Dak kollu li jagħmel Quickler'), ('Prezzijiet u reġistrazzjoni', "14-il jum b'xejn, imbagħad £75 għal kull numru tat-telefon fix-xahar"), ('Qabel u wara', 'L-ispezzjoni tiegħek, mil-lejl għas-sebħ'), ('Il-bidla', 'Mill-karta, minn Word jew minn SafetyCulture'), ('Sigurtà u dejta', 'Fejn jinżammu r-rapporti tiegħek u għal kemm żmien'), ('Gwidi', "Gwidi b'xejn għal kull tip ta' kontroll")],
     wall_h='In-nies <em>tassew iħobbu</em> Quickler.',
     wall_sub='Konsulenti tas-saħħa u s-sigurtà, ispetturi u timijiet interni tas-saħħa u s-sigurtà jużawh, u hekk ukoll timijiet tad-djar tal-kura.',
-    wall=[{'who': 'Graeme Clark, Direttur, Ethos Safety', 'quote': 'Forsi nonfqu biss ħamsa, jew saħansitra sitta, tal-ħin biex nagħmlu l-kompitu fil-fatt.', 'bold': 'ħamsa, jew saħansitra sitta, tal-ħin', 'big': '14-il minuta', 'text': 'Il-kitba tiegħu niżlet minn siegħa jew sagħtejn għal 14-il minuta, bħala medja.'}, {'who': 'Konsulent tas-saħħa u s-sigurtà, l-Iskozja', 'quote': 'Ma tistax timmaġina kemm se jkun aktar faċli dan, għax insib il-COSHH tassew tedjanti.', 'bold': 'kemm se jkun aktar faċli dan'}, {'who': 'Konsulent tas-sigurtà', 'quote': 'Ħafna aktar mgħaġġel.'}, {'who': 'Ispettur tas-sit', 'quote': 'Fantastiku, inħobb dak li qed tagħmlu.'}, {'who': "Tim ta' dar tal-kura", 'quote': 'Għajnuna kbira, li ħelset ħafna ħin tal-kitba.'}],
+    wall=[{'who': 'Graeme Clark, Direttur, Ethos Safety', 'quote': 'Forsi nonfqu biss ħamsa, jew saħansitra sitta, tal-ħin biex nagħmlu l-kompitu fil-fatt.', 'bold': 'ħamsa, jew saħansitra sitta, tal-ħin', 'big': '14-il minuta', 'text': 'Il-kitba tiegħu niżlet minn siegħa jew sagħtejn għal 14-il minuta, bħala medja.'}, {'who': 'Konsulent tas-saħħa u s-sigurtà, l-Iskozja', 'quote': 'Ma tistax timmaġina kemm se jkun aktar faċli dan, għax insib il-valutazzjonijiet tar-riskju kimiku tassew tedjanti.', 'bold': 'kemm se jkun aktar faċli dan'}, {'who': 'Konsulent tas-sigurtà', 'quote': 'Ħafna aktar mgħaġġel.'}, {'who': 'Ispettur tas-sit', 'quote': 'Fantastiku, inħobb dak li qed tagħmlu.'}, {'who': "Tim ta' dar tal-kura", 'quote': 'Għajnuna kbira, li ħelset ħafna ħin tal-kitba.'}],
     features=[('Tkellem, tiktibx.', "Agħmel ir-rawnd tiegħek bħas-soltu. Wieġeb fuq WhatsApp jew Telegram b'nota bil-vuċi, test jew ritratt, kif tixtieq. Telegram jaħdem tajjeb bl-istess mod. M'hemm xejn ġdid x'tinstalla."), ('Ma titlifx il-ħajt.', "Wara kull messaġġ, Quickler juri x'għad fadal x'tkopri. M'hemmx għalfejn tfittex f'formola. U jekk trid tikkoreġi xi ħaġa 30 minuta wara, għidha biss."), ('Ħu r-ritratt fil-ħin.', 'Ħu ritratt u ibgħatu. Aħna narawh u npoġġuh fil-post it-tajjeb.'), ('Għid biss “Done”.', 'Quickler jipproċessa fi ftit minuti dak kollu li għidt u rajt.'), ('Ir-ritratti jafu fejn jidħlu.', "Kull ritratt jiġi fejn suppost. Tista' żżid aktar wara."), ('Ċarezza għal dawk li jeħtieġu l-ispezzjoni.', "Kull Difett huwa elenkat f'post wieħed, lest biex jiġi kkupjat u mibgħut 'il quddiem. Tara x'hemm x'jsir mingħajr ma taqra r-rapport kollu."), ('Biddel dak li trid.', 'Ġorr ritratt għal mistoqsija oħra. Agħfas Iva, Le jew N/A. Ikklikkja fuq kwalunkwe kelma u ikteb fuqha. Kull bidla tinżamm hekk kif miexja.')],
     more_items=['Word, PDF, Excel u CSV', 'Link tal-kondiviżjoni għal kull rapport', 'Editja kwalunkwe kelma', 'Ritratti fil-mistoqsija t-tajba', "It-traskrizzjoni sħiħa ta' WhatsApp", 'Skedi u tfakkiriet', 'Jaħdem mingħajr netwerk', 'Jaħdem fuq kwalunkwe telefon', 'Telegram ukoll', 'Klijenti', 'Ara d-demo', "X'hemm ġdid", 'Prinċipji', 'Dwarna', 'Għaliex l-IA tiżbalja'],
     letter=['Bonġu,', 'Jien Philip u waqqaft Quickler.', 'Jekk tagħmel l-ispezzjonijiet għall-ħobża, tkun taf x\'jiġri wara ż-żjara: tiktob, tmexxi r-ritratti, tifformattja. Iż-żjara hija l-parti siewja, għax hemmhekk hemm bżonn tal-għarfien tiegħek.', "Imbagħad tasal l-iskrivanija. Noti mħawdin dwar affarijiet li innutajt waqt li kont ħiereġ, ritratti li ħsibt li tkun tista' tirranġa aktar tard, kitba bl-id li ma tinqrax, jew menu li jġiegħlek tgħid xi ħaġa li mhix eżatt korretta.", "Quickler isolvi dan kollu, f'inqas minn 20 % tal-ħin. Tkellem fuq WhatsApp jew Telegram waqt li tagħmel ir-rawnd. Ibgħat ritratti meta jkun hemm bżonn. Irċievi tfakkira ta' dak li għadek ma semmejtx. Quickler iqiegħed kull ħaġa fil-post it-tajjeb, fil-format tiegħek stess. Jekk ma tgħidx xi ħaġa, ma nivvintawhiex. Jekk tgħidha, ma nitilfuhiex. Saħansitra jinnota dak li jaħrab minnek.", "Mhux se jkun perfett. Kultant ir-ritratt tad-dawl ta' emerġenza jispiċċa mad-dawl tal-evakwazzjoni. Imma kull darba li tikkoreġi, tgħallem lil Quickler, bħalma tagħmel ma' kollega ġdid.", 'Il-<a href="/believe/">prinċipji ta\' Quickler jinsabu hawn</a> (bl-Ingliż). <a href="https://app.quickler.co/signup">Ipprova b\'xejn għal 14-il jum</a> u naqqas il-ħin tiegħek fuq l-iskrivanija b\'80 %. Jekk tinqabad, <a href="mailto:philipross@quickler.co">ikteb lili</a>. Naqrahom kollha.'],
@@ -1189,7 +1189,7 @@ T["ga"] = dict(
     menu=[('Conas a oibríonn sé', 'Ón gcéad teachtaireacht go dtí an tuarascáil shínithe'), ('Gnéithe', 'An rud ar fad a dhéanann Quickler'), ('Praghsanna agus clárú', '14 lá saor in aisce, ansin £75 in aghaidh an uimhir ghutháin sa mhí'), ('Roimh agus tar éis', 'Do chigireacht, ón oíche go dtí an mhaidin'), ('An t-athrú', 'Ó pháipéar, ó Word nó ó SafetyCulture'), ('Slándáil agus sonraí', 'Cá gcoinnítear do thuarascálacha agus ar feadh cé chomh fada'), ('Treoracha', 'Treoracha saor in aisce do gach cineál seiceála')],
     wall_h='Is <em>breá le daoine</em> Quickler.',
     wall_sub='Úsáideann comhairleoirí sláinte agus sábháilteachta, cigirí agus foirne inmheánacha sláinte agus sábháilteachta é, mar a úsáideann foirne tithe cúraim.',
-    wall=[{'who': 'Graeme Clark, Stiúrthóir, Ethos Safety', 'quote': "B'fhéidir nach gcaithimid ach an cúigiú cuid, nó fiú an séú cuid, den am ag déanamh na hoibre i ndáiríre.", 'bold': 'an cúigiú cuid, nó fiú an séú cuid, den am', 'big': '14 nóiméad', 'text': 'Thit a chuid scríbhneoireachta ó 1 go 2 uair an chloig go 14 nóiméad, ar an meán.'}, {'who': 'Comhairleoir sláinte agus sábháilteachta, in Albain', 'quote': 'Ní fhéadfá a shamhlú an méid is éasca a bheidh seo, mar braithim go bhfuil COSHH a dhéanamh thar a bheith pianmhar.', 'bold': 'an méid is éasca a bheidh seo'}, {'who': 'Comhairleoir sábháilteachta', 'quote': 'I bhfad níos tapa.'}, {'who': 'Cigire suímh', 'quote': 'Iontach, is breá liom an méid atá á dhéanamh agaibh.'}, {'who': 'Foireann tí cúraim', 'quote': 'Cabhair mhór, a shaor a lán ama scríbhneoireachta.'}],
+    wall=[{'who': 'Graeme Clark, Stiúrthóir, Ethos Safety', 'quote': "B'fhéidir nach gcaithimid ach an cúigiú cuid, nó fiú an séú cuid, den am ag déanamh na hoibre i ndáiríre.", 'bold': 'an cúigiú cuid, nó fiú an séú cuid, den am', 'big': '14 nóiméad', 'text': 'Thit a chuid scríbhneoireachta ó 1 go 2 uair an chloig go 14 nóiméad, ar an meán.'}, {'who': 'Comhairleoir sláinte agus sábháilteachta, in Albain', 'quote': 'Ní fhéadfá a shamhlú an méid is éasca a bheidh seo, mar braithim go bhfuil measúnuithe ar rioscaí ceimiceacha a dhéanamh thar a bheith pianmhar.', 'bold': 'an méid is éasca a bheidh seo'}, {'who': 'Comhairleoir sábháilteachta', 'quote': 'I bhfad níos tapa.'}, {'who': 'Cigire suímh', 'quote': 'Iontach, is breá liom an méid atá á dhéanamh agaibh.'}, {'who': 'Foireann tí cúraim', 'quote': 'Cabhair mhór, a shaor a lán ama scríbhneoireachta.'}],
     features=[('Labhair, ná scríobh.', 'Déan do chuairt mar is gnách. Freagair i WhatsApp nó i Telegram le nóta gutha, téacs nó grianghraf, in aon ord. Oibríonn Telegram chomh maith céanna. Níl aon rud nua le suiteáil.'), ('Ná caill an snáithe.', 'Tar éis gach teachtaireachta, taispeánann Quickler cad atá fós le clúdach. Gan cuardach i bhfoirm. Agus má theastaíonn uait rud a cheartú 30 nóiméad ina dhiaidh sin, abair é.'), ('Tóg an grianghraf láithreach.', 'Tóg grianghraf agus seol é. Feicimid é agus cuirimid san áit cheart é.'), ('Abair “Done” agus sin é.', 'Próiseálann Quickler laistigh de nóiméid gach a ndúirt tú agus a bhfaca tú.'), ('Tá a fhios ag grianghraif cá dtéann siad.', 'Titeann gach grianghraf san áit ar cheart dó a bheith. Is féidir níos mó a chur leis ina dhiaidh sin.'), ('Soiléireacht dóibh siúd a bhfuil an chigireacht de dhíth orthu.', 'Liostaítear gach locht in aon áit amháin, réidh le cóipeáil agus le haistriú ar aghaidh. Feiceann siad cad atá le déanamh gan an tuarascáil ar fad a léamh.'), ('Athraigh aon rud is mian leat.', 'Tarraing grianghraf chuig ceist eile. Tapáil Tá, Níl nó N/A. Cliceáil ar aon fhocal agus clóscríobh thairis. Sábháiltear gach athrú de réir mar a théann tú.')],
     more_items=['Word, PDF, Excel agus CSV', 'Nasc comhroinnte do gach tuarascáil', 'Cuir aon fhocal in eagar', 'Grianghraif sa cheist cheart', 'Tras-scríbhinn iomlán WhatsApp', 'Sceidil agus meabhrúcháin', 'Oibríonn sé gan líonra', 'Oibríonn sé ar aon ghuthán', 'Telegram freisin', 'Custaiméirí', 'Féach ar an taispeántas', 'Cad atá nua', 'Prionsabail', 'Fúinn', 'Cén fáth a ndéanann AI botúin'],
     letter=['Haigh,', 'Is mise Philip agus bhunaigh mé Quickler.', 'Má dhéanann tú cigireachtaí chun do bheatha a thabhairt i dtír, tá aithne agat ar an trioblóid a thagann tar éis na cuairte: scríobh, grianghraif a bhogadh, formáidiú. Is í an chuairt an chuid luachmhar, mar is ansin a bhfuil do shaineolas de dhíth.', "Ach ansin tagann an deasc. Nótaí mearbhallacha faoi rudaí a thug tú faoi deara agus tú ag imeacht, grianghraif a cheap tú a d'fhéadfá a shórtáil níos déanaí, scríbhneoireacht nach féidir a léamh, nó roghchlár anuas a chuireann iallach ort rud a rá nach bhfuil go hiomlán ceart.", "Réitíonn Quickler é seo ar fad, i níos lú ná 20 % den am. Labhair isteach i WhatsApp nó i Telegram agus tú ag déanamh do chuairte. Seol grianghraif nuair is gá. Faigh meabhrúchán faoin méid nach bhfuil luaite agat go fóill. Cuireann Quickler gach rud san áit cheart, i d'fhormáid féin. Mura ndeir tú rud, ní chumaimid é. Má deir tú, ní chaillimid é. Tugann sé faoi deara fiú an méid a éalaíonn uait.", 'Ní bheidh sé foirfe. Uaireanta críochnaíonn an grianghraf de sholas éigeandála le solas aslonnaithe. Ach gach uair a cheartaíonn tú é, múineann tú do Quickler, mar a dhéanfá le comhghleacaí nua.', 'Tá <a href="/believe/">prionsabail Quickler anseo</a> (as Béarla). <a href="https://app.quickler.co/signup">Bain triail as saor in aisce ar feadh 14 lá</a> agus laghdaigh d\'am ag an deasc 80 %. Má bhíonn fadhb agat, <a href="mailto:philipross@quickler.co">scríobh chugam</a>. Léim gach ceann acu.'],
@@ -1225,7 +1225,7 @@ T["bg"] = dict(
     wall_sub="Използват го консултанти по здраве и безопасност, инспектори и вътрешни екипи по здраве и безопасност, а също и екипи в домове за грижи.",
     wall=[
         dict(who="Graeme Clark, директор, Ethos Safety", quote="Сега за самата работа отделяме може би само една пета, ако не и една шеста от времето.", bold="една пета, ако не и една шеста от времето", big="14 минути", text="Писането на отчет при него спадна от 1 до 2 часа до средно 14 минути."),
-        dict(who="Консултант по здраве и безопасност, Шотландия", quote="Нямате представа колко по-лесно ще стане, защото COSHH ми е неописуемо мъчителен.", bold="колко по-лесно ще стане"),
+        dict(who="Консултант по здраве и безопасност, Шотландия", quote="Нямате представа колко по-лесно ще стане, защото оценката на химичния риск ми е неописуемо мъчителна.", bold="колко по-лесно ще стане"),
         dict(who="Консултант по безопасност", quote="Много по-бързо."),
         dict(who="Инспектор на обекти", quote="Страхотно е, много ми харесва това, което правите."),
         dict(who="Екип на дом за грижи", quote="Голяма помощ, освободи много време за писане."),
@@ -1285,7 +1285,7 @@ T["hr"] = dict(
     wall_sub="Koriste ga konzultanti zaštite zdravlja i sigurnosti, inspektori i interni timovi zaštite zdravlja i sigurnosti, a također i timovi domova za njegu.",
     wall=[
         dict(who="Graeme Clark, direktor, Ethos Safety", quote="Na sam posao sada trošimo možda samo petinu, ako ne i šestinu vremena.", bold="petinu, ako ne i šestinu vremena", big="14 minuta", text="Pisanje izvješća skratilo mu se s 1 do 2 sata na prosječno 14 minuta."),
-        dict(who="Konzultant zaštite zdravlja i sigurnosti, Škotska", quote="Nemate pojma koliko će ovo biti lakše, jer mi je COSHH neopisivo mučan.", bold="koliko će ovo biti lakše"),
+        dict(who="Konzultant zaštite zdravlja i sigurnosti, Škotska", quote="Nemate pojma koliko će ovo biti lakše, jer mi je procjena kemijskog rizika neopisivo mučna.", bold="koliko će ovo biti lakše"),
         dict(who="Konzultant sigurnosti", quote="Puno brže."),
         dict(who="Inspektor na terenu", quote="Odlično je, stvarno mi se sviđa to što radite."),
         dict(who="Tim doma za njegu", quote="Velika pomoć, oslobodila je puno vremena za pisanje."),

@@ -31,7 +31,7 @@
  "922b4d23": "Wyślij Word, PDF, Excel albo zdjęcie papierowego formularza. Quickler napisze z niego pytania.",
  "b7152342": "Rozmiar",
  "94f271d4": "Tak duży, jak potrzebujesz",
- "b4c2922d": "Krótki Check albo długa ocena. Quickler radzi sobie z jednym i drugim. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH z karty charakterystyki</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Punkty i oceny</a>.",
+ "b4c2922d": "Krótki Check albo długa ocena. Quickler radzi sobie z jednym i drugim. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Ocena ryzyka chemicznego z karty charakterystyki</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Punkty i oceny</a>.",
  "7ce48995": "Twoje słowa",
  "ab042029": "Zdania, które zawsze piszesz",
  "838d4282": "Prześlij akapity, których używasz wielokrotnie. Pojawiają się tylko wtedy, gdy obchód ich wymaga. <a href=\"/pages/feature-learns-from-your-edits.html\">Jak Quickler uczy się z Twoich poprawek</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Przypomnienia",
  "b0469240": "Każdy, kto jeszcze nie odpowiedział, dostaje przypomnienie. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Jak działają harmonogramy, Wyślij teraz i przypomnienia</a>.",
  "cef76bdd": "Kilka Checków pod rząd",
- "28c4f942": "Skończone? Wyślij „new COSHH” albo nazwę dowolnego Checka i zaczyna się następny. Każdy dostaje własny Zapis, a raporty wracają w kolejności wykonania.",
+ "28c4f942": "Skończone? Wyślij „nowa ocena chemiczna” albo nazwę dowolnego Checka i zaczyna się następny. Każdy dostaje własny Zapis, a raporty wracają w kolejności wykonania.",
  "8c4e0e44": "Cały zespół, jeden Check",
  "7dfcb460": "Kilka osób może robić ten sam Check w tym samym czasie, każda z własnym Zapisem. Ty wybierasz, kto robi który Check i kiedy. <a href=\"/pages/feature-client-accounts.html\">Obsługujesz inne firmy? Konta klientów</a>.",
  "ca103246": "Także w cenie",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Przed</th><th>Z Quickler</th></tr></thead><tbody><tr><td><strong>Na miejscu</strong></td><td>Notatnik, notatki, telefon pełen zdjęć</td><td>Mówisz do WhatsApp w trakcie obchodu</td></tr><tr><td><strong>Zdjęcia</strong></td><td>Sortowane później, jedno po drugim</td><td>Zostają przy odpowiedzi, do której należą</td></tr><tr><td><strong>Spisywanie</strong></td><td>1-2 godzin przy biurku (jeden klient, zmierzone)</td><td>12-22 minut na sprawdzenie i wysłanie</td></tr><tr><td><strong>Raport</strong></td><td>Za każdym razem budowany od nowa w Wordzie</td><td>Wraca w Twoim własnym układzie</td></tr><tr><td><strong>Usterki</strong></td><td>Przepisywane na osobną listę działań</td><td>Każda Usterka staje się zadaniem na liście Do zrobienia</td></tr><tr><td><strong>Zespół</strong></td><td>Nowa aplikacja do nauczenia się, często pomijana</td><td>WhatsApp, którego już używają</td></tr></tbody></table></div>",
  "cc6d2e31": "Obok siebie.",
  "bce12845": "Ich słowa.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Ich słowa.</h2><h3>Graeme Clark, Ethos Safety: inspekcje bezpieczeństwa na miejscu</h3><p><strong>Przed:</strong> 1-2 godzin spisywania po każdej wizycie na miejscu.</p><p><strong>Z Quickler:</strong> 12-22 minut, średnio 14 minut w zeszłym miesiącu. Jego słowami: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Przeczytaj historię Graeme'a\">„To takie proste.”</a></p><h3>Kolega z firmy doradczej ds. bezpieczeństwa: oceny COSHH</h3><p><strong>Przed:</strong> „Pewnie zajmuje mi to co najmniej 30 minut, bo lubię wszystko dwa razy sprawdzić.”</p><p><strong>Z Quickler:</strong> nasz własny test czasowy podobnej oceny zajął 2 minuty i 24 sekundy własnej pracy, a Quickler spisuje ją w tle. Jej własne czasy poznamy, gdy zacznie używać go naprawdę.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Ich słowa.</h2><h3>Graeme Clark, Ethos Safety: inspekcje bezpieczeństwa na miejscu</h3><p><strong>Przed:</strong> 1-2 godzin spisywania po każdej wizycie na miejscu.</p><p><strong>Z Quickler:</strong> 12-22 minut, średnio 14 minut w zeszłym miesiącu. Jego słowami: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Przeczytaj historię Graeme'a\">„To takie proste.”</a></p><h3>Kolega z firmy doradczej ds. bezpieczeństwa: oceny ryzyka chemicznego</h3><p><strong>Przed:</strong> „Pewnie zajmuje mi to co najmniej 30 minut, bo lubię wszystko dwa razy sprawdzić.”</p><p><strong>Z Quickler:</strong> nasz własny test czasowy podobnej oceny zajął 2 minuty i 24 sekundy własnej pracy, a Quickler spisuje ją w tle. Jej własne czasy poznamy, gdy zacznie używać go naprawdę.</p></div>"
 }

@@ -31,7 +31,7 @@
  "922b4d23": "Lähetä Word, PDF, Excel tai kuva paperilomakkeesta. Quickler kirjoittaa kysymykset sen pohjalta.",
  "b7152342": "Koko",
  "94f271d4": "Niin suuri kuin tarvitset",
- "b4c2922d": "Lyhyt tarkistus tai pitkä arviointi. Quickler selviää molemmista. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH käyttöturvallisuustiedotteesta</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Pisteytys ja arvosanat</a>.",
+ "b4c2922d": "Lyhyt tarkistus tai pitkä arviointi. Quickler selviää molemmista. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Kemiallisen riskin arviointi käyttöturvallisuustiedotteesta</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Pisteytys ja arvosanat</a>.",
  "7ce48995": "Sinun sanasi",
  "ab042029": "Lauseet, jotka kirjoitat aina",
  "838d4282": "Lähetä kappaleet, joita käytät uudestaan. Ne näkyvät vain silloin, kun kierros niitä vaatii. <a href=\"/pages/feature-learns-from-your-edits.html\">Miten Quickler oppii muokkauksistasi</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Muistutukset",
  "b0469240": "Jokainen, joka ei ole vastannut, saa muistutuksen. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Miten aikataulut, Lähetä nyt ja muistutukset toimivat</a>.",
  "cef76bdd": "Useita Checkejä peräkkäin",
- "28c4f942": "Valmis? Lähetä ”new COSHH” tai minkä tahansa Checkin nimi, niin seuraava alkaa. Jokaisesta tulee oma pöytäkirjansa, ja raportit palaavat siinä järjestyksessä, jossa teit ne.",
+ "28c4f942": "Valmis? Lähetä ”uusi kemiallinen arviointi” tai minkä tahansa Checkin nimi, niin seuraava alkaa. Jokaisesta tulee oma pöytäkirjansa, ja raportit palaavat siinä järjestyksessä, jossa teit ne.",
  "8c4e0e44": "Koko tiimi, yksi Check",
  "7dfcb460": "Useat ihmiset voivat tehdä saman Checkin samaan aikaan, jokaisella oma pöytäkirjansa. Sinä valitset, kuka tekee minkäkin Checkin ja milloin. <a href=\"/pages/feature-client-accounts.html\">Hoidatko muiden yritysten asioita? Asiakastilit</a>.",
  "ca103246": "Myös mukana",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Ennen</th><th>Quicklerin kanssa</th></tr></thead><tbody><tr><td><strong>Työmaalla</strong></td><td>Kirjoitusalusta, muistiinpanoja, puhelin täynnä kuvia</td><td>Puhu WhatsAppiin kävellessäsi</td></tr><tr><td><strong>Kuvat</strong></td><td>Lajitellaan myöhemmin yksi kerrallaan</td><td>Pysyvät sen vastauksen luona, johon kuuluvat</td></tr><tr><td><strong>Raportin kirjoittaminen</strong></td><td>1 tai 2 tuntia pöydän ääressä (yksi asiakas, mitattu)</td><td>12-22 minuuttia tarkistaa ja lähettää</td></tr><tr><td><strong>Raportti</strong></td><td>Rakennetaan Wordissa uudelleen joka kerta</td><td>Palaa omassa asettelussasi</td></tr><tr><td><strong>Puutteet</strong></td><td>Kopioidaan erilliseen toimenpidelistaan</td><td>Jokaisesta puutteesta tulee työ tehtävälistalle</td></tr><tr><td><strong>Tiimi</strong></td><td>Uusi sovellus opeteltavaksi, usein ohitettu</td><td>WhatsApp, jota he jo käyttävät</td></tr></tbody></table></div>",
  "cc6d2e31": "Rinnakkain.",
  "bce12845": "Heidän sanansa.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Heidän sanansa.</h2><h3>Graeme Clark, Ethos Safety: työmaiden turvallisuustarkastukset</h3><p><strong>Ennen:</strong> 1 tai 2 tuntia raportin kirjoittamista jokaisen työmaakäynnin jälkeen.</p><p><strong>Quicklerin kanssa:</strong> 12-22 minuuttia, viime kuussa keskimäärin 14 minuuttia. Hänen omin sanoin: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Lue Graemen tarina\">”Se on niin helppoa.”</a></p><h3>Kollega turvallisuuskonsulttiyrityksessä: COSHH-arvioinnit</h3><p><strong>Ennen:</strong> ”Vie minulta luultavasti vähintään 30 minuuttia, koska haluan tarkistaa kaiken kahdesti.”</p><p><strong>Quicklerin kanssa:</strong> oma ajastettu testimme samanlaisella arvioinnilla vei 2 minuuttia 24 sekuntia omaa työaikaa; Quickler kirjoittaa sen taustalla. Hänen omat aikansa selviävät, kun hän käyttää sitä oikeasti.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Heidän sanansa.</h2><h3>Graeme Clark, Ethos Safety: työmaiden turvallisuustarkastukset</h3><p><strong>Ennen:</strong> 1 tai 2 tuntia raportin kirjoittamista jokaisen työmaakäynnin jälkeen.</p><p><strong>Quicklerin kanssa:</strong> 12-22 minuuttia, viime kuussa keskimäärin 14 minuuttia. Hänen omin sanoin: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Lue Graemen tarina\">”Se on niin helppoa.”</a></p><h3>Kollega turvallisuuskonsulttiyrityksessä: kemiallisen riskin arvioinnit</h3><p><strong>Ennen:</strong> ”Vie minulta luultavasti vähintään 30 minuuttia, koska haluan tarkistaa kaiken kahdesti.”</p><p><strong>Quicklerin kanssa:</strong> oma ajastettu testimme samanlaisella arvioinnilla vei 2 minuuttia 24 sekuntia omaa työaikaa; Quickler kirjoittaa sen taustalla. Hänen omat aikansa selviävät, kun hän käyttää sitä oikeasti.</p></div>"
 }

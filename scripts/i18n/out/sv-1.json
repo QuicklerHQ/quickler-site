@@ -31,7 +31,7 @@
  "922b4d23": "Skicka Word, PDF, Excel eller ett foto av ett pappersformulär. Quickler skriver frågorna utifrån det.",
  "b7152342": "Storlek",
  "94f271d4": "Så stor du behöver",
- "b4c2922d": "En kort kontroll eller en lång bedömning. Quickler klarar båda. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH från ett säkerhetsdatablad</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Poäng och betyg</a>.",
+ "b4c2922d": "En kort kontroll eller en lång bedömning. Quickler klarar båda. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Kemisk riskbedömning från ett säkerhetsdatablad</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Poäng och betyg</a>.",
  "7ce48995": "Dina ord",
  "ab042029": "Meningarna du alltid skriver",
  "838d4282": "Skicka de stycken du återanvänder. De dyker bara upp när rundan kräver dem. <a href=\"/pages/feature-learns-from-your-edits.html\">Så lär sig Quickler av dina ändringar</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Påminnelser",
  "b0469240": "Den som inte har svarat får en påminnelse. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Så fungerar scheman, Skicka nu och påminnelser</a>.",
  "cef76bdd": "Flera Checks i rad",
- "28c4f942": "Klar med en? Skicka ”new COSHH” eller namnet på valfri Check så startar nästa. Varje Check får sitt eget Protokoll, och rapporterna kommer tillbaka i den ordning du gjorde dem.",
+ "28c4f942": "Klar med en? Skicka ”ny kemisk bedömning” eller namnet på valfri Check så startar nästa. Varje Check får sitt eget Protokoll, och rapporterna kommer tillbaka i den ordning du gjorde dem.",
  "8c4e0e44": "Hela teamet, en Check",
  "7dfcb460": "Flera personer kan göra samma Check samtidigt, var och en med sitt eget Protokoll. Du väljer vem som gör vilken Check, och när. <a href=\"/pages/feature-client-accounts.html\">Tar du hand om andra företag? Kundkonton</a>.",
  "ca103246": "Ingår också",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Före</th><th>Med Quickler</th></tr></thead><tbody><tr><td><strong>På plats</strong></td><td>Skrivplatta, anteckningar, en telefon full av foton</td><td>Prata i WhatsApp medan du går</td></tr><tr><td><strong>Foton</strong></td><td>Sorteras senare, ett i taget</td><td>Hålls ihop med svaret de hör till</td></tr><tr><td><strong>Sammanställningen</strong></td><td>1 till 2 timmar vid ett skrivbord (en kund, uppmätt)</td><td>12 till 22 minuter att kontrollera och skicka</td></tr><tr><td><strong>Rapporten</strong></td><td>Byggs om i Word varje gång</td><td>Kommer tillbaka i din egen layout</td></tr><tr><td><strong>Brister</strong></td><td>Kopieras till en separat åtgärdslista</td><td>Varje Brist blir ett jobb på Att göra-listan</td></tr><tr><td><strong>Teamet</strong></td><td>En ny app att lära sig, ofta förbisedd</td><td>WhatsApp som de redan använder</td></tr></tbody></table></div>",
  "cc6d2e31": "Sida vid sida.",
  "bce12845": "Deras ord.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Deras ord.</h2><h3>Graeme Clark, Ethos Safety: säkerhetsinspektioner på byggplatser</h3><p><strong>Före:</strong> 1 till 2 timmars sammanställning efter varje platsbesök.</p><p><strong>Med Quickler:</strong> 12 till 22 minuter, i genomsnitt 14 minuter förra månaden. Med hans egna ord: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Läs Graemes berättelse\">”Det är så enkelt.”</a></p><h3>En kollega på ett säkerhetskonsultföretag: COSHH-bedömningar</h3><p><strong>Före:</strong> ”Det tar nog minst 30 minuter för mig eftersom jag vill dubbelkolla allt.”</p><p><strong>Med Quickler:</strong> vårt eget tidtagna test av samma sorts bedömning tog 2 minuter och 24 sekunder praktiskt arbete; Quickler skriver ihop det i bakgrunden. Hennes egna tider kommer när hon använder det på riktigt.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Deras ord.</h2><h3>Graeme Clark, Ethos Safety: säkerhetsinspektioner på byggplatser</h3><p><strong>Före:</strong> 1 till 2 timmars sammanställning efter varje platsbesök.</p><p><strong>Med Quickler:</strong> 12 till 22 minuter, i genomsnitt 14 minuter förra månaden. Med hans egna ord: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Läs Graemes berättelse\">”Det är så enkelt.”</a></p><h3>En kollega på ett säkerhetskonsultföretag: kemiska riskbedömningar</h3><p><strong>Före:</strong> ”Det tar nog minst 30 minuter för mig eftersom jag vill dubbelkolla allt.”</p><p><strong>Med Quickler:</strong> vårt eget tidtagna test av samma sorts bedömning tog 2 minuter och 24 sekunder praktiskt arbete; Quickler skriver ihop det i bakgrunden. Hennes egna tider kommer när hon använder det på riktigt.</p></div>"
 }

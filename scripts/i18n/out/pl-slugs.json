@@ -11,7 +11,7 @@
  "telegram": "takze-telegram",
  "about": "o-quickler",
  "feature-client-accounts": "konta-klientow-dla-partnerow-i-resellerow",
- "feature-coshh-from-safety-data-sheet": "zapis-coshh-z-karty-charakterystyki",
+ "feature-coshh-from-safety-data-sheet": "ocena-ryzyka-chemicznego-z-karty-charakterystyki",
  "feature-downloads": "pobieranie-zapisow-jako-pdf-word-excel-i-csv",
  "feature-edit-the-record-page": "edycja-zapisu-inspekcji-w-wierszu-zdjecia-w-tekscie",
  "feature-fault-and-to-do-list": "usterki-i-lista-do-zrobienia-z-zapisu-inspekcji",

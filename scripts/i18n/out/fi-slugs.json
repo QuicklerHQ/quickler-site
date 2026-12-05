@@ -11,7 +11,7 @@
  "telegram": "myos-telegram",
  "about": "tietoa-quicklerista",
  "feature-client-accounts": "asiakastilit-kumppaneille-ja-jalleenmyyjille",
- "feature-coshh-from-safety-data-sheet": "coshh-kirjaus-kayttoturvallisuustiedotteesta",
+ "feature-coshh-from-safety-data-sheet": "kemiallisen-riskin-arviointi-kayttoturvallisuustiedotteesta",
  "feature-downloads": "lataa-kirjaukset-pdf-word-excel-csv",
  "feature-edit-the-record-page": "muokkaa-tarkastuskirjausta-rivilla-kuvat-sanojen-sisalla",
  "feature-fault-and-to-do-list": "puutteet-ja-tehtavalista-tarkastuskirjauksesta",

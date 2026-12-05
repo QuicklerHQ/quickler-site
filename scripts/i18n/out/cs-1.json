@@ -31,7 +31,7 @@
  "922b4d23": "Pošlete Word, PDF, Excel nebo fotku papírového formuláře. Quickler z něj napíše otázky.",
  "b7152342": "Velikost",
  "94f271d4": "Tak velké, jak potřebujete",
- "b4c2922d": "Krátká kontrola nebo dlouhé posouzení. Quickler zvládne obojí. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH z bezpečnostního listu</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Bodování a stupně</a>.",
+ "b4c2922d": "Krátká kontrola nebo dlouhé posouzení. Quickler zvládne obojí. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Posouzení chemických rizik z bezpečnostního listu</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Bodování a stupně</a>.",
  "7ce48995": "Vaše slova",
  "ab042029": "Věty, které píšete pořád",
  "838d4282": "Pošlete odstavce, které používáte opakovaně. Objeví se jen tehdy, když si je obchůzka vyžádá. <a href=\"/pages/feature-learns-from-your-edits.html\">Jak se Quickler učí z vašich úprav</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Připomínky",
  "b0469240": "Kdo neodpověděl, dostane připomínku. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Jak fungují plány, Odeslat teď a připomínky</a>.",
  "cef76bdd": "Několik Checků za sebou",
- "28c4f942": "Dokončili jste jeden? Pošlete „new COSHH“ nebo název jakéhokoli Checku a začne další. Každý dostane svůj vlastní Záznam a zprávy se vracejí v pořadí, v jakém jste je dělali.",
+ "28c4f942": "Dokončili jste jeden? Pošlete „nové chemické posouzení“ nebo název jakéhokoli Checku a začne další. Každý dostane svůj vlastní Záznam a zprávy se vracejí v pořadí, v jakém jste je dělali.",
  "8c4e0e44": "Celý tým, jeden Check",
  "7dfcb460": "Více lidí může dělat stejný Check současně, každý se svým vlastním Záznamem. Vy určujete, kdo dělá který Check a kdy. <a href=\"/pages/feature-client-accounts.html\">Staráte se o jiné firmy? Klientské účty</a>.",
  "ca103246": "Také v ceně",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Před</th><th>S Quicklerem</th></tr></thead><tbody><tr><td><strong>V terénu</strong></td><td>Psací podložka, poznámky, telefon plný fotek</td><td>Mluvíte do WhatsAppu při obchůzce</td></tr><tr><td><strong>Fotky</strong></td><td>Třídí se později, jedna po druhé</td><td>Drží se u odpovědi, ke které patří</td></tr><tr><td><strong>Sepisování</strong></td><td>1 až 2 hodiny u stolu (jeden zákazník, naměřeno)</td><td>12 až 22 minut na kontrolu a odeslání</td></tr><tr><td><strong>Zpráva</strong></td><td>Pokaždé znovu sestavená ve Wordu</td><td>Vrací se ve vašem vlastním uspořádání</td></tr><tr><td><strong>Závady</strong></td><td>Opisované do samostatného seznamu akcí</td><td>Každá Závada se stane úkolem na Seznamu úkolů</td></tr><tr><td><strong>Tým</strong></td><td>Nová aplikace k naučení, často přeskočená</td><td>WhatsApp, který už používají</td></tr></tbody></table></div>",
  "cc6d2e31": "Vedle sebe.",
  "bce12845": "Jejich slovy.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Jejich slovy.</h2><h3>Graeme Clark, Ethos Safety: bezpečnostní inspekce staveb</h3><p><strong>Před:</strong> 1 až 2 hodiny sepisování po každé návštěvě terénu.</p><p><strong>S Quicklerem:</strong> 12 až 22 minut, minulý měsíc v průměru 14 minut. Jeho slovy: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Přečtěte si Graemův příběh\">„Je to tak snadné.“</a></p><h3>Kolegyně z poradenské firmy pro bezpečnost: posouzení COSHH</h3><p><strong>Před:</strong> „Zabere mi to nejméně 30 minut, protože všechno ráda dvakrát kontroluji.“</p><p><strong>S Quicklerem:</strong> náš vlastní měřený test stejného druhu posouzení zabral 2 minuty 24 sekund vlastní práce, zbytek Quickler sepíše na pozadí. Její vlastní časy přijdou, až ho začne používat doopravdy.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Jejich slovy.</h2><h3>Graeme Clark, Ethos Safety: bezpečnostní inspekce staveb</h3><p><strong>Před:</strong> 1 až 2 hodiny sepisování po každé návštěvě terénu.</p><p><strong>S Quicklerem:</strong> 12 až 22 minut, minulý měsíc v průměru 14 minut. Jeho slovy: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Přečtěte si Graemův příběh\">„Je to tak snadné.“</a></p><h3>Kolegyně z poradenské firmy pro bezpečnost: posouzení chemických rizik</h3><p><strong>Před:</strong> „Zabere mi to nejméně 30 minut, protože všechno ráda dvakrát kontroluji.“</p><p><strong>S Quicklerem:</strong> náš vlastní měřený test stejného druhu posouzení zabral 2 minuty 24 sekund vlastní práce, zbytek Quickler sepíše na pozadí. Její vlastní časy přijdou, až ho začne používat doopravdy.</p></div>"
 }

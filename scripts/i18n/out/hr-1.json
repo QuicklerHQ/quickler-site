@@ -31,7 +31,7 @@
  "922b4d23": "Pošaljite Word, PDF, Excel ili fotografiju papirnatog obrasca. Quickler iz njega napiše pitanja.",
  "b7152342": "Veličina",
  "94f271d4": "Velik koliko vam treba",
- "b4c2922d": "Kratki Check ili duga procjena. Quickler se nosi s oboje. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">COSHH iz sigurnosno-tehničkog lista</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Bodovanje i ocjene</a>.",
+ "b4c2922d": "Kratki Check ili duga procjena. Quickler se nosi s oboje. <a href=\"/pages/feature-coshh-from-safety-data-sheet.html\">Procjena kemijskog rizika iz sigurnosno-tehničkog lista</a>. <a href=\"/pages/feature-scoring-and-grades.html\">Bodovanje i ocjene</a>.",
  "7ce48995": "Vaše riječi",
  "ab042029": "Rečenice koje uvijek pišete",
  "838d4282": "Pošaljite odlomke koje ponovno koristite. Pojavljuju se samo kad ih obilazak zahtijeva. <a href=\"/pages/feature-learns-from-your-edits.html\">Kako Quickler uči iz vaših izmjena</a>.",
@@ -71,7 +71,7 @@
  "ae8c3939": "Podsjetnici",
  "b0469240": "Svatko tko nije odgovorio dobiva podsjetnik. <a href=\"/pages/feature-schedules-send-now-chasing.html\">Kako rade rasporedi, Pošalji sada i podsjetnici</a>.",
  "cef76bdd": "Više Checkova zaredom",
- "28c4f942": "Završili ste jedan? Pošaljite „new COSHH“ ili naziv bilo kojeg Checka i počinje sljedeći. Svaka dobiva vlastiti Zapisnik, a izvješća se vraćaju redoslijedom kojim ste ih radili.",
+ "28c4f942": "Završili ste jedan? Pošaljite „nova kemijska procjena“ ili naziv bilo kojeg Checka i počinje sljedeći. Svaka dobiva vlastiti Zapisnik, a izvješća se vraćaju redoslijedom kojim ste ih radili.",
  "8c4e0e44": "Cijeli tim, jedan Check",
  "7dfcb460": "Više osoba može istodobno raditi isti Check, svaka sa svojim Zapisnikom. Vi birate tko radi koji Check i kada. <a href=\"/pages/feature-client-accounts.html\">Vodite druge tvrtke? Računi klijenata</a>.",
  "ca103246": "Također uključeno",
@@ -273,5 +273,5 @@
  "c2411d6b": "<div class=\"story-article-body\"><table><thead><tr><th></th><th>Prije</th><th>S Quicklerom</th></tr></thead><tbody><tr><td><strong>Na terenu</strong></td><td>Podloga za pisanje, bilješke, telefon pun fotografija</td><td>Govorite u WhatsApp dok hodate</td></tr><tr><td><strong>Fotografije</strong></td><td>Razvrstavaju se kasnije, jedna po jedna</td><td>Ostaju uz odgovor kojem pripadaju</td></tr><tr><td><strong>Pisanje izvješća</strong></td><td>1 do 2 sata za stolom (jedan klijent, izmjereno)</td><td>12 do 22 minute za provjeru i slanje</td></tr><tr><td><strong>Izvješće</strong></td><td>Svaki put iznova složeno u Wordu</td><td>Vraća se u vašem vlastitom izgledu</td></tr><tr><td><strong>Nedostaci</strong></td><td>Prepisuju se u zaseban popis radnji</td><td>Svaki Nedostatak postaje zadatak na Popisu zadataka</td></tr><tr><td><strong>Tim</strong></td><td>Nova aplikacija za učenje, često preskočena</td><td>WhatsApp koji već koriste</td></tr></tbody></table></div>",
  "cc6d2e31": "Jedno uz drugo.",
  "bce12845": "Njihove riječi.",
- "b2a208dc": "<div class=\"story-article-body\"><h2>Njihove riječi.</h2><h3>Graeme Clark, Ethos Safety: sigurnosni pregledi objekata</h3><p><strong>Prije:</strong> 1 do 2 sata pisanja nakon svakog obilaska objekta.</p><p><strong>S Quicklerom:</strong> 12 do 22 minute, prošli mjesec u prosjeku 14 minuta. Njegovim riječima: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Pročitajte Graemeovu priču\">„Tako je jednostavno.“</a></p><h3>Kolegica u savjetodavnoj tvrtki za sigurnost: COSHH procjene</h3><p><strong>Prije:</strong> „Vjerojatno mi treba barem 30 minuta jer volim sve dvaput provjeriti.“</p><p><strong>S Quicklerom:</strong> naš vlastiti mjereni test iste vrste procjene trajao je 2 minute i 24 sekunde praktičnog rada; Quickler ga piše u pozadini. Njezina vlastita vremena stižu kad ga počne koristiti u stvarnosti.</p></div>"
+ "b2a208dc": "<div class=\"story-article-body\"><h2>Njihove riječi.</h2><h3>Graeme Clark, Ethos Safety: sigurnosni pregledi objekata</h3><p><strong>Prije:</strong> 1 do 2 sata pisanja nakon svakog obilaska objekta.</p><p><strong>S Quicklerom:</strong> 12 do 22 minute, prošli mjesec u prosjeku 14 minuta. Njegovim riječima: <a class=\"graeme-link\" href=\"/graeme/\" title=\"Pročitajte Graemeovu priču\">„Tako je jednostavno.“</a></p><h3>Kolegica u savjetodavnoj tvrtki za sigurnost: procjene kemijskog rizika</h3><p><strong>Prije:</strong> „Vjerojatno mi treba barem 30 minuta jer volim sve dvaput provjeriti.“</p><p><strong>S Quicklerom:</strong> naš vlastiti mjereni test iste vrste procjene trajao je 2 minute i 24 sekunde praktičnog rada; Quickler ga piše u pozadini. Njezina vlastita vremena stižu kad ga počne koristiti u stvarnosti.</p></div>"
 }
