@@ -419,8 +419,8 @@ on, ja käymme ne läpi.
 
 91
 00:05:44.640 --> 00:05:49.830
-Ensimmäinen on kyllä-ei, kysymys, joka
-arvioidaan vastauksella kyllä tai ei.
+Ensimmäinen on kyllä/ei-kysymys,
+jonka vastaus arvioidaan kyllä tai ei.
 
 92
 00:05:50.400 --> 00:05:52.870
@@ -731,11 +731,12 @@ kunnes Checkissä on kysymyksiä.
 
 157
 00:10:25.720 --> 00:10:30.440
-”Question sources” näyttää, mistä kysymyksesi tulivat, kuten PDF:stä tai lataamasi
+”Question sources” näyttää kysymysten
+lähteen, kuten PDF:n tai lataamasi
 
 158
 00:10:30.440 --> 00:10:31.240
-asiakirjasta.
+asiakirjan.
 
 159
 00:10:31.320 --> 00:10:36.980
