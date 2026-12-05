@@ -1,0 +1,371 @@
+{
+ "slug": "brandveiligheid-checklist",
+ "name": "Brandveiligheid bedrijfspand",
+ "language": "nl",
+ "country": "NL",
+ "kind": "check",
+ "law": {
+  "name": "Besluit bouwwerken leefomgeving (Bbl), hoofdstuk 6; Arbobesluit artikel 3.6 tot en met 3.9; Arbowet artikel 15 (BHV)",
+  "sources": [
+   "https://wetten.overheid.nl/BWBR0041297/2026-09-24",
+   "https://wetten.overheid.nl/BWBR0008498/2026-08-01",
+   "https://wetten.overheid.nl/BWBR0010346/2026-07-01",
+   "https://iplo.nl/regelgeving/regels-voor-activiteiten/gebruiken-bouwwerk/gebruiksmelding-bbl/",
+   "https://iplo.nl/regelgeving/regels-voor-activiteiten/gebruiken-bouwwerk/specifieke-zorgplicht-brandveilig-gebruik/",
+   "https://iplo.nl/regelgeving/regels-voor-activiteiten/gebruiken-bouwwerk/rijksregels/brandveiligheidsinstallaties/",
+   "https://ondernemersplein.overheid.nl/wetten-en-regels/regels-brandveilig-gebruik-gebouw/",
+   "https://www.arboportaal.nl/onderwerpen/bedrijfshulpverlening"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Pand en gebruiksmelding",
+   "questions": [
+    {
+     "label": "Wat is de gebruiksfunctie van het pand?",
+     "type": "choice",
+     "options": [
+      "Kantoor",
+      "Industrie (bijvoorbeeld werkplaats of opslag)",
+      "Winkel",
+      "Bijeenkomst (bijvoorbeeld horeca of kantine)",
+      "Bijeenkomst voor kinderen jonger dan 12 jaar (bijvoorbeeld kinderopvang)",
+      "Onderwijs",
+      "Gezondheidszorg met bedgebied",
+      "Andere gezondheidszorg",
+      "Woonfunctie voor zorg",
+      "Kamergewijze verhuur",
+      "Logies",
+      "Sport",
+      "Overig"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hoeveel personen zijn er maximaal tegelijk in het gebouw?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de gebruiksmelding gedaan?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn verbouwingen na de melding minstens 4 weken vooraf aan de gemeente doorgegeven?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Worden de maatwerkvoorschriften van de gemeente nageleefd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er een actuele plattegrond met vluchtroutes, nooduitgangen en blusmiddelen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van de plattegrond",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Vluchtroutes en deuren",
+   "questions": [
+    {
+     "label": "Zijn de vluchtroutes vrij van obstakels?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Gaan de deuren op vluchtroutes, terwijl er mensen binnen zijn, zonder sleutel direct open?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Kunnen zelfsluitende deuren vrij dichtvallen, zonder wig of haak?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn vluchtroutes en nooduitgangen aangegeven met vluchtrouteborden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Werkt de noodverlichting?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de gangpaden tussen schappen, stands en kramen in de publieksruimte minstens 1,1 m breed?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van een vluchtroute of nooduitgang",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Brandgevaar en inrichting",
+   "questions": [
+    {
+     "label": "Is de opslag van brandgevaarlijke goederen en stoffen veilig?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hangt bij de opslag van brandgevaarlijke stoffen een bord met rookverbod?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de aankleding brandveilig (decoratie, gordijnen, textiel aan het plafond)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het pand vrij bereikbaar voor de brandweer?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de cv-ketel of stookinstallatie onderhouden door een gecertificeerd bedrijf?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Brandmelding en alarm",
+   "questions": [
+    {
+     "label": "Welke brandmelding is er?",
+     "type": "choice",
+     "options": [
+      "Geen",
+      "Alleen rookmelders",
+      "Brandmeldinstallatie",
+      "Rookmelders en brandmeldinstallatie"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Werken de rookmelders bij een test?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Heeft de brandmeldinstallatie een geldig inspectiecertificaat?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het brandmeldpaneel vrij van storingen en uitschakelingen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Heeft de ontruimingsalarminstallatie een geldig inspectiecertificaat?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Heeft de sprinkler of andere automatische blusinstallatie een geldig inspectiecertificaat?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Heeft de rookbeheersingsinstallatie een geldig inspectiecertificaat?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Blusmiddelen",
+   "questions": [
+    {
+     "label": "Zijn er genoeg blusmiddelen die passen bij de risico's?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de blusmiddelen gemakkelijk bereikbaar?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de blusmiddelen aangegeven met een pictogram?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de blustoestellen in de afgelopen 2 jaar onderhouden en gecontroleerd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van een blustoestel met de onderhoudssticker",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de brandslanghaspels in de afgelopen 2 jaar onderhouden en gecontroleerd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de droge blusleiding in de afgelopen 5 jaar getest volgens NEN 1594?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "BHV en ontruiming",
+   "questions": [
+    {
+     "label": "Is er minstens één bhv'er aangewezen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hoeveel bhv'ers zijn aangewezen?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er tijdens alle werktijden een bhv'er aanwezig?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hebben alle bhv'ers het afgelopen jaar een herhalingscursus gevolgd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er een ontruimingsplan?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn er genoeg mensen aangewezen om bij brand snel te ontruimen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er in de afgelopen 12 maanden een ontruimingsoefening gehouden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "RI&E en opvolging",
+   "questions": [
+    {
+     "label": "Staat brandgevaar in de RI&E?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn eerdere bevindingen van brandweer, gemeente of Arbeidsinspectie opgevolgd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

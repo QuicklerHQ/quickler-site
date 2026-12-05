@@ -1,0 +1,343 @@
+{
+ "slug": "register-gevaarlijke-stoffen",
+ "name": "Register gevaarlijke stoffen",
+ "language": "nl",
+ "country": "NL",
+ "kind": "check",
+ "law": {
+  "name": "Arbowet en Arbobesluit hoofdstuk 4 (werken met gevaarlijke stoffen), inventarisatie en beoordeling als onderdeel van de RI&E",
+  "sources": [
+   "https://www.arboportaal.nl/onderwerpen/gevaarlijke-stoffen",
+   "https://www.nlarbeidsinspectie.nl/onderwerpen/toelichting-zelfinspectie-werken-met-gevaarlijke-stoffen/inventariseren",
+   "https://www.nlarbeidsinspectie.nl/onderwerpen/toelichting-zelfinspectie-werken-met-gevaarlijke-stoffen/beoordelen",
+   "https://www.nlarbeidsinspectie.nl/onderwerpen/toelichting-zelfinspectie-werken-met-gevaarlijke-stoffen/maatregelen",
+   "https://www.nlarbeidsinspectie.nl/onderwerpen/toelichting-zelfinspectie-werken-met-gevaarlijke-stoffen/borging",
+   "https://ondernemersplein.overheid.nl/wetten-en-regels/werken-met-gevaarlijke-stoffen/",
+   "https://wetten.overheid.nl/BWBR0008498/2026-08-01#Hoofdstuk4",
+   "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:02006R1907-20250623"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Locatie",
+   "questions": [
+    {
+     "label": "Welke locatie of ruimte loopt u nu langs?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Het overzicht (register)",
+   "questions": [
+    {
+     "label": "Is er een overzicht van de gevaarlijke stoffen op deze locatie?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het overzicht bij de RI&E gevoegd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staat elk product dat u hier in de kast, het magazijn of de bus ziet op het overzicht?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staan ook stoffen op het overzicht die bij het werk vrijkomen, zoals lasrook, houtstof of uitlaatgas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het overzicht bijgewerkt na het laatste nieuwe of vervangen product?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van een pagina van het overzicht",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Langs de kast",
+   "questions": [
+    {
+     "label": "Heeft elke verpakking een leesbaar etiket met de naam, de gevarenpictogrammen en de gevarenzinnen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hebben flessen en spuitflacons waarin een product is overgeschonken ook zo'n etiket?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is van elk product een veiligheidsinformatieblad (VIB) aanwezig?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staat bij elk product op het overzicht een verwijzing naar het VIB?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de VIB's in het Nederlands?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Weten de medewerkers waar ze de VIB's kunnen vinden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van het etiket van een product",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staan stoffen die niet samen mogen, gescheiden opgeslagen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staan er op de werkplek niet meer gevaarlijke stoffen dan nodig?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wordt er niet gegeten, gedronken of gerookt waar gevaarlijke stoffen staan?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van de opslagplek",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "De beoordeling",
+   "questions": [
+    {
+     "label": "Is per stof beoordeeld hoe sterk, hoe lang en op welke manier medewerkers worden blootgesteld?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de blootstelling vergeleken met de grenswaarde?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Heeft u een eigen grenswaarde vastgesteld voor stoffen zonder wettelijke grenswaarde?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is meegewogen wat stoffen samen doen, als medewerkers met meer dan één stof werken?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke methode is gebruikt om de blootstelling vast te stellen?",
+     "type": "choice",
+     "options": [
+      "Model (rekentool)",
+      "Metingen",
+      "Andere methode",
+      "Nog niet beoordeeld"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de beoordeling gedaan of gecontroleerd door een arbeidshygiënist of een gelijkwaardige deskundige?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Maatregelen",
+   "questions": [
+    {
+     "label": "Is eerst gekeken of een gevaarlijk product vervangen kan worden door een minder gevaarlijk?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn maatregelen bij de bron genomen, zoals afzuiging of een gesloten systeem, voordat persoonlijke bescherming wordt ingezet?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Liggen geschikte handschoenen en oogbescherming klaar bij producten die huid of ogen kunnen beschadigen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er een oogspoelvoorziening binnen bereik?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is vastgelegd wat medewerkers doen als er iets misgaat, zoals lekkage, morsen of brand?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Kennen de bhv'ers de stoffen en wat ze bij een ongeval moeten doen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Kankerverwekkende stoffen en zwangerschap",
+   "questions": [
+    {
+     "label": "Is nagegaan of er kankerverwekkende, mutagene of reprotoxische stoffen (CMR, H340, H350, H360) aanwezig zijn?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is voor elke CMR-stof vastgelegd waarom die nodig is en vervangen technisch niet kan?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er een lijst van werknemers die aan CMR-stoffen kunnen worden blootgesteld?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Krijgen deze werknemers minstens één keer per jaar voorlichting of instructie?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is geregeld dat zwangere medewerkers en medewerkers die borstvoeding geven geen werk doen waarbij ze aan lood of andere voor hen verboden stoffen kunnen worden blootgesteld?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Uitleg en controle",
+   "questions": [
+    {
+     "label": "Hebben alle medewerkers die met de stoffen werken uitleg gekregen over de gevaren en de maatregelen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Krijgt wie nieuw begint, ook een uitzendkracht, die uitleg voordat hij met de stoffen werkt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Krijgen medewerkers die voor het eerst met gevaarlijke stoffen gaan werken een arbeidsgezondheidskundig onderzoek aangeboden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de veiligheidssituatie het afgelopen jaar gecontroleerd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wat moet er na deze ronde nog gebeuren, en wie doet het?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

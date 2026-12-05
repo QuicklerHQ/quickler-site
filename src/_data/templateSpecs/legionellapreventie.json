@@ -1,0 +1,300 @@
+{
+ "slug": "legionellapreventie",
+ "name": "Legionellapreventie",
+ "language": "nl",
+ "country": "NL",
+ "kind": "check",
+ "law": {
+  "name": "Drinkwaterbesluit, hoofdstuk 4 (artikel 35 tot en met 44), Regeling legionellapreventie in drinkwater en warm tapwater, en Arbobesluit artikel 4.85 en 4.87b",
+  "sources": [
+   "https://wetten.overheid.nl/jci1.3:c:BWBR0030111&hoofdstuk=4",
+   "https://wetten.overheid.nl/jci1.3:c:BWBR0030166",
+   "https://wetten.overheid.nl/jci1.3:c:BWBR0008498&artikel=4.87b",
+   "https://www.ilent.nl/onderwerpen/drinkwater/legionella/toezicht-legionella",
+   "https://www.ilent.nl/documenten/drinkwater/legionella/informatieblad/legionella-uw-zorg",
+   "https://ondernemersplein.overheid.nl/legionella-voorkomen/",
+   "https://www.rivm.nl/legionella/legionella-preventie/legionellapreventie-bij-openbare-drinkwaterinstallaties/onderscheid-prioritaire-locaties-en-niet-prioritarie-locaties",
+   "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsomstandigheden/wat-moet-ik-als-werkgever-doen-om-legionella-te-voorkomen"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Locatie",
+   "questions": [
+    {
+     "label": "Wat is de naam van de locatie?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wat voor locatie is het?",
+     "type": "choice",
+     "options": [
+      "Ziekenhuis of zelfstandig behandelcentrum met nachtverblijf",
+      "Verpleeghuis, verzorgingshuis of andere aangewezen zorginstelling",
+      "Hotel, pension of bed and breakfast",
+      "Camping of jachthaven",
+      "Sauna of badinrichting",
+      "Asielzoekerscentrum of gevangenis",
+      "Truckstop of tankstation met openbare douches",
+      "Een andere locatie, zoals school, kinderopvang, sportzaal of kantoor"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is vastgesteld of de locatie onder artikel 35 van het Drinkwaterbesluit valt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Risicoanalyse en beheersplan",
+   "questions": [
+    {
+     "label": "Ligt de legionella-risicoanalyse op de locatie ter inzage?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de risicoanalyse gemaakt door een bedrijf met een BRL 6010-certificaat?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de risicoanalyse opnieuw gedaan binnen drie maanden na de laatste relevante wijziging van de installatie of het gebruik?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Ligt het legionellabeheersplan op de locatie ter inzage?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staat in het beheersplan wie welke maatregel uitvoert en hoe vaak?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Beschrijft het plan hoe verbranding wordt voorkomen bij bewoners die de watertemperatuur niet zelf veilig kunnen instellen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Weten de medewerkers van de technische dienst welke taken uit het beheersplan zij uitvoeren?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Maatregelen en logboek",
+   "questions": [
+    {
+     "label": "Zijn de maatregelen en controles van deze week in het logboek gezet?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn tappunten die langer dan een week niet zijn gebruikt deze week gespoeld?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is gespoeld tot 10 seconden nadat de temperatuur stabiel was?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Haalt het warme water de temperatuur die in het beheersplan staat?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Blijft het koude water op de gemeten tappunten onder 25 °C?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de installatie vrij van dode leidingen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van de laatste logboekpagina",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Bemonstering",
+   "questions": [
+    {
+     "label": "Is het water in de afgelopen zes maanden bemonsterd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de monsters genomen door een geaccrediteerd laboratorium of een geaccrediteerde monsternemer?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is op genoeg meetpunten bemonsterd voor het aantal tappunten?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wat was de hoogste uitslag van de laatste ronde (in kve/l)?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Lagen alle uitslagen onder 100 kve/l?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van de laboratoriumuitslag",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Overschrijding en melding",
+   "questions": [
+    {
+     "label": "Is na een uitslag van 100 kve/l of meer de oorzaak onderzocht?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn na die uitslag maatregelen genomen om herhaling te voorkomen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is een uitslag van meer dan 1000 kve/l direct aan de ILT gemeld?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn na die uitslag maatregelen genomen om gebruikers te beschermen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is na de maatregelen opnieuw bemonsterd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het in werking stellen van koper-zilverionisatie, anodische oxidatie of chloordioxide gemeld bij de ILT?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Ligt bij elektrochemisch of chemisch beheer de schriftelijke motivering van het BRL 6010-bedrijf in het dossier?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Werknemers en opvolging",
+   "questions": [
+    {
+     "label": "Is in de RI&E beoordeeld of werknemers aan legionella kunnen worden blootgesteld?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Bevat het water in luchtbevochtigers en andere installaties die nevel maken minder dan 100 kve/l?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is voor de risico's van werknemers advies gevraagd aan een arbodienst of andere deskundige?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de punten uit de laatste controle van het drinkwaterbedrijf of de ILT opgelost?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

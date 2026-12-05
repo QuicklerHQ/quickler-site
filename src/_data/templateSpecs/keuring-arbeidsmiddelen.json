@@ -1,0 +1,375 @@
+{
+ "slug": "keuring-arbeidsmiddelen",
+ "name": "Keuring arbeidsmiddelen",
+ "language": "nl",
+ "country": "NL",
+ "kind": "check",
+ "law": {
+  "name": "Arbeidsomstandighedenbesluit (Arbobesluit), hoofdstuk 7",
+  "sources": [
+   "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0008498/2026-08-01_0/xml/BWBR0008498_2026-08-01_0.xml",
+   "https://www.arboportaal.nl/onderwerpen/arbeidsmiddelen",
+   "https://www.arboportaal.nl/onderwerpen/veiligheid-op-het-werk/arbeidsmiddelen/keuring-van-arbeidsmiddelen",
+   "https://www.arboportaal.nl/onderwerpen/arbeidsmiddelen/onderhoud-van-arbeidsmiddelen",
+   "https://arboportaal.nl/onderwerpen/werken-op-hoogte/wat-zegt-de-wet-over-werken-op-hoogte",
+   "https://ondernemersplein.overheid.nl/wetten-en-regels/arbeidsmiddelen-keuren-en-machineveiligheid/"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Het middel",
+   "questions": [
+    {
+     "label": "Welk arbeidsmiddel is het (omschrijving, merk en type)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welk nummer staat op het middel (eigen nummer of serienummer)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van het middel met het typeplaatje",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Waar staat het middel of waar wordt het gebruikt?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het middel eigen, gehuurd of geleend?",
+     "type": "choice",
+     "options": [
+      "Eigen",
+      "Gehuurd",
+      "Geleend"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Tot welke soort hoort het middel?",
+     "type": "choice",
+     "options": [
+      "Ladder of trap",
+      "Steiger",
+      "Hijs- of hefwerktuig",
+      "Hijs- of hefgereedschap",
+      "Hoogwerker",
+      "Heftruck",
+      "Elektrisch gereedschap",
+      "Ander arbeidsmiddel"
+     ],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Welke keuring geldt",
+   "questions": [
+    {
+     "label": "Hangt de veiligheid van het middel af van hoe het is geïnstalleerd of opgesteld?",
+     "type": "choice",
+     "options": [
+      "Ja",
+      "Nee"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het middel na installatie en vóór het eerste gebruik gekeurd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het middel na elke verplaatsing of nieuwe montage opnieuw gekeurd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Kan het middel door gebruik of invloeden van buiten verslechteren, zodat gevaar ontstaat?",
+     "type": "choice",
+     "options": [
+      "Ja",
+      "Nee"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke keuringstermijn geldt voor dit middel?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is vastgelegd waarom voor die termijn is gekozen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het middel gekeurd door een aangewezen instelling?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er sinds de laatste keuring een uitzonderlijke gebeurtenis geweest?",
+     "type": "choice",
+     "options": [
+      "Nee",
+      "Ongeval met het middel",
+      "Verandering aan het middel",
+      "Natuurverschijnsel",
+      "Langdurig niet gebruikt"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het middel na die gebeurtenis opnieuw gekeurd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "De laatste keuring",
+   "questions": [
+    {
+     "label": "Op welke datum was de laatste keuring?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Op welke datum is de volgende keuring?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de laatste keuring binnen de gekozen termijn gedaan?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wie heeft het middel gekeurd (naam en bedrijf)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is vastgelegd waarom de keurder deskundig is?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wat was het oordeel van de keurder?",
+     "type": "choice",
+     "options": [
+      "Goedgekeurd",
+      "Goedgekeurd met opmerkingen",
+      "Afgekeurd"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke gebreken zijn gevonden?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn alle gebreken hersteld?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Bewijs",
+   "questions": [
+    {
+     "label": "Ligt het schriftelijke bewijs van de keuring op de arbeidsplaats?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "In welke vorm is het bewijs bewaard?",
+     "type": "choice",
+     "options": [
+      "Papier",
+      "Digitaal",
+      "Sticker op het middel",
+      "Meer dan één vorm"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van het keuringsbewijs of de keuringssticker",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Onderhoud en gebruik",
+   "questions": [
+    {
+     "label": "Wordt het onderhoudsboek van het middel bijgehouden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Gebeuren onderhoud en reiniging alleen als het middel uit staat en spanningsloos of drukloos is?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wordt het middel alleen gebruikt door werknemers die ermee belast zijn?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staat de maximale last leesbaar op het middel?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is een afgekeurd middel buiten gebruik gesteld?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Ladders en trappen",
+   "questions": [
+    {
+     "label": "Wordt de ladder of trap als werkplek alleen gebruikt voor kort werk met weinig risico?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staat de ladder op een stabiele, stevige ondergrond?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is wegglijden van de voet tegengegaan, met antislip of vastzetten?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Steekt een toegangsladder minstens 1 meter boven het opstapniveau uit?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Steigers",
+   "questions": [
+    {
+     "label": "Is de steiger vóór ingebruikname door een deskundige gecontroleerd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de steiger opnieuw gecontroleerd na elke gebeurtenis die de veiligheid kan aantasten, zoals een wijziging, stilstand of zwaar weer?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is een verrijdbare steiger beveiligd tegen ongewild verplaatsen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Hijs- en hefgereedschap",
+   "questions": [
+    {
+     "label": "Is het hijs- en hefgereedschap in de afgelopen 12 maanden door een deskundige onderzocht?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Ligt het bewijs van dat onderzoek op de arbeidsplaats?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

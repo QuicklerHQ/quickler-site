@@ -1,0 +1,271 @@
+{
+ "slug": "stoffenbeoordeling-veiligheidsinformatieblad",
+ "name": "Stoffenbeoordeling met VIB",
+ "language": "nl",
+ "country": "NL",
+ "kind": "check",
+ "law": {
+  "name": "REACH (Verordening (EG) nr. 1907/2006, artikel 31 en bijlage II) en Arbobesluit hoofdstuk 4 (gevaarlijke stoffen)",
+  "sources": [
+   "https://www.arboportaal.nl/externe-bronnen/overige-nuttige-links/veiligheidsinformatieblad-vib",
+   "https://www.arboportaal.nl/onderwerpen/gevaarlijke-stoffen",
+   "https://www.nlarbeidsinspectie.nl/onderwerpen/toelichting-zelfinspectie-werken-met-gevaarlijke-stoffen/inventariseren",
+   "https://www.nlarbeidsinspectie.nl/onderwerpen/toelichting-zelfinspectie-werken-met-gevaarlijke-stoffen/beoordelen",
+   "https://ondernemersplein.overheid.nl/wetten-en-regels/werken-met-gevaarlijke-stoffen/",
+   "https://www.rijksoverheid.nl/documenten/vraag-en-antwoord/arbeidsomstandigheden/wanneer-mag-ik-werken-met-gevaarlijke-stoffen",
+   "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:02006R1907-20250623",
+   "https://wetten.overheid.nl/BWBR0008498/2026-08-01#Hoofdstuk4",
+   "https://www.inspectie-checklist.nl/checklist/vib-check"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Het product",
+   "questions": [
+    {
+     "label": "Welk product beoordeelt u?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wie is de leverancier?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van het etiket",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Het VIB zelf",
+   "questions": [
+    {
+     "label": "Is er een VIB voor dit product?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is een ontbrekend VIB bij de leverancier opgevraagd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staat er een datum op het VIB?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is dit de meest recente versie?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het VIB in het Nederlands?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Heeft het VIB alle 16 rubrieken?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het VIB gecontroleerd met de VIB-check van de Arbeidsinspectie?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van de eerste pagina van het VIB",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Van het VIB naar het register",
+   "questions": [
+    {
+     "label": "Zijn de gevaren uit rubriek 2 (pictogrammen en H-zinnen) in het register overgenomen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de bestanddelen uit rubriek 3 met hun percentages in het register genoteerd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is bij percentages die samen minder dan 100 zijn, de rest bij de leverancier opgevraagd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staat in het register een verwijzing naar dit VIB?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de grenswaarden uit rubriek 8 gecontroleerd tegen de Nederlandse grenswaarden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is nagegaan of het product een CMR-stof bevat (H340, H350, H360)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is nagegaan of het product een stof bevat die allergie kan veroorzaken (H317, H334)?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hebben de gebruikers de verplichte opleiding gehad, minder dan vijf jaar geleden, als het product meer dan 0,1 procent diisocyanaten bevat?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Blootstelling en maatregelen",
+   "questions": [
+    {
+     "label": "Is de blootstelling bij uw eigen taken beoordeeld: hoe sterk, hoe lang, via lucht, huid of ogen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Komt uw situatie op alle punten overeen met het blootstellingsscenario dat u gebruikt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke methode is gebruikt om de blootstelling vast te stellen?",
+     "type": "choice",
+     "options": [
+      "Model (rekentool)",
+      "Metingen",
+      "Andere methode",
+      "Nog niet beoordeeld"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is vervanging door een minder gevaarlijk product overwogen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn eerst maatregelen bij de bron genomen, voordat persoonlijke bescherming wordt ingezet?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Liggen de beschermingsmiddelen uit rubriek 8 klaar op de werkplek?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de eerstehulpmiddelen uit rubriek 4, zoals een oogspoeling, binnen bereik?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Medewerkers en bijhouden",
+   "questions": [
+    {
+     "label": "Zijn de medewerkers die dit product gebruiken op de hoogte van wat in het VIB staat?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Weten de bhv'ers wat er in rubriek 4 tot en met 6 staat: eerste hulp, brand en lekkage?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Stuurt de leverancier nieuwe versies van het VIB vanzelf toe?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is dit product het afgelopen jaar opnieuw bekeken?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wat moet er voor dit product nog gebeuren, en wie doet het?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

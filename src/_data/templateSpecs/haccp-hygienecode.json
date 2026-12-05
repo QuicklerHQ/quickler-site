@@ -1,0 +1,348 @@
+{
+ "slug": "haccp-hygienecode",
+ "name": "HACCP en hygiënecode",
+ "language": "nl",
+ "country": "NL",
+ "kind": "check",
+ "law": {
+  "name": "Verordening (EG) nr. 852/2004 (artikel 4 en 5, bijlage II), Warenwetbesluit hygiëne van levensmiddelen, Warenwetbesluit Bereiding en behandeling van levensmiddelen (artikel 15) en Warenwetregeling Allergeneninformatie niet-voorverpakte levensmiddelen",
+  "sources": [
+   "https://eur-lex.europa.eu/legal-content/NL/TXT/?uri=CELEX:02004R0852-20210324",
+   "https://wetten.overheid.nl/jci1.3:c:BWBR0005758&artikel=15",
+   "https://wetten.overheid.nl/jci1.3:c:BWBR0018823",
+   "https://www.nvwa.nl/onderwerpen/voedselveiligheid/haccp/werken-volgens-haccp-systeem",
+   "https://www.nvwa.nl/onderwerpen/voedselveiligheid/voedselveilig-werken-in-horeca-ambacht-en-retail/hygienecode",
+   "https://www.nvwa.nl/onderwerpen/voedselveiligheid/voedselveilig-werken-in-horeca-ambacht-en-retail/stappenplan",
+   "https://www.nvwa.nl/onderwerpen/voedselveiligheid/voedselveilig-werken-in-horeca-ambacht-en-retail/hoe-werk-ik-veilig/schoon-en-veilig",
+   "https://www.nvwa.nl/onderwerpen/voedselveiligheid/voedselveilig-werken-in-horeca-ambacht-en-retail/inspecties",
+   "https://www.nvwa.nl/onderwerpen/voedselveiligheid/allergenen"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Bedrijf en registratie",
+   "questions": [
+    {
+     "label": "Wat is de naam van het bedrijf of de instelling?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Waar staat de keuken (adres of afdeling)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is deze locatie geregistreerd bij de NVWA?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de registratie dit jaar bevestigd in MijnNVWA?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Hygiënecode of voedselveiligheidsplan",
+   "questions": [
+    {
+     "label": "Met welke code of welk plan werkt u?",
+     "type": "choice",
+     "options": [
+      "Hygiënecode voor de horeca",
+      "Hygiënecode voor kleine instellingen in kinderopvang, welzijn, maatschappelijke dienstverlening en jeugdzorg",
+      "Hygiënecode voor zorginstellingen, woonvormen en Defensie",
+      "Hygiënecode voor de brood- en banketbakkerij",
+      "Een andere door de NVWA goedgekeurde hygiënecode",
+      "Een eigen voedselveiligheidsplan"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Ligt de nieuwste versie van de code of het plan in de keuken?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het plan aangepast na de laatste wijziging in menu, product of werkwijze?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn per kritisch beheerspunt de grenswaarden vastgelegd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Worden afwijkingen vastgelegd met de maatregel die is genomen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Temperatuur",
+   "questions": [
+    {
+     "label": "Is er een digitale kernthermometer in de keuken?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke temperatuur meet u in de koelkast (in °C)?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de koelkast 7 °C of kouder?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de vriezer -18 °C of kouder?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is warm gehouden voedsel 60 °C of warmer?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Komt teruggekoeld voedsel binnen 5 uur onder 7 °C?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Worden de temperaturen geregistreerd zoals uw code of plan voorschrijft?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van de temperatuurlijst",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Opslag, datum en allergenen",
+   "questions": [
+    {
+     "label": "Heeft elk zelf bereid product in de koeling een sticker met de bereidingsdatum?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is alles in de koeling binnen de te-gebruiken-tot-datum?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staat bereid voedsel in de koeling boven rauw voedsel?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van een product met datumsticker",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de allergeneninformatie bij elk gerecht actueel?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staat de allergeneninformatie op schrift, of wijst een bordje erop dat klanten ernaar kunnen vragen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Weet het personeel van vandaag welke allergenen in de gerechten zitten?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wordt gerei na gebruik met een allergeen schoongemaakt voordat het voor ander voedsel wordt gebruikt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Ruimte, schoonmaak en ongedierte",
+   "questions": [
+    {
+     "label": "Is de keuken schoon en goed onderhouden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn vloeren, wanden en werkbladen glad en goed schoon te maken?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Heeft de handenwasbak warm en koud stromend water, zeep en iets om de handen hygiënisch te drogen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Staan schoonmaak- en ontsmettingsmiddelen buiten de ruimte waar met voedsel wordt gewerkt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het schoonmaakplan van deze week afgetekend?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn gaten en kieren gedicht waar ongedierte binnen kan komen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is de keuken vrij van sporen van ongedierte?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Gaat afval in bakken die dicht kunnen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van de keuken",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Personeel en werkwijze",
+   "questions": [
+    {
+     "label": "Is iedereen die met voedsel werkt opgeleid in hygiëne voor zijn taak?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Heeft de persoon die het plan of de code bijhoudt een opleiding in de HACCP-beginselen gehad?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Dragen medewerkers in de keuken schone werkkleding?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Weten medewerkers dat zij diarree, braken of een ontstoken wond meteen moeten melden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er een werkwijze voor het opruimen na overgeven?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Worden registraties bewaard zo lang als uw code of plan voorschrijft?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de punten uit de laatste NVWA-inspectie opgelost?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

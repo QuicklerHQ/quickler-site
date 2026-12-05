@@ -1,0 +1,343 @@
+{
+ "slug": "bhv-bedrijfshulpverlening",
+ "name": "BHV rondgang",
+ "language": "nl",
+ "country": "NL",
+ "kind": "check",
+ "law": {
+  "name": "Arbeidsomstandighedenwet (Arbowet), artikel 3, 15 en 19, en Arbeidsomstandighedenbesluit, artikel 3.6 tot en met 3.9",
+  "sources": [
+   "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0010346/2026-07-01_0/xml/BWBR0010346_2026-07-01_0.xml",
+   "https://repository.officiele-overheidspublicaties.nl/bwb/BWBR0008498/2026-08-01_0/xml/BWBR0008498_2026-08-01_0.xml",
+   "https://www.arboportaal.nl/onderwerpen/bedrijfshulpverlening",
+   "https://www.arboportaal.nl/onderwerpen/arbozorg/bedrijfshulpverlening/wat-zegt-de-wet-over-bedrijfshulpverlening",
+   "https://www.nlarbeidsinspectie.nl/onderwerpen/arbeidsomstandighedenwet/bedrijfshulpverleners",
+   "https://ondernemersplein.overheid.nl/wetten-en-regels/bedrijfshulpverlening-bhv-regelen/",
+   "https://www.nlarbeidsinspectie.nl/documenten/2025/07/03/werkinstructie-bedrijfshulpverlening"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Organisatie",
+   "questions": [
+    {
+     "label": "Staat de BHV-organisatie in de RI&E?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hoeveel bhv'ers zijn aangewezen?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wie zijn de bhv'ers?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er op elk moment dat er gewerkt wordt een bhv'er aanwezig, ook bij vakantie en ziekte?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is vastgelegd wie wie vervangt bij vakantie of ziekte?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is eerste hulp bij ongevallen gedekt door de bhv'ers?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het beperken en bestrijden van brand gedekt door de bhv'ers?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is het alarmeren en evacueren van iedereen in het pand gedekt door de bhv'ers?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de bhv'ers vrijwillig bhv'er geworden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn er met klanten afspraken over BHV voor uw medewerkers die in hun pand werken?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Opleiding",
+   "questions": [
+    {
+     "label": "Heeft elke bhv'er een BHV-opleiding gevolgd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke opleiding hebben de bhv'ers gevolgd?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van een opleidingscertificaat",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Heeft elke bhv'er in de afgelopen 12 maanden een herhalingscursus gevolgd?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wanneer is de volgende herhalingscursus?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Betaalt de werkgever de kosten van de BHV-opleiding?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Uitrusting en blusmiddelen",
+   "questions": [
+    {
+     "label": "Hebben de bhv'ers een herkenbaar hesje?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hebben de bhv'ers een communicatiemiddel, zoals een portofoon of pieper?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn er eerstehulpmiddelen, zoals een verbanddoos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn er voldoende brandblussers of andere blusmiddelen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de blusmiddelen gemakkelijk bereikbaar?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Hangt bij elk blusmiddel een bord?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van een brandblusser met de onderhoudssticker",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er een AED in het pand?",
+     "type": "choice",
+     "options": [
+      "Ja",
+      "Nee"
+     ],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Vluchtwegen en nooduitgangen",
+   "questions": [
+    {
+     "label": "Zijn de vluchtwegen vrij van obstakels?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Kunnen de nooduitgangen altijd worden geopend?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Gaan de deuren op de vluchtroute van binnenuit eenvoudig open?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Zijn de vluchtwegen en nooduitgangen gemarkeerd met vluchtrouteborden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Werkt de noodverlichting op vluchtwegen die slecht zichtbaar zijn als het licht uitvalt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto van een vluchtroute of nooduitgang",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Plannen en oefenen",
+   "questions": [
+    {
+     "label": "Is er een brandmeldcentrale of brandmeldinstallatie?",
+     "type": "choice",
+     "options": [
+      "Ja",
+      "Nee"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er een actueel ontruimingsplan?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Is er in de afgelopen 12 maanden een ontruimingsoefening gehouden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welke verbeterpunten kwamen uit de laatste oefening?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Medewerkers",
+   "questions": [
+    {
+     "label": "Weten alle medewerkers wie de bhv'ers zijn?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Weten alle medewerkers hoe ze alarm slaan?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Weten alle medewerkers waar het verzamelpunt is?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Krijgt elke nieuwe medewerker, ook tijdelijk of ingehuurd, bij de start uitleg over alarm, vluchtroute en bhv'ers?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Afronding",
+   "questions": [
+    {
+     "label": "Welke incidenten of bijna-ongevallen waren er sinds de vorige rondgang?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wanneer is de volgende rondgang?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}
