@@ -1,0 +1,35 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.280
+Na návšteve zvyčajne spomeniete
+len to, čo nie je v poriadku.
+
+2
+00:00:03.280 --> 00:00:07.770
+Quickler preto automaticky predpokladá,
+že všetko nespomenuté je v poriadku.
+
+3
+00:00:07.770 --> 00:00:11.500
+Quickler z každej otázky usúdi, či dané
+miesto
+
+4
+00:00:11.500 --> 00:00:12.840
+také nemá.
+
+5
+00:00:12.840 --> 00:00:16.840
+Napríklad ak sa správa pýta na solárne
+panely, väčšina budov
+
+6
+00:00:16.840 --> 00:00:21.600
+ich nemá, takže ak nie sú spomenuté,
+Quickler ich označí ako N/A.
+
+7
+00:00:21.600 --> 00:00:25.520
+A samozrejme, každú odpoveď môžete
+v Zázname neskôr zmeniť.
