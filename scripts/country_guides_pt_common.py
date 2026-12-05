@@ -15,6 +15,8 @@ DL220 = dr('legislacao-consolidada/decreto-lei/2008-72828985', 'Decreto-Lei n.º
 RJCE = dr('detalhe/decreto-lei/9-2021-155732595', 'Decreto-Lei n.º 9/2021 (Regime Jurídico das Contraordenações Económicas)')
 RTSCIE = dr('legislacao-consolidada/portaria/2008-135056016', 'Portaria n.º 1532/2008 (versão consolidada)')
 DL164 = dr('detalhe/decreto-lei/164-2026-1154555254', 'Decreto-Lei n.º 164/2026 (revoga a atualização automática da UC)')  # 5 Dec 2026
+# The one UC sentence every page with UC fines carries (Philip's ruling 5 Dec 2026): fines in UC only, no euro amount for a UC fine.
+UCNOTE = 'As coimas indicam-se em UC: o Decreto-Lei n.º 164/2026 revogou a atualização automática da UC e, a partir de 1.12.2026, a lei não fixa nenhum valor em euros.'
 # Batch 2 (read 5 Dec 2026).
 DL96 = dr('legislacao-consolidada/decreto-lei/2017-107989053', 'Decreto-Lei n.º 96/2017 (versão consolidada)')
 LEI52 = dr('legislacao-consolidada/lei/2018-116125843', 'Lei n.º 52/2018 (versão consolidada)')
@@ -37,6 +39,11 @@ GUIDES = {
  'legionela-lei-52-2018': 'Legionela: prevenção e controlo (Lei n.º 52/2018)',
  'acidentes-de-trabalho-comunicacao-e-seguro': 'Acidentes de trabalho: comunicações, prazos e seguro obrigatório (Lei n.º 98/2009)',
  'haccp-higiene-alimentar': 'HACCP e higiene dos géneros alimentícios (Regulamento (CE) n.º 852/2004)',
+ 'ruido-no-trabalho-dl-182-2006': 'Ruído no trabalho: medições, protetores auditivos e audiometrias (Decreto-Lei n.º 182/2006)',
+ 'equipamentos-de-protecao-individual-epi': 'Equipamentos de proteção individual (EPI): fornecimento, formação e registo (Decreto-Lei n.º 348/93)',
+ 'movimentacao-manual-de-cargas': 'Movimentação manual de cargas: avaliação do risco, medidas e formação (Decreto-Lei n.º 330/93)',
+ 'registo-tempos-de-trabalho': 'Registo dos tempos de trabalho e isenção de horário (Código do Trabalho, art. 202.º)',
+ 'relatorio-unico': 'Relatório único: quem entrega, o que contém e prazo (Lei n.º 105/2009)',
 }
 def gl(slug, label=None): return il(f'/pt/{slug}/', label or GUIDES[slug])
 
