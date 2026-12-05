@@ -179,7 +179,7 @@ GUIDE = base('formazione-sicurezza-lavoratori-art-37',
       'Quali sono le prossime scadenze, e chi le controlla?'])),
   ('Norme collegate', ul([
     'Valutazione dei rischi: ' + gl('dvr-documento-valutazione-rischi') + '. La formazione specifica parte dai rischi del DVR.',
-    'Attrezzature di lavoro: ' + gl('verifiche-attrezzature-di-lavoro-art-71') + '. Le attrezzature che richiedono abilitazione (art. 73, comma 5) hanno corsi propri nell\'Accordo (parte II, 8).',
+    'Attrezzature di lavoro: ' + gl('verifiche-attrezzature-di-lavoro-art-71') + '. Le attrezzature che richiedono abilitazione (art. 73, comma 5), come carrelli elevatori, PLE e gru, hanno corsi propri nell\'Accordo (parte II, 8), con aggiornamento ogni cinque anni di almeno 4 ore di pratica (parte III, 6): vedete ' + gl('abilitazione-operatori-carrelli-elevatori-accordo-stato-regioni', 'la nostra guida all\'abilitazione degli operatori') + '.',
     'Primo soccorso: ' + gl('primo-soccorso-aziendale-dm-388') + '.',
     'Appalti: ' + gl('duvri-appalti-art-26') + ', per chi lavora con imprese e autonomi esterni.',
     'Impianti elettrici: ' + gl('verifica-impianti-messa-a-terra-dpr-462') + '.',
