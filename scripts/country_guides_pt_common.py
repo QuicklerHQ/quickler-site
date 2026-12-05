@@ -16,7 +16,7 @@ RJCE = dr('detalhe/decreto-lei/9-2021-155732595', 'Decreto-Lei n.º 9/2021 (Regi
 RTSCIE = dr('legislacao-consolidada/portaria/2008-135056016', 'Portaria n.º 1532/2008 (versão consolidada)')
 DL164 = dr('detalhe/decreto-lei/164-2026-1154555254', 'Decreto-Lei n.º 164/2026 (revoga a atualização automática da UC)')  # 5 Dec 2026
 # The one UC sentence every page with UC fines carries (Philip's ruling 5 Dec 2026): fines in UC only, no euro amount for a UC fine.
-UCNOTE = 'As coimas indicam-se em UC: o Decreto-Lei n.º 164/2026 revogou a atualização automática da UC e, a partir de 1.12.2026, a lei não fixa nenhum valor em euros.'
+UCNOTE = 'As coimas indicam-se em UC: o Decreto-Lei n.º 164/2026 revogou a atualização automática da UC e, desde 1.12.2026, não encontrámos diploma que fixe o valor da UC em euros.'
 # Batch 2 (read 5 Dec 2026).
 DL96 = dr('legislacao-consolidada/decreto-lei/2017-107989053', 'Decreto-Lei n.º 96/2017 (versão consolidada)')
 LEI52 = dr('legislacao-consolidada/lei/2018-116125843', 'Lei n.º 52/2018 (versão consolidada)')

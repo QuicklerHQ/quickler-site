@@ -115,7 +115,7 @@ GUIDE = base('equipamentos-de-protecao-individual-epi',
   ('Um trabalhador independente tem de ter EPI?', 'O DL 348/93 nada diz sobre trabalhadores independentes no articulado lido. A Lei 102/2009 equipara o trabalhador independente a empregador para efeitos do art. 15.º (n.º 13).'),
   ('A Portaria 988/93 mudou?', 'Sim: a Portaria 208/2021, de 15 de outubro, alterou os anexos I, II e III a partir de 14 de novembro de 2021 (transpõe a Diretiva (UE) 2019/1832). O texto original de 1993 já não é a versão em vigor.'),
   ('Cremes de proteção da pele contam?', 'Segundo a nota do anexo II, em certas circunstâncias são considerados EPI pelo DL 348/93 (como «complementar ou acessório», na redação da nota), mas não pelo Regulamento (UE) 2016/425.'),
-  ('Quem fiscaliza?', 'O art. 11.º refere o Instituto de Desenvolvimento e Inspecção das Condições de Trabalho (texto em vigor, nunca atualizado). O Acórdão do TC 964/2025 descreve a ACT a aplicar uma coima laboral; a orgânica atual da ACT não foi lida (act.gov.pt sem resposta): não foi confirmado.'),
+  ('Quem fiscaliza?', 'O art. 11.º refere o Instituto de Desenvolvimento e Inspecção das Condições de Trabalho (texto em vigor, nunca atualizado). O Acórdão do TC 964/2025 descreve a ACT a aplicar uma coima laboral.'),
   ('Posso fazer estes registos por WhatsApp ou Telegram?', 'Sim. Com o Quickler, quem está no local responde por WhatsApp ou Telegram com notas de voz, texto e fotos, e o registo fica pronto em PDF ou Word, no seu próprio formato. O conteúdo continua a ser responsabilidade de quem a lei obriga (a entidade empregadora ou o responsável de segurança).'),
   ('Quanto custa o Quickler?', PRICE),
  ])
