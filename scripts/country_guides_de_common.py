@@ -25,7 +25,15 @@ GUIDES_L2 = {
  'erste-hilfe-im-betrieb-ersthelfer': 'Erste Hilfe im Betrieb: Ersthelfer, Verbandkasten, Verbandbuch',
  'leitern-und-tritte-pruefen': 'Leitern und Tritte prüfen',
 }
-ALL_GUIDES = {**GUIDES, **GUIDES_L2}
+# Batch 3 (5 Dec 2026, review log de-l3-review.md).
+GUIDES_L3 = {
+ 'gabelstapler-pruefung-flurfoerderzeuge': 'Gabelstapler und Flurförderzeuge prüfen',
+ 'fahrzeugpruefung-dguv-vorschrift-70': 'Fahrzeuge prüfen nach DGUV Vorschrift 70',
+ 'legionellenpruefung-trinkwasserverordnung': 'Legionellenprüfung nach Trinkwasserverordnung',
+ 'haccp-temperaturkontrolle-lebensmittelhygiene': 'HACCP und Temperaturkontrolle in der Lebensmittelhygiene',
+ 'belehrung-infektionsschutzgesetz-43': 'Belehrung nach § 43 Infektionsschutzgesetz',
+}
+ALL_GUIDES = {**GUIDES, **GUIDES_L2, **GUIDES_L3}
 def gl(slug, label=None): return il(f'/de/{slug}/', label or ALL_GUIDES[slug])
 
 PRICE = '14 Tage kostenlos testen, ohne Karte. Danach £75 pro Telefonnummer und Monat oder £750 pro Jahr im Voraus (2 Monate geschenkt). Kein Vertrag.'
