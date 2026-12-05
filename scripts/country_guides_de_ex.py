@@ -15,7 +15,7 @@ G12 = gii(G_ + '__12.html', 'GefStoffV § 12')
 G14 = gii(G_ + '__14.html', 'GefStoffV § 14')
 G15 = gii(G_ + '__15.html', 'GefStoffV § 15')
 G22 = gii(G_ + '__22.html', 'GefStoffV § 22')
-GA1 = gii(G_ + 'anhang_i.html', 'GefStoffV Anhang I')
+GA1 = gii(G_ + 'BJNR164400010.html', 'GefStoffV im Volltext, Anhang I')
 BV = gii('betrsichv_2015/BJNR004910015.html', 'BetrSichV im Volltext')
 B14 = gii('betrsichv_2015/__14.html', 'BetrSichV § 14')
 B15 = gii('betrsichv_2015/__15.html', 'BetrSichV § 15')
@@ -24,7 +24,7 @@ B17 = gii('betrsichv_2015/__17.html', 'BetrSichV § 17')
 B18 = gii('betrsichv_2015/__18.html', 'BetrSichV § 18')
 B22 = gii('betrsichv_2015/__22.html', 'BetrSichV § 22')
 B23 = gii('betrsichv_2015/__23.html', 'BetrSichV § 23')
-BA2 = gii('betrsichv_2015/anhang_2.html', 'BetrSichV Anhang 2')
+BA2 = gii('betrsichv_2015/BJNR004910015.html', 'BetrSichV im Volltext, Anhang 2')
 CV = gii('chemg/BJNR017180980.html', 'ChemG im Volltext')
 C26 = gii('chemg/__26.html', 'ChemG § 26')
 C27 = gii('chemg/__27.html', 'ChemG § 27')
@@ -46,7 +46,7 @@ GUIDE = base('explosionsschutzdokument-gefstoffv',
  title='Explosionsschutzdokument: Inhalt, Zonen, Prüfung auf Explosionssicherheit, Fristen | Quickler',
  desc='Explosionsschutzdokument nach § 6 Abs. 9 GefStoffV: was drinstehen muss, Zonen 0 bis 2 und 20 bis 22, Prüfung auf Explosionssicherheit vor Inbetriebnahme, alle sechs, drei und ein Jahr, Bußgelder. Mit Beispiel.',
  h1='Explosionsschutzdokument: Inhalt, Zoneneinteilung, Prüfung auf Explosionssicherheit und Fristen.',
- lede='Wo brennbare Gase, Dämpfe, Nebel oder Stäube mit Luft ein explosionsfähiges Gemisch bilden können, muss der Arbeitgeber die Gefährdung ermitteln und in der Dokumentation der Gefährdungsbeurteilung „besonders ausweisen“. Das Ergebnis heißt Explosionsschutzdokument. Dazu kommen Prüfungen auf Explosionssicherheit nach der Betriebssicherheitsverordnung: vor der ersten Inbetriebnahme, danach mindestens alle sechs Jahre, für Geräte und Schutzsysteme mindestens alle drei Jahre und für Lüftungs-, Gaswarn- und Inertisierungseinrichtungen jährlich. Hier lesen Sie, was im Dokument stehen muss, wie die Zonen eingeteilt werden, wer prüfen darf, was die Texte zu Bußgeldern sagen und wo wir etwas nicht lesen konnten. Dies ist eine Erklärung der amtlichen Texte, keine Rechtsberatung.',
+ lede='Wo brennbare Gase, Dämpfe, Nebel oder Stäube mit Luft ein explosionsfähiges Gemisch bilden können, muss der Arbeitgeber die Gefährdung ermitteln und in der Dokumentation der Gefährdungsbeurteilung besonders ausweisen (Explosionsschutzdokument). Das Ergebnis heißt Explosionsschutzdokument. Dazu kommen Prüfungen auf Explosionssicherheit nach der Betriebssicherheitsverordnung: vor der ersten Inbetriebnahme, danach mindestens alle sechs Jahre, für Geräte und Schutzsysteme mindestens alle drei Jahre und für Lüftungs-, Gaswarn- und Inertisierungseinrichtungen jährlich. Hier lesen Sie, was im Dokument stehen muss, wie die Zonen eingeteilt werden, wer prüfen darf, was die Texte zu Bußgeldern sagen und wo wir etwas nicht lesen konnten. Dies ist eine Erklärung der amtlichen Texte, keine Rechtsberatung.',
  take=['Stellen Sie fest, ob bei Ihren Tätigkeiten explosionsfähige Gemische entstehen können (Gase, Dämpfe, Nebel, Stäube), und lassen Sie die Gefährdungsbeurteilung von einer fachkundigen Person durchführen.',
   'Weisen Sie die Explosionsgefährdungen im Explosionsschutzdokument besonders aus: mit den sechs Punkten aus § 6 Absatz 9 GefStoffV, vor Aufnahme der Tätigkeit.',
   'Halten Sie fest, ob und welche Bereiche Sie in Zonen eingeteilt haben, und wählen Sie Geräte mit passender Kategorie. Im Zweifelsfall gilt die strengere Zone.',
@@ -116,7 +116,7 @@ GUIDE = base('explosionsschutzdokument-gefstoffv',
 
   ('Prüfungen auf Explosionssicherheit (BetrSichV Anhang 2 Abschnitt 3)',
    p('Ziel der Prüfung ist der Schutz vor Gefährdungen durch Explosionen und Brände „mindestens bis zur nächsten Prüfung“; dabei sind auch Eignung und Funktionsfähigkeit der technischen Schutzmaßnahmen festzustellen (Nummer 1).'),
-   ul(['Vor Inbetriebnahme (Nummer 4.1): „Anlagen in explosionsgefährdeten Bereichen sind vor der erstmaligen Inbetriebnahme und vor der Wiederinbetriebnahme nach prüfpflichtigen Änderungen auf Explosionssicherheit zu prüfen.“ Dabei sind das Explosionsschutzkonzept (§ 6 Absatz 9 Nummer 2 GefStoffV) und die Zoneneinteilung zu berücksichtigen. Nach einer prüfpflichtigen Änderung darf sich die Prüfung auf die Änderung beschränken.',
+   ul(['Vor Inbetriebnahme (Nummer 4.1): „Anlagen in explosionsgefährdeten Bereichen sind vor der erstmaligen Inbetriebnahme und vor der Wiederinbetriebnahme nach prüfpflichtigen Änderungen auf Explosionssicherheit zu prüfen.“ Dabei sind das Explosionsschutzkonzept (§ 6 Absatz 9 Nummer 2 GefStoffV) und die Zoneneinteilung zu berücksichtigen.',
      'Wiederkehrend, Anlage insgesamt (Nummer 5.1): „Anlagen in explosionsgefährdeten Bereichen sind mindestens alle sechs Jahre auf Explosionssicherheit zu prüfen. Hierbei sind das Explosionsschutzdokument und die Zoneneinteilung zu berücksichtigen.“',
      'Geräte, Schutzsysteme, Sicherheits-, Kontroll- und Regelvorrichtungen im Sinne der Richtlinie 2014/34/EU (Nummer 5.2): „wiederkehrend mindestens alle drei Jahre zu prüfen“.',
      'Lüftungsanlagen, Gaswarneinrichtungen und Inertisierungseinrichtungen (Nummer 5.3): „wiederkehrend jährlich zu prüfen“.']),
@@ -139,7 +139,7 @@ GUIDE = base('explosionsschutzdokument-gefstoffv',
 
   ('Beispiel, von uns erstellt, kein amtliches Muster: Schreinerei Muster GmbH',
    p('Der Betrieb ist erfunden. Die Termine sind mit einem Skript berechnet. Die Zoneneinteilung ist eine Annahme zur Veranschaulichung, keine fachliche Einstufung.'),
-   p('„Schreinerei Muster GmbH“: eine neue Absauganlage mit Filter für Holzstaub und ein neuer Spritzstand für Lacke mit Lösemitteln. Die Prüfung auf Explosionssicherheit nach Nummer 4.1 findet am 7. Januar 2027 statt, die erstmalige Inbetriebnahme am 11. Januar 2027.'),
+   p('Schreinerei Muster GmbH: eine neue Absauganlage mit Filter für Holzstaub und ein neuer Spritzstand für Lacke mit Lösemitteln. Die Prüfung auf Explosionssicherheit nach Nummer 4.1 findet am 7. Januar 2027 statt, die erstmalige Inbetriebnahme am 11. Januar 2027.'),
    ul(['Explosionsgefährdung ermitteln und Dokument erstellen: vor dem 7. Januar 2027 (die Prüfung nach Nummer 4.1 berücksichtigt das Explosionsschutzkonzept; § 6 Absatz 4, 8, 9).',
      'Prüfung auf Explosionssicherheit vor Inbetriebnahme: 7. Januar 2027 (Anhang 2 Abschnitt 3 Nummer 4.1).',
      'Lüftungsanlage des Spritzstands, jährlich: 01/2028, 01/2029, 01/2030 und so weiter (Nummer 5.3).',
@@ -147,7 +147,7 @@ GUIDE = base('explosionsschutzdokument-gefstoffv',
      'Anlage insgesamt, alle sechs Jahre: spätestens 01/2033 (Nummer 5.1).',
      'Funktion und Wirksamkeit technischer Schutzmaßnahmen, mindestens jedes dritte Jahr: spätestens 01/2030 (§ 7 Absatz 7).']),
    p('Annahmen (nicht Gesetz): Im Filter und im Staubsammler gilt Zone 21 oder 22, je nach Betrieb und Staubablagerung; im Spritzstand Zone 1 oder 2 für Lösemitteldämpfe. Die Einschätzung gehört in das Dokument, nicht auf diese Seite.'),
-   p('Die Fälligkeitsmonate sind aus den Mindestfristen „alle sechs Jahre“, „alle drei Jahre“ und „jährlich“ gerechnet und gelten als späteste Termine, nicht als empfohlene. Wann die erste wiederkehrende Frist beginnt, regelt der Text nicht ausdrücklich; im Beispiel liegen Prüfung vor Inbetriebnahme und Inbetriebnahme im selben Monat, daher ändert diese Frage kein Datum.'),
+   p('Die Fälligkeitsmonate sind aus den Mindestfristen „alle sechs Jahre“, „alle drei Jahre“ und „jährlich“ gerechnet und gelten als späteste Termine, nicht als empfohlene. Die Termine sind ab Januar 2027 gerechnet, dem Monat von Prüfung und Inbetriebnahme; das ist unsere Rechnung, kein Wortlaut des Textes.'),
    p('Zwei-Monats-Regel: Für die Prüfungen nach Anhang 2 Abschnitt 3 gilt eine Prüfung noch als fristgerecht, wenn sie spätestens zwei Monate nach dem Fälligkeitstermin erfolgt (§ 14 Absatz 5 Satz 6, § 16 Absatz 3), zum Beispiel 03/2028 statt 01/2028. Für die Überprüfung nach § 7 Absatz 7 GefStoffV gibt es diese Regel nicht. „Jedes dritte Jahr“ ab 01/2027 als 01/2030 zu rechnen, ist unsere Lesart, die strengere Rechnung; der Text nennt keinen Beginn.'),
    p('Instandhaltungskonzept: Legt der Betrieb statt der Prüfungen nach Nummer 5.2 und 5.3 ein Instandhaltungskonzept fest (Nummer 5.4), muss das Konzept bei der Prüfung nach Nummer 4.1 als geeignet bewertet werden, und die Arbeiten sind zu dokumentieren.')),
 
@@ -174,14 +174,14 @@ GUIDE = base('explosionsschutzdokument-gefstoffv',
      'Prüfer ohne die geforderte Qualifikation (Nummer 3.1 bis 3.3).'])),
 
   ('Was Sie noch prüfen sollten',
-   ol(['Die TRGS 720 ff. (Gefährliche explosionsfähige Atmosphäre), die TRBS 1201 Teil 1 (baua.de, HTTP 403, von uns nicht gelesen) und die ' + D113 + ' (Empfehlung, Inhalt nicht gelesen): Muster, Zonenbeispiele. Wer die nach § 20 Absatz 4 bekannt gegebenen Regeln einhält, kann „in der Regel“ davon ausgehen, die Anforderungen zu erfüllen (§ 7 Absatz 2 GefStoffV); weicht man ab, ist das in der Dokumentation zu begründen (§ 6 Absatz 8 Satz 2 Nummer 6).',
+   ol(['Die TRGS 720 ff. (Gefährliche explosionsfähige Atmosphäre), die TRBS 1201 Teil 1 (baua.de, HTTP 403, von uns nicht gelesen) und die ' + D113 + ' (Empfehlung, kein Gesetz; Inhalt nicht gelesen): Muster, Zonenbeispiele. Wer die nach § 20 Absatz 4 bekannt gegebenen Regeln einhält, kann „in der Regel“ davon ausgehen, die Anforderungen zu erfüllen (§ 7 Absatz 2 GefStoffV); weicht man ab, ist das in der Dokumentation zu begründen (§ 6 Absatz 8 Satz 2 Nummer 6).',
      'Ob Ihre Anlage unter § 18 Absatz 1 Satz 1 Nummer 3 bis 7 BetrSichV fällt (Gasfüllanlagen, Lageranlagen, Füllstellen, Tankstellen, Flugfeldbetankungsanlagen): dann gilt für die Prüfungen nach Nummer 4.1 und 5.1 die zugelassene Überwachungsstelle.',
      'Ob eine überwachungsbedürftige Anlage nach Anhang 2 Abschnitt 3 in Ihrem Betrieb tatsächlich vorliegt. Die Verordnung definiert „Anlagen in explosionsgefährdeten Bereichen“ als „die Gesamtheit der explosionsschutzrelevanten Arbeitsmittel einschließlich der Verbindungselemente sowie der explosionsschutzrelevanten Gebäudeteile“ (Nummer 2); die Abgrenzung im Einzelfall haben wir nicht geprüft.',
      'Ob Landesrecht, Brandschutzkonzept oder Versicherung zusätzliche Anforderungen stellen (Landesrecht zu Brandschutz, Baurecht und Lageranlagen nicht gelesen).',
      'Wie Ihre Berufsgenossenschaft Vorgaben macht, und ob sie Muster für das Dokument hat (nicht gelesen).',
      'Die konkreten Prüfintervalle für Geräte nach Herstellerangaben.',
      'Ob Ihr Staub oder Ihr Lösemittel explosionsfähig ist: Kenngrößen aus dem Sicherheitsdatenblatt oder von Prüfstellen (nicht gelesen).',
-     'Ob das Explosionsschutzdokument bei jeder Änderung als neues Dokument oder als Änderung zu führen ist: Die Form ist ungeregelt.',
+     'Ob das Explosionsschutzdokument bei jeder Überarbeitung als neues oder als fortgeführtes Dokument zu führen ist: Die Form ist ungeregelt.',
      'Anhang III GefStoffV (organische Peroxide) haben wir nicht gelesen.'])),
 
   ('Verwandte Seiten', ul([GGB, GGS, GGV, GUW, GAM, GBR,
