@@ -1,0 +1,527 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.680
+On dit souvent que l'IA se trompe,
+
+2
+00:00:03.680 --> 00:00:05.080
+et qu'elle fait des erreurs.
+
+3
+00:00:05.080 --> 00:00:06.120
+Mais pourquoi ?
+
+4
+00:00:06.820 --> 00:00:11.920
+À la fin de cette vidéo, vous saurez
+pourquoi, et comment la guider correctement.
+
+5
+00:00:11.920 --> 00:00:14.980
+Commençons par parler d'un interrupteur.
+
+6
+00:00:15.760 --> 00:00:18.500
+Une chose simple et familière.
+
+7
+00:00:18.500 --> 00:00:20.840
+Vous l'actionnez, et la lumière s'allume.
+
+8
+00:00:21.580 --> 00:00:24.540
+Le code informatique
+à l'ancienne fonctionne ainsi.
+
+9
+00:00:24.540 --> 00:00:27.560
+La même action donne le même
+résultat, sans surprise.
+
+10
+00:00:28.200 --> 00:00:30.680
+L'IA, c'est différent.
+
+11
+00:00:30.680 --> 00:00:32.240
+C'est plus proche d'un dé.
+
+12
+00:00:32.940 --> 00:00:35.620
+Ce n'est pas magique, ce n'est
+pas humain, et elle ne pense pas.
+
+13
+00:00:36.260 --> 00:00:37.080
+C'est une machine.
+
+14
+00:00:37.940 --> 00:00:42.260
+Elle calcule des probabilités avec
+de savantes mathématiques, puis
+
+15
+00:00:42.260 --> 00:00:44.220
+choisit l'une des réponses
+les plus probables.
+
+16
+00:00:45.220 --> 00:00:48.040
+Imaginons un dé, et que
+nous voulions faire un six.
+
+17
+00:00:48.920 --> 00:00:52.000
+Avec un dé normal, on lance et on espère.
+
+18
+00:00:52.000 --> 00:00:55.340
+Le plus souvent, pas
+de six, mais parfois, si.
+
+19
+00:00:55.340 --> 00:01:01.540
+Une vraie IA fait bien mieux, mais
+elle peut se tromper de la même façon.
+
+20
+00:01:02.420 --> 00:01:05.460
+Et c'est la source de ses erreurs.
+
+21
+00:01:05.460 --> 00:01:09.380
+Non pas parce qu'elle est cassée,
+mais parce que le dé est mal tombé.
+
+22
+00:01:10.140 --> 00:01:13.300
+Imaginez maintenant
+une boutique de dés spéciaux.
+
+23
+00:01:14.260 --> 00:01:16.100
+Des dés avec un six sur chaque face.
+
+24
+00:01:16.900 --> 00:01:20.000
+Lancez-en un : il ne peut
+tomber que sur un six.
+
+25
+00:01:20.000 --> 00:01:23.400
+C'est ce que vous faites quand vous dites
+clairement à une IA ce que vous voulez.
+
+26
+00:01:23.400 --> 00:01:27.680
+Chaque chose claire et pertinente que vous
+dites peint un six sur une face de plus.
+
+27
+00:01:28.940 --> 00:01:33.875
+Or notre vraie IA n'a
+pas six faces, mais cent
+
+28
+00:01:33.875 --> 00:01:35.000
+mille ou plus.
+
+29
+00:01:36.020 --> 00:01:39.540
+Pour chaque mot qu'elle écrit,
+ou même chaque bout de mot,
+
+30
+00:01:39.540 --> 00:01:41.020
+elle relance.
+
+31
+00:01:41.840 --> 00:01:46.320
+Vous ne peindrez jamais toutes
+les faces de vos six imaginaires,
+
+32
+00:01:46.320 --> 00:01:50.220
+mais plus vous en peignez, meilleures
+sont vos chances de faire un six.
+
+33
+00:01:51.200 --> 00:01:52.180
+Mais il y a un hic.
+
+34
+00:01:52.180 --> 00:01:55.060
+Imaginez que vous ayez grandi
+sur une île déserte isolée.
+
+35
+00:01:55.740 --> 00:01:59.620
+Votre monde, ce sont des palmiers,
+du soleil et du poisson.
+
+36
+00:01:59.620 --> 00:02:02.860
+Vous avez quand même un livre,
+qui ne parle que d'ours polaires.
+
+37
+00:02:03.760 --> 00:02:06.500
+Un jour, quelqu'un vous
+interroge sur le pôle Nord.
+
+38
+00:02:07.360 --> 00:02:12.620
+Vous en savez certes quelques choses, mais
+vous n'avez aucune idée de ce que c'est.
+
+39
+00:02:12.620 --> 00:02:17.620
+Vous n'imaginez qu'une île déserte
+glacée, avec de gros mammifères blancs,
+
+40
+00:02:17.620 --> 00:02:19.220
+duveteux et affamés.
+
+41
+00:02:20.020 --> 00:02:21.320
+L'IA a le même problème.
+
+42
+00:02:21.320 --> 00:02:25.760
+Si on ne lui a pas dit quelque chose, elle
+comble le vide avec ce qui semble probable.
+
+43
+00:02:26.380 --> 00:02:28.440
+Et elle ne dira pas « je ne sais pas ».
+
+44
+00:02:28.440 --> 00:02:32.500
+Elle devinera comme si
+c'était la bonne réponse, car
+
+45
+00:02:32.500 --> 00:02:34.480
+elle ne sait pas qu'elle a tort.
+
+46
+00:02:35.240 --> 00:02:38.700
+Imaginez deux inspecteurs qui font
+le tour du même bâtiment, avec la
+
+47
+00:02:38.700 --> 00:02:41.240
+même liste de contrôle
+et le même système d'IA.
+
+48
+00:02:42.000 --> 00:02:44.900
+L'un obtient un rapport
+parfait du premier coup.
+
+49
+00:02:45.660 --> 00:02:47.940
+L'autre passe une demi-heure à le corriger.
+
+50
+00:02:47.940 --> 00:02:49.500
+La différence n'est pas l'IA.
+
+51
+00:02:49.500 --> 00:02:51.220
+C'est leur façon de parler.
+
+52
+00:02:52.300 --> 00:02:54.620
+L'un dit : « le ferme-porte est cassé ».
+
+53
+00:02:55.560 --> 00:02:56.040
+Laquelle ?
+
+54
+00:02:56.900 --> 00:02:58.160
+L'IA doit deviner.
+
+55
+00:02:58.160 --> 00:03:02.800
+L'autre dit : « cuisine, deuxième porte
+coupe-feu, troisième étage, le ferme-porte
+
+56
+00:03:02.800 --> 00:03:03.520
+est cassé ».
+
+57
+00:03:04.440 --> 00:03:05.980
+Rien à deviner.
+
+58
+00:03:05.980 --> 00:03:06.580
+C'est clair.
+
+59
+00:03:07.540 --> 00:03:10.800
+Trois habitudes font mieux
+fonctionner Quickler.
+
+60
+00:03:10.800 --> 00:03:15.440
+C'est en gros la même chose que
+peindre des six sur nos dés.
+
+61
+00:03:15.440 --> 00:03:17.840
+Les deux premières valent
+pour la mise en place.
+
+62
+00:03:17.840 --> 00:03:22.160
+D'abord, soignez des questions
+précises et distinctes.
+
+63
+00:03:22.940 --> 00:03:26.820
+Si deux questions demandent presque
+la même chose, même une personne
+
+64
+00:03:26.820 --> 00:03:29.960
+saurait mal dans quelle
+case ranger la réponse.
+
+65
+00:03:29.960 --> 00:03:31.640
+Une IA aussi.
+
+66
+00:03:32.660 --> 00:03:37.680
+Ensuite, utilisez les titres de section
+comme repères, par exemple Portes coupe-feu,
+
+67
+00:03:37.680 --> 00:03:39.500
+Éclairage et Cuisine.
+
+68
+00:03:39.500 --> 00:03:44.220
+Ils aident l'IA, comme ils aideraient
+une personne, à savoir où va chaque chose.
+
+69
+00:03:44.920 --> 00:03:48.300
+La troisième concerne le terrain,
+et c'est la principale.
+
+70
+00:03:49.040 --> 00:03:53.120
+En faisant le tour, dites ce
+que vous voyez, et soyez précis.
+
+71
+00:03:53.120 --> 00:03:56.260
+N'envoyez pas des photos
+ou des informations isolées.
+
+72
+00:03:56.260 --> 00:03:59.880
+Quelque chose comme « l'extincteur près
+de l'escalier principal est à jour,
+
+73
+00:03:59.880 --> 00:04:03.220
+et la goupille et le plomb sont
+en bon état » aide beaucoup.
+
+74
+00:04:03.960 --> 00:04:07.220
+Une photo seule ne dit pas ce
+qu'elle signifie, même pour un
+
+75
+00:04:07.220 --> 00:04:11.060
+humain, sauf si du texte
+est lisible dans la photo.
+
+76
+00:04:11.060 --> 00:04:14.880
+Dans nos propres données, environ un tiers
+des photos arrivent sans aucun mot.
+
+77
+00:04:15.840 --> 00:04:20.600
+Imaginez un nouvel apprenti
+le premier jour : vous lui dites « va
+
+78
+00:04:20.600 --> 00:04:23.980
+régler ça », et ni lui ni vous
+ne savez vraiment ce qui va
+
+79
+00:04:23.980 --> 00:04:28.880
+se passer, car personne ne sait
+exactement ce que « ça » veut dire.
+
+80
+00:04:28.880 --> 00:04:32.640
+Mais si vous lui dites « remplace
+le carreau fêlé près de la porte
+
+81
+00:04:32.640 --> 00:04:37.140
+trois », vous aurez un carreau fêlé
+remplacé près de la porte trois.
+
+82
+00:04:37.140 --> 00:04:38.260
+L'IA, c'est pareil.
+
+83
+00:04:38.920 --> 00:04:41.740
+Dites d'abord où vous êtes,
+puis ce que vous voyez.
+
+84
+00:04:41.740 --> 00:04:44.940
+« Salle seize, les joints
+des fenêtres sont abîmés. »
+
+85
+00:04:45.860 --> 00:04:49.680
+Si l'on entre quelque part
+en disant juste « joints abîmés »,
+
+86
+00:04:49.680 --> 00:04:53.700
+il n'y a aucun contexte ; impossible
+de savoir s'il s'agit d'un joint de fenêtre,
+
+87
+00:04:53.700 --> 00:04:57.460
+d'un joint de porte ou d'un phoque.
+
+88
+00:04:57.460 --> 00:05:00.260
+Car l'IA ne remplace pas votre expertise.
+
+89
+00:05:00.900 --> 00:05:04.340
+Cette expertise est dans votre tête,
+et le seul moyen de l'en sortir
+
+90
+00:05:04.340 --> 00:05:06.140
+est de bien parler.
+
+91
+00:05:06.840 --> 00:05:10.620
+Tout cela vous permet de marcher
+et de mener votre inspection
+
+92
+00:05:10.620 --> 00:05:11.700
+naturellement.
+
+93
+00:05:12.340 --> 00:05:15.740
+La plupart des applis d'inspection
+sont comme un ascenseur : on va d'étage
+
+94
+00:05:15.740 --> 00:05:17.560
+en étage, dans un ordre fixe.
+
+95
+00:05:17.560 --> 00:05:20.440
+Question un, question deux, question trois.
+
+96
+00:05:20.440 --> 00:05:22.620
+Dans l'ordre, une à la fois.
+
+97
+00:05:22.620 --> 00:05:24.140
+Mais ce n'est pas naturel.
+
+98
+00:05:24.140 --> 00:05:28.340
+En réalité, vous entrez dans une salle
+de classe et voyez le sol, les murs
+
+99
+00:05:28.340 --> 00:05:30.530
+et les déclencheurs d'alarme en même temps.
+
+100
+00:05:30.530 --> 00:05:32.440
+Quickler vous laisse travailler ainsi.
+
+101
+00:05:33.240 --> 00:05:35.060
+Il fonctionne comme un centre de tri.
+
+102
+00:05:35.060 --> 00:05:39.620
+Il vide tout le sac,
+c'est-à-dire tous vos messages,
+
+103
+00:05:40.220 --> 00:05:44.480
+lit chaque adresse et met chaque
+lettre dans la bonne case.
+
+104
+00:05:44.480 --> 00:05:48.600
+Avec un avantage en plus : si vous avez
+dit « aucun défaut » pour les camionnettes,
+
+105
+00:05:48.600 --> 00:05:52.200
+et que dix minutes plus tard vous
+voyez un rétroviseur cassé, dites-le,
+
+106
+00:05:52.200 --> 00:05:54.460
+et la dernière réponse l'emporte.
+
+107
+00:05:55.180 --> 00:05:59.360
+Bien sûr, certaines choses ne doivent
+jamais être laissées à l'IA, et
+
+108
+00:05:59.360 --> 00:06:01.020
+Quickler ne lui laisse pas tout.
+
+109
+00:06:01.720 --> 00:06:05.640
+Beaucoup de choses relèvent de nos
+interrupteurs imaginaires, et elles
+
+110
+00:06:05.640 --> 00:06:07.100
+fonctionnent pareil à chaque fois.
+
+111
+00:06:08.240 --> 00:06:12.540
+La prochaine fois sur site, dites ce
+que vous voyez, soyez précis, et parlez
+
+112
+00:06:12.540 --> 00:06:13.860
+de vos photos.
+
+113
+00:06:13.860 --> 00:06:16.840
+Soyez l'inspecteur précis dans son langage.
+
+114
+00:06:16.840 --> 00:06:21.100
+Ainsi, vous peignez vos dés de six, et
+
+115
+00:06:21.100 --> 00:06:22.160
+vous ferez un six.
