@@ -32,7 +32,7 @@ PRICE = '14 Tage kostenlos testen, ohne Karte. Danach £75 pro Telefonnummer und
 
 def more(me):
     items = [il('/de/', 'Zurück zur Startseite von Quickler'), il('/de/leitfaeden/', 'Alle Leitfäden auf Deutsch')]
-    items += [gl(s) for s in (ALL_GUIDES if me in GUIDES_L2 else GUIDES) if s != me]
+    items += [gl(s) for s in ALL_GUIDES if s != me]
     return '<p>Mehr auf Deutsch:</p>' + ul(items)
 
 def base(slug, **kw):
