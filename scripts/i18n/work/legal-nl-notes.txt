@@ -1,0 +1,16 @@
+UK GDPR -> UK GDPR (unchanged); alternative "Britse AVG"; why: UK GDPR is the usual form in Dutch legal text, AVG alone would suggest the EU regulation
+controller / processor / sub-processor -> verwerkingsverantwoordelijke / verwerker / subverwerker; why: Art. 4 and 28 AVG wording
+Schedule 1 -> Bijlage 1
+Data Protection Lead -> Verantwoordelijke voor gegevensbescherming (Data Protection Lead); alternative functionaris voor gegevensbescherming; why: that is the statutory DPO title (Art. 37), so avoided
+Record -> Registratie, Check -> Check, Fault -> Gebrek, Contacts -> Contacten (same as existing Dutch pages and dashboard)
+legal basis -> Rechtsgrond in heading; "grondslag" in body text; both used in AVG texts
+indemnify -> vrijwaren (Vrijwaring); alternative schadeloosstellen
+cure period -> hersteltermijn
+force majeure -> Overmacht; why: standard Dutch term
+Scottish courts / law of Scotland -> Schotse rechter / Schots recht (not Dutch law)
+warranties -> Garanties; "implied by common law" -> "krachtens wet, common law of anderszins stilzwijgend"; common law kept as English term
+as-is -> "as-is"/"as is" kept in quotes, with "in de staat waarin zij zich bevindt" on the website terms
+Dataset "Customer" etc. -> capitalised defined terms: Klant, Dienst, Klantgegevens, Bestelling
+Contract (Third Party Rights) (Scotland) Act 2017 -> kept in English
+Dashboard -> Gegevensexport (UI path "Data Export")
+Register: u/uw as on existing Dutch core pages

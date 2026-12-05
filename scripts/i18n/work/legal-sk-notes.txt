@@ -1,0 +1,14 @@
+Data Protection Lead -> vedúci ochrany osobných údajov; "zodpovedná osoba" rejected for it because that is the statutory DPO term (Art. 37) which the text says is NOT appointed
+Director (Philip Ross) -> konateľ; alternative riaditeľ / člen predstavenstva; konateľ is the closest to a private limited company director
+UK Information Commission (formerly ICO) -> britský Information Commission (predtým ICO), name kept in English and undeclined; alternative a Slovak descriptive name, avoided as an invented official name
+UK GDPR -> UK GDPR kept as the name of the law
+controller / processor / sub-processor / data subject -> prevádzkovateľ / sprostredkovateľ / ďalší sprostredkovateľ / dotknutá osoba (Regulation wording)
+special-category data -> osobitné kategórie osobných údajov (Art. 9 wording); personal data breach -> porušenie ochrany osobných údajov
+adequacy decisions -> rozhodnutia o primeranosti (Regulation wording)
+UK IDTA / UK Addendum -> Slovak rendering with the English name in brackets
+Acts and regulations (Building Safety Act 2022, Contract (Third Party Rights) (Scotland) Act 2017 etc.) -> official English titles unchanged
+Indemnity -> odškodnenie (alternative "náhrada škody"); Force majeure -> vyššia moc; Governing law -> rozhodné právo
+exclusive jurisdiction of the Scottish courts -> výlučná právomoc škótskych súdov
+cure period -> lehota na nápravu; common law kept in brackets after "všeobecné právo"
+Check -> Check (declined as on the site); Record -> Záznam; dashboard -> panel; Contacts -> Kontakty; Fault -> Nedostatok (as in the dashboard glossary)
+Register: formal vy (vykanie, lowercase vy/vaše as on the site's pages)

@@ -1,0 +1,15 @@
+Record -> Rapport (capitalised, as the site and dashboard glossary); lowercase "rapport" = generic report. Alternative: Fiche. Why: matches existing fr pages; "Rapports et rapports" appears once or twice in the policy and is awkward but faithful.
+Check -> Check (kept, as site).
+Register -> vous throughout.
+Data Protection Lead -> Référent protection des données; alternative Responsable de la protection des données. Why: avoids confusion with the statutory DPO (délégué à la protection des données, Art. 37).
+controller / processor / sub-processor -> responsable du traitement / sous-traitant / sous-traitant ultérieur (RGPD wording).
+special-category data -> catégories particulières de données (RGPD Art. 9 wording).
+UK GDPR -> RGPD du Royaume-Uni (UK GDPR); first-use style repeated each time.
+UK Information Commission -> Information Commission du Royaume-Uni (name kept).
+UK-US Data Bridge -> pont de données Royaume-Uni/États-Unis (UK-US Data Bridge); UK IDTA / Addendum -> accord international de transfert de données / addendum du Royaume-Uni aux clauses contractuelles types de l'UE, English names in brackets. Alternative: keep English only.
+Customer Terms -> Conditions client; Website Terms -> Conditions d'utilisation du site; Cookie Policy -> Politique relative aux cookies.
+Schedule 1 -> Annexe 1. Governing law / Scottish courts -> droit écossais / juridictions écossaises (compétence exclusive).
+Indemnify -> indemnisera; cure period -> délai de régularisation; material breach -> manquement grave; insolvent -> devient insolvable; howsoever arising -> quelle qu'en soit la cause; consequential loss -> préjudice consécutif; as-is -> en l'état; force majeure kept.
+Contract (Third Party Rights) (Scotland) Act 2017 and other UK statutes kept in English (statute names).
+Hyphen separators " - " in list entries and headings turned into a colon (no dashes).
+"Legal" heading -> Mentions légales. Dashboard -> tableau de bord; Data Export -> Exportation des données.

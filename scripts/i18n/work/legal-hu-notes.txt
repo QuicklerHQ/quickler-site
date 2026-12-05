@@ -1,0 +1,16 @@
+Data Protection Lead -> adatvédelmi felelős; "adatvédelmi tisztviselő" kept only for the statutory DPO (Art. 37), which the text says is not appointed
+Director (Philip Ross) -> ügyvezető; alternative igazgató; ügyvezető is the closest to a private limited company director
+UK Information Commission (formerly ICO) -> Information Commission kept in English with Hungarian suffixes (Information Commissionjénél); alternative an invented Hungarian name, avoided
+UK GDPR -> UK GDPR kept as the name of the law
+controller / processor / sub-processor / data subject -> adatkezelő / adatfeldolgozó / további adatfeldolgozó / érintett (Regulation wording)
+special-category data -> különleges kategóriájú személyes adatok (Art. 9 wording); personal data breach -> adatvédelmi incidens
+adequacy decisions -> megfelelőségi határozatok (Regulation wording)
+UK IDTA / UK Addendum to EU SCCs -> Hungarian rendering with the English name in brackets; "uniós általános szerződési feltételek" for the EU Standard Contractual Clauses follows common usage, but Art. 46(2) of the Hungarian GDPR text may say "általános adatvédelmi kikötések": flagged for a native/legal check
+Acts and regulations (Building Safety Act 2022, Contract (Third Party Rights) (Scotland) Act 2017 etc.) -> official English titles unchanged
+Indemnity -> kártalanítás (alternative "kártérítés"); Force majeure -> vis maior; Governing law -> irányadó jog
+exclusive jurisdiction of the Scottish courts -> a skót bíróságok kizárólagos joghatósága
+cure period -> orvoslási határidő; common law kept in English (no Hungarian equivalent)
+warranty -> szavatosság (alternative jótállás, which is narrower consumer wording)
+Check -> Check (declined as on the site); Record -> Jegyzőkönyv; dashboard -> vezérlőpult; Contacts -> Kapcsolatok; Fault -> Hiba
+workflow -> munkafolyamat
+Register: formal Ön (capitalised, as the site's pages)

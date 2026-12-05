@@ -1,0 +1,15 @@
+sub-processor -> υπεκτελών την επεξεργασία; alternative "άλλος εκτελών την επεξεργασία" (Regulation wording), "υπεργολάβος"; chosen as short and common in Greek DPAs.
+UK GDPR -> "UK GDPR (ΓΚΠΔ του ΗΒ)"; alternative the full "Γενικός Κανονισμός Προστασίας Δεδομένων του Ηνωμένου Βασιλείου"; short form with the English tag keeps it recognisable.
+Data Protection Lead -> Επικεφαλής Προστασίας Δεδομένων; alternative "Υπεύθυνος Προστασίας Δεδομένων" (that is the statutory DPO, which the text says Quickler is not required to appoint), so a different word.
+statutory DPO -> νομικά προβλεπόμενος Υπεύθυνος Προστασίας Δεδομένων (Article 37 wording).
+Director -> Διευθυντής; alternative "Διοικητικός Σύμβουλος" (board member of an SA), UK company director fits Διευθυντής.
+responsible person (cl. 4) -> υπεύθυνο πρόσωπο; plain legal Greek.
+Order (defined term) -> Παραγγελία; alternative "Σύμβαση/Προσφορά"; matches "order form".
+indemnity -> Αποζημίωση (αποζημιώνει); alternative "Εγγύηση ακεραιότητας"; plain term.
+force majeure -> Ανωτέρα βία (standard Greek legal term).
+governing law / Scottish courts -> Εφαρμοστέο δίκαιο / δίκαιο και δικαστήρια της Σκωτίας (kept Scottish, exclusive jurisdiction -> αποκλειστική δικαιοδοσία).
+as-is -> «ως έχει»; goodwill kept in brackets with "πελατειακή αξία" and "φήμη".
+documented instructions -> καταγεγραμμένες εντολές; Regulation uses "καταγεγραμμένες εντολές".
+UK statutes and UK-US Data Bridge, UK IDTA and Addendum names kept in English, with Greek gloss for IDTA/Addendum (gloss added in brackets as English name).
+Cookies -> "Cookies" kept (as the site's other Greek pages do), not "μικρά αρχεία".
+Record -> Καταγραφή, Fault -> Ελάττωμα, Contacts -> Επαφές, dashboard -> πίνακας ελέγχου, Check kept as "Check" (site glossary).

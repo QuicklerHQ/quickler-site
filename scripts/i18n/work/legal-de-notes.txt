@@ -1,0 +1,15 @@
+UK GDPR -> UK-DSGVO; alternative "UK GDPR" unchanged; why: DSGVO is the German standard rendering, UK prefix keeps it clearly the British law
+controller / processor / sub-processor -> Verantwortlicher / Auftragsverarbeiter / Unterauftragsverarbeiter; alternative Subunternehmer; why: Art. 4 and 28 DSGVO wording
+Schedule 1 -> Anlage 1; alternative Anhang; why: Anlage is usual for contract annexes
+Data Protection Lead -> Datenschutzbeauftragter im Unternehmen (Data Protection Lead); alternative plain "Datenschutzverantwortlicher"; why: avoid confusion with the statutory Datenschutzbeauftragter (Art. 37), English title kept in brackets
+Record -> Protokoll, Check -> Check, Fault -> Mangel, Contacts -> Kontakte (same as existing German pages and dashboard)
+indemnify -> freistellen (Freistellung); alternative entschädigen; why: freistellen is the standard German indemnity term
+cure period -> Abhilfefrist; alternative Nachfrist
+force majeure -> Höhere Gewalt; why: standard German term
+Scottish courts / law of Scotland -> schottische Gerichte / Recht Schottlands (not German law)
+warranties -> Gewährleistungen; "express or implied by statute, common law" -> "kraft Gesetzes, Richterrechts oder anderweitig"; common law has no exact German equivalent, "Richterrecht" is the nearest
+as-is -> "wie besehen" with ("as-is") kept; alternative "in der vorliegenden Form"
+loss of goodwill -> Verlust von Geschäftswert; alternative Firmenwert
+Contract (Third Party Rights) (Scotland) Act 2017 -> kept in English (statute name)
+Dashboard -> Datenexport (UI path "Data Export"); not present in the dashboard glossary, so translated naturally
+Information Commission (ICO) -> UK Information Commission (früher ICO); not translated

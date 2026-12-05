@@ -1,0 +1,15 @@
+sub-processor -> podizvršitelj obrade; alternative "drugi izvršitelj obrade" (Regulation wording); chosen because it is the common term in Croatian DPAs.
+UK GDPR -> "UK GDPR" declined (UK GDPR-a); alternative "Opća uredba o zaštiti podataka Ujedinjene Kraljevine"; short form is how Croatian legal texts cite it.
+Data Protection Lead -> Odgovorna osoba za zaštitu podataka; alternative "službenik za zaštitu podataka" (statutory DPO, which the text says is not required), so a different word.
+statutory DPO -> službenik za zaštitu podataka (Article 37 wording).
+Director -> direktor.
+Order (defined term) -> Narudžba; alternative "Ugovor o narudžbi".
+indemnity -> Naknada štete; alternative "Odšteta/Obeštećenje".
+force majeure -> Viša sila.
+governing law / Scottish courts -> Mjerodavno pravo / pravo Škotske, škotski sudovi; "isključiva nadležnost".
+as-is -> „takva kakva jest“; goodwill kept in English with "ugled".
+documented instructions -> dokumentirane upute (Regulation wording).
+controller/processor -> voditelj obrade / izvršitelj obrade; data subject -> ispitanik; legitimate interests -> legitimni interesi; special categories -> posebne kategorije osobnih podataka.
+UK statutes, UK-US Data Bridge, UK IDTA and Addendum names kept in English with Croatian rendering of IDTA/Addendum.
+"quickler" kept lowercase mid-sentence as in English, declined with suffix (quickleru, quicklera), as the site pages do.
+Record -> Zapisnik, Fault -> Nedostatak, Contacts -> Kontakti, dashboard -> nadzorna ploča, Check kept as "Check" (Checka, Checkovi) per site glossary.

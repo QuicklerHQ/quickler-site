@@ -1,0 +1,10 @@
+controller / processor / sub-processor -> operator / persoană împuternicită de operator / persoană împuternicită ulterior (RO GDPR text; "subcontractant" not used by the Regulation, "altă persoană împuternicită" is the Art. 28(2) wording, shortened)
+data subject -> persoană vizată; personal data -> date cu caracter personal; personal data breach -> încălcarea securității datelor cu caracter personal; special-category -> categorii speciale de date (cu caracter personal)
+UK GDPR -> RGPD al Regatului Unit; alt: GDPR-ul britanic (informal)
+Data Protection Officer -> responsabil cu protecția datelor (Art. 37 RO); Data Protection Lead -> Coordonator pentru protecția datelor, chosen to avoid implying a statutory DPO
+UK Information Commission -> Information Commission din Regatul Unit (name kept, no official RO name); ICO kept
+Schedule 1 -> Anexa 1; Indemnity -> Despăgubire (alt: Garanție/indemnizare, rejected); Force majeure -> Forța majoră
+Scottish courts -> instanțele scoțiene; law of Scotland -> legea Scoției; "common law" kept in English (no RO equivalent)
+as-is -> „ca atare"; cure period -> perioadă de remediere; Customer/Service/Order -> Client/Serviciu/Comanda (capitalised defined terms)
+Record -> Înregistrare; Check -> Check (plural Check-uri); dashboard -> tabloul de bord; Contacts -> Contacte; Fault -> Defect; Dashboard → Data Export label -> Tablou de bord → Export de date (UI label unverified)
+Register: dumneavoastră (as core pages); quotation marks „…" 

@@ -1,0 +1,16 @@
+UK GDPR -> UK GDPR (unchanged); alternative "brittiska dataskyddsförordningen"; why: UK GDPR is the usual form in Swedish legal text
+controller / processor / sub-processor -> personuppgiftsansvarig / personuppgiftsbiträde / underbiträde; why: Art. 4 and 28 GDPR wording in Swedish
+Schedule 1 -> Bilaga 1
+Data Protection Lead -> Dataskyddsansvarig (Data Protection Lead); alternative dataskyddsombud; why: dataskyddsombud is the statutory DPO title (Art. 37), so avoided
+Record -> Protokoll, Check -> Check, Fault -> Brist, Contacts -> Kontakter (same as existing Swedish pages and dashboard)
+indemnify -> hålla skadeslös (Skadeersättning heading); alternative gottgöra
+cure period -> rättelsetid; alternative avhjälpandetid
+force majeure -> Force majeure; why: used as such in Swedish contracts
+Scottish courts / law of Scotland -> skotska domstolar / skotsk rätt (not Swedish law)
+warranties -> Garantier; "implied by common law" -> "underförstådda enligt lag, sedvanerätt (common law)"; common law added in brackets for clarity
+as-is -> "as-is" / "as is" kept in quotes, with "i befintligt skick" on the website terms
+Defined terms capitalised: Kunden, Tjänsten, Kunddata, Beställningen
+personal data breach -> personuppgiftsincident (the term used in the Swedish GDPR text)
+Contract (Third Party Rights) (Scotland) Act 2017 -> kept in English
+Dashboard -> Dataexport (UI path "Data Export")
+Register: du as on existing Swedish core pages

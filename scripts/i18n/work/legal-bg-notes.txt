@@ -1,0 +1,14 @@
+sub-processor -> подизпълнител (first use in privacy and S1.6 heading add "други обработващи лични данни" as in the Regulation); alternative only "друг обработващ лични данни".
+UK GDPR -> "ОРЗД на Обединеното кралство (UK GDPR)"; ОРЗД is the official Bulgarian abbreviation of the Regulation.
+Data Protection Lead -> Отговорно лице по защита на данните; alternative "длъжностно лице по защита на данните" (statutory DPO, which the text says is not required), so a different word.
+statutory DPO -> длъжностно лице по защита на данните (Article 37 wording).
+Director -> директор; alternative "управител" (used for Bulgarian EOOD), UK company director fits директор.
+Order (defined term) -> Поръчка; alternative "Договор/Оферта".
+indemnity -> Обезщетение; alternative "Освобождаване от отговорност"; clause says the Customer will compensate.
+force majeure -> Непреодолима сила (форсмажор).
+governing law / Scottish courts -> Приложимо право / правото на Шотландия, шотландските съдилища; "изключителна юрисдикция".
+as-is -> „такъв, какъвто е“; goodwill kept in brackets with "търговска репутация".
+documented instructions -> документирани указания (Regulation wording).
+controller/processor -> администратор / обработващ лични данни; data subject -> субект на данни; legitimate interests -> законни интереси; special categories -> специални категории лични данни (Regulation wording).
+UK statutes, UK-US Data Bridge, UK IDTA and Addendum names kept in English, with Bulgarian rendering of IDTA/Addendum next to the English name.
+Record -> Протокол, Fault -> Дефект, Contacts -> Контакти, dashboard -> табло, Check kept as "Check" (site glossary).

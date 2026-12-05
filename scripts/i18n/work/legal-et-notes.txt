@@ -1,0 +1,11 @@
+Record -> Protokoll (capital as core pages); Check kept uninflected (Check, Check'i once); Fault -> Puudus (glossary); Contacts -> Kontaktid.
+UK GDPR -> "UK GDPR" with hyphen endings (UK GDPR-i); alternative "Ühendkuningriigi isikuandmete kaitse üldmäärus".
+controller/processor/sub-processor/data subject -> vastutav töötleja/volitatud töötleja/allvolitatud töötleja/andmesubjekt (Estonian GDPR text).
+special-category data -> eriliiki isikuandmed; personal data breach -> isikuandmete kaitse rikkumine; adequacy decision -> piisavusotsus.
+legitimate interests -> õigustatud huvi; data protection lead -> andmekaitse eest vastutav isik (not the statutory andmekaitsespetsialist).
+Indemnify -> "hüvitab ja vabastab vastutusest"; alternative "kahjutasu".
+Force majeure -> vääramatu jõud; as-is -> "sellisena, nagu see on"; cure period -> parandamisperiood; direct debit -> otsekorraldus.
+Governing law -> Kohaldatav õigus, "Šotimaa õigus", "Šoti kohtute ainupädevus".
+Customer -> Klient/klient (defined term); person on the job -> tööd tegev inimene; manager -> juht.
+Dashboard -> töölaud (as glossary); "Töölaud → Andmete eksport" verify against live UI.
+Register: teie, as core pages. Quotes „...“. UK statute names kept English.

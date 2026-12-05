@@ -1,0 +1,10 @@
+controller / processor / sub-processor -> administrator / podmiot przetwarzający / dalszy podmiot przetwarzający (PL GDPR text; Art. 28(2) says "inny podmiot przetwarzający", shortened)
+data subject -> osoba, której dane dotyczą; special-category -> szczególne kategorie danych (osobowych); personal data breach -> naruszenie ochrony danych osobowych; adequacy decision -> decyzja stwierdzająca odpowiedni stopień ochrony
+UK GDPR -> brytyjskie RODO; alt: RODO Zjednoczonego Królestwa (heavier, not used in speech)
+Data Protection Officer -> inspektor ochrony danych (Art. 37 PL); Data Protection Lead -> Koordynator ochrony danych (avoids implying a statutory DPO)
+UK Information Commission -> brytyjska Information Commission (name kept); ICO kept; "UK" -> Zjednoczone Królestwo in country lists
+Schedule 1 -> Załącznik 1; Indemnity -> Zwolnienie od odpowiedzialności (alt: odszkodowanie/zwolnienie z roszczeń; chosen because Polish "odszkodowanie" means damages paid); Force majeure -> Siła wyższa
+Scottish courts -> sądy szkockie; law of Scotland -> prawo Szkocji; common law -> prawo zwyczajowe (common law); as-is -> w stanie, w jakim jest („as is”)
+cure period -> termin na zaradzenie uchybieniu; check-ins -> wiadomości kontrolne (kept distinct from the product word Check)
+Record -> Zapis; Check -> Check (Checka, Checków); dashboard -> panel; Contacts -> Kontakty; Fault -> Usterka; Dashboard → Data Export label -> Panel → Eksport danych (UI label unverified)
+Register: capitalised Ty/Twój as the core pages; quotation marks „…”

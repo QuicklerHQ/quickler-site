@@ -1,0 +1,14 @@
+Record -> protokol (lowercase as the core pages; glossary has Protokol), alternative registrering; Check kept "Check"; Fault -> Mangel (glossary); Contacts -> Kontakter.
+UK GDPR -> "UK GDPR" unchanged (Danish authorities write it so); alternative "den britiske GDPR".
+controller/processor/sub-processor/data subject -> dataansvarlig/databehandler/underdatabehandler/registrerede (Danish GDPR text).
+special-category data -> særlige kategorier af personoplysninger (Art. 9); personal data breach -> brud på persondatasikkerheden.
+adequacy decisions -> afgørelser om tilstrækkeligt beskyttelsesniveau (Art. 45); legitimate interests -> legitime interesser.
+UK Information Commission, UK-US Data Bridge, UK IDTA, UK Addendum -> kept English (names of instruments); UK statute titles kept English.
+Indemnify -> holde skadesløs / Skadesløsholdelse; alternative "erstatte".
+Force majeure -> "Force majeure" (usual in Danish contracts).
+as-is -> "i den foreliggende stand"; alternative "som den er".
+cure period -> afhjælpningsperiode; direct debit -> direkte debitering; seat -> brugerplads.
+Governing law -> Gældende ret, "underlagt skotsk ret", "de skotske domstoles eksklusive kompetence" (kept Scottish).
+Schedule 1 -> Bilag 1; DPA -> databehandleraftale.
+Dashboard -> Data Export -> "Dashboard → Dataeksport": UI label not in glossary, verify against live UI.
+Quotes: Danish guillemets; register "du" as core pages.

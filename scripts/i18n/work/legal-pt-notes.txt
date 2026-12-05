@@ -1,0 +1,15 @@
+controller / processor / sub-processor -> responsável pelo tratamento / subcontratante / subcontratante ulterior (GDPR PT text; alt: subcontratante subsequente, not used by the Regulation)
+special-category data -> categorias especiais de dados (Art. 9 PT text), alt: dados sensíveis; not used
+UK GDPR -> RGPD do Reino Unido; alt: "RGPD britânico", rejected as less formal
+UK Information Commission -> Information Commission do Reino Unido (name kept, ICO kept); no official PT name
+Data Protection Officer -> encarregado da proteção de dados (Art. 37 PT text); Data Protection Lead -> Responsável pela Proteção de Dados (named role)
+Schedule 1 -> Anexo 1; alt: Apêndice. Anexo is standard for contract schedules in PT
+Record -> Registo (European spelling, as existing pt site pages; dashboard uses Brazilian Registro); Check -> Check/Checks; Contacts -> Contactos; Fault -> Falha; dashboard -> painel
+Indemnity -> Indemnização; alt: Garantia de indemnidade (more precise but heavier); chosen for readability
+Force majeure -> Força maior
+Exclusive jurisdiction of the Scottish courts -> jurisdição exclusiva dos tribunais escoceses; "common law" kept as direito consuetudinário (common law)
+Cure period -> prazo de regularização
+as-is -> «tal como está»
+legitimate interests -> interesses legítimos; personal data breach -> violação de dados pessoais; data subject -> titular dos dados
+Dashboard -> Data Export (UI label) -> Painel → Exportação de dados (check against live Portuguese dashboard label; the dashboard glossary is Brazilian and has no such key)
+Quotation marks use «» (European Portuguese)

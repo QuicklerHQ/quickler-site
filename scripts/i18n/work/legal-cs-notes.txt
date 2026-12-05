@@ -1,0 +1,18 @@
+Data Protection Lead -> odpovědná osoba pro ochranu osobních údajů; alternative "pověřenec" rejected: that is the statutory DPO (Art. 37) which the text says is NOT appointed
+Director (Philip Ross) -> jednatel; alternative ředitel / člen správní rady; jednatel is the closest to a private limited company director
+UK Information Commission (formerly ICO) -> britský Information Commission (dříve ICO), name kept in English and used undeclined; alternative a Czech descriptive name (Úřad komisaře pro informace), avoided as an invented official name
+UK GDPR -> UK GDPR kept as the name of the law (no official Czech name)
+controller / processor / sub-processor / data subject -> správce / zpracovatel / další zpracovatel / subjekt údajů (Regulation wording; "další zpracovatel" per Art. 28(2))
+special-category data -> zvláštní kategorie osobních údajů (Art. 9 wording)
+adequacy decisions -> rozhodnutí o odpovídající ochraně (Regulation wording)
+personal data breach -> porušení zabezpečení osobních údajů (Regulation wording)
+UK IDTA / UK Addendum -> English names kept in brackets after Czech descriptive rendering (britská mezinárodní smlouva o předávání údajů / britský dodatek ke standardním smluvním doložkám EU)
+Acts (Building Safety Act 2022, Contract (Third Party Rights) (Scotland) Act 2017 etc.) -> official English titles kept unchanged
+Indemnity -> odškodnění (alternative "úhrada škody"); indemnify -> odškodní
+Force majeure -> vyšší moc
+Governing law -> rozhodné právo; "exclusive jurisdiction of the Scottish courts" -> výlučná pravomoc skotských soudů (alternative příslušnost; pravomoc used for courts of another legal system)
+Cure period -> lhůta k nápravě
+Exclusion of "express or implied by statute, common law" -> common law kept in brackets as the Scottish/English concept has no Czech equivalent
+Capped liability -> celková souhrnná odpovědnost omezena na ...
+Check -> Check (declined, as on the site); Record -> Záznam; dashboard -> přehledový panel; Contacts -> Kontakty
+Register: formal vy (vykání, lowercase vy/váš), consistent with the site's public pages

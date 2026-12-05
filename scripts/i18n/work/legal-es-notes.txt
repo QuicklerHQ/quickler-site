@@ -1,0 +1,13 @@
+Record -> Registro (capitalised, as site and dashboard glossary); report -> informe. "records" lowercase generic (care records) -> registros.
+Check -> Check (kept). Register -> usted throughout.
+Data Protection Lead -> Referente de protección de datos; alternative Responsable de protección de datos. Why: avoids confusion with delegado de protección de datos (DPO, Art. 37) and with responsable del tratamiento.
+controller / processor / sub-processor -> responsable del tratamiento / encargado del tratamiento / subencargado del tratamiento (RGPD wording). data subject -> interesado.
+managers (customer's managers) -> gerentes, to avoid clash with "responsable del tratamiento".
+special-category data -> categorías especiales de datos (personales) (RGPD Art. 9).
+UK GDPR -> RGPD del Reino Unido (UK GDPR). Information Commission -> Information Commission del Reino Unido.
+UK-US Data Bridge -> Puente de Datos Reino Unido-EE. UU. (UK-US Data Bridge); IDTA / Addendum -> Acuerdo Internacional de Transferencia de Datos / Anexo del Reino Unido a las Cláusulas Contractuales Tipo de la UE, English in brackets.
+Customer Terms -> Condiciones para clientes; Website Terms -> Condiciones de uso del sitio web; Cookie Policy -> Política de cookies. Legal -> Aviso legal.
+Schedule 1 -> Anexo 1. Governing law -> Derecho de Escocia; Scottish courts -> tribunales escoceses (jurisdicción exclusiva).
+Indemnify -> indemnizará; cure period -> plazo de subsanación; material breach -> incumplimiento grave; as-is -> tal cual; force majeure -> fuerza mayor; consequential loss -> daños consecuentes; goodwill -> fondo de comercio; common law kept.
+Statute names kept in English. " - " separators turned into colons.
+Dashboard -> Panel; Data Export -> Exportación de datos.

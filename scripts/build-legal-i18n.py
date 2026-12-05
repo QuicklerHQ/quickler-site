@@ -89,6 +89,9 @@ if __name__ == '__main__':
         pm = json.load(open('src/_data/pagemap.json'))
         for key, (_, u) in PAGES.items(): pm.setdefault(key, {'en': u})
         rev = {v['en']: k for k, v in pm.items()}
-        for l in want:
-            if check(l): build(l, pm, rev)
+        ok = [l for l in want if check(l)]
+        for l in ok:  # every legal slug first, so the pages link to each other
+            sl = json.load(open(f'scripts/i18n/out/legal-{l}-slugs.json'))
+            for key in PAGES: pm[key][l] = f'/{l}/{sl[key]}/'
+        for l in ok: build(l, pm, rev)
         json.dump(pm, open('src/_data/pagemap.json', 'w'), indent=1, ensure_ascii=False)

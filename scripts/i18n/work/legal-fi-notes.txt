@@ -1,0 +1,11 @@
+Record -> pöytäkirja (lowercase as core pages; glossary Pöytäkirja); Check kept "Check" inflected (Checkin); Fault -> puute (glossary).
+UK GDPR -> "UK GDPR" with Finnish case endings (UK GDPR:n); alternative spelled out "Yhdistyneen kuningaskunnan yleinen tietosuoja-asetus".
+controller/processor/sub-processor/data subject -> rekisterinpitäjä/henkilötietojen käsittelijä/alikäsittelijä/rekisteröity (Finnish GDPR text).
+special-category data -> erityiset henkilötietoryhmät; personal data breach -> henkilötietojen tietoturvaloukkaus; adequacy decision -> riittävyyspäätös.
+legitimate interests -> oikeutetut edut; data protection lead -> tietosuojasta vastaava henkilö (not "tietosuojavastaava", which is the statutory DPO).
+Indemnify -> "vapauttaa vastuusta ja korvaa"; alternative "vahingonkorvaus"; heading "Vahingonkorvaus ja vapauttaminen vastuusta".
+Force majeure -> ylivoimainen este; as-is -> sellaisenaan; cure period -> korjausaika; direct debit -> suoraveloitus.
+Governing law -> Sovellettava laki, "Skotlannin lakia", "Skotlannin tuomioistuinten yksinomaiseen toimivaltaan".
+UK statute names and UK-US Data Bridge, IDTA, Addendum kept English.
+Dashboard -> hallintapaneeli (as marketing site; app title says Kojelauta); "Hallintapaneeli → Tietojen vienti" verify against live UI.
+Register: sinä/sinun as core pages. Quotes ”...”.
