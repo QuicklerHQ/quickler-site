@@ -1,6 +1,6 @@
 /* Live chat (Philip 7 Dec 2026): the "Chat with us" button appears after 10 seconds of stillness and opens a small
    panel on the page: a message list, a text box and a send control. Messages go to the chat backend (data-api),
-   identified by a random id kept in this browser. The backend sends no chat to Telegram. */
+   identified by a random id kept in this browser. */
 (function () {
   var a = document.querySelector('[data-live-chat]');
   if (!a) return;
