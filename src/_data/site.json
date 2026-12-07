@@ -16,6 +16,6 @@
   "googleVerification": "",
   "version": 608,
   "demoBase": "https://app.quickler.co",
-  "liveChat": true,
+  "liveChat": false,
   "liveChatBot": "QuicklerHelpBot"
 }
