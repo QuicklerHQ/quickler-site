@@ -22,7 +22,7 @@ Most inspection software gives you its report and charges you per seat. Quickler
 - Thirteen question types: yes/no, written answer, number, date, time, photo, signature, graded word scales, location, weather, options, voice, and repeating tables
 - Rebuilds every answer after the walk from the whole conversation, with three independent reads voting on what was said
 - Lists each fault with its place, and writes a to-do job for every one
-- Fills your own report template, and produces PDF, Word, Excel, CSV, a web page and bulk zips
+- Fills your own report template, and produces PDF, Word, spreadsheet, CSV, a web page and bulk zips
 - Schedules checks, reminds and chases anyone who has not answered, and emails a weekly digest
 - Keeps the whole conversation, every photo and a full edit history against the record
 

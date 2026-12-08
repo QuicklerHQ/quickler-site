@@ -87,7 +87,7 @@
     "export_format": [
       "PDF",
       "Word",
-      "Excel",
+      "spreadsheet",
       "CSV",
       "web page"
     ]

@@ -425,8 +425,8 @@
     "page": "/features/download-formats/",
     "title": "Quickler: download a report as PDF, Word, Excel, CSV or a web page",
     "watchTitle": "Quickler: download a report as PDF, Word, Excel or CSV",
-    "summary": "Anyone receiving a report can download it as a PDF, Word document, Excel file, CSV or web page, and you can download all your own Records at any time.",
-    "description": "Many people receiving a report still want to keep the files for their own records. Quickler lets them download it as a PDF, a Word document, an Excel file, a CSV or a web page. You can also download all of your own records at any time.",
+    "summary": "Anyone receiving a report can download it as a PDF, Word document, spreadsheet, CSV or web page, and you can download all your own Records at any time.",
+    "description": "Many people receiving a report still want to keep the files for their own records. Quickler lets them download it as a PDF, a Word document, a spreadsheet, a CSV or a web page. You can also download all of your own records at any time.",
     "video": "https://videos.quickler.co/feature-download-formats.mp4?v=1",
     "poster": "https://videos.quickler.co/download-formats-thumb.jpg?v=1",
     "duration": "PT20S",
@@ -453,10 +453,10 @@
     ],
     "feature": {
       "name": "Download it how you like",
-      "heading": "PDF, Word, Excel, CSV or a web page.",
-      "short": "Anyone receiving a report can download it as a PDF, Word, Excel, CSV or web page.",
+      "heading": "PDF, Word, spreadsheet, CSV or a web page.",
+      "short": "Anyone receiving a report can download it as a PDF, Word, spreadsheet, CSV or web page.",
       "intro": [
-        "Many people receiving a report still want to keep the files for their own records. They can download it as a PDF, a Word document, an Excel file, a CSV or a web page.",
+        "Many people receiving a report still want to keep the files for their own records. They can download it as a PDF, a Word document, a spreadsheet, a CSV or a web page.",
         "You can also download all of your own records at any time."
       ],
       "faq": [
@@ -659,7 +659,7 @@
       "intro": [
         "I built this so you keep your own report layout and still skip the write-up. Graeme Clark, an H&amp;S consultant at Ethos Safety, went from 1 to 2 hours of write-up to 14 minutes on average. You have probably spent years getting your reports to look just right. With Quickler, you do not have to change them.",
         "Send a finished report as a Word document, a PDF or even a photo, and every new record comes back in that layout, with your headings, tables, logos and footers.",
-        "Your headings, tables, logos and footers are kept in every new Record. Anyone who receives a report can also download it as an Excel file, a CSV or a web page."
+        "Your headings, tables, logos and footers are kept in every new Record. Anyone who receives a report can also download it as a spreadsheet, a CSV or a web page."
       ],
       "faq": []
     }
