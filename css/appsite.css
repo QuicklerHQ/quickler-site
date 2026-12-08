@@ -986,6 +986,10 @@ nav:is([aria-label="Primary"],.nav-primary) .nav-toggle { flex: 0 0 auto; white-
 .lc-list { flex: 1; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 8px; }
 .lc-msg { max-width: 85%; padding: 8px 12px; border-radius: 14px; font-size: 0.92rem; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; }
 .lc-bot { align-self: flex-start; background: #f1efe8; }
+.lc-msg p { margin: 0; }
+.lc-msg p + p { margin-top: 0.6em; }
+.lc-bot { white-space: normal; padding: 10px 14px; }
+.lc-bot a { color: #4B3FD1; font-weight: 600; text-decoration: underline; }
 .lc-me { align-self: flex-end; background: #2A2540; color: #fff; }
 .lc-form { display: flex; gap: 8px; padding: 10px; border-top: 1px solid var(--line); }
 .lc-box { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 10px; }

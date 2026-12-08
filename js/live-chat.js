@@ -13,8 +13,26 @@
     id = Array.prototype.map.call(b, function (x) { return ('0' + x.toString(16)).slice(-2); }).join('');
     store.set('qlc-id', id);
   }
+  // Replies: paragraphs on blank lines, web addresses and phone numbers made tappable (built as nodes, never innerHTML).
+  var LINK = /(https:\/\/[^\s<>"]+[^\s<>".,;:!?)])|(\+44[\d ]{9,13}\d)/g;
+  function fill(m, text) {
+    m.textContent = '';
+    String(text).split(/\n\s*\n/).forEach(function (para) {
+      var p = document.createElement('p'), last = 0, x; LINK.lastIndex = 0;
+      while ((x = LINK.exec(para))) {
+        p.appendChild(document.createTextNode(para.slice(last, x.index)));
+        var l = document.createElement('a');
+        if (x[1]) { l.href = x[1]; l.target = '_blank'; l.rel = 'noopener';
+          l.textContent = /calendar\.app\.google/.test(x[1]) ? 'Book a video call' : x[1].replace(/^https:\/\/(www\.)?/, ''); }
+        else { l.href = 'tel:' + x[2].replace(/ /g, ''); l.textContent = x[2]; }
+        p.appendChild(l); last = x.index + x[0].length;
+      }
+      p.appendChild(document.createTextNode(para.slice(last))); m.appendChild(p);
+    });
+  }
   function add(who, text) {
-    var m = document.createElement('div'); m.className = 'lc-msg lc-' + who; m.textContent = text;
+    var m = document.createElement('div'); m.className = 'lc-msg lc-' + who;
+    if (who === 'bot') fill(m, text); else m.textContent = text;
     list.appendChild(m); list.scrollTop = list.scrollHeight; return m;
   }
   function build() {
@@ -34,7 +52,7 @@
     var text = box.value.trim(); if (!text || busy) return;
     box.value = ''; busy = true; send.disabled = true; add('me', text);
     var wait = add('bot', '...');
-    var done = function (r) { wait.textContent = r; busy = false; send.disabled = false; list.scrollTop = list.scrollHeight; box.focus(); };
+    var done = function (r) { fill(wait, r); busy = false; send.disabled = false; list.scrollTop = list.scrollHeight; box.focus(); };
     fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' },
                  body: JSON.stringify({ id: id, text: text, page: location.pathname }) })
       .then(function (r) { if (!r.ok) throw 0; return r.json(); })
