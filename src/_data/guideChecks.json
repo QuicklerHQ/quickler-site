@@ -647,5 +647,47 @@
    "Step 2: evaluate the risk",
    "Step 3: control the risk, in order"
   ]
+ },
+ {
+  "slug": "fire-risk-assessment-software-uk",
+  "name": "Fire risk assessment",
+  "sections": [
+   "What a fire risk assessment record should hold"
+  ]
+ },
+ {
+  "slug": "cqc-compliance-software-england",
+  "name": "CQC compliance walk",
+  "sections": [
+   "What CQC compliance software should do"
+  ]
+ },
+ {
+  "slug": "eicr-certificate-template-uk",
+  "name": "EICR certificate",
+  "sections": [
+   "The sections of a good EICR"
+  ]
+ },
+ {
+  "slug": "coshh-risk-assessment-example-uk",
+  "name": "COSHH risk assessment",
+  "sections": [
+   "A limescale remover used by a cleaning team"
+  ]
+ },
+ {
+  "slug": "site-inspection-app-uk",
+  "name": "Site inspection report",
+  "sections": [
+   "What a site inspection report should hold"
+  ]
+ },
+ {
+  "slug": "pat-testing-software-uk",
+  "name": "PAT testing record",
+  "sections": [
+   "What to record"
+  ]
  }
 ]
