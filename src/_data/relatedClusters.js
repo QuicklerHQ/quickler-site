@@ -289,6 +289,7 @@ const clusters = {
       ["inspection-report-template-uk", "Inspection report template"],
       ["inspection-checklist-software-any-trade", "Checklist software"],
       ["risk-assessment-software-uk-sme", "Risk assessment software"],
+      ["risk-assessment-matrix-template-uk", "Risk assessment matrix template"],
       ["lone-worker-check-in-software-uk", "Lone worker check-in"],
       ["contractor-compliance-audit-uk", "Contractor compliance"],
       ["internal-audit-checklist-app-uk", "Internal audit checklist"],
