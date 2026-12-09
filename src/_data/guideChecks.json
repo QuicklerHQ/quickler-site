@@ -689,5 +689,47 @@
   "sections": [
    "What to record"
   ]
+ },
+ {
+  "slug": "layered-process-audit-checklist-uk",
+  "name": "Layered process audit",
+  "sections": [
+   "What a layered process audit record should hold"
+  ]
+ },
+ {
+  "slug": "legionella-risk-assessment-template-landlords-uk",
+  "name": "Landlord legionella check",
+  "sections": [
+   "What a landlord legionella record can hold"
+  ]
+ },
+ {
+  "slug": "snagging-app-uk",
+  "name": "Snagging inspection",
+  "sections": [
+   "What a snagging list should hold"
+  ]
+ },
+ {
+  "slug": "health-and-safety-audit-software-uk",
+  "name": "Health and safety audit",
+  "sections": [
+   "What a health and safety audit record should hold"
+  ]
+ },
+ {
+  "slug": "safeguarding-audit-template-schools-early-years-uk",
+  "name": "Safeguarding audit",
+  "sections": [
+   "What a safeguarding audit record should hold"
+  ]
+ },
+ {
+  "slug": "inspection-report-software-uk",
+  "name": "Inspection report",
+  "sections": [
+   "What an inspection report should hold"
+  ]
  }
 ]

@@ -76,6 +76,7 @@ const clusters = {
     pages: [
       ["construction-site-inspection-report-uk", "Site inspection report"],
       ["site-inspection-app-uk", "Site inspection app"],
+      ["snagging-app-uk", "Snagging app"],
       ["construction-daily-report-app-uk", "Daily site report"],
       ["site-safety-inspection-uk", "Site safety inspection"],
       ["near-miss-reporting-construction-uk", "Near-miss reporting"],
@@ -152,9 +153,11 @@ const clusters = {
     pages: [
       ["school-premises-inspection-software-uk", "School premises inspection"],
       ["school-health-safety-audit-uk", "School H&S audit"],
+      ["safeguarding-audit-template-schools-early-years-uk", "Safeguarding audit template"],
       ["school-fire-safety-record-uk", "School fire safety"],
       ["asbestos-management-check-schools-uk", "School asbestos check"],
       ["legionella-water-check-schools-uk", "School legionella check"],
+      ["legionella-risk-assessment-template-landlords-uk", "Landlord legionella assessment"],
       ["playground-equipment-inspection-uk", "Playground inspection"],
       ["school-caretaker-daily-checks-uk", "Caretaker daily checks"],
     ],
@@ -184,6 +187,7 @@ const clusters = {
       ["spill-response-inspection-report-uk", "Spill response"],
       ["capa-corrective-action-tracking-uk", "CAPA tracking"],
       ["layered-process-audit-app-uk", "Layered process audit"],
+      ["layered-process-audit-checklist-uk", "Layered process audit checklist"],
       ["factory-audit-software-uk", "Factory audit"],
       ["5s-workplace-audit-app-uk", "5S workplace audit"],
     ],
@@ -278,7 +282,9 @@ const clusters = {
     pages: [
       ["inspection-software-uk-sme", "Inspection software for SMEs"],
       ["field-reporting-software-uk", "Field reporting software"],
+      ["inspection-report-software-uk", "Inspection report software"],
       ["compliance-audit-software-uk", "Compliance audit software"],
+      ["health-and-safety-audit-software-uk", "Health and safety audit software"],
       ["compliance-software-uk-trades", "Compliance software for trades"],
       ["inspection-report-template-uk", "Inspection report template"],
       ["inspection-checklist-software-any-trade", "Checklist software"],
