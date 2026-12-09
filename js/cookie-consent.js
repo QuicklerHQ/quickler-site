@@ -21,6 +21,24 @@
     // drops them; Clarity and the Ads config are skipped.
     const IS_STAFF = /(?:^|;\s*)q_staff=1(?:;|$)/.test(document.cookie || "");
 
+    // Own-device opt-out (Philip 9 Dec 2026): open https://quickler.co/?notrack=1 once on a device and this
+    // browser is remembered in localStorage (q_notrack). GA4 is switched off, Clarity and the Ads tag never load,
+    // and the visit beacon (js/visit-beacon.js) and Cloudflare tag skip it. ?notrack=0 undoes it. Nothing is shown.
+    let IS_NOTRACK = false;
+    try {
+        const nt = new URLSearchParams(location.search).get("notrack");
+        if (nt === "1") window.localStorage.setItem("q_notrack", "1");
+        else if (nt === "0") window.localStorage.removeItem("q_notrack");
+        if (nt === "1" || nt === "0") {
+            const u = new URL(location.href);
+            u.searchParams.delete("notrack");
+            history.replaceState(null, "", u.pathname + u.search + u.hash);
+        }
+        IS_NOTRACK = window.localStorage.getItem("q_notrack") === "1";
+    } catch (error) {
+        IS_NOTRACK = false;
+    }
+
     // --- Google Consent Mode v2 ---
     // GA loads for EVERY visitor immediately, but starts in a cookieless,
     // anonymised state (analytics_storage denied). In that state GA sends
@@ -57,6 +75,13 @@
             analytics_storage: prior === "granted" ? "granted" : "denied",
             wait_for_update: 500
         });
+        if (IS_NOTRACK) {
+            // Google's own opt-out switch: no hits are sent for these ids.
+            window["ga-disable-" + GA_ID] = true;
+            window["ga-disable-" + ADS_ID] = true;
+            window.__quicklerConsentInit = true;
+            return;
+        }
         window.gtag("js", new Date());
         // url_passthrough + ads_data_redaction keep measurement working without
         // cookies while consent is denied.
@@ -148,7 +173,7 @@
     // Microsoft Clarity — heatmaps, click maps, and session recordings.
     // Only loads behind the same consent gate as GA, and only if CLARITY_ID is set.
     function loadClarity() {
-        if (!CLARITY_ID || IS_STAFF) return;
+        if (!CLARITY_ID || IS_STAFF || IS_NOTRACK) return;
         if (window.clarity) return;
         (function (c, l, a, r, i, t, y) {
             c[a] = c[a] || function () {
