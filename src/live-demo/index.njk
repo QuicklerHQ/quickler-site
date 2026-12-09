@@ -19,7 +19,7 @@
 }
 ---
 {%- from "partials/record.njk" import head, titleCard, todo, answers %}
-{%- set gcal = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Quickler+live+demo&dates=20261217T123000/20261217T125000&ctz=Europe/London&details=" + ("A live demo of Quickler: a real site walk by voice notes and photos on WhatsApp, then the finished report. 10 minutes demo, 10 minutes questions. Join on Google Meet: " + liveDemo.meet) | urlencode + "&location=" + liveDemo.meet | urlencode + "&recur=" + ("RRULE:FREQ=WEEKLY;BYDAY=TH\nEXDATE;TZID=Europe/London:20261224T123000,20261231T123000,20271224T123000,20271231T123000") | urlencode %}
+{%- set gcal = "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Quickler+live+demo&dates=20261203T123000/20261203T125000&ctz=Europe/London&details=" + ("A live demo of Quickler: a real site walk by voice notes and photos on WhatsApp, then the finished report. 10 minutes demo, 10 minutes questions. Join on Google Meet: " + liveDemo.meet) | urlencode + "&location=" + liveDemo.meet | urlencode + "&recur=" + ("RRULE:FREQ=WEEKLY;BYDAY=TH\nEXDATE;TZID=Europe/London:20261224T123000,20261231T123000,20271224T123000,20271231T123000") | urlencode %}
 {{ head("Live demo", "Every Thursday", "12:30", "Philip Ross") }}
 
 <div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">
