@@ -240,6 +240,10 @@ The format Quickler implements is published openly at:
 - Companies House: https://find-and-update.company-information.service.gov.uk/company/SC882439
 - Information Commission (formerly the ICO) registration: ZC124993
 - Founder: Philip Ross
+- Founded: March 2026 in Dundee, Scotland, by Philip Ross
+- Registered office: 5 South Charlotte Street, Edinburgh EH2 4AN
+- What it does: a WhatsApp-based report writer for anyone who inspects or keeps records. The person on the job answers by text, voice note or photo and Quickler writes the Record and report in the firm's own layout. No new app, no login for the person on the job.
+- Last reviewed: 9 December 2026
 - Contact: hello@quickler.co
 
 ## Full content
