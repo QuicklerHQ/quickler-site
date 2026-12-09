@@ -1,0 +1,26 @@
+---json
+{
+  "pagination": { "data": "hsNewsLangIdx", "size": 1, "alias": "L" },
+  "layout": "layouts/believe.njk",
+  "permalink": "/{{ L.lang }}/news/health-and-safety/index.html",
+  "eleventyComputed": {
+    "seo": { "title": "{{ L.seoTitle }}", "description": "{{ L.seoDesc }}", "canonical": "https://quickler.co/{{ L.lang }}/news/health-and-safety/", "lang": "{{ L.lang }}", "ogLocale": "{{ L.ogLocale }}" }
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">{{ L.h1 }}</h1>
+  <p class="site-words">{{ L.intro }}</p>
+</div>
+<div class="wf-card wf-expanded" style="margin-bottom:14px">
+  <div class="wf-body">
+    {%- set _first = true %}
+    {%- for n in hsNewsLangAll %}{% if n.lang == L.lang %}
+    <div style="padding:10px 0;{% if not _first %}border-top:1px solid #d6d9e6{% endif %}">
+      <p class="site-words" style="margin:0;font-size:.85rem"><time datetime="{{ n.date }}">{{ n.dateText }}</time></p>
+      <p class="site-words" style="margin:2px 0 0"><strong><a href="{{ n.url }}">{{ n.title }}</a></strong></p>
+      <p class="site-words" style="margin:4px 0 0">{{ n.summary }}</p>
+    </div>
+    {%- set _first = false %}{% endif %}{%- endfor %}
+  </div>
+</div>

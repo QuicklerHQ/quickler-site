@@ -82,6 +82,8 @@ module.exports = function (eleventyConfig) {
         if (/\/pages\/(country-hub|continent)-/.test(url)) return false;
         // News item pages are emitted from src/_data/news.json in sitemap.njk (pagination collapses them here).
         if (/^\/news\/\d{4}-/.test(url)) return false;
+        // Health and safety news, every language: emitted from the data in sitemap.njk with alternates.
+        if (/^(\/[a-z]{2})?\/news\/health-and-safety\//.test(url)) return false;
         return true;
       })
       .map((p) => {
@@ -110,6 +112,26 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addGlobalData("hsNewsAll", () => JSON.parse(require("fs").readFileSync(__dirname + "/src/_data/hsnews.json", "utf8"))
     .map((n) => { const [y, m, d] = n.date.split("-").map(Number); return Object.assign({}, n, { url: "/news/health-and-safety/" + n.id + "/", dateText: d + " " + _NEWS_MONTHS[m - 1] + " " + y }); })
     .sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id)));
+  // Per-language versions of the same stories (9 Dec 2026): an entry in hsnews.json may carry versions {de:{title,summary,body}, ...};
+  // each becomes /<lang>/news/health-and-safety/<id>/ with hreflang to the other versions (scripts/i18n-links.js).
+  const _hsl = () => require("./src/_data/hsnewslang.json");
+  eleventyConfig.addGlobalData("hsNewsLangAll", () => {
+    const L = _hsl(), out = [];
+    for (const n of JSON.parse(require("fs").readFileSync(__dirname + "/src/_data/hsnews.json", "utf8"))) {
+      for (const [lang, v] of Object.entries(n.versions || {})) {
+        const [y, m, d] = n.date.split("-").map(Number);
+        out.push({ id: n.id, date: n.date, modified: n.modified, kind: L[lang].kind, lang, title: v.title, summary: v.summary, body: v.body,
+          dateText: L[lang].dateFmt.replace("{d}", d).replace("{m}", L[lang].months[m - 1]).replace("{y}", y),
+          url: "/" + lang + "/news/health-and-safety/" + n.id + "/", crumb: L[lang].crumb, crumbUrl: "/" + lang + "/news/health-and-safety/" });
+      }
+    }
+    return out.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+  });
+  eleventyConfig.addGlobalData("hsNewsLangIdx", () => {
+    const L = _hsl();
+    const items = JSON.parse(require("fs").readFileSync(__dirname + "/src/_data/hsnews.json", "utf8"));
+    return Object.keys(L).filter((lang) => items.some((n) => n.versions && n.versions[lang])).map((lang) => Object.assign({ lang }, L[lang]));
+  });
   eleventyConfig.addGlobalData("newsMonths", () => {
     const groups = [];
     for (const n of _newsAll()) { let g = groups[groups.length - 1]; if (!g || g.label !== n.monthLabel) { g = { label: n.monthLabel, items: [] }; groups.push(g); } g.items.push(n); }
@@ -122,10 +144,10 @@ module.exports = function (eleventyConfig) {
     return JSON.stringify({ "@context": "https://schema.org", "@graph": [
       { "@type": "NewsArticle", headline: n.title, description: n.summary, datePublished: n.date, dateModified: n.modified || n.date,
         author: org, publisher: Object.assign({}, org, { logo: { "@type": "ImageObject", url: "https://quickler.co/assets/icons/apple-touch-icon.png" } }),
-        mainEntityOfPage: { "@type": "WebPage", "@id": url }, image: "https://quickler.co/assets/og/default-v2.png", inLanguage: "en-GB", articleSection: n.kind, wordCount: text.split(/\s+/).length },
+        mainEntityOfPage: { "@type": "WebPage", "@id": url }, image: "https://quickler.co/assets/og/default-v2.png", inLanguage: n.lang || "en-GB", articleSection: n.kind, wordCount: text.split(/\s+/).length },
       { "@type": "BreadcrumbList", itemListElement: [
         { "@type": "ListItem", position: 1, name: "Quickler", item: "https://quickler.co/" },
-        { "@type": "ListItem", position: 2, name: "News", item: "https://quickler.co/news/" },
+        { "@type": "ListItem", position: 2, name: n.crumb || "News", item: n.crumbUrl ? "https://quickler.co" + n.crumbUrl : "https://quickler.co/news/" },
         { "@type": "ListItem", position: 3, name: n.title, item: url } ] } ] }, null, 1).replace(/<\//g, "<\\/");
   });
   // Shared header/footer words by page language (4 Dec 2026). English and unknown languages return the string as written.

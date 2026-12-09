@@ -31,6 +31,17 @@ if (!map.guides) map.guides = { en: "/pages/guides.html" };
 for (const g of guideIdx) map.guides[g.lang] = "/" + g.lang + "/" + g.slug + "/";
 // Home pages: English "/" and each language home (they were an explicit list in each home's front matter; now one set, same as every other page).
 if (!map.home) { map.home = { en: "/" }; for (const l of Object.keys(chrome)) if (l !== "en") map.home[l] = "/" + l + "/"; }
+// Health and safety news: the index and each story that has local versions join the page map, so hreflang, the sitemap and
+// the footer's "Health and safety news" link all follow (9 Dec 2026).
+{
+  const hs = require("../src/_data/hsnews.json");
+  map.hsnews = { en: "/news/health-and-safety/" };
+  for (const n of hs) {
+    const ls = Object.keys(n.versions || {}); if (!ls.length) continue;
+    map["hsnews:" + n.id] = { en: "/news/health-and-safety/" + n.id + "/" };
+    for (const l of ls) { map.hsnews[l] = "/" + l + "/news/health-and-safety/"; map["hsnews:" + n.id][l] = "/" + l + "/news/health-and-safety/" + n.id + "/"; }
+  }
+}
 const rev = {}; // any url -> key
 for (const [key, v] of Object.entries(map)) for (const u of Object.values(v)) rev[u] = key;
 const ASSET = /^\/(assets|css|js|appui|print|twiml|captions|videos-files)\//;

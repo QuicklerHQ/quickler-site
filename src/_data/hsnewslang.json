@@ -1,0 +1,56 @@
+{
+ "de": {
+  "kind": "Arbeitsschutz-Nachrichten", "crumb": "Nachrichten", "ogLocale": "de_DE", "dateFmt": "{d}. {m} {y}",
+  "months": ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],
+  "h1": "Arbeitsschutz-Nachrichten aus aller Welt.",
+  "intro": "Jeden Tag eine Meldung aus dem Arbeitsschutz irgendwo auf der Welt, erklärt nach deutschem Recht: was geschehen ist, was Arbeitsschutzgesetz, Gefahrstoffverordnung und DGUV dazu sagen und was Sie diese Woche im Betrieb prüfen können. Allgemeine Information, keine Rechtsberatung.",
+  "seoTitle": "Arbeitsschutz-Nachrichten nach deutschem Recht | Quickler",
+  "seoDesc": "Eine Arbeitsschutz-Meldung pro Tag aus aller Welt, erklärt nach deutschem Recht, mit Prüfpunkten für diese Woche.",
+  "back": "Mehr in den <a href=\"/de/news/health-and-safety/\">Arbeitsschutz-Nachrichten</a>."
+ },
+ "it": {
+  "kind": "Notizie sulla sicurezza sul lavoro", "crumb": "Notizie", "ogLocale": "it_IT", "dateFmt": "{d} {m} {y}",
+  "months": ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"],
+  "h1": "Notizie sulla sicurezza sul lavoro dal mondo.",
+  "intro": "Ogni giorno una notizia di sicurezza sul lavoro da qualche parte nel mondo, letta alla luce della normativa italiana: che cosa è successo, che cosa dice il D.Lgs. 81/2008 e che cosa potete verificare questa settimana in azienda. Informazione generale, non consulenza legale.",
+  "seoTitle": "Notizie sulla sicurezza sul lavoro secondo la legge italiana | Quickler",
+  "seoDesc": "Una notizia al giorno sulla sicurezza sul lavoro dal mondo, spiegata con il D.Lgs. 81/2008 e con le verifiche da fare questa settimana.",
+  "back": "Altre notizie nella <a href=\"/it/news/health-and-safety/\">sezione sicurezza sul lavoro</a>."
+ },
+ "pt": {
+  "kind": "Notícias de segurança e saúde no trabalho", "crumb": "Notícias", "ogLocale": "pt_PT", "dateFmt": "{d} de {m} de {y}",
+  "months": ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"],
+  "h1": "Notícias de segurança e saúde no trabalho pelo mundo.",
+  "intro": "Todos os dias uma notícia de segurança e saúde no trabalho de qualquer parte do mundo, explicada pela lei portuguesa: o que aconteceu, o que dizem a Lei n.º 102/2009 e o Código do Trabalho e o que pode verificar esta semana na empresa. Informação geral, não é aconselhamento jurídico.",
+  "seoTitle": "Notícias de segurança no trabalho pela lei portuguesa | Quickler",
+  "seoDesc": "Uma notícia por dia de segurança e saúde no trabalho, vista pela lei portuguesa, com o que verificar esta semana.",
+  "back": "Mais em <a href=\"/pt/news/health-and-safety/\">notícias de segurança e saúde no trabalho</a>."
+ },
+ "nl": {
+  "kind": "Arbo-nieuws", "crumb": "Nieuws", "ogLocale": "nl_NL", "dateFmt": "{d} {m} {y}",
+  "months": ["januari","februari","maart","april","mei","juni","juli","augustus","september","oktober","november","december"],
+  "h1": "Arbo-nieuws uit de hele wereld.",
+  "intro": "Elke dag één bericht over veiligheid en gezondheid op het werk, ergens ter wereld, uitgelegd vanuit de Nederlandse wet: wat er gebeurde, wat de Arbowet en het Arbobesluit zeggen en wat u deze week kunt controleren. Algemene informatie, geen juridisch advies.",
+  "seoTitle": "Arbo-nieuws volgens de Nederlandse wet | Quickler",
+  "seoDesc": "Elke dag een arbobericht uit de hele wereld, uitgelegd met de Arbowet en met punten om deze week te controleren.",
+  "back": "Meer in het <a href=\"/nl/news/health-and-safety/\">arbo-nieuws</a>."
+ },
+ "es": {
+  "kind": "Noticias de prevención de riesgos laborales", "crumb": "Noticias", "ogLocale": "es_ES", "dateFmt": "{d} de {m} de {y}",
+  "months": ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],
+  "h1": "Noticias de prevención de riesgos laborales del mundo.",
+  "intro": "Cada día una noticia de seguridad y salud en el trabajo de cualquier lugar del mundo, explicada con la ley española: qué ocurrió, qué dice la Ley 31/1995 de Prevención de Riesgos Laborales y qué puede comprobar esta semana en su empresa. Información general, no asesoramiento jurídico.",
+  "seoTitle": "Noticias de prevención de riesgos laborales según la ley española | Quickler",
+  "seoDesc": "Una noticia al día de seguridad y salud en el trabajo, explicada con la ley española y con puntos para comprobar esta semana.",
+  "back": "Más en <a href=\"/es/news/health-and-safety/\">noticias de prevención de riesgos laborales</a>."
+ },
+ "fr": {
+  "kind": "Actualités santé et sécurité au travail", "crumb": "Actualités", "ogLocale": "fr_FR", "dateFmt": "{d} {m} {y}",
+  "months": ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"],
+  "h1": "L'actualité de la santé et de la sécurité au travail dans le monde.",
+  "intro": "Chaque jour, une information de santé et sécurité au travail venue d'ailleurs, lue à travers le droit français : ce qui s'est passé, ce que disent le Code du travail et le document unique, et ce que vous pouvez vérifier cette semaine. Information générale, pas un avis juridique.",
+  "seoTitle": "Actualité santé et sécurité au travail selon le droit français | Quickler",
+  "seoDesc": "Une information par jour sur la santé et la sécurité au travail dans le monde, lue à travers le Code du travail, avec des points à vérifier cette semaine.",
+  "back": "Plus d'informations dans l'<a href=\"/fr/news/health-and-safety/\">actualité santé et sécurité</a>."
+ }
+}

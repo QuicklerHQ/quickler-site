@@ -57,13 +57,41 @@ eleventyExcludeFromCollections: true
 {%- for n in hsNewsAll %}
   <url>
     <loc>https://quickler.co{{ n.url }}</loc>
+{%- for alt in (("https://quickler.co" + n.url) | altsFor) %}
+    <xhtml:link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.href }}"/>
+{%- endfor %}
     <lastmod>{{ n.modified or n.date }}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 {%- endfor %}
+{%- for n in hsNewsLangAll %}
+  <url>
+    <loc>https://quickler.co{{ n.url }}</loc>
+{%- for alt in (("https://quickler.co" + n.url) | altsFor) %}
+    <xhtml:link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.href }}"/>
+{%- endfor %}
+    <lastmod>{{ n.modified or n.date }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+{%- endfor %}
+{%- for x in hsNewsLangIdx %}
+  <url>
+    <loc>https://quickler.co/{{ x.lang }}/news/health-and-safety/</loc>
+{%- for alt in (("https://quickler.co/" + x.lang + "/news/health-and-safety/") | altsFor) %}
+    <xhtml:link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.href }}"/>
+{%- endfor %}
+    <lastmod>{{ hsNewsAll[0].date }}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.6</priority>
+  </url>
+{%- endfor %}
   <url>
     <loc>https://quickler.co/news/health-and-safety/</loc>
+{%- for alt in ("https://quickler.co/news/health-and-safety/" | altsFor) %}
+    <xhtml:link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.href }}"/>
+{%- endfor %}
     <lastmod>{{ hsNewsAll[0].date }}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
