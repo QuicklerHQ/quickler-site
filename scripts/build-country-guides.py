@@ -33,7 +33,7 @@ ONLY = os.environ.get('GUIDE_ONLY')  # build just one extra guide while writing 
 # Spanish law guides: scripts/country_guides_es_<key>.py, same shape (5 Dec 2026).
 # Portuguese law guides: scripts/country_guides_pt_<key>.py, same shape (5 Dec 2026).
 _only_mods = []
-for _l in ('nl', 'de', 'es', 'pt'):
+for _l in ('nl', 'de', 'es', 'pt', 'fr'):
     for f in sorted(glob.glob(os.path.join(os.path.dirname(__file__), f'country_guides_{_l}_*.py'))):
         name = os.path.basename(f)[:-3]
         if ONLY and name not in (f'country_guides_nl_{ONLY}', f'country_guides_{ONLY}'): continue
