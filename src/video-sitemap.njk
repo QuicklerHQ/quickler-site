@@ -4,7 +4,7 @@ eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-{#- One entry per watch page with its video (30 Nov 2026). Graeme clips, feature pages and the plain /videos/ pages. -#}
+{#- One entry per watch page with its video (30 Nov 2026). Graeme clips (own /graeme/ pages) and every other video at its watch page /videos/<slug>/ (9 Dec 2026). -#}
 {%- for c in graemeClips %}
   <url>
     <loc>https://quickler.co/graeme/{{ c.slug }}/</loc>
@@ -15,20 +15,6 @@ eleventyExcludeFromCollections: true
       <video:content_loc>{{ c.contentUrl | escape }}</video:content_loc>
       <video:duration>{{ c.duration | isoSeconds }}</video:duration>
       <video:publication_date>{{ c.uploadDate }}T09:00:00+00:00</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>
-  </url>
-{%- endfor %}
-{%- for v in featureVideos %}
-  <url>
-    <loc>https://quickler.co{{ v.page }}</loc>
-    <video:video>
-      <video:thumbnail_loc>{{ v.poster | escape }}</video:thumbnail_loc>
-      <video:title>{{ v.title | striptags | clip(100) | escape }}</video:title>
-      <video:description>{{ v.description | striptags | clip(2000) | escape }}</video:description>
-      <video:content_loc>{{ v.video | escape }}</video:content_loc>
-      <video:duration>{{ v.duration | isoSeconds }}</video:duration>
-      <video:publication_date>{{ v.uploadDate }}T09:00:00+00:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>

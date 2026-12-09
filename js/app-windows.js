@@ -86,9 +86,12 @@
   function show(i) {
     cur = (i + photos.length) % photos.length;
     var p = photos[cur];
-    var base = p.base || "/assets/photos/demo/photo-" + p.n;
-    src.srcset = base + ".webp";
-    img.src = base + ".jpg";
+    // Whole file names with a {n} slot, never a bare "photo-" prefix: Google read the prefix plus a
+    // number as a page address and logged /assets/photos/demo/photo-6 as a 404 (9 Dec 2026).
+    var tpl = p.base ? p.base + ".{x}" : "/assets/photos/demo/photo-{n}.{x}";
+    tpl = tpl.replace("{n}", p.n);
+    src.srcset = tpl.replace("{x}", "webp");
+    img.src = tpl.replace("{x}", "jpg");
     img.alt = p.caption;
     cap.textContent = p.caption;
   }

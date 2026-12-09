@@ -25,7 +25,10 @@ module.exports = function (eleventyConfig) {
     return out;
   });
   eleventyConfig.addGlobalData("captionLangNames", () => ({ bg: "Български", cs: "Čeština", da: "Dansk", de: "Deutsch", el: "Ελληνικά", es: "Español", et: "Eesti", fi: "Suomi", fr: "Français", ga: "Gaeilge", hr: "Hrvatski", hu: "Magyar", it: "Italiano", lt: "Lietuvių", lv: "Latviešu", mt: "Malti", nl: "Nederlands", pl: "Polski", pt: "Português", ro: "Română", sk: "Slovenčina", sl: "Slovenščina", sv: "Svenska" }));
-  eleventyConfig.addGlobalData("watchVideos", () => _videos().filter((v) => !v.page));
+  // Every distinct video gets its own watch page at /videos/<slug>/ (9 Dec 2026, Search Console "Video isn't on a watch page").
+  eleventyConfig.addGlobalData("watchVideos", () => _videos());
+  // First n sentences of a text, for a 2 to 3 sentence watch page description.
+  eleventyConfig.addFilter("sentences", (t, n) => (String(t).match(/[^.!?]+[.!?]+(\s|$)/g) || [String(t)]).slice(0, n).join("").trim());
   // Complete index of every content page (reel pages under /pages/), so the
   // guides/all-articles page can list ALL articles and none get orphaned.
   // Excludes utility pages (demo, redirects) and the index pages themselves.
