@@ -738,5 +738,19 @@
   "sections": [
    "How to build a risk matrix in Excel"
   ]
+ },
+ {
+  "slug": "construction-phase-plan-template-uk",
+  "name": "Construction phase plan",
+  "sections": [
+   "What a construction phase plan should hold"
+  ]
+ },
+ {
+  "slug": "rams-template-uk",
+  "name": "RAMS",
+  "sections": [
+   "What RAMS should hold"
+  ]
  }
 ]

@@ -76,6 +76,8 @@ const clusters = {
     pages: [
       ["construction-site-inspection-report-uk", "Site inspection report"],
       ["site-inspection-app-uk", "Site inspection app"],
+      ["construction-phase-plan-template-uk", "Construction phase plan template"],
+      ["rams-template-uk", "RAMS template"],
       ["snagging-app-uk", "Snagging app"],
       ["construction-daily-report-app-uk", "Daily site report"],
       ["site-safety-inspection-uk", "Site safety inspection"],
@@ -289,6 +291,7 @@ const clusters = {
       ["inspection-report-template-uk", "Inspection report template"],
       ["inspection-checklist-software-any-trade", "Checklist software"],
       ["risk-assessment-software-uk-sme", "Risk assessment software"],
+      ["rams-template-uk", "RAMS template"],
       ["risk-assessment-matrix-template-uk", "Risk assessment matrix template"],
       ["lone-worker-check-in-software-uk", "Lone worker check-in"],
       ["contractor-compliance-audit-uk", "Contractor compliance"],
