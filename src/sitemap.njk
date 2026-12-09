@@ -54,6 +54,20 @@ eleventyExcludeFromCollections: true
     <priority>0.5</priority>
   </url>
 {%- endfor %}
+{%- for n in hsNewsAll %}
+  <url>
+    <loc>https://quickler.co{{ n.url }}</loc>
+    <lastmod>{{ n.modified or n.date }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+{%- endfor %}
+  <url>
+    <loc>https://quickler.co/news/health-and-safety/</loc>
+    <lastmod>{{ hsNewsAll[0].date }}</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.7</priority>
+  </url>
 {%- for v in videos %}
   <url>
     <loc>https://quickler.co{{ v.page or ('/videos/' + v.slug + '/') }}</loc>

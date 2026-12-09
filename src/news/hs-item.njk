@@ -1,0 +1,29 @@
+---
+pagination:
+  data: hsNewsAll
+  size: 1
+  alias: item
+layout: layouts/believe.njk
+permalink: "/news/health-and-safety/{{ item.id }}/index.html"
+eleventyExcludeFromCollections: false
+eleventyComputed:
+  seo:
+    title: "{{ item.title }} | Quickler"
+    description: "{{ item.summary }}"
+    canonical: "https://quickler.co/news/health-and-safety/{{ item.id }}/"
+    ogType: "article"
+    lang: "en"
+    jsonld: "{{ item | newsJsonLd | safe }}"
+---
+<div class="card">
+  <p class="site-words" style="margin:0"><time datetime="{{ item.date }}">{{ item.dateText }}</time></p>
+  <h1 class="site-home-h2" style="font-size:2rem">{{ item.title }}</h1>
+  {%- for p in item.body %}
+  {%- if p.startsWith('<h2') %}
+  {{ p | replace('<h2>', '<h2 class="site-h" style="margin:18px 0 6px">') | safe }}
+  {%- else %}
+  <p class="site-words">{{ p | safe }}</p>
+  {%- endif %}
+  {%- endfor %}
+  <p class="site-words">More in <a href="/news/health-and-safety/">UK health and safety news</a>.</p>
+</div>

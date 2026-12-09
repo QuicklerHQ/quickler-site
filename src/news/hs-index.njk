@@ -1,0 +1,27 @@
+---json
+{
+  "layout": "layouts/believe.njk",
+  "permalink": "/news/health-and-safety/index.html",
+  "seo": {
+    "title": "UK health and safety news for managers | Quickler",
+    "description": "Recent UK health and safety prosecutions, HSE guidance and inspection news, with the law involved and what a manager should check this week. Newest first.",
+    "canonical": "https://quickler.co/news/health-and-safety/",
+    "lang": "en"
+  }
+}
+---
+<div class="card">
+  <h1 class="site-home-h2" style="font-size:2rem">UK health and safety news.</h1>
+  <p class="site-words">Recent prosecutions, new guidance and inspection news from the HSE and other UK regulators, newest first. Each item gives the facts from the source, the law involved, and what a manager can check this week. General information, not legal advice. Looking for our own news? See <a href="/news/">Quickler news</a>.</p>
+</div>
+<div class="wf-card wf-expanded" style="margin-bottom:14px">
+  <div class="wf-body">
+    {%- for n in hsNewsAll %}
+    <div style="padding:10px 0;{% if not loop.first %}border-top:1px solid #d6d9e6{% endif %}">
+      <p class="site-words" style="margin:0;font-size:.85rem"><time datetime="{{ n.date }}">{{ n.dateText }}</time></p>
+      <p class="site-words" style="margin:2px 0 0"><strong><a href="{{ n.url }}">{{ n.title }}</a></strong></p>
+      <p class="site-words" style="margin:4px 0 0">{{ n.summary }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</div>

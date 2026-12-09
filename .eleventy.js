@@ -106,6 +106,10 @@ module.exports = function (eleventyConfig) {
     .map((n) => { const [y, m, d] = n.date.split("-").map(Number); return Object.assign({}, n, { url: "/news/" + n.id + "/", dateText: d + " " + _NEWS_MONTHS[m - 1] + " " + y, monthLabel: _NEWS_MONTHS[m - 1] + " " + y }); })
     .sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
   eleventyConfig.addGlobalData("newsAll", _newsAll);
+  // Health and safety news (9 Dec 2026): sourced UK items, newest first, own data file.
+  eleventyConfig.addGlobalData("hsNewsAll", () => JSON.parse(require("fs").readFileSync(__dirname + "/src/_data/hsnews.json", "utf8"))
+    .map((n) => { const [y, m, d] = n.date.split("-").map(Number); return Object.assign({}, n, { url: "/news/health-and-safety/" + n.id + "/", dateText: d + " " + _NEWS_MONTHS[m - 1] + " " + y }); })
+    .sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id)));
   eleventyConfig.addGlobalData("newsMonths", () => {
     const groups = [];
     for (const n of _newsAll()) { let g = groups[groups.length - 1]; if (!g || g.label !== n.monthLabel) { g = { label: n.monthLabel, items: [] }; groups.push(g); } g.items.push(n); }
