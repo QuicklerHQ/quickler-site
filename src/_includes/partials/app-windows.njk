@@ -181,5 +181,5 @@ Apply a unique identification number to the stepladder in the store." style="lef
 {%- endmacro %}
 
 {%- macro photoData() -%}
-<script type="application/json" id="aw-photo-data">[{% for p in _dw.photos %}{"base":"{{ _ph }}{{ p.n }}","caption":{{ p.caption | dump | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]</script>
+<script type="application/json" id="aw-photo-data">[{% for p in _dw.photos %}{"n":{{ p.n }},"caption":{{ p.caption | dump | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]</script>
 {%- endmacro %}

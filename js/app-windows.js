@@ -86,8 +86,9 @@
   function show(i) {
     cur = (i + photos.length) % photos.length;
     var p = photos[cur];
-    src.srcset = p.base + ".webp";
-    img.src = p.base + ".jpg";
+    var base = p.base || "/assets/photos/demo/photo-" + p.n;
+    src.srcset = base + ".webp";
+    img.src = base + ".jpg";
     img.alt = p.caption;
     cap.textContent = p.caption;
   }
