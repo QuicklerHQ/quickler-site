@@ -103,6 +103,14 @@ eleventyExcludeFromCollections: true
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+{%- if v.page %}
+  <url>
+    <loc>https://quickler.co/videos/{{ v.slug }}/</loc>
+    <lastmod>{{ v.uploadDate }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+{%- endif %}
 {%- endfor %}
 {%- for c in graemeClips %}
   <url>
