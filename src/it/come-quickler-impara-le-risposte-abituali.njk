@@ -4,7 +4,7 @@
   "appMode": "share",
   "share": {
     "check": "Funzionalità",
-    "day": "Aggiornato il 4 dic 2026",
+    "day": "Aggiornato l'11 dic 2026",
     "ledeQ": "La risposta",
     "introQ": "Su questa guida",
     "introLabel": "In breve",
@@ -20,12 +20,12 @@
     "actions": [
       {
         "label": "Provate la demo",
-        "href": "/pages/demo.html",
+        "href": "/it/prova-quickler/",
         "style": "btn-primary"
       },
       {
         "label": "Vedete i prezzi",
-        "href": "/pages/pricing.html",
+        "href": "/it/prezzi/",
         "style": "btn-secondary"
       }
     ],
@@ -67,7 +67,7 @@
     {
       "kind": "default",
       "heading": "Il controllo resta a voi",
-      "html": "<p>Una Risposta abituale imparata compare sulla domanda, così potete vederla. Cancellate le sue parole e si ferma. Ciò che viene detto il giorno stesso vince sempre su qualsiasi Risposta abituale. Vedete <a href=\"/pages/feature-usual-answers.html\">Risposte abituali</a>.</p>"
+      "html": "<p>Una Risposta abituale imparata compare sulla domanda, così potete vederla. Cancellate le sue parole e si ferma. Ciò che viene detto il giorno stesso vince sempre su qualsiasi Risposta abituale. Vedete <a href=\"/it/risposte-abituali-per-controlli-e-record/\">Risposte abituali</a>.</p>"
     },
     {
       "kind": "default",
@@ -75,23 +75,53 @@
       "html": "<p>Se un Check ha già delle domande, rileggerlo da «Che cosa copre questo Check?» mantiene ogni domanda e ne aggiunge solo di nuove. Solo voi eliminate le domande.</p>"
     },
     {
+      "kind": "default",
+      "heading": "Perché una regola semplice, e perché «metà»",
+      "html": "<p>Imparare dalle modifiche può voler dire molte cose, e molte di queste fanno paura a chi tiene i registri di sicurezza di un'azienda: un sistema che «capisce» da solo e cambia ciò che scrive senza che nessuno se ne accorga. Quickler fa una cosa sola, e si può spiegare in una riga: una risposta scritta che compare con le stesse parole in metà o più dei Registri archiviati di un Check diventa la Risposta abituale di quella domanda. Il resto è un elenco di limiti.</p><p>Il criterio della metà è pensato per le abitudini vere, quelle che tornano giro dopo giro. Un caso isolato non insegna nulla, e nemmeno una parità: se due risposte diverse hanno metà dei Registri ciascuna, Quickler non ne sceglie una.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Un esempio con i numeri",
+      "html": "<p><strong>Avviso:</strong> è un esempio inventato, non un cliente reale.</p><p>Una catena inventata di otto panetterie fa lo stesso Check di apertura. Alla domanda sull'ordine del retrobottega, in quattro sedi la risposta archiviata, dopo le modifiche, è «Retrobottega ordinato, passaggi liberi.» Ogni sede conta una volta, con il suo Registro più recente, così una sede visitata ogni giorno non pesa più delle altre. Quattro su otto fa metà: la frase diventa la Risposta abituale della domanda e compare sulla domanda stessa, dove si può leggere.</p><p>Se invece le sedi con quella frase fossero tre, non succederebbe niente. E se quattro sedi scrivessero «Retrobottega ordinato, passaggi liberi» e altre quattro «Retrobottega in ordine», nessuna delle due sarebbe imparata, perché le parole devono essere le stesse (spazi e maiuscole non contano, le parole sì). Se un mese dopo le sedi cambiano abitudine e le risposte smettono di coincidere, la domanda torna a non averne: Quickler ricalcola ogni volta da zero e non conserva nulla del passato.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Che cosa succede se il lavoro cambia",
+      "html": "<p>Nei luoghi di lavoro le cose cambiano: un nuovo macchinario, un reparto spostato, un turno in più. Il D.Lgs. 81/2008 lo prevede per le misure di prevenzione, che il datore di lavoro deve aggiornare in relazione ai mutamenti organizzativi e produttivi rilevanti ai fini della salute e sicurezza del lavoro o al grado di evoluzione della tecnica (art. 18, comma 1, lettera z), e per la formazione, che deve essere periodicamente ripetuta in relazione all'evoluzione dei rischi o all'insorgenza di nuovi rischi (art. 37, comma 6).</p><p>La nostra lettura, non una regola ufficiale: un sistema che ricalcola da zero a ogni Registro è più prudente di uno che ricorda. Una Risposta abituale imparata vive solo finché i Registri la confermano; quando le persone cominciano a scrivere altro, perché qualcosa nel luogo è cambiato, la frase vecchia smette di essere proposta, senza che nessuno debba ricordarsi di toglierla.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Che cosa non impara: nomi, luoghi, numeri",
+      "html": "<p>Quickler non impara un semplice Sì, No o N/A come risposta scritta, né risposte a contenuti specifici come un luogo o un nome. Non impara nelle domande con voto, di firma, di posizione, di meteo, di data, di ora o di foto, né in quelle con un elenco di scelte. In pratica, impara frasi, non dati.</p><p>Il Garante per la protezione dei dati personali ricorda che sono dati personali le informazioni che identificano o rendono identificabile, direttamente o indirettamente, una persona fisica: tra quelli che permettono l'identificazione diretta indica i dati anagrafici, come nome e cognome, e le immagini; tra quelli che permettono l'identificazione indiretta, un numero di identificazione come il codice fiscale, l'indirizzo IP o il numero di targa. La nostra lettura, non una regola ufficiale: una frase che si ripete in ogni Registro non dovrebbe contenere il nome di una persona o una targa, e il fatto che Quickler non impari nomi e luoghi è, per noi, una buona cosa.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Tenere il controllo, in tre gesti",
+      "html": "<p>Una Risposta abituale imparata si vede sulla domanda, e il controllo resta a voi in ogni momento:</p><ol><li><strong>Leggetela.</strong> Compare sulla domanda come qualsiasi altra Risposta abituale, e ciò che viene detto il giorno stesso vince sempre.</li><li><strong>Scrivete la vostra.</strong> Se avete già una Risposta abituale vostra per quella domanda, non viene mai sostituita.</li><li><strong>Cancellatela.</strong> Cancellate le parole di quella imparata e si ferma.</li></ol><p>Una precisazione per i Check che già avete: rileggere un Check da «Che cosa copre questo Check?» mantiene ogni domanda e ne aggiunge solo di nuove. Solo voi eliminate le domande.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Esempi inventati: che cosa viene imparato e che cosa no",
+      "html": "<p><strong>Avviso:</strong> sono esempi inventati, non clienti reali.</p><ul><li><strong>Una casa di riposo.</strong> Domanda scritta: «Come sono i corridoi?» Risposta in sei Registri su dieci: «Corridoi sgombri, illuminazione regolare.» La frase supera la metà e viene imparata.</li><li><strong>Un'impresa edile.</strong> Domanda sul nome del preposto in cantiere: ogni cantiere ha un nome diverso, e comunque un nome non viene imparato.</li><li><strong>Una ditta di pulizie.</strong> Domanda con voto sulla pulizia dei servizi igienici: le domande con voto non imparano. Il voto resta quello dato nel giro.</li></ul><p><em>Fonti lette l'11 dicembre 2026: testo vigente del D.Lgs. 81/2008 su Normattiva (normattiva.it), articoli 18 e 37; pagina «Cosa intendiamo per dati personali?» del Garante per la protezione dei dati personali (garanteprivacy.it).</em></p>"
+    },
+    {
       "kind": "faq",
       "heading": "Domande con risposta",
-      "html": "<h3>Quickler impara dalle mie modifiche?</h3><p>Sì, in un modo preciso: una risposta scritta che compare parola per parola in metà o più dei Registri archiviati di un Check, come stanno ora dopo le vostre modifiche, diventa la Risposta abituale di quella domanda.</p><h3>Posso fermarlo?</h3><p>Sì. La vostra Risposta abituale vince sempre, e cancellare le parole di una imparata la ferma.</p><h3>Imparerà un luogo o un nome?</h3><p>No. Non impara contenuti specifici come un luogo, un nome o un prodotto.</p><h3>Pagine correlate</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Risposte abituali</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Più Check e più persone</a></li><li><a href=\"/pages/pricing.html\">Prezzi</a></li><li><a href=\"/pages/help/faq.html\">Assistenza: domande frequenti</a></li></ul>"
+      "html": "<h3>Quickler impara dalle mie modifiche?</h3><p>Sì, in un modo preciso: una risposta scritta che compare parola per parola in metà o più dei Registri archiviati di un Check, come stanno ora dopo le vostre modifiche, diventa la Risposta abituale di quella domanda.</p><h3>Posso fermarlo?</h3><p>Sì. La vostra Risposta abituale vince sempre, e cancellare le parole di una imparata la ferma.</p><h3>Imparerà un luogo o un nome?</h3><p>No. Non impara contenuti specifici come un luogo, un nome o un prodotto.</p><h3>Quante volte deve ripetersi una risposta per essere imparata?</h3><p>Non c'è un numero fisso di volte: la risposta deve comparire con le stesse parole in metà o più dei Registri archiviati del Check, come stanno ora dopo le vostre modifiche. Con molte sedi, ogni sede conta una volta con il suo Registro più recente.</p><h3>Se correggo un Registro, cambia ciò che Quickler impara?</h3><p>Sì. Quickler legge i Registri archiviati come stanno ora, dopo le vostre modifiche, quindi una correzione conta.</p><h3>Una risposta imparata resta per sempre?</h3><p>No. Quickler ricalcola ogni volta da zero. Se le risposte smettono di coincidere, la domanda torna a non averne.</p><h3>Pagine correlate</h3><ul><li><a href=\"/it/risposte-abituali-per-controlli-e-record/\">Risposte abituali</a></li><li><a href=\"/it/piu-controlli-e-piu-persone/\">Più Check e più persone</a></li><li><a href=\"/it/prezzi/\">Prezzi</a></li><li><a href=\"/it/assistenza-domande-frequenti/\">Assistenza: domande frequenti</a></li></ul>"
     }
   ],
   "relatedLinks": [
     {
       "label": "Risposte abituali",
-      "href": "/pages/feature-usual-answers.html"
+      "href": "/it/risposte-abituali-per-controlli-e-record/"
     },
     {
       "label": "Più Check e più persone",
-      "href": "/pages/feature-several-checks-and-people.html"
+      "href": "/it/piu-controlli-e-piu-persone/"
     },
     {
       "label": "Prezzi",
-      "href": "/pages/pricing.html"
+      "href": "/it/prezzi/"
     }
   ],
   "seo": {

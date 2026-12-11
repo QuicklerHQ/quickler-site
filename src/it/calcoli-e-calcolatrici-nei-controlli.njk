@@ -4,7 +4,7 @@
   "appMode": "share",
   "share": {
     "check": "Funzionalità",
-    "day": "Aggiornato il 4 dic 2026",
+    "day": "Aggiornato l'11 dic 2026",
     "ledeQ": "La risposta",
     "introQ": "Su questa guida",
     "introLabel": "In breve",
@@ -20,12 +20,12 @@
     "actions": [
       {
         "label": "Provate la demo",
-        "href": "/pages/demo.html",
+        "href": "/it/prova-quickler/",
         "style": "btn-primary"
       },
       {
         "label": "Vedete i prezzi",
-        "href": "/pages/pricing.html",
+        "href": "/it/prezzi/",
         "style": "btn-secondary"
       }
     ],
@@ -47,7 +47,7 @@
     {
       "kind": "takeaways",
       "heading": "La versione breve",
-      "html": "<ul><li>Un Check può contenere calcoli sulle proprie domande: date, totali, medie, percentuali e fasce.</li><li>Potete scrivere un calcolo a parole, come «0.5 per Massa per il quadrato della Velocità».</li><li>Il codice verifica la formula e la calcola; nessun modello calcola un risultato.</li><li>Modificate una cella di tabella nella pagina del Registro e le cifre vengono ricalcolate.</li><li>Il Check HAVS elenca una riga per utensile e usa un calcolo per i punti totali e la fascia.</li></ul>"
+      "html": "<ul><li>Un Check può contenere calcoli sulle proprie domande: date, totali, medie, percentuali e fasce.</li><li>Potete scrivere un calcolo a parole, come «0,5 per Massa per il quadrato della Velocità».</li><li>Il codice verifica la formula e la calcola; nessun modello calcola un risultato.</li><li>Modificate una cella di tabella nella pagina del Registro e le cifre vengono ricalcolate.</li><li>Il Check HAVS elenca una riga per utensile e usa un calcolo per i punti totali e la fascia.</li></ul>"
     },
     {
       "kind": "default",
@@ -62,7 +62,7 @@
     {
       "kind": "default",
       "heading": "Modificare una cifra",
-      "html": "<p>Cambiate una cella di tabella nella pagina del Registro e i calcoli che ne dipendono vengono rifatti, nella pagina e in ogni download. Vedete <a href=\"/pages/feature-edit-the-record-page.html\">Modificare la pagina del Registro</a>.</p>"
+      "html": "<p>Cambiate una cella di tabella nella pagina del Registro e i calcoli che ne dipendono vengono rifatti, nella pagina e in ogni download. Vedete <a href=\"/it/modifica-un-record-nella-riga-foto-tra-le-parole/\">Modificare la pagina del Registro</a>.</p>"
     },
     {
       "kind": "default",
@@ -75,31 +75,61 @@
       "html": "<p>Una cifra in un registro di sicurezza deve essere giusta. Poiché un calcolo è codice semplice, le stesse risposte danno sempre la stessa cifra.</p>"
     },
     {
+      "kind": "default",
+      "heading": "I conti che contano nei luoghi di lavoro italiani",
+      "html": "<p>In un Registro di sicurezza le cifre sono poche, ma pesano: una data di scadenza sbagliata di un mese, un totale che non torna, una fascia di esposizione assegnata a occhio. Nei luoghi di lavoro italiani i conti tornano quasi sempre negli stessi punti: la scadenza di un controllo da ricordare, le ore di uso di un utensile da sommare, la percentuale di punti verificati in un giro. Che si tratti di un cantiere, di un'officina, della cucina di una mensa o di una squadra che cura il verde, il problema è lo stesso: nessuno vuole rifare a mano la somma a fine giornata.</p><p>Quickler fa questi conti con codice semplice. La stessa risposta dà sempre la stessa cifra, e se cambiate un numero la cifra si rifà, nella pagina e in ogni download. A voi resta la parte che nessun codice può fare al posto vostro: scegliere la formula giusta.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Vibrazioni mano-braccio: che cosa dice il Testo Unico",
+      "html": "<p>Il caso più noto di cifra e fascia in un Check è l'esposizione alle vibrazioni trasmesse al sistema mano-braccio, quella degli utensili che si impugnano. Il D.Lgs. 81/2008 fissa i valori in metri al secondo quadrato: all'articolo 201, comma 1, lettera a, il valore limite di esposizione giornaliero, normalizzato a un periodo di riferimento di 8 ore, è 5 m/s² (20 m/s² su periodi brevi) e il valore d'azione giornaliero è 2,5 m/s². Per le vibrazioni trasmesse al corpo intero, lettera b, i valori sono 1,0 m/s² (1,5 su periodi brevi) e 0,5 m/s².</p><p>Il datore di lavoro valuta e, quando necessario, misura i livelli di vibrazione (art. 202, comma 1). La valutazione può basarsi sull'osservazione delle condizioni di lavoro e su informazioni sulla probabile entità delle vibrazioni per quel tipo di attrezzatura, reperibili presso le banche dati dell'ISPESL o delle regioni oppure fornite dal costruttore; il testo precisa che questa operazione va distinta dalla misurazione, che richiede attrezzature specifiche e una metodologia appropriata e resta il metodo di riferimento (comma 2). Tra gli elementi da considerare ci sono il livello, il tipo e la durata dell'esposizione e le condizioni particolari come le basse temperature o il bagnato (comma 5, lettere a e h).</p><p>Quando i valori d'azione sono superati, il datore di lavoro elabora e applica un programma di misure tecniche o organizzative (art. 203, comma 1); se è superato il valore limite, prende misure immediate (comma 2). I lavoratori esposti oltre i valori d'azione sono sottoposti a sorveglianza sanitaria, di norma una volta l'anno o con la periodicità decisa dal medico competente con motivazione riportata nel documento di valutazione dei rischi (art. 204, comma 1).</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Che cosa fa la fascia del Check, e che cosa non fa",
+      "html": "<p>Il Check HAVS di Quickler ha una riga per utensile e calcola i punti totali e la fascia con un calcolo. Il Testo Unico, invece, ragiona in m/s² e non in punti. La nostra lettura, non una regola ufficiale: la fascia che compare sul Registro documenta ciò che è stato detto durante il giro, applicando la formula che il Check contiene; non sostituisce la valutazione dell'articolo 202, che resta in capo al datore di lavoro, e non è una misurazione.</p><p>Per questo, sempre come nostra lettura, conviene che la formula di un Check di esposizione sia scritta o rivista da chi quella valutazione la firma. Il Check la calcola in modo uguale ogni volta; che sia anche la formula giusta per la vostra attività lo decidete voi.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Date e scadenze: i controlli periodici",
+      "html": "<p>Anche una data è un calcolo, ad esempio «la data del giro più un anno». Per le attrezzature di lavoro l'articolo 71, comma 8, lettera b, parla di controlli periodici con frequenze stabilite in base alle indicazioni dei fabbricanti, ovvero alle norme di buona tecnica o, in assenza di queste, ai codici di buona prassi. Il comma 9 aggiunge che i risultati dei controlli devono essere riportati per iscritto e che almeno quelli degli ultimi tre anni devono essere conservati e tenuti a disposizione degli organi di vigilanza.</p><p>Le attrezzature elencate nell'allegato VII sono un'altra cosa: per queste il comma 11 prevede verifiche periodiche con la frequenza indicata nell'allegato, la prima con l'INAIL e le successive con le ASL, l'ARPA dove la legge regionale lo prevede, o soggetti pubblici o privati abilitati. La nostra lettura, non una regola ufficiale: la data calcolata sul vostro Registro segna il prossimo giro di controllo interno, e l'intervallo che scrivete nella formula deve venire dalle indicazioni del fabbricante o dalla vostra valutazione, non dall'abitudine. Non sostituisce la verifica di un soggetto abilitato.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Esempi inventati: tre conti, tre ambienti",
+      "html": "<p><strong>Avviso:</strong> sono esempi inventati, non clienti reali.</p><ul><li><strong>Una squadra che cura il verde.</strong> Il Check ha una riga per utensile: decespugliatore, tagliasiepi, soffiatore. Il caposquadra dice le ore d'uso di ciascuno; il calcolo somma i punti e restituisce la fascia. Se poi corregge un tempo da due a tre ore nella pagina del Registro, punti e fascia si rifanno.</li><li><strong>Un'officina.</strong> Dopo il giro sulle scale portatili, la data del prossimo controllo viene calcolata a un anno dal giro, secondo la regola interna dell'officina. Nessuno deve contare i mesi sul calendario.</li><li><strong>La cucina di una mensa.</strong> Su venti punti previsti dal Check, diciotto sono stati controllati: il calcolo dà il novanta per cento, e i due punti mancanti si vedono subito.</li></ul>"
+    },
+    {
+      "kind": "default",
+      "heading": "Tre prove prima di fidarvi di una formula",
+      "html": "<p>La nostra lettura, non una regola ufficiale: una formula nuova merita tre minuti di prova prima di entrare nel Check di tutti i giorni.</p><ol><li><strong>Provate con numeri che conoscete.</strong> Se due utensili hanno due e tre ore, controllate che il totale sia cinque ore e che la fascia sia quella che aspettate.</li><li><strong>Provate con una riga vuota.</strong> Un calcolo può lasciare fuori le righe vuote da un totale: verificate che le righe in più non cambino la cifra.</li><li><strong>Cambiate una cella.</strong> Modificate un valore nella pagina del Registro e controllate che cifra e fascia seguano, anche nel PDF o nel file Word.</li></ol><p>Se una delle tre prove non torna, correggete la formula prima del primo giro vero.</p><p><em>Fonti lette l'11 dicembre 2026: testo vigente del D.Lgs. 81/2008 su Normattiva (normattiva.it), articoli 71, 201, 202, 203 e 204.</em></p>"
+    },
+    {
       "kind": "faq",
       "heading": "Domande con risposta",
-      "html": "<h3>Quickler può calcolare un totale o una data?</h3><p>Sì. Un Check può contenere calcoli come una data di revisione a un anno di distanza, totali, medie, percentuali e fasce.</p><h3>Posso scrivere un calcolo a parole?</h3><p>Sì. Scrivetelo come lo direste. Viene trasformato in una formula sulle domande del Check e verificato dal codice.</p><h3>Un modello di IA fa i conti?</h3><p>No. Un modello può aiutare a scrivere la formula; il codice calcola la cifra.</p><h3>Che cosa succede se modifico una cella?</h3><p>Le cifre che ne dipendono vengono ricalcolate.</p><h3>Quickler ha un Check HAVS?</h3><p>Sì. Registra una riga per utensile e calcola i punti totali e una fascia con un calcolo.</p><h3>Pagine correlate</h3><ul><li><a href=\"/pages/feature-edit-the-record-page.html\">Modificare la pagina del Registro</a></li><li><a href=\"/pages/feature-scoring-and-grades.html\">Punteggi e voti</a></li><li><a href=\"/pages/feature-fault-and-to-do-list.html\">Difetti ed Elenco da fare</a></li><li><a href=\"/pages/feature-downloads.html\">Download</a></li><li><a href=\"/pages/pricing.html\">Prezzi</a></li><li><a href=\"/pages/help/faq.html\">Assistenza: domande frequenti</a></li></ul>"
+      "html": "<h3>Quickler può calcolare un totale o una data?</h3><p>Sì. Un Check può contenere calcoli come una data di revisione a un anno di distanza, totali, medie, percentuali e fasce.</p><h3>Posso scrivere un calcolo a parole?</h3><p>Sì. Scrivetelo come lo direste. Viene trasformato in una formula sulle domande del Check e verificato dal codice.</p><h3>Un modello di IA fa i conti?</h3><p>No. Un modello può aiutare a scrivere la formula; il codice calcola la cifra.</p><h3>Che cosa succede se modifico una cella?</h3><p>Le cifre che ne dipendono vengono ricalcolate.</p><h3>Quickler ha un Check HAVS?</h3><p>Sì. Registra una riga per utensile e calcola i punti totali e una fascia con un calcolo.</p><h3>La cifra di un calcolo vale come misurazione?</h3><p>No. È calcolata dai numeri che sono stati detti o scritti. Il Testo Unico distingue la valutazione dalla misurazione, che richiede attrezzature specifiche e resta il metodo di riferimento (art. 202, comma 2).</p><h3>Posso usare un calcolo per una scadenza di legge?</h3><p>Il calcolo può sommare un intervallo a una data. L'intervallo lo scegliete voi, partendo dalle indicazioni del fabbricante o dalla norma che si applica alla vostra attrezzatura (art. 71, comma 8).</p><h3>Quanto tempo devo conservare i risultati dei controlli?</h3><p>Per i controlli sulle attrezzature di lavoro, l'articolo 71, comma 9, dice che almeno quelli degli ultimi tre anni devono essere conservati e tenuti a disposizione degli organi di vigilanza.</p><h3>Pagine correlate</h3><ul><li><a href=\"/it/modifica-un-record-nella-riga-foto-tra-le-parole/\">Modificare la pagina del Registro</a></li><li><a href=\"/it/punteggi-e-voti-nei-record-di-ispezione/\">Punteggi e voti</a></li><li><a href=\"/it/difetti-ed-elenco-attivita-da-un-record/\">Difetti ed Elenco da fare</a></li><li><a href=\"/it/scarica-i-record-in-pdf-word-excel-e-csv/\">Download</a></li><li><a href=\"/it/prezzi/\">Prezzi</a></li><li><a href=\"/it/assistenza-domande-frequenti/\">Assistenza: domande frequenti</a></li></ul>"
     }
   ],
   "relatedLinks": [
     {
       "label": "Modificare la pagina del Registro",
-      "href": "/pages/feature-edit-the-record-page.html"
+      "href": "/it/modifica-un-record-nella-riga-foto-tra-le-parole/"
     },
     {
       "label": "Punteggi e voti",
-      "href": "/pages/feature-scoring-and-grades.html"
+      "href": "/it/punteggi-e-voti-nei-record-di-ispezione/"
     },
     {
       "label": "Difetti ed Elenco da fare",
-      "href": "/pages/feature-fault-and-to-do-list.html"
+      "href": "/it/difetti-ed-elenco-attivita-da-un-record/"
     },
     {
       "label": "Download",
-      "href": "/pages/feature-downloads.html"
+      "href": "/it/scarica-i-record-in-pdf-word-excel-e-csv/"
     },
     {
       "label": "Prezzi",
-      "href": "/pages/pricing.html"
+      "href": "/it/prezzi/"
     }
   ],
   "seo": {
