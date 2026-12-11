@@ -175,7 +175,7 @@ don chuideachta taispeána réidh le tosú.
 
 37
 00:02:31.480 --> 00:02:33.350
-Anois, freagair go chun tosú.
+Anois, freagair "go" chun tosú.
 
 38
 00:02:33.700 --> 00:02:38.080
@@ -193,7 +193,7 @@ a chuirfidh tú do theagmháil leis,
 
 41
 00:02:44.220 --> 00:02:46.050
-do lógó féin a uaslódáil a bhrú,
+do lógó uaslódáilte féin a bhrú,
 
 42
 00:02:46.100 --> 00:02:47.830
@@ -203,7 +203,7 @@ an scáileán baile thú.
 43
 00:02:48.180 --> 00:02:53.410
 Feicfidh tú nach bhfuil aon Checks ann
-go fóill, caithfimid "Add" a bhrú.
+go fóill, caithfimid Cuir leis a bhrú.
 
 44
 00:02:53.560 --> 00:02:56.500
@@ -347,7 +347,7 @@ sé rudaí a d'fhéadfá a rá gach uair.
 73
 00:04:42.100 --> 00:04:47.900
 Mar shampla, má tá cistin á hiniúchadh
-agat agus ort smaoineamh ar dhóiteán,
+agat agus ort smaoineamh ar shábháilteacht dóiteáin,
 
 74
 00:04:47.900 --> 00:04:53.540
@@ -475,7 +475,7 @@ a ghrádaíonn an tuarascáil iomlán.
 100
 00:06:22.940 --> 00:06:28.050
 Tá liosta freagraí seasta ag roinnt
-ceisteanna, mar shuíomh nó chineál oibre.
+ceisteanna, mar shuíomh nó cineál oibre.
 
 101
 00:06:28.380 --> 00:06:33.270
@@ -656,12 +656,12 @@ cheist thíos a chur sa teaghlach thuas
 
 138
 00:09:02.780 --> 00:09:04.190
-trí chliceáil ar cuir isteach sa teaghlach.
+trí chliceáil ar Glac páirt sa teaghlach.
 
 139
 00:09:04.340 --> 00:09:09.270
 Is féidir linn í a dhéanamh ina páiste den
-cheist thuas trí chliceáil ar déan páiste.
+cheist thuas trí chliceáil ar Déan leanbh.
 
 140
 00:09:09.480 --> 00:09:16.100
@@ -743,7 +743,7 @@ athainmniú gan an bunleagan a athrú.
 
 156
 00:10:19.400 --> 00:10:24.890
-Deir Cuir ceisteanna in eagar Socrú de dhíth
+Deir Cuir ceisteanna in eagar Teastaíonn socrú
 go dtí go mbíonn ceisteanna ag do Check.
 
 157
@@ -783,12 +783,12 @@ a bhfuil an Check seo.
 164
 00:10:53.820 --> 00:10:59.750
 Má roghnaíonn tú Aon duine, is féidir le
-duine ar bith le guthán é a dhéanamh.
+duine ar bith le huimhir ghutháin ar do chuntas é a dhéanamh.
 
 165
 00:11:00.180 --> 00:11:05.580
 Má roghnaíonn tú Daoine le huimhir ghutháin,
-ní féidir ach leo é a dhéanamh ar WhatsApp
+ní féidir ach leis na daoine a roghnaíonn tú é a dhéanamh ar WhatsApp
 
 166
 00:11:05.580 --> 00:11:06.380
@@ -832,7 +832,7 @@ ainm a thabhairt dó agus é a shábháil.
 174
 00:11:35.680 --> 00:11:40.810
 Tarraing Check isteach i bhfillteán
-agus amach arís má theastaíonn.
+agus amach arís mura bhfuil sé de dhíth ann.
 
 175
 00:11:41.120 --> 00:11:43.430
@@ -870,13 +870,13 @@ duit é a dhéanamh.
 
 182
 00:12:07.360 --> 00:12:11.290
-Tá míreanna caighdeánacha i go leor
+Tá ailt chaighdeánacha i go leor
 tuarascálacha a scríobhann tú arís is arís.
 
 183
 00:12:11.480 --> 00:12:16.430
 Má sheolann tú iad chuig Quickler
-uair amháin, beidh siad sa Taifead.
+uair amháin, beidh siad sa Taifead go huathoibríoch nuair is cuí.
 
 184
 00:12:16.540 --> 00:12:20.470
@@ -885,8 +885,8 @@ gcónaí, ach ní bhíonn sé riamh san áit nach mbaineann sé.
 
 185
 00:12:21.220 --> 00:12:25.340
-Is dócha gur chaith tú blianta cheana ag cur
-do thuarascálacha ag breathnú díreach ceart.
+Is dócha gur chaith tú blianta cheana ag déanamh cinnte go
+mbreathnaíonn do thuarascálacha díreach ceart.
 
 186
 00:12:25.340 --> 00:12:27.540
@@ -947,8 +947,8 @@ aon uair a roghnaíonn tú.
 
 198
 00:13:02.560 --> 00:13:07.010
-Mura ndearna duine í, faigheann sé
-meabhrúchán agus a bhainisteoir fógra.
+Mura ndearna duine é, faigheann sé
+meabhrúchán agus insítear dá bhainisteoir.
 
 199
 00:13:07.140 --> 00:13:09.970
@@ -1310,7 +1310,7 @@ amach an bhféadfadh áit gan é a bheith aici.
 274
 00:17:34.200 --> 00:17:39.070
 Mar shampla, má fhiafraíonn tuarascáil faoi
-phainéil ghréine, níl ag formhór foirgneamh.
+phainéil ghréine, níl ag formhór na bhfoirgneamh iad.
 
 275
 00:17:39.100 --> 00:17:42.710
@@ -1473,7 +1473,7 @@ ar tháinig sé, ceangailte ag bun an Taifid.
 308
 00:19:39.560 --> 00:19:44.050
 Sin gach teachtaireacht, grianghraf,
-nóta gutha agus doiciméad, agus an t-am.
+nóta gutha agus doiciméad, agus an t-am ar seoladh iad.
 
 309
 00:19:44.240 --> 00:19:47.990
@@ -1516,7 +1516,7 @@ athrú, nuashonraítear a gcóip láithreach.
 317
 00:20:11.080 --> 00:20:15.500
 Beidh fonn ar go leor daoine a fhaigheann
-an tuarascáil na comhaid a choinneáil
+an tuarascáil na comhaid a íoslódáil agus a choinneáil
 
 318
 00:20:15.500 --> 00:20:16.300
@@ -1548,7 +1548,7 @@ Taifead amháin a thugann le chéile iad.
 324
 00:20:32.480 --> 00:20:35.750
 Ar leathanach Taifead an
-Check, brúigh Cumaisc.
+Check, brúigh Taifid a chur le chéile.
 
 325
 00:20:36.160 --> 00:20:39.670
@@ -1929,7 +1929,7 @@ ar an leathanach Socruithe.
 
 403
 00:25:07.420 --> 00:25:11.850
-Brúigh Billeáil agus osclaíonn sé ansin,
+Brúigh Bille agus osclaíonn sé ansin,
 gan leathanach nua.
 
 404
@@ -1971,7 +1971,7 @@ mar sin ní féidir leis tarlú de thaisme.
 412
 00:25:33.700 --> 00:25:36.460
 Má chuireann tú ar ceal, leanann
-do sheiceálacha ar aghaidh
+do Checks ar aghaidh
 
 413
 00:25:36.460 --> 00:25:38.270
@@ -2132,4 +2132,4 @@ uimhir ghutháin.
 445
 00:27:36.180 --> 00:27:42.310
 Téigh chuig quickler.co le haghaidh
-triail 14 lá saor in aisce, gan chárta.
+triail 14 lá saor in aisce, gan cárta creidmheasa.
