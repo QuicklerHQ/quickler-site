@@ -63,35 +63,35 @@
      "source": "Lei 102/2009, art. 15.º, n.º 2, alínea c)"
     },
     {
-     "label": "A avaliação considera a exposição dos trabalhadores a agentes químicos?",
+     "label": "Está assegurado que a exposição dos trabalhadores a agentes químicos não constitui risco para a sua segurança e saúde?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se neste local não se usa nem se produz nenhum agente químico.",
      "source": "Lei 102/2009, art. 15.º, n.º 2, alínea f)"
     },
     {
-     "label": "A avaliação considera a exposição dos trabalhadores a agentes físicos?",
+     "label": "Está assegurado que a exposição dos trabalhadores a agentes físicos não constitui risco para a sua segurança e saúde?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se neste local não há agentes físicos a considerar.",
      "source": "Lei 102/2009, art. 15.º, n.º 2, alínea f)"
     },
     {
-     "label": "A avaliação considera a exposição dos trabalhadores a agentes biológicos?",
+     "label": "Está assegurado que a exposição dos trabalhadores a agentes biológicos não constitui risco para a sua segurança e saúde?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se neste local não há agentes biológicos a considerar.",
      "source": "Lei 102/2009, art. 15.º, n.º 2, alínea f)"
     },
     {
-     "label": "A avaliação considera os fatores de risco psicossociais?",
+     "label": "Está assegurado que os fatores de risco psicossociais não constituem risco para a segurança e a saúde dos trabalhadores?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "Lei 102/2009, art. 15.º, n.º 2, alínea f)"
     },
     {
-     "label": "A avaliação considera os riscos para terceiros que o trabalho possa atingir, dentro e fora das instalações?",
+     "label": "A organização da prevenção tem em conta os terceiros que os riscos do trabalho possam atingir, nas instalações e no exterior?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -101,7 +101,7 @@
      "label": "A avaliação inclui os grupos de trabalhadores sujeitos a riscos especiais?",
      "type": "yes_no",
      "options": [],
-     "help": "Responda N/A se neste local não há trabalhadores nessa situação.",
+     "help": "O art. 18.º, n.º 1, alínea a) inclui estes grupos na consulta sobre a avaliação de riscos. Responda N/A se neste local não há trabalhadores nessa situação.",
      "source": "Lei 102/2009, art. 18.º, n.º 1, alínea a)"
     },
     {
@@ -260,21 +260,21 @@
      "source": "Lei 102/2009, art. 19.º, n.º 1, alínea a), e art. 18.º, n.º 1, alínea j)"
     },
     {
-     "label": "Os trabalhadores admitidos recentemente receberam essa informação na admissão?",
+     "label": "Os trabalhadores admitidos recentemente receberam, na admissão, a informação sobre os riscos e as medidas de proteção e de prevenção?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se não houve admissões.",
      "source": "Lei 102/2009, art. 19.º, n.º 2, alínea a)"
     },
     {
-     "label": "Os trabalhadores que mudaram de posto de trabalho ou de funções receberam essa informação na mudança?",
+     "label": "Os trabalhadores que mudaram de posto de trabalho ou de funções receberam, na mudança, a informação sobre os riscos e as medidas de proteção e de prevenção?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se ninguém mudou de posto ou de funções.",
      "source": "Lei 102/2009, art. 19.º, n.º 2, alínea b)"
     },
     {
-     "label": "Quando foi introduzido ou alterado um equipamento de trabalho, os trabalhadores receberam essa informação?",
+     "label": "Quando foi introduzido ou alterado um equipamento de trabalho, os trabalhadores receberam a informação sobre os riscos e as medidas de proteção e de prevenção?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se não houve equipamentos novos nem alterados.",
@@ -302,7 +302,7 @@
      "source": "Lei 102/2009, art. 20.º, n.º 3"
     },
     {
-     "label": "Esses trabalhadores dispõem de material adequado?",
+     "label": "Os trabalhadores responsáveis pelos primeiros socorros, pelo combate a incêndios e pela evacuação dispõem de material adequado?",
      "type": "yes_no",
      "options": [],
      "help": "",

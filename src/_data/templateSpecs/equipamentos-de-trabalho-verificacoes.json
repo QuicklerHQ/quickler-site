@@ -5,7 +5,7 @@
  "country": "PT",
  "kind": "check",
  "law": {
-  "name": "Decreto-Lei n.º 50/2005 (prescrições mínimas de segurança e de saúde na utilização de equipamentos de trabalho), artigos 2.º a 9.º, 11.º a 22.º, 25.º, 28.º, 32.º, 33.º e 38.º",
+  "name": "Decreto-Lei n.º 50/2005 (prescrições mínimas de segurança e de saúde na utilização de equipamentos de trabalho), artigos 2.º, 3.º, 5.º a 9.º, 11.º a 19.º, 21.º, 22.º, 25.º, 28.º, 32.º, 33.º e 38.º",
   "sources": [
    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2005-584397"
   ]
@@ -82,10 +82,10 @@
      "source": "DL 50/2005, art. 11.º, n.º 1"
     },
     {
-     "label": "Os comandos estão fora das zonas perigosas, e não se acionam por manobra não intencional?",
+     "label": "Os comandos estão fora das zonas perigosas, colocados de modo que acioná-los, mesmo por manobra não intencional, não crie riscos suplementares?",
      "type": "yes_no",
      "options": [],
-     "help": "",
+     "help": "A lei ressalva os casos de reconhecida impossibilidade.",
      "source": "DL 50/2005, art. 11.º, n.º 2"
     },
     {
@@ -234,7 +234,7 @@
      "source": "DL 50/2005, art. 38.º, n.os 1 e 2"
     },
     {
-     "label": "A escada tem fixação ou dispositivo antiderrapante que impede o deslizamento dos apoios inferiores?",
+     "label": "A escada portátil tem fixação, dispositivo antiderrapante ou outro meio de eficácia equivalente que impede o deslizamento dos apoios inferiores?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se o equipamento não é uma escada portátil.",
@@ -295,32 +295,32 @@
      "source": "DL 50/2005, art. 7.º, n.º 1, alínea a)"
     },
     {
-     "label": "O relatório indica o tipo de verificação ou de ensaio, o local e a data?",
+     "label": "O relatório da última verificação indica o tipo de verificação ou de ensaio, o local e a data?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "DL 50/2005, art. 7.º, n.º 1, alínea b)"
     },
     {
-     "label": "O relatório identifica a pessoa competente que fez a verificação ou o ensaio?",
+     "label": "O relatório da última verificação identifica a pessoa competente que fez a verificação ou o ensaio?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "DL 50/2005, art. 7.º, n.º 1, alínea d)"
     },
     {
-     "label": "O relatório indica o prazo para reparar as deficiências detetadas?",
+     "label": "O relatório da última verificação indica o prazo para reparar as deficiências detetadas?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se não foram detetadas deficiências.",
      "source": "DL 50/2005, art. 7.º, n.º 1, alínea c)"
     },
     {
-     "label": "As deficiências detetadas foram reparadas dentro do prazo indicado?",
+     "label": "As deficiências detetadas na última verificação foram reparadas dentro do prazo indicado no relatório?",
      "type": "yes_no",
      "options": [],
-     "help": "Responda N/A se não foram detetadas deficiências.",
-     "source": "DL 50/2005, art. 7.º, n.º 1, alínea c)"
+     "help": "A nossa leitura, não uma regra oficial: o art. 7.º, n.º 1, alínea c) manda indicar o prazo no relatório; sem a reparação no prazo, a indicação não serve. Responda N/A se não foram detetadas deficiências.",
+     "source": ""
     },
     {
      "label": "O relatório da última verificação e os dos dois anos anteriores estão guardados e à disposição das autoridades?",
@@ -363,7 +363,7 @@
      "source": "DL 50/2005, art. 8.º, n.os 1 e 2, alínea a)"
     },
     {
-     "label": "A informação inclui as situações anormais previsíveis?",
+     "label": "A informação dada aos trabalhadores sobre o equipamento inclui as situações anormais previsíveis?",
      "type": "yes_no",
      "options": [],
      "help": "",

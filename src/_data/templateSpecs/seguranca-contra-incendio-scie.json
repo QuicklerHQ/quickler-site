@@ -24,10 +24,17 @@
      "source": ""
     },
     {
-     "label": "Qual é a utilização-tipo e a categoria de risco deste edifício?",
+     "label": "Qual é a categoria de risco deste edifício?",
      "type": "text",
      "options": [],
-     "help": "O DL 220/2008 define as utilizações-tipo (por exemplo, III administrativos, IV escolares, VII hoteleiros e restauração, XII industriais, oficinas e armazéns). As medidas de autoproteção exigidas para cada categoria estão no quadro XXXIX da Portaria 1532/2008, que a versão lida não reproduz: confirme-as para a sua categoria. As medidas de autoproteção não se aplicam à utilização-tipo I (habitacionais) das 1.ª e 2.ª categorias de risco (DL 220/2008, art. 22.º, n.º 1).",
+     "help": "As medidas de autoproteção exigidas para cada categoria de risco estão no quadro XXXIX da Portaria 1532/2008, que a versão lida não reproduz: confirme-as para a sua categoria.",
+     "source": ""
+    },
+    {
+     "label": "Qual é a utilização-tipo deste edifício?",
+     "type": "text",
+     "options": [],
+     "help": "O DL 220/2008 define as utilizações-tipo (art. 8.º, n.º 1; por exemplo, III administrativos, IV escolares, VII hoteleiros e restauração, XII industriais, oficinas e armazéns). As medidas de autoproteção não se aplicam à utilização-tipo I (habitacionais) das 1.ª e 2.ª categorias de risco (DL 220/2008, art. 22.º, n.º 1).",
      "source": ""
     }
    ]
@@ -97,7 +104,7 @@
      "source": "DL 220/2008, art. 22.º, n.º 3"
     },
     {
-     "label": "Se mudou a categoria de risco ou a utilização-tipo, as alterações foram apresentadas à ANEPC, ou ao município na 1.ª categoria, para parecer?",
+     "label": "Se mudou a categoria de risco ou a utilização-tipo, as modificações às medidas de autoproteção foram apresentadas à ANEPC, ou ao município na 1.ª categoria, para parecer?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se nenhuma das duas mudou.",
@@ -315,35 +322,35 @@
      "source": "Portaria 1532/2008, art. 201.º, n.º 1; DL 220/2008, art. 21.º, n.º 1, alínea c)"
     },
     {
-     "label": "O registo guarda os relatórios das vistorias e das inspeções feitas por entidades externas?",
+     "label": "O registo de segurança guarda os relatórios das vistorias e das inspeções feitas por entidades externas?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "Portaria 1532/2008, art. 201.º, n.º 1, alínea a)"
     },
     {
-     "label": "O registo guarda as anomalias encontradas nas verificações e na manutenção, com a data de deteção e a duração da reparação?",
+     "label": "O registo de segurança guarda as anomalias encontradas nas verificações e na manutenção, com a data de deteção e a duração da reparação?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se não houve anomalias.",
      "source": "Portaria 1532/2008, art. 201.º, n.º 1, alínea b)"
     },
     {
-     "label": "O registo guarda a relação das ações de manutenção, com o elemento intervencionado, o tipo e o motivo da ação, a data e o responsável?",
+     "label": "O registo de segurança guarda a relação das ações de manutenção, com o elemento intervencionado, o tipo e o motivo da ação, a data e o responsável?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "Portaria 1532/2008, art. 201.º, n.º 1, alínea c)"
     },
     {
-     "label": "O registo guarda os relatórios das ocorrências, como alarmes falsos, princípios de incêndio ou a atuação de equipas de intervenção?",
+     "label": "O registo de segurança guarda os relatórios das ocorrências, como alarmes falsos, princípios de incêndio ou a atuação de equipas de intervenção?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se não houve ocorrências.",
      "source": "Portaria 1532/2008, art. 201.º, n.º 1, alínea e)"
     },
     {
-     "label": "O registo guarda relatórios sucintos das ações de formação e dos simulacros?",
+     "label": "O registo de segurança guarda relatórios sucintos das ações de formação e dos simulacros?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -387,7 +394,7 @@
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se não há essas situações.",
-     "source": "Portaria 1532/2008, art. 206.º, n.º 2, alínea b)"
+     "source": "DL 220/2008, art. 21.º, n.º 1, alínea d); Portaria 1532/2008, art. 206.º, n.º 2, alínea b)"
     },
     {
      "label": "Os delegados de segurança e os elementos com funções especiais em caso de emergência têm formação específica?",
@@ -404,21 +411,21 @@
      "source": ""
     },
     {
-     "label": "Os simulacros respeitam os períodos máximos fixados para esta utilização-tipo e categoria de risco?",
+     "label": "Os simulacros de incêndio respeitam os períodos máximos fixados para esta utilização-tipo e categoria de risco?",
      "type": "yes_no",
      "options": [],
      "help": "Os períodos estão no quadro XLI da Portaria 1532/2008, que a versão lida não reproduz: confirme-os para a sua utilização-tipo. Responda N/A se não há plano de emergência interno.",
      "source": "DL 220/2008, art. 22.º, n.º 5; Portaria 1532/2008, art. 207.º, n.º 2, alínea a)"
     },
     {
-     "label": "O último simulacro foi planeado, executado e avaliado?",
+     "label": "O último simulacro de incêndio foi planeado, executado e avaliado?",
      "type": "yes_no",
      "options": [],
      "help": "Responda N/A se não há plano de emergência interno.",
      "source": "Portaria 1532/2008, art. 207.º, n.º 2, alínea c)"
     },
     {
-     "label": "Os ocupantes foram avisados previamente de que ia haver um simulacro?",
+     "label": "Antes do último simulacro de incêndio, os ocupantes foram avisados de que ia haver um exercício?",
      "type": "yes_no",
      "options": [],
      "help": "A data e a hora podem não ter sido fixadas com rigor. Responda N/A se não há plano de emergência interno.",

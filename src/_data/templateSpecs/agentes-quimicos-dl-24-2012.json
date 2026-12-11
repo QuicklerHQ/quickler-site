@@ -35,7 +35,7 @@
    "title": "Identificação e informação sobre os produtos",
    "questions": [
     {
-     "label": "Foi verificado que agentes químicos perigosos existem neste local de trabalho?",
+     "label": "Foi verificada a existência de agentes químicos perigosos neste local de trabalho?",
      "type": "yes_no",
      "options": [],
      "help": "Agente químico perigoso é o que cumpre os critérios de perigo do Regulamento (CE) n.º 1272/2008, ou o que, mesmo sem os cumprir, pode apresentar riscos pelas suas propriedades e pela forma como é usado (art. 3.º, alínea c)).",
@@ -216,7 +216,7 @@
      "label": "Quando o risco não se eliminou nem se reduziu ao mínimo, o agente foi substituído por outro sem perigo ou de menor perigo?",
      "type": "yes_no",
      "options": [],
-     "help": "Responda N/A se o risco já foi eliminado ou reduzido ao mínimo, ou se não existe substituto.",
+     "help": "Se a substituição não for possível, a lei pede outra medida preventiva de eficácia equivalente. Responda N/A se o risco já foi eliminado ou reduzido ao mínimo com as medidas gerais do art. 9.º.",
      "source": "DL 24/2012, art. 10.º, n.º 1"
     },
     {
@@ -267,14 +267,14 @@
      "source": "DL 24/2012, art. 12.º, n.º 1"
     },
     {
-     "label": "O plano de ação prevê exercícios de segurança periódicos?",
+     "label": "O plano de ação para acidentes e emergências com agentes químicos prevê exercícios de segurança periódicos?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "DL 24/2012, art. 12.º, n.º 2"
     },
     {
-     "label": "O plano de ação prevê os meios adequados de primeiros socorros?",
+     "label": "O plano de ação para acidentes e emergências com agentes químicos prevê os meios adequados de primeiros socorros?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -307,7 +307,7 @@
      "source": "DL 24/2012, art. 13.º, n.º 1"
     },
     {
-     "label": "A medição repete-se periodicamente e sempre que as condições de exposição mudam?",
+     "label": "A medição da concentração dos agentes químicos repete-se periodicamente e sempre que as condições de exposição mudam?",
      "type": "yes_no",
      "options": [],
      "help": "O artigo não fixa o intervalo. Responda N/A se não há medições.",
@@ -354,28 +354,28 @@
      "source": "DL 24/2012, art. 16.º, n.º 2, alínea a)"
     },
     {
-     "label": "Receberam a identificação dos agentes perigosos presentes, os riscos e os valores-limite de exposição?",
+     "label": "Os trabalhadores expostos receberam a identificação dos agentes químicos perigosos presentes, os riscos e os valores-limite de exposição?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "DL 24/2012, art. 16.º, n.º 2, alínea b)"
     },
     {
-     "label": "Receberam as fichas de dados de segurança dos produtos que usam?",
+     "label": "Os trabalhadores expostos receberam as fichas de dados de segurança dos produtos que usam?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "DL 24/2012, art. 16.º, n.º 2, alínea c)"
     },
     {
-     "label": "Receberam formação sobre as precauções e as medidas para se protegerem, incluindo as de emergência?",
+     "label": "Os trabalhadores expostos receberam formação sobre as precauções e as medidas para se protegerem, incluindo as de emergência?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "DL 24/2012, art. 16.º, n.º 2, alínea d), e n.º 4"
     },
     {
-     "label": "A informação é atualizada periodicamente, de modo a incluir qualquer alteração?",
+     "label": "A informação dada aos trabalhadores sobre os agentes químicos é atualizada periodicamente, de modo a incluir qualquer alteração?",
      "type": "yes_no",
      "options": [],
      "help": "",
