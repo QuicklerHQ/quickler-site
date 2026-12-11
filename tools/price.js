@@ -30,7 +30,20 @@ const LANGS = {
   ga: [EUR, "ga-IE"], bg: [EUR, "bg-BG"], // Bulgaria joined the euro on 1 Jan 2026
   sv: ["SEK", "sv-SE"], da: ["DKK", "da-DK"], pl: ["PLN", "pl-PL"], cs: ["CZK", "cs-CZ"],
   hu: ["HUF", "hu-HU"], ro: ["RON", "ro-RO"],
+  // English pages written for another country (Philip 11 Dec 2026, aye W-T-44): same English text,
+  // the price in that country's currency with the pound figure in brackets, from the same rates and rounding.
+  "en-us": ["USD", "en-US"], "en-au": ["AUD", "en-AU"], "en-nz": ["NZD", "en-NZ"],
+  "en-ca": ["CAD", "en-CA"], "en-ie": [EUR, "en-IE"],
 };
+// English page slug -> country set. Northern Ireland stays in pounds. UK and all other English pages stay in pounds.
+// field-compliance-software-australia-nz names both countries; it follows Australia (first named).
+const REGION_PAGES = [
+  [/-(us|united-states)\.html$/, "en-us"],
+  [/-(au|australia|australia-nz)\.html$/, "en-au"],
+  [/-(nz|new-zealand)\.html$/, "en-nz"],
+  [/-(ca|canada)\.html$/, "en-ca"],
+  [/(?<!northern)-(ie|ireland)\.html$/, "en-ie"],
+];
 // The local monthly price is rounded to a clean step: the largest of 1, 5, 10, 50, 100, 500, 1000,
 // 5000, 10000, 50000 that is at most 1.5% of the price (EUR 90, SEK 1 010, HUF 33 200, IDR 1 500 000).
 const STEPS = [1, 5, 10, 50, 100, 500, 1000, 5000, 10000, 50000];
@@ -173,8 +186,9 @@ function resolve(text, lg) {
     .replace(/\[\[priceLang\]\]/g, langOf(lg));
 }
 
-// Language of an output URL: /de/... -> de, anything else -> en.
+// Language of an output URL: /de/... -> de; an English page for another country -> en-us, en-au, ...; anything else -> en.
 function langFromUrl(url) {
+  for (const [re, key] of REGION_PAGES) if (re.test(url || "")) return key;
   const m = /^\/([a-z]{2})(\/|$)/.exec(url || "");
   return m && LANGS[m[1]] ? m[1] : "en";
 }
