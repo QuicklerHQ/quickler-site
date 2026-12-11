@@ -198,7 +198,7 @@ un tas aizvedīs uz sākuma ekrānu.
 
 43
 00:02:48.180 --> 00:02:53.410
-Redzēsiet, ka pārbaužu vēl nav,
+Redzēsiet, ka Check vēl nav,
 tāpēc jānospiež "Add".
 
 44
@@ -265,7 +265,7 @@ mazliet savādāk.
 57
 00:03:43.620 --> 00:03:47.650
 Ar Quickler varat izveidot savu
-pārbaudi ar saviem jautājumiem,
+Check ar saviem jautājumiem,
 
 58
 00:03:47.740 --> 00:03:52.230
@@ -303,7 +303,7 @@ beigsies, redzēsim šo lapu,
 
 65
 00:04:11.140 --> 00:04:14.070
-kur varam izvēlēties pārbaudes nosaukumu.
+kur varam izvēlēties Check nosaukumu.
 
 66
 00:04:14.460 --> 00:04:19.620
@@ -547,7 +547,7 @@ lai redzētu katru vārdu un ko tas nozīmē.
 117
 00:07:27.880 --> 00:07:32.650
 Šeit varat mainīt vārda teikumu, un tas
-mainās katrā šīs pārbaudes Ierakstā.
+mainās katrā šīs Check Ierakstā.
 
 118
 00:07:33.000 --> 00:07:37.260
@@ -723,7 +723,7 @@ ko vēlaties norādīt.
 
 154
 00:10:10.520 --> 00:10:14.690
-Atveriet pārbaudi un nospiediet rediģēt,
+Atveriet Check un nospiediet rediģēt,
 un nonāksiet tās pārskata lapā.
 
 155
@@ -734,7 +734,7 @@ un mainīt, neaizskarot oriģinālu.
 156
 00:10:19.400 --> 00:10:24.890
 Jautājumu rediģēšana rāda nepieciešama
-iestatīšana, kamēr pārbaudei nav jautājumu.
+iestatīšana, kamēr Check nav jautājumu.
 
 157
 00:10:25.720 --> 00:10:30.440
@@ -762,11 +762,11 @@ katra atbilde nonāk šajā izkārtojumā.
 162
 00:10:44.540 --> 00:10:50.390
 Sadaļā kas un kad piekļuve pa tālruni
-nosaka, kad šo pārbaudi var veikt.
+nosaka, kad šo Check var veikt.
 
 163
 00:10:50.880 --> 00:10:53.470
-Kontakti nosaka, kam šī pārbaude paredzēta.
+Kontakti nosaka, kam šī Check paredzēta.
 
 164
 00:10:53.820 --> 00:10:59.750
@@ -795,11 +795,11 @@ kad ieslēgta opcija paziņot vadītājiem.
 169
 00:11:16.960 --> 00:11:19.890
 Vairāki cilvēki var veikt
-vienu un to pašu pārbaudi vienlaikus.
+vienu un to pašu Check vienlaikus.
 
 170
 00:11:20.240 --> 00:11:23.030
-Sūtīt tagad nosūta pārbaudi
+Sūtīt tagad nosūta Check
 vienam cilvēkam uzreiz.
 
 171
@@ -809,7 +809,7 @@ defekts, tiek nosūtīts vadītājiem uzreiz.
 
 172
 00:11:28.160 --> 00:11:31.410
-Lai sakārtotu pārbaudes
+Lai sakārtotu Check
 sākumlapā, varat izmantot mapi.
 
 173
@@ -819,7 +819,7 @@ to nosaukt un saglabāt.
 
 174
 00:11:35.680 --> 00:11:40.810
-Pārbaudi varat ievilkt mapē
+Check varat ievilkt mapē
 un atpakaļ ārā, ja nevajag.
 
 175
@@ -828,7 +828,7 @@ Mapi varat pārdēvēt vai dzēst.
 
 176
 00:11:43.680 --> 00:11:46.310
-Mapē esošās pārbaudes un Ieraksti
+Mapē esošās Check un Ieraksti
 netiek dzēsti nekad.
 
 177
@@ -896,7 +896,7 @@ logotipiem un kājenēm.
 
 190
 00:12:38.000 --> 00:12:41.590
-Pat vienai pārbaudei varat izmantot
+Pat vienai Check varat izmantot
 citu logotipu, ja vajag.
 
 191
@@ -916,17 +916,17 @@ un nav jāatceras parole.
 
 194
 00:12:50.040 --> 00:12:53.910
-Kad pienāk laiks veikt pārbaudi,
+Kad pienāk laiks veikt Check,
 viņam tā vienkārši jāpieprasa Quickler.
 
 195
 00:12:54.420 --> 00:12:56.510
-Daudzas pārbaudes notiek pēc ieraduma.
+Daudzas Check notiek pēc ieraduma.
 
 196
 00:12:56.840 --> 00:13:01.160
 Pasakiet Quickler dienas un laikus,
-un tas nosūtīs pārbaudi jūsu komandai
+un tas nosūtīs Check jūsu komandai
 
 197
 00:13:01.160 --> 00:13:02.290
@@ -1256,7 +1256,7 @@ Tas tiks atpazīts kā paraksts.
 
 266
 00:17:04.120 --> 00:17:06.180
-Un pārbaudi varat
+Un Check varat
 turpināt kā parasti,
 
 267
@@ -1533,7 +1533,7 @@ kas tos visus apvieno.
 
 324
 00:20:32.480 --> 00:20:35.750
-Pārbaudes Ierakstu lapā nospiediet apvienot.
+Check Ierakstu lapā nospiediet apvienot.
 
 325
 00:20:36.160 --> 00:20:39.670
@@ -1606,7 +1606,7 @@ Quickler jūs nosedz.
 
 340
 00:21:19.980 --> 00:21:24.040
-Katrai pārbaudei ir Ierakstu lapa
+Katrai Check ir Ierakstu lapa
 ar visu, ko tā ir ievākusi.
 
 341
@@ -1849,7 +1849,7 @@ ieliek katru defektu uzdevumu sarakstā.
 
 390
 00:24:32.640 --> 00:24:35.680
-Pārbaudes varat ieplānot
+Check varat ieplānot
 vajadzīgajām dienām,
 
 391
@@ -1947,7 +1947,7 @@ tāpēc nekad nenotiek nejauši.
 
 412
 00:25:33.700 --> 00:25:36.460
-Ja atcelsiet, jūsu pārbaudes darbosies
+Ja atcelsiet, jūsu Check darbosies
 
 413
 00:25:36.460 --> 00:25:38.270
@@ -1998,7 +1998,7 @@ administratoru, tāpēc izvēlieties uzmanīgi.
 423
 00:26:10.800 --> 00:26:15.010
 Ja pievienojat tālruņa numuru, tā varat
-veikt pārbaudes WhatsApp un Telegram.
+veikt Check WhatsApp un Telegram.
 
 424
 00:26:15.600 --> 00:26:18.990
@@ -2008,7 +2008,7 @@ viņiem nekad nav jāpiesakās.
 425
 00:26:19.300 --> 00:26:23.450
 Tikai ar e-pastu viņiem nekad nav
-jāveic pārbaude tālrunī.
+jāveic Check tālrunī.
 
 426
 00:26:23.800 --> 00:26:26.130

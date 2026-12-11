@@ -198,7 +198,7 @@ ir tai nuves į pradžios ekraną.
 
 43
 00:02:48.180 --> 00:02:53.410
-Pamatysite, kad patikrų dar nėra,
+Pamatysite, kad Check'ų dar nėra,
 tad turime paspausti "Add".
 
 44
@@ -265,7 +265,7 @@ kiek kitaip.
 57
 00:03:43.620 --> 00:03:47.650
 Su Quickler galite susikurti
-savo patikrą su savo klausimais,
+savo Check'ą su savo klausimais,
 
 58
 00:03:47.740 --> 00:03:52.230
@@ -304,7 +304,7 @@ baigsis, pamatysime šį puslapį,
 65
 00:04:11.140 --> 00:04:14.070
 kuriame galime pasirinkti
-patikros pavadinimą.
+Check'o pavadinimą.
 
 66
 00:04:14.460 --> 00:04:19.620
@@ -548,7 +548,7 @@ pamatyti kiekvieną žodį ir jo reikšmę.
 117
 00:07:27.880 --> 00:07:32.650
 Čia pakeitę žodžio sakinį, jis pasikeičia
-kiekviename tos patikros Įraše.
+kiekviename to Check'o Įraše.
 
 118
 00:07:33.000 --> 00:07:37.260
@@ -724,8 +724,8 @@ kurias norite nurodyti.
 
 154
 00:10:10.520 --> 00:10:14.690
-Atidarykite patikrą ir paspauskite redaguoti
-ir pateksite į jos apžvalgos puslapį.
+Atidarykite Check'ą ir paspauskite redaguoti
+ir pateksite į jo apžvalgos puslapį.
 
 155
 00:10:15.260 --> 00:10:19.400
@@ -735,7 +735,7 @@ pervadinti ir keisti nelietę originalo.
 156
 00:10:19.400 --> 00:10:24.890
 Klausimų redagavimas rodo reikia sąrankos,
-kol patikra neturi klausimų.
+kol Check'as neturi klausimų.
 
 157
 00:10:25.720 --> 00:10:30.440
@@ -764,11 +764,11 @@ kiekvienas atsakymas patenka į tą išdėstymą.
 162
 00:10:44.540 --> 00:10:50.390
 Skiltyje kas ir kada prieiga telefonu
-nustato, kada galima atlikti šią patikrą.
+nustato, kada galima atlikti šį Check'ą.
 
 163
 00:10:50.880 --> 00:10:53.470
-Kontaktai nustato, kam skirta ši patikra.
+Kontaktai nustato, kam skirta šis Check'as.
 
 164
 00:10:53.820 --> 00:10:59.750
@@ -797,11 +797,11 @@ jiems bus išsiųstas el. laiškas su
 169
 00:11:16.960 --> 00:11:19.890
 Keli žmonės gali atlikti
-tą pačią patikrą tuo pačiu metu.
+tą patį Check'ą tuo pačiu metu.
 
 170
 00:11:20.240 --> 00:11:23.030
-Siųsti dabar išsiunčia patikrą
+Siųsti dabar išsiunčia Check'ą
 vienam žmogui iškart.
 
 171
@@ -811,7 +811,7 @@ vadovams siunčiama iškart.
 
 172
 00:11:28.160 --> 00:11:31.410
-Norėdami sutvarkyti patikras pagrindiniame
+Norėdami sutvarkyti Check'us pagrindiniame
 puslapyje, galite naudoti aplanką.
 
 173
@@ -830,7 +830,7 @@ Aplanką galite pervadinti arba ištrinti.
 
 176
 00:11:43.680 --> 00:11:46.310
-Viduje esančios patikros ir Įrašai
+Viduje esantys Check'ai ir Įrašai
 niekada neištrinami.
 
 177
@@ -898,7 +898,7 @@ logotipais ir poraštėmis.
 
 190
 00:12:38.000 --> 00:12:41.590
-Netgi vienai patikrai galite naudoti
+Netgi vienam Check'ui galite naudoti
 kitą logotipą, jei reikia.
 
 191
@@ -918,17 +918,17 @@ ir prisiminti slaptažodžio.
 
 194
 00:12:50.040 --> 00:12:53.910
-Kai ateina laikas atlikti patikrą,
-jam tereikia jos paprašyti Quickler.
+Kai ateina laikas atlikti Check'ą,
+jam tereikia jo paprašyti Quickler.
 
 195
 00:12:54.420 --> 00:12:56.510
-Daug patikrų vyksta pagal rutiną.
+Daug Check'ų vyksta pagal rutiną.
 
 196
 00:12:56.840 --> 00:13:01.160
 Pasakykite Quickler dienas ir valandas,
-ir ji siųs patikrą Jūsų komandai
+ir ji siųs Check'ą Jūsų komandai
 
 197
 00:13:01.160 --> 00:13:02.290
@@ -1258,7 +1258,7 @@ Jis bus atpažintas kaip parašas.
 266
 00:17:04.120 --> 00:17:06.180
 Ir galite tęsti
-patikrą kaip įprasta,
+Check'ą kaip įprasta,
 
 267
 00:17:06.180 --> 00:17:10.170
@@ -1534,7 +1534,7 @@ apjungiančio viską.
 
 324
 00:20:32.480 --> 00:20:35.750
-Patikros Įrašų puslapyje
+Check'o Įrašų puslapyje
 paspauskite sujungti.
 
 325
@@ -1608,8 +1608,8 @@ Quickler Jus apdraudžia.
 
 340
 00:21:19.980 --> 00:21:24.040
-Kiekviena patikra turi Įrašų puslapį
-su viskuo, ką yra surinkusi.
+Kiekvienas Check'as turi Įrašų puslapį
+su viskuo, ką yra surinkęs.
 
 341
 00:21:24.040 --> 00:21:30.590
@@ -1853,7 +1853,7 @@ defektą įtraukia į užduočių sąrašą.
 
 390
 00:24:32.640 --> 00:24:35.680
-Patikras galite suplanuoti
+Check'us galite suplanuoti
 reikiamoms dienoms,
 
 391
@@ -1951,7 +1951,7 @@ tad niekada neįvyks netyčia.
 
 412
 00:25:33.700 --> 00:25:36.460
-Jei atšauksite, Jūsų patikros veiks
+Jei atšauksite, Jūsų Check'ai veiks
 
 413
 00:25:36.460 --> 00:25:38.270
@@ -2003,7 +2003,7 @@ administratoriais, tad rinkitės atsargiai.
 423
 00:26:10.800 --> 00:26:15.010
 Pridėjus telefono numerį, taip galite
-atlikti patikras per WhatsApp ir Telegram.
+atlikti Check'us per WhatsApp ir Telegram.
 
 424
 00:26:15.600 --> 00:26:18.990
@@ -2013,7 +2013,7 @@ jiems niekada nereikia prisijungti.
 425
 00:26:19.300 --> 00:26:23.450
 Su vien el. paštu jiems niekada nereikia
-atlikti patikros telefonu.
+atlikti Check'o telefonu.
 
 426
 00:26:23.800 --> 00:26:26.130
