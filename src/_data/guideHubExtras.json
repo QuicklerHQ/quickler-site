@@ -52,7 +52,7 @@
     {
       "type": "prose",
       "heading": "Comment utiliser ces guides",
-      "html": "<p>Ces guides pratiques s'adressent aux employeurs français et sont écrits pour celles et ceux qui dirigent une entreprise sans habiter le Code du travail. Chacun dit en mots simples ce que le texte demande, ce que cela veut dire pour une petite structure et comment le tenir à jour. Ils ne sont pas un avis juridique : chaque guide porte la date de sa dernière mise à jour, et il vous revient de vérifier, à la source, que le texte n'a pas changé depuis.</p><p>Si vous n'avez qu'une question, partez de la situation décrite plus bas. Si vous voulez tout mettre en ordre, commencez par le document unique : notre lecture, pas une règle officielle, est que ce qu'il contient oriente le reste, des exercices d'évacuation aux vérifications.</p>"
+      "html": "<p>Ces guides pratiques s'adressent aux employeurs français et sont écrits pour celles et ceux qui dirigent une entreprise sans être spécialistes du Code du travail. Chacun dit en mots simples ce que le texte demande, ce que cela veut dire pour une petite structure et comment le tenir à jour. Ils ne constituent pas un avis juridique : chaque guide porte la date de sa dernière mise à jour, et il vous revient de vérifier, à la source, que le texte n'a pas changé depuis.</p><p>Si vous n'avez qu'une question, partez de la situation décrite plus bas. Si vous voulez tout mettre en ordre, commencez par le document unique : notre lecture, pas une règle officielle, est que ce qu'il contient oriente le reste, des exercices d'évacuation aux vérifications.</p>"
     },
     {
       "type": "prose",
@@ -67,7 +67,7 @@
     {
       "type": "prose",
       "heading": "Ce que contient chaque guide",
-      "html": "<p>Chaque guide s'ouvre sur une liste À faire de six points, avec les articles en référence, puis détaille ce que dit la loi, qui est concerné et à quel rythme. Le guide sur le document unique ajoute un tableau de suivi et douze réponses aux questions courantes, celui sur le registre de sécurité incendie un tableau du registre et dix réponses, celui sur les vérifications électriques dix réponses. Tous portent en tête leur date de mise à jour (la date de dernière mise à jour).</p>"
+      "html": "<p>Chaque guide s'ouvre sur une liste À faire de six points, avec les articles en référence, puis détaille ce que dit la loi, qui est concerné et à quel rythme. Le guide sur le document unique ajoute un tableau de suivi et douze réponses aux questions courantes, celui sur le registre de sécurité incendie un tableau du registre et dix réponses, celui sur les vérifications électriques un tableau du registre et dix réponses. Tous portent en tête la date de leur dernière mise à jour.</p>"
     },
     {
       "type": "prose",
@@ -77,12 +77,12 @@
     {
       "type": "prose",
       "heading": "Ce que ces guides ne couvrent pas",
-      "html": "<p>Trois guides ne couvrent pas tout le Code du travail, et ils ne disent pas si votre installation, votre document ou votre établissement est conforme : ils expliquent ce que le texte demande, pas ce que vaut votre situation. Le risque chimique, par exemple, relève d'autres articles, ceux du chapitre R4412, et a sa propre page sur ce site, à partir de la fiche de données de sécurité. Pour un cas précis, l'inspection du travail, votre service de prévention et de santé au travail ou un conseil juridique restent les bons interlocuteurs.</p>"
+      "html": "<p>Ces trois guides ne couvrent pas tout le Code du travail, et ils ne disent pas si votre installation, votre document ou votre établissement est conforme : ils expliquent ce que le texte demande, pas ce que vaut votre situation. Le risque chimique, par exemple, relève d'autres articles, ceux dont le numéro commence par R4412, et a sa propre page sur ce site, à partir de la fiche de données de sécurité. Pour un cas précis, l'inspection du travail, votre service de prévention et de santé au travail ou un conseil juridique restent les bons interlocuteurs.</p>"
     },
     {
       "type": "prose",
       "heading": "Du guide à la ronde",
-      "html": "<p>Chaque guide se termine par un moyen de passer du texte à la pratique, souvent un tableau de suivi. Si vous préférez ne pas marcher avec du papier, vous pouvez en faire un Check dans Quickler : les questions arrivent une à une dans WhatsApp ou Telegram, vous répondez par texte, message vocal ou photo, et le Rapport se télécharge en PDF, en Word ou en feuille de calcul. Quickler ne juge pas la conformité d'une installation et ne remplace pas la personne compétente : il garde ce que vous avez vu, avec sa date et ses photos.</p>"
+      "html": "<p>Chaque guide propose un tableau de suivi et une partie sur la façon de tenir ce suivi avec Quickler. Si vous préférez ne pas marcher avec du papier, vous pouvez en faire un Check dans Quickler : les questions arrivent une à une dans WhatsApp ou Telegram, vous répondez par texte, message vocal ou photo, et le Rapport se télécharge en PDF, en Word ou en feuille de calcul. Quickler ne juge pas la conformité d'une installation et ne remplace pas la personne compétente : il garde ce que vous avez vu, avec sa date et ses photos.</p>"
     }
   ]
 }
