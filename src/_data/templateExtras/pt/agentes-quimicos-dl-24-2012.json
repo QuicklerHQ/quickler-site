@@ -1,0 +1,28 @@
+{
+ "day": "Atualizado a 11 de dezembro de 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "A regra por palavras simples",
+   "heading": "O que o DL 24/2012 pede ao empregador",
+   "html": "<p>O empregador avalia os riscos e verifica a existência de agentes químicos perigosos no local de trabalho (art. 7.º, n.º 1). Se existirem, avalia os riscos para a segurança e a saúde dos trabalhadores, tendo em conta, por exemplo, as propriedades perigosas, as fichas de dados de segurança, a natureza, o grau e a duração da exposição e os valores-limite (n.º 2). A avaliação é registada e justificada em papel ou em suporte digital (n.º 3) e atualiza-se quando há alterações significativas, quando um valor-limite é ultrapassado ou quando a vigilância da saúde o justifica (n.º 5). A atividade só começa depois da avaliação e das medidas preventivas (n.º 7).</p><p>Depois vêm as medidas gerais (art. 9.º), a substituição e a proteção coletiva antes da individual (art. 10.º), a armazenagem e a separação de agentes incompatíveis (art. 11.º), o plano de ação para acidentes e emergências (art. 12.º), a medição da exposição (art. 13.º), a vigilância da saúde (arts. 14.º e 15.º) e a informação, a consulta e a formação dos trabalhadores (art. 16.º).</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "O que não está fixado",
+   "heading": "Lista de produtos e intervalo das medições",
+   "html": "<p>O DL 24/2012 manda verificar a existência de agentes químicos perigosos, mas não manda ter uma lista de produtos, e não fixa o intervalo das medições (art. 13.º, n.º 2: periodicamente e sempre que as condições mudem).</p><p>A nossa leitura, não uma regra oficial: uma lista com o nome do produto, onde se usa e onde está a ficha de dados de segurança facilita provar que verificou o que há no local e que os trabalhadores têm a informação do art. 16.º.</p>"
+  },
+  {
+   "eyebrow": "Não lido",
+   "heading": "O que este modelo não cobre",
+   "html": "<p>Não lemos os anexos do DL 24/2012 (valores-limite obrigatórios e indicativos e agentes proibidos), a legislação especial sobre agentes cancerígenos, mutagénicos e tóxicos para a reprodução (que o art. 2.º, n.º 2 ressalva), nem os regulamentos europeus REACH e CLP. O chumbo, tratado nos artigos 17.º a 22.º, está revogado desde 2 de novembro de 2026 pelo Decreto-Lei n.º 203/2026 e não tem perguntas aqui.</p>"
+  },
+  {
+   "eyebrow": "Com o Quickler",
+   "heading": "Este modelo no seu telemóvel",
+   "html": "<p>Quando cria um Check no Quickler a partir de um modelo, as perguntas chegam por WhatsApp ou Telegram e responde no local, com texto, mensagem de voz ou foto. Das respostas sai um Registo que pode descarregar em PDF ou Word. Os modelos desta página são um ponto de partida: acrescente as suas próprias perguntas, porque a licença permite adaptar, citando a fonte.</p>"
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "slug": "equipamentos-de-trabalho-verificacoes",
+ "name": "Verificação de equipamentos de trabalho",
+ "language": "pt",
+ "country": "PT",
+ "kind": "check",
+ "law": {
+  "name": "Decreto-Lei n.º 50/2005 (prescrições mínimas de segurança e de saúde na utilização de equipamentos de trabalho), artigos 2.º a 9.º, 11.º a 22.º, 25.º, 28.º, 32.º, 33.º e 38.º",
+  "sources": [
+   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2005-584397"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "O equipamento",
+   "questions": [
+    {
+     "label": "Que equipamento de trabalho está a ser verificado?",
+     "type": "text",
+     "options": [],
+     "help": "Equipamento de trabalho é qualquer máquina, aparelho, ferramenta ou instalação utilizado no trabalho (art. 2.º, alínea a)).",
+     "source": ""
+    },
+    {
+     "label": "Quem é o operador do equipamento?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto do equipamento e da sua placa ou identificação",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Adequação e manutenção",
+   "questions": [
+    {
+     "label": "O equipamento é adequado ao trabalho a efetuar, ou está convenientemente adaptado, e garante a segurança e a saúde dos trabalhadores?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 3.º, alínea a)"
+    },
+    {
+     "label": "O equipamento tem a manutenção adequada durante o período de utilização?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 3.º, alínea e)"
+    },
+    {
+     "label": "O livrete de manutenção do equipamento está atualizado?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não tem livrete de manutenção.",
+     "source": "DL 50/2005, art. 19.º, n.º 2"
+    },
+    {
+     "label": "As operações de manutenção fazem-se com o equipamento parado, ou com medidas de proteção adequadas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 19.º, n.º 1"
+    }
+   ]
+  },
+  {
+   "title": "Estado do equipamento no local",
+   "questions": [
+    {
+     "label": "Os comandos que têm incidência sobre a segurança são claramente visíveis e identificáveis?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 11.º, n.º 1"
+    },
+    {
+     "label": "Os comandos estão fora das zonas perigosas, e não se acionam por manobra não intencional?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 11.º, n.º 2"
+    },
+    {
+     "label": "O equipamento só arranca por uma ação voluntária num comando?",
+     "type": "yes_no",
+     "options": [],
+     "help": "A regra não se aplica se o arranque não representa risco ou resulta da sequência normal de um ciclo automático (n.º 2). Responda N/A se é esse o caso.",
+     "source": "DL 50/2005, art. 12.º, n.º 1"
+    },
+    {
+     "label": "O equipamento tem um comando de paragem geral em condições de segurança?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 13.º, n.º 1"
+    },
+    {
+     "label": "O equipamento tem um dispositivo de paragem de emergência, quando os perigos e o tempo de paragem o exigem?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se os perigos do equipamento não exigem paragem de emergência.",
+     "source": "DL 50/2005, art. 13.º, n.º 1"
+    },
+    {
+     "label": "Os elementos móveis que podem causar acidentes por contacto têm protetores ou dispositivos que impedem o acesso às zonas perigosas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não tem elementos móveis perigosos.",
+     "source": "DL 50/2005, art. 16.º, n.º 1"
+    },
+    {
+     "label": "Os protetores e os dispositivos de proteção estão montados, sem terem sido neutralizados ou tornados inoperantes?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não tem protetores.",
+     "source": "DL 50/2005, art. 16.º, n.º 2, alínea c)"
+    },
+    {
+     "label": "O equipamento está estabilizado, por fixação ou por outros meios, onde a segurança o justifica?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 14.º, n.º 1"
+    },
+    {
+     "label": "Os dispositivos de segurança contra queda ou projeção de objetos estão presentes?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não provoca esse risco.",
+     "source": "DL 50/2005, art. 15.º, n.º 1"
+    },
+    {
+     "label": "Há dispositivos eficazes de retenção ou extração de gases, vapores, líquidos ou poeiras junto da fonte?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não emite essas substâncias.",
+     "source": "DL 50/2005, art. 15.º, n.º 2"
+    },
+    {
+     "label": "As zonas e os pontos de trabalho e de manutenção estão convenientemente iluminados?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 17.º, n.º 1"
+    },
+    {
+     "label": "As partes do equipamento a temperaturas muito altas ou muito baixas têm proteção contra o contacto?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não tem essas partes.",
+     "source": "DL 50/2005, art. 17.º, n.º 2"
+    },
+    {
+     "label": "Os dispositivos de alerta ouvem-se e compreendem-se facilmente?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não tem dispositivos de alerta.",
+     "source": "DL 50/2005, art. 18.º"
+    },
+    {
+     "label": "O equipamento tem dispositivos claramente identificáveis para o isolar de cada fonte externa de energia?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 21.º"
+    },
+    {
+     "label": "O equipamento está sinalizado com os avisos indispensáveis à segurança dos trabalhadores?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 22.º"
+    }
+   ]
+  },
+  {
+   "title": "Elevação de cargas, veículos e escadas",
+   "questions": [
+    {
+     "label": "O equipamento de elevação de cargas mostra de forma bem visível a sua carga nominal?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não eleva cargas.",
+     "source": "DL 50/2005, art. 28.º, n.º 1"
+    },
+    {
+     "label": "Os acessórios de elevação estão marcados, de modo a identificar as características essenciais para o uso seguro?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há acessórios de elevação.",
+     "source": "DL 50/2005, art. 28.º, n.º 2"
+    },
+    {
+     "label": "É respeitada a proibição de haver trabalhadores sob cargas suspensas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "A lei admite exceção quando a boa execução dos trabalhos não puder ser assegurada de outra forma e se adotarem medidas de proteção adequadas. Responda N/A se não há cargas suspensas.",
+     "source": "DL 50/2005, art. 33.º, n.º 4"
+    },
+    {
+     "label": "Os equipamentos automotores só são conduzidos por trabalhadores devidamente habilitados?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não é automotor.",
+     "source": "DL 50/2005, art. 32.º, n.º 1"
+    },
+    {
+     "label": "Existem regras de circulação nas zonas de trabalho onde se movimentam equipamentos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se nada se movimenta nesta zona.",
+     "source": "DL 50/2005, art. 32.º, n.º 2"
+    },
+    {
+     "label": "O empilhador que transporta o operador tem estrutura ou cabina que limita o risco de capotamento?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há empilhador.",
+     "source": "DL 50/2005, art. 25.º"
+    },
+    {
+     "label": "A escada está colocada de forma estável, com os apoios em suporte estável, resistente e imóvel?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não é uma escada.",
+     "source": "DL 50/2005, art. 38.º, n.os 1 e 2"
+    },
+    {
+     "label": "A escada tem fixação ou dispositivo antiderrapante que impede o deslizamento dos apoios inferiores?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não é uma escada portátil.",
+     "source": "DL 50/2005, art. 38.º, n.º 3"
+    },
+    {
+     "label": "A escada usada como acesso ultrapassa em pelo menos 90 cm o nível de acesso?",
+     "type": "yes_no",
+     "options": [],
+     "help": "A lei admite outro dispositivo que garanta um apoio seguro. Responda N/A se o equipamento não é uma escada de acesso.",
+     "source": "DL 50/2005, art. 38.º, n.º 4"
+    }
+   ]
+  },
+  {
+   "title": "Verificações e relatórios",
+   "questions": [
+    {
+     "label": "Se a segurança do equipamento depende da instalação, foi verificado depois de instalado ou montado num novo local, antes de funcionar?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se a segurança do equipamento não depende da instalação.",
+     "source": "DL 50/2005, art. 6.º, n.º 1"
+    },
+    {
+     "label": "O equipamento sujeito a deterioração tem verificações periódicas e, se necessário, ensaios periódicos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "A lei diz verificações periódicas e não fixa o intervalo nos artigos lidos. Responda N/A se o equipamento não está sujeito a influências que o deteriorem.",
+     "source": "DL 50/2005, art. 6.º, n.º 2"
+    },
+    {
+     "label": "Depois de um acontecimento excecional, como uma transformação, um acidente ou uma paragem prolongada, foi feita uma verificação extraordinária?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não houve nenhum acontecimento desses.",
+     "source": "DL 50/2005, art. 6.º, n.º 3"
+    },
+    {
+     "label": "As verificações e os ensaios foram feitos por pessoa competente?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Pessoa competente é quem tem conhecimentos teóricos e práticos e experiência no tipo de equipamento, adequados a detetar defeitos e a avaliar a sua importância para a segurança (art. 2.º, alínea f)).",
+     "source": "DL 50/2005, art. 6.º, n.º 4"
+    },
+    {
+     "label": "Quando foi feita a última verificação ou ensaio?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "O relatório da última verificação identifica o equipamento e o operador?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 7.º, n.º 1, alínea a)"
+    },
+    {
+     "label": "O relatório indica o tipo de verificação ou de ensaio, o local e a data?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 7.º, n.º 1, alínea b)"
+    },
+    {
+     "label": "O relatório identifica a pessoa competente que fez a verificação ou o ensaio?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 7.º, n.º 1, alínea d)"
+    },
+    {
+     "label": "O relatório indica o prazo para reparar as deficiências detetadas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não foram detetadas deficiências.",
+     "source": "DL 50/2005, art. 7.º, n.º 1, alínea c)"
+    },
+    {
+     "label": "As deficiências detetadas foram reparadas dentro do prazo indicado?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não foram detetadas deficiências.",
+     "source": "DL 50/2005, art. 7.º, n.º 1, alínea c)"
+    },
+    {
+     "label": "O relatório da última verificação e os dos dois anos anteriores estão guardados e à disposição das autoridades?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 7.º, n.º 2"
+    },
+    {
+     "label": "O equipamento usado fora da empresa leva consigo a cópia do relatório da última verificação?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não sai da empresa.",
+     "source": "DL 50/2005, art. 7.º, n.º 3"
+    },
+    {
+     "label": "Foto do relatório da última verificação",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Operadores, informação e consulta",
+   "questions": [
+    {
+     "label": "A utilização do equipamento com risco específico está reservada a operador especificamente habilitado?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o equipamento não tem risco específico.",
+     "source": "DL 50/2005, art. 5.º"
+    },
+    {
+     "label": "Os trabalhadores receberam informação compreensível sobre as condições de utilização do equipamento?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 8.º, n.os 1 e 2, alínea a)"
+    },
+    {
+     "label": "A informação inclui as situações anormais previsíveis?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 8.º, n.º 2, alínea b)"
+    },
+    {
+     "label": "Os representantes dos trabalhadores, ou, na falta deles, os trabalhadores, foram consultados por escrito sobre a aplicação das regras dos equipamentos de trabalho, pelo menos duas vezes por ano?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 50/2005, art. 9.º"
+    },
+    {
+     "label": "O que há a fazer depois desta ronda, por quem e até quando?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

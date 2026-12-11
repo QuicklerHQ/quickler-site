@@ -1,0 +1,437 @@
+{
+ "slug": "seguranca-contra-incendio-scie",
+ "name": "Segurança contra incêndio e autoproteção (SCIE)",
+ "language": "pt",
+ "country": "PT",
+ "kind": "check",
+ "law": {
+  "name": "Decreto-Lei n.º 220/2008 (regime jurídico da segurança contra incêndio em edifícios, SCIE), artigos 6.º, 8.º, 20.º, 21.º, 22.º e 25.º; Portaria n.º 1532/2008 (regulamento de SCIE), artigos 198.º a 207.º",
+  "sources": [
+   "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-72828985",
+   "https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-135056016"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "O edifício",
+   "questions": [
+    {
+     "label": "Que edifício, recinto ou espaço está a ser verificado?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Qual é a utilização-tipo e a categoria de risco deste edifício?",
+     "type": "text",
+     "options": [],
+     "help": "O DL 220/2008 define as utilizações-tipo (por exemplo, III administrativos, IV escolares, VII hoteleiros e restauração, XII industriais, oficinas e armazéns). As medidas de autoproteção exigidas para cada categoria estão no quadro XXXIX da Portaria 1532/2008, que a versão lida não reproduz: confirme-as para a sua categoria. As medidas de autoproteção não se aplicam à utilização-tipo I (habitacionais) das 1.ª e 2.ª categorias de risco (DL 220/2008, art. 22.º, n.º 1).",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Responsabilidade e organização",
+   "questions": [
+    {
+     "label": "Está identificada a entidade responsável pela manutenção das condições de segurança contra incêndio: proprietário, quem explora o edifício ou entidade gestora?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Nos edifícios que não são habitacionais, a responsabilidade é do proprietário, se o edifício estiver na sua posse, de quem detiver a exploração, ou das entidades gestoras dos espaços comuns, no limite desses espaços.",
+     "source": "DL 220/2008, art. 6.º, n.os 3 e 4"
+    },
+    {
+     "label": "Foi designado um delegado de segurança para executar as medidas de autoproteção?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 220/2008, art. 20.º, n.º 1"
+    },
+    {
+     "label": "A organização de segurança está definida, com os elementos das equipas de segurança nomeados?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 200.º, n.os 1 e 2"
+    },
+    {
+     "label": "Durante o funcionamento, o posto de segurança está sempre ocupado por, no mínimo, um elemento da equipa de segurança?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o edifício não tem posto de segurança.",
+     "source": "Portaria 1532/2008, art. 200.º, n.º 5"
+    },
+    {
+     "label": "Existe um Serviço de Segurança contra Incêndio, com um delegado de segurança como chefe de equipa?",
+     "type": "yes_no",
+     "options": [],
+     "help": "O texto pede-o quando é exigível um plano de emergência interno. Responda N/A se não é exigível.",
+     "source": "Portaria 1532/2008, art. 200.º, n.º 6"
+    }
+   ]
+  },
+  {
+   "title": "Medidas de autoproteção",
+   "questions": [
+    {
+     "label": "As medidas de autoproteção exigidas para esta utilização-tipo e categoria de risco estão em vigor?",
+     "type": "yes_no",
+     "options": [],
+     "help": "As medidas são cinco: procedimentos ou planos de prevenção, procedimentos ou planos de emergência, registo de segurança, formação e simulacros (art. 21.º, n.º 1). Responda N/A se a lei não as exige a este edifício (art. 22.º, n.º 1).",
+     "source": "DL 220/2008, art. 21.º, n.os 1 e 2; Portaria 1532/2008, art. 198.º, n.º 1"
+    },
+    {
+     "label": "A documentação das medidas de autoproteção está pronta para ser entregue a uma auditoria?",
+     "type": "yes_no",
+     "options": [],
+     "help": "As medidas de autoproteção são auditáveis a qualquer momento, e o responsável de segurança deve fornecer a documentação e facultar o acesso aos espaços.",
+     "source": "Portaria 1532/2008, art. 198.º, n.º 3"
+    },
+    {
+     "label": "As alterações às medidas de autoproteção desde a última ronda foram aprovadas pelo responsável de segurança e inscritas nos registos de segurança?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não houve alterações.",
+     "source": "DL 220/2008, art. 22.º, n.º 3"
+    },
+    {
+     "label": "Se mudou a categoria de risco ou a utilização-tipo, as alterações foram apresentadas à ANEPC, ou ao município na 1.ª categoria, para parecer?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se nenhuma das duas mudou.",
+     "source": "DL 220/2008, art. 22.º, n.º 2"
+    },
+    {
+     "label": "Se mudou a entidade responsável pela manutenção das condições de segurança contra incêndio, a mudança foi comunicada à ANEPC, ou ao município na 1.ª categoria?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se a entidade responsável não mudou.",
+     "source": "DL 220/2008, art. 22.º, n.º 4"
+    }
+   ]
+  },
+  {
+   "title": "Procedimentos de prevenção",
+   "questions": [
+    {
+     "label": "Os meios de socorro têm acesso aos espaços do edifício?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 202.º, n.º 2, alínea a)"
+    },
+    {
+     "label": "Os veículos dos bombeiros chegam aos hidrantes exteriores?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há hidrantes exteriores. Os hidrantes que não estão sob responsabilidade da entidade exploradora ficam fora dos procedimentos de manutenção do n.º 4 (n.º 5).",
+     "source": "Portaria 1532/2008, art. 202.º, n.º 2, alínea b)"
+    },
+    {
+     "label": "Os caminhos de evacuação estão praticáveis, sem obstáculos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 202.º, n.º 2, alínea c)"
+    },
+    {
+     "label": "As portas resistentes ao fogo dos caminhos de evacuação estão sem obstrução, sem redução e sem terem sido anuladas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "A obstrução, a redução ou a anulação destas portas é contraordenação económica grave.",
+     "source": "DL 220/2008, art. 25.º, n.º 1, alínea c)"
+    },
+    {
+     "label": "Os meios de alarme e de intervenção em caso de emergência estão acessíveis?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 202.º, n.º 2, alínea e)"
+    },
+    {
+     "label": "Os meios de intervenção em caso de incêndio estão sem obstrução e sem ocultação?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 220/2008, art. 25.º, n.º 1, alínea d)"
+    },
+    {
+     "label": "A sinalética de segurança está visível, sem obstrução e sem ocultação?",
+     "type": "yes_no",
+     "options": [],
+     "help": "A mesma alínea inclui a iluminação e os sistemas automáticos de deteção de incêndio.",
+     "source": "DL 220/2008, art. 25.º, n.º 1, alínea d)"
+    },
+    {
+     "label": "Os extintores estão nos seus lugares e em condições de funcionar?",
+     "type": "yes_no",
+     "options": [],
+     "help": "O número e a localização dos extintores resultam das normas do regulamento da Portaria, que não foram lidas por inteiro.",
+     "source": "DL 220/2008, art. 25.º, n.º 1, alínea q)"
+    },
+    {
+     "label": "Os espaços de maior risco de incêndio e os normalmente desocupados são vigiados?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 202.º, n.º 2, alínea f)"
+    },
+    {
+     "label": "Os espaços estão limpos e arrumados?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 202.º, n.º 2, alínea g)"
+    },
+    {
+     "label": "A produção, a manipulação e o armazenamento de matérias e substâncias perigosas decorrem em segurança?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se neste edifício não há matérias nem substâncias perigosas.",
+     "source": "Portaria 1532/2008, art. 202.º, n.º 2, alínea h)"
+    },
+    {
+     "label": "Os trabalhos de manutenção ou de alteração que aumentam o risco de incêndio, limitam os sistemas de segurança ou podem afetar a evacuação têm procedimentos de segurança?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há esses trabalhos em curso.",
+     "source": "Portaria 1532/2008, art. 202.º, n.º 2, alínea i)"
+    },
+    {
+     "label": "Existe um programa de conservação e manutenção das instalações, dos equipamentos e dos sistemas de segurança, com calendário e listas de testes de verificação periódica?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 202.º, n.º 4"
+    },
+    {
+     "label": "As instruções de segurança estão afixadas nos locais de risco C, D, E e F, em lugar visível, como na face interior das portas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Os locais de risco C, D, E e F são classificados no regulamento da Portaria, que não foi lido nessa parte. Responda N/A se o edifício não tem locais dessas classes.",
+     "source": "Portaria 1532/2008, art. 199.º, n.os 1 e 2"
+    },
+    {
+     "label": "Foto de uma instrução de segurança afixada",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Plano de prevenção e plano de emergência",
+   "questions": [
+    {
+     "label": "Existe plano de prevenção, nos casos em que é exigido?",
+     "type": "yes_no",
+     "options": [],
+     "help": "O plano reúne a identificação da utilização-tipo, a data de entrada em funcionamento, a identificação do responsável de segurança e dos delegados, plantas e os procedimentos de prevenção. Responda N/A se não é exigido.",
+     "source": "Portaria 1532/2008, art. 203.º, n.º 1"
+    },
+    {
+     "label": "O plano de prevenção está atualizado face às modificações feitas no edifício?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há plano de prevenção.",
+     "source": "Portaria 1532/2008, art. 203.º, n.º 2"
+    },
+    {
+     "label": "Existe plano de emergência interno, nos casos em que é exigido?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não é exigido.",
+     "source": "Portaria 1532/2008, art. 205.º, n.º 1"
+    },
+    {
+     "label": "O plano de emergência interno define a organização em caso de emergência?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há plano de emergência interno.",
+     "source": "Portaria 1532/2008, art. 205.º, n.º 2, alínea a)"
+    },
+    {
+     "label": "O plano de emergência interno indica as entidades internas e externas a contactar?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há plano de emergência interno.",
+     "source": "Portaria 1532/2008, art. 205.º, n.º 2, alínea b)"
+    },
+    {
+     "label": "O plano de emergência interno tem um plano de atuação?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há plano de emergência interno.",
+     "source": "Portaria 1532/2008, art. 205.º, n.º 2, alínea c)"
+    },
+    {
+     "label": "O plano de emergência interno tem um plano de evacuação?",
+     "type": "yes_no",
+     "options": [],
+     "help": "O plano de evacuação inclui o auxílio a pessoas com capacidades limitadas e a confirmação da evacuação total (art. 205.º, n.º 5). Responda N/A se não há plano de emergência interno.",
+     "source": "Portaria 1532/2008, art. 205.º, n.º 2, alínea d)"
+    },
+    {
+     "label": "O plano de emergência interno está atualizado face às modificações feitas no edifício?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há plano de emergência interno.",
+     "source": "Portaria 1532/2008, art. 205.º, n.º 8"
+    },
+    {
+     "label": "Há um exemplar do plano de emergência interno no posto de segurança?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há plano de emergência interno ou posto de segurança.",
+     "source": "Portaria 1532/2008, art. 205.º, n.º 9"
+    },
+    {
+     "label": "As plantas de emergência de cada piso estão afixadas em posições estratégicas, junto aos acessos principais do piso?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o plano de emergência interno não é exigido a este edifício.",
+     "source": "Portaria 1532/2008, art. 205.º, n.º 6, alínea a)"
+    },
+    {
+     "label": "Foto de uma planta de emergência afixada",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Registo de segurança",
+   "questions": [
+    {
+     "label": "Existe registo de segurança, em papel ou em suporte digital?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 201.º, n.º 1; DL 220/2008, art. 21.º, n.º 1, alínea c)"
+    },
+    {
+     "label": "O registo guarda os relatórios das vistorias e das inspeções feitas por entidades externas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 201.º, n.º 1, alínea a)"
+    },
+    {
+     "label": "O registo guarda as anomalias encontradas nas verificações e na manutenção, com a data de deteção e a duração da reparação?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não houve anomalias.",
+     "source": "Portaria 1532/2008, art. 201.º, n.º 1, alínea b)"
+    },
+    {
+     "label": "O registo guarda a relação das ações de manutenção, com o elemento intervencionado, o tipo e o motivo da ação, a data e o responsável?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 201.º, n.º 1, alínea c)"
+    },
+    {
+     "label": "O registo guarda os relatórios das ocorrências, como alarmes falsos, princípios de incêndio ou a atuação de equipas de intervenção?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não houve ocorrências.",
+     "source": "Portaria 1532/2008, art. 201.º, n.º 1, alínea e)"
+    },
+    {
+     "label": "O registo guarda relatórios sucintos das ações de formação e dos simulacros?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 201.º, n.º 1, alínea g)"
+    },
+    {
+     "label": "Os registos de segurança são arquivados por, no mínimo, 10 anos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 201.º, n.º 2"
+    },
+    {
+     "label": "Foto da última página preenchida do registo de segurança",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Formação e simulacros",
+   "questions": [
+    {
+     "label": "Os funcionários e colaboradores da entidade exploradora têm formação em segurança contra incêndio?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Portaria 1532/2008, art. 206.º, n.º 1, alínea a)"
+    },
+    {
+     "label": "Os trabalhadores que entraram ao serviço receberam a sensibilização para a segurança contra incêndio em 60 dias?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Para alunos e formandos da utilização-tipo IV, a sensibilização faz-se no primeiro período do ano escolar. Responda N/A se ninguém entrou ao serviço.",
+     "source": "Portaria 1532/2008, art. 206.º, n.º 3"
+    },
+    {
+     "label": "Os trabalhadores que lidam com situações de maior risco de incêndio, como nos locais de risco C, D ou F, têm formação específica?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há essas situações.",
+     "source": "Portaria 1532/2008, art. 206.º, n.º 2, alínea b)"
+    },
+    {
+     "label": "Os delegados de segurança e os elementos com funções especiais em caso de emergência têm formação específica?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Essas funções incluem emitir o alerta, a evacuação, receber e encaminhar os bombeiros e dirigir as operações de emergência.",
+     "source": "DL 220/2008, art. 21.º, n.º 1, alínea d); Portaria 1532/2008, art. 206.º, n.º 2, alínea c)"
+    },
+    {
+     "label": "Quando foi feito o último simulacro?",
+     "type": "text",
+     "options": [],
+     "help": "Os simulacros são exigidos nas utilizações-tipo que têm plano de emergência interno (art. 207.º, n.º 1). Escreva N/A se não há plano de emergência interno.",
+     "source": ""
+    },
+    {
+     "label": "Os simulacros respeitam os períodos máximos fixados para esta utilização-tipo e categoria de risco?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Os períodos estão no quadro XLI da Portaria 1532/2008, que a versão lida não reproduz: confirme-os para a sua utilização-tipo. Responda N/A se não há plano de emergência interno.",
+     "source": "DL 220/2008, art. 22.º, n.º 5; Portaria 1532/2008, art. 207.º, n.º 2, alínea a)"
+    },
+    {
+     "label": "O último simulacro foi planeado, executado e avaliado?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há plano de emergência interno.",
+     "source": "Portaria 1532/2008, art. 207.º, n.º 2, alínea c)"
+    },
+    {
+     "label": "Os ocupantes foram avisados previamente de que ia haver um simulacro?",
+     "type": "yes_no",
+     "options": [],
+     "help": "A data e a hora podem não ter sido fixadas com rigor. Responda N/A se não há plano de emergência interno.",
+     "source": "Portaria 1532/2008, art. 207.º, n.º 2, alínea e)"
+    },
+    {
+     "label": "O que há a fazer depois desta ronda, por quem e até quando?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

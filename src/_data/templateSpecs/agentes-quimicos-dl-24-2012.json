@@ -1,0 +1,394 @@
+{
+ "slug": "agentes-quimicos-dl-24-2012",
+ "name": "Agentes químicos no trabalho",
+ "language": "pt",
+ "country": "PT",
+ "kind": "check",
+ "law": {
+  "name": "Decreto-Lei n.º 24/2012 (prescrições mínimas de proteção dos trabalhadores contra os riscos devidos à exposição a agentes químicos no trabalho), artigos 7.º a 16.º",
+  "sources": [
+   "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2012-115495237"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "O local",
+   "questions": [
+    {
+     "label": "Que local de trabalho, oficina, armazém ou viatura está a ser verificado?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Que produtos ou agentes químicos se usam aqui?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Identificação e informação sobre os produtos",
+   "questions": [
+    {
+     "label": "Foi verificado que agentes químicos perigosos existem neste local de trabalho?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Agente químico perigoso é o que cumpre os critérios de perigo do Regulamento (CE) n.º 1272/2008, ou o que, mesmo sem os cumprir, pode apresentar riscos pelas suas propriedades e pela forma como é usado (art. 3.º, alínea c)).",
+     "source": "DL 24/2012, art. 7.º, n.º 1"
+    },
+    {
+     "label": "Os produtos químicos em uso estão numa lista?",
+     "type": "yes_no",
+     "options": [],
+     "help": "A nossa leitura, não uma regra oficial: o DL 24/2012 manda verificar a existência de agentes químicos perigosos, mas não manda ter uma lista; sem lista é difícil provar que se verificou.",
+     "source": ""
+    },
+    {
+     "label": "As fichas de dados de segurança dos produtos perigosos em uso estão no local onde se trabalha?",
+     "type": "yes_no",
+     "options": [],
+     "help": "A lei fala das fichas de dados de segurança do fornecedor como informação para a avaliação e para os trabalhadores. Onde devem estar guardadas, os textos lidos não dizem.",
+     "source": "DL 24/2012, art. 7.º, n.º 2, alínea b), e art. 16.º, n.º 2, alínea c)"
+    },
+    {
+     "label": "O conteúdo de cada recipiente e de cada canalização com agentes perigosos está identificado?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há canalizações nem recipientes por identificar neste local.",
+     "source": "DL 24/2012, art. 16.º, n.º 2, alínea e)"
+    },
+    {
+     "label": "Foto do rótulo de um produto químico em uso",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Avaliação de riscos",
+   "questions": [
+    {
+     "label": "Existe uma avaliação dos riscos para a segurança e a saúde dos trabalhadores resultantes dos agentes químicos perigosos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 7.º, n.º 2"
+    },
+    {
+     "label": "A avaliação considera as propriedades perigosas dos agentes?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 7.º, n.º 2, alínea a)"
+    },
+    {
+     "label": "A avaliação considera a informação das fichas de dados de segurança?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 7.º, n.º 2, alínea b)"
+    },
+    {
+     "label": "A avaliação considera a natureza, o grau e a duração da exposição?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 7.º, n.º 2, alínea c)"
+    },
+    {
+     "label": "A avaliação considera a presença simultânea de vários agentes químicos perigosos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se só há um agente químico perigoso.",
+     "source": "DL 24/2012, art. 7.º, n.º 2, alínea d)"
+    },
+    {
+     "label": "A avaliação considera os valores-limite de exposição profissional?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 7.º, n.º 2, alínea f)"
+    },
+    {
+     "label": "A avaliação inclui as atividades específicas, como a manutenção, em que se prevê exposição significativa?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há essas atividades.",
+     "source": "DL 24/2012, art. 7.º, n.º 6"
+    },
+    {
+     "label": "A avaliação está registada e justificada, em papel ou em suporte digital?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 7.º, n.º 3"
+    },
+    {
+     "label": "Quando a avaliação é simplificada porque os riscos são pequenos, contém a justificação do empregador?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se a avaliação não é simplificada.",
+     "source": "DL 24/2012, art. 7.º, n.º 4"
+    },
+    {
+     "label": "A avaliação foi atualizada depois de uma alteração significativa que a possa ter desatualizado?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não houve alterações.",
+     "source": "DL 24/2012, art. 7.º, n.º 5, alínea a)"
+    },
+    {
+     "label": "A avaliação foi atualizada quando um valor-limite foi ultrapassado ou o resultado da vigilância da saúde o justificou?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se nada disso aconteceu.",
+     "source": "DL 24/2012, art. 7.º, n.º 5, alíneas b) e c)"
+    },
+    {
+     "label": "Nenhuma atividade com agentes químicos perigosos começou antes da avaliação de riscos e das medidas preventivas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 7.º, n.º 7"
+    }
+   ]
+  },
+  {
+   "title": "Prevenção e proteção",
+   "questions": [
+    {
+     "label": "Os métodos de trabalho estão concebidos e organizados para reduzir ao mínimo o risco dos agentes químicos perigosos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 9.º, n.º 1, alínea a)"
+    },
+    {
+     "label": "O equipamento usado com os agentes químicos é adequado?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 9.º, n.º 1, alínea b)"
+    },
+    {
+     "label": "O número de trabalhadores expostos é o mínimo possível?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 9.º, n.º 1, alínea d)"
+    },
+    {
+     "label": "A duração e o grau de exposição são os mínimos possíveis?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 9.º, n.º 1, alínea e)"
+    },
+    {
+     "label": "Existem medidas de higienização adequadas?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 9.º, n.º 1, alínea f)"
+    },
+    {
+     "label": "A quantidade de agentes químicos no local é a mínima necessária para a atividade?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 9.º, n.º 1, alínea g)"
+    },
+    {
+     "label": "O manuseamento, a armazenagem e o transporte dos agentes perigosos e dos seus resíduos decorrem em segurança?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 9.º, n.º 1, alínea h)"
+    },
+    {
+     "label": "Quando o risco não se eliminou nem se reduziu ao mínimo, o agente foi substituído por outro sem perigo ou de menor perigo?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o risco já foi eliminado ou reduzido ao mínimo, ou se não existe substituto.",
+     "source": "DL 24/2012, art. 10.º, n.º 1"
+    },
+    {
+     "label": "As medidas de proteção coletiva na fonte do risco, como a ventilação adequada, foram aplicadas antes da proteção individual?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o risco já foi eliminado por substituição.",
+     "source": "DL 24/2012, art. 10.º, n.º 2, alínea b)"
+    },
+    {
+     "label": "O equipamento de proteção individual é usado quando a exposição não se evita por outros meios?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se a exposição se evita por outros meios.",
+     "source": "DL 24/2012, art. 10.º, n.º 2, alínea c)"
+    },
+    {
+     "label": "Os agentes químicos incompatíveis estão armazenados e manuseados de forma separada?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se neste local não há agentes incompatíveis.",
+     "source": "DL 24/2012, art. 11.º, n.º 1"
+    },
+    {
+     "label": "A emissão de poeiras e de fumos com agentes químicos perigosos é reduzida ao mínimo?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se neste local não há poeiras nem fumos com esses agentes.",
+     "source": "DL 24/2012, art. 11.º, n.º 3, alínea e)"
+    },
+    {
+     "label": "Foto da zona de armazenagem dos produtos",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Acidentes e emergência",
+   "questions": [
+    {
+     "label": "Existe um plano de ação para acidentes, incidentes e emergências com agentes químicos perigosos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 12.º, n.º 1"
+    },
+    {
+     "label": "O plano de ação prevê exercícios de segurança periódicos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 12.º, n.º 2"
+    },
+    {
+     "label": "O plano de ação prevê os meios adequados de primeiros socorros?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 12.º, n.º 2"
+    },
+    {
+     "label": "Existem sistemas de alarme e de comunicação que permitam dar resposta imediata, incluindo socorro, evacuação e salvamento?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 12.º, n.º 5"
+    },
+    {
+     "label": "As informações sobre as medidas de emergência foram dadas aos serviços de segurança e saúde no trabalho e aos serviços de emergência que podem intervir?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 12.º, n.º 6"
+    }
+   ]
+  },
+  {
+   "title": "Medição e vigilância da saúde",
+   "questions": [
+    {
+     "label": "Foi medida a concentração dos agentes químicos que podem apresentar riscos para a saúde, tendo em conta os valores-limite?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se nenhum dos agentes presentes pode apresentar riscos para a saúde dos trabalhadores.",
+     "source": "DL 24/2012, art. 13.º, n.º 1"
+    },
+    {
+     "label": "A medição repete-se periodicamente e sempre que as condições de exposição mudam?",
+     "type": "yes_no",
+     "options": [],
+     "help": "O artigo não fixa o intervalo. Responda N/A se não há medições.",
+     "source": "DL 24/2012, art. 13.º, n.º 2"
+    },
+    {
+     "label": "Quando um valor-limite foi ultrapassado, tomaram-se as medidas de prevenção e de proteção o mais depressa possível?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se nenhum valor-limite foi ultrapassado.",
+     "source": "DL 24/2012, art. 13.º, n.º 3"
+    },
+    {
+     "label": "A vigilância da saúde está assegurada para os trabalhadores em relação aos quais a avaliação revelou riscos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se a avaliação não revelou riscos.",
+     "source": "DL 24/2012, art. 14.º, n.º 1"
+    },
+    {
+     "label": "O empregador tomou as medidas preventivas ou de proteção propostas pelo médico que faz a vigilância da saúde?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se o médico não propôs medidas.",
+     "source": "DL 24/2012, art. 14.º, n.º 4"
+    },
+    {
+     "label": "Os trabalhadores têm acesso aos seus registos individuais de exposição e aos resultados da vigilância da saúde que lhes dizem respeito?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Responda N/A se não há registos individuais.",
+     "source": "DL 24/2012, art. 15.º, n.º 3"
+    }
+   ]
+  },
+  {
+   "title": "Informação, consulta e formação",
+   "questions": [
+    {
+     "label": "Os trabalhadores expostos e os seus representantes para a segurança e a saúde receberam os dados da avaliação de riscos?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 16.º, n.º 2, alínea a)"
+    },
+    {
+     "label": "Receberam a identificação dos agentes perigosos presentes, os riscos e os valores-limite de exposição?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 16.º, n.º 2, alínea b)"
+    },
+    {
+     "label": "Receberam as fichas de dados de segurança dos produtos que usam?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 16.º, n.º 2, alínea c)"
+    },
+    {
+     "label": "Receberam formação sobre as precauções e as medidas para se protegerem, incluindo as de emergência?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 16.º, n.º 2, alínea d), e n.º 4"
+    },
+    {
+     "label": "A informação é atualizada periodicamente, de modo a incluir qualquer alteração?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "DL 24/2012, art. 16.º, n.º 3"
+    },
+    {
+     "label": "O que há a fazer depois desta ronda, por quem e até quando?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

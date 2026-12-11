@@ -1,0 +1,28 @@
+{
+ "day": "Atualizado a 11 de dezembro de 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "A regra por palavras simples",
+   "heading": "O que a Lei 102/2009 pede",
+   "html": "<p>A prevenção dos riscos profissionais assenta numa avaliação de riscos correta e permanente (art. 5.º, n.º 3). O empregador deve integrar a avaliação dos riscos no conjunto das atividades da empresa e adotar as medidas de proteção adequadas (art. 15.º, n.º 2, alínea d)). As medidas de prevenção devem ser antecedidas pelo resultado das avaliações dos riscos associados às várias fases do processo produtivo, incluindo as atividades preparatórias, de manutenção e reparação, e corresponder-lhes (art. 15.º, n.º 3). A avaliação deve ter em conta, entre outros, os agentes químicos, físicos e biológicos e os fatores de risco psicossociais (art. 15.º, n.º 2, alínea f)) e os terceiros que o trabalho possa atingir (n.º 7).</p><p>O serviço de segurança e de saúde no trabalho procede à avaliação dos riscos, elaborando os respetivos relatórios, elabora o plano de prevenção de riscos profissionais e mantém atualizados, para consulta, os resultados das avaliações (art. 73.º-B, n.os 1 e 2). Guarda a documentação à disposição da inspeção durante cinco anos (n.º 5). O empregador consulta por escrito, pelo menos uma vez por ano, os representantes dos trabalhadores ou, na falta deles, os próprios trabalhadores sobre a avaliação dos riscos (art. 18.º, n.º 1, alínea a)), e regista as consultas em livro próprio (n.º 6). Os trabalhadores têm direito a informação atualizada (art. 19.º) e a formação adequada (art. 20.º).</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "O que não está fixado",
+   "heading": "Método, formulário e intervalo",
+   "html": "<p>Um método de avaliação, como uma matriz de risco, um formulário obrigatório e um intervalo fixo para rever a avaliação não constam dos artigos lidos (5.º, 15.º, 18.º, 19.º, 20.º e 73.º-B da Lei 102/2009). O modelo pede por isso apenas que registe o que decidiu.</p><p>A nossa leitura, não uma regra oficial: uma data fixa por ano, ligada à consulta anual dos trabalhadores, em que revê tudo e anota “revisto, sem alterações” ou “alterado”, torna a revisão mais fácil de provar. Faça a revisão logo que haja um motivo: um local novo, um equipamento novo, um produto novo, um acidente ou horários novos.</p>"
+  },
+  {
+   "eyebrow": "Fora desta lista",
+   "heading": "Riscos com regras próprias",
+   "html": "<p>O art. 42.º da Lei 102/2009 trata a avaliação dos riscos para o património genético e manda fazê-la trimestralmente (n.º 3); esse regime não tem perguntas neste modelo. Os agentes químicos têm o seu modelo, assente no DL 24/2012. Os restantes regimes por risco, como o ruído e as vibrações, têm regras próprias que este modelo não lê.</p>"
+  },
+  {
+   "eyebrow": "Com o Quickler",
+   "heading": "Este modelo no seu telemóvel",
+   "html": "<p>Quando cria um Check no Quickler a partir de um modelo, as perguntas chegam por WhatsApp ou Telegram e responde no local, com texto, mensagem de voz ou foto. Das respostas sai um Registo que pode descarregar em PDF ou Word. Os modelos desta página são um ponto de partida: acrescente as suas próprias perguntas, porque a licença permite adaptar, citando a fonte.</p>"
+  }
+ ]
+}

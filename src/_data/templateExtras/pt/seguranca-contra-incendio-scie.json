@@ -1,0 +1,33 @@
+{
+ "day": "Atualizado a 11 de dezembro de 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "A regra por palavras simples",
+   "heading": "O que o regime de SCIE pede a quem utiliza um edifício",
+   "html": "<p>A autoproteção e a gestão da segurança contra incêndio durante a utilização do edifício assentam em cinco medidas: procedimentos ou planos de prevenção, procedimentos ou planos de emergência interno, registo de segurança, formação e simulacros (DL 220/2008, art. 21.º, n.º 1). A manutenção das condições de segurança e a aplicação das medidas cabem ao proprietário, a quem explora o edifício ou às entidades gestoras dos espaços comuns (art. 6.º, n.os 3 e 4). A entidade responsável designa um delegado de segurança para executar as medidas de autoproteção (art. 20.º).</p><p>Os pormenores estão na Portaria 1532/2008. Os registos de segurança guardam os relatórios de vistorias e inspeções, as anomalias, as ações de manutenção, as modificações e trabalhos perigosos, as ocorrências e os relatórios de formação e de simulacros, e arquivam-se por, no mínimo, 10 anos (art. 201.º). O plano de emergência interno tem a organização, as entidades a contactar, o plano de atuação, o plano de evacuação e anexos com as instruções de segurança e as plantas de emergência (art. 205.º, n.º 2). Quem entra ao serviço recebe sensibilização em 60 dias (art. 206.º, n.º 3), e os simulacros respeitam períodos máximos (art. 207.º).</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Quadros em falta",
+   "heading": "Duas tabelas que a versão lida não reproduz",
+   "html": "<p>O texto consolidado que lemos no Diário da República remete para duas tabelas sem as reproduzir: o quadro XXXIX, com as medidas de autoproteção exigidas por utilização-tipo e categoria de risco, e o quadro XLI, com os períodos máximos entre simulacros. Por isso este modelo não diz que medidas nem que períodos se aplicam ao seu edifício: pergunta se estão em vigor e se foram respeitados, e pede que os confirme no original.</p>"
+  },
+  {
+   "eyebrow": "Enquadramento",
+   "heading": "Isto é uma lista de ronda, não uma vistoria",
+   "html": "<p>A nossa leitura, não uma regra oficial: a lista ajuda a ver e a registar falhas durante a ronda. Não substitui a vistoria ou a inspeção por entidade externa, a manutenção dos equipamentos nem o parecer da Autoridade Nacional de Emergência e Proteção Civil sobre as medidas de autoproteção, quando é exigido (DL 220/2008, art. 21.º, n.º 2).</p>"
+  },
+  {
+   "eyebrow": "Não lido",
+   "heading": "O que este modelo não cobre",
+   "html": "<p>A classificação dos locais de risco (C, D, E, F), o número e a localização dos extintores, as exigências específicas de cada utilização-tipo e a norma NP 4386, citada pela Portaria para as plantas de emergência, não foram lidos para este modelo. As perguntas sobre esses pontos só confirmam que as medidas existem e estão em condições.</p>"
+  },
+  {
+   "eyebrow": "Com o Quickler",
+   "heading": "Este modelo no seu telemóvel",
+   "html": "<p>Quando cria um Check no Quickler a partir de um modelo, as perguntas chegam por WhatsApp ou Telegram e responde no local, com texto, mensagem de voz ou foto. Das respostas sai um Registo que pode descarregar em PDF ou Word. Os modelos desta página são um ponto de partida: acrescente as suas próprias perguntas, porque a licença permite adaptar, citando a fonte.</p>"
+  }
+ ]
+}
