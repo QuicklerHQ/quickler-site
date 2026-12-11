@@ -115,6 +115,31 @@ const LANGS = {
     idxCount: (q) => `${q} voci`, idxCrumb: "Modelli", idxSub: "Libero da copiare citando la fonte",
     copyAll: (u) => `L'intero elenco come dati: <a href="${u}">catalogue.json</a>.`,
   },
+  de: {
+    base: "/de/vorlagen/", hreflang: "de-de", locale: "de_DE", guideLink: false,
+    guideUrl: (s) => `/de/${s}/`, guideFile: (s) => `src/de/${s}.njk`,
+    types: { yes_no: "Ja, Nein oder N/A", text: "Text", number: "Zahl", choice: "Auswahl", photo: "Foto" },
+    intro: "Kurz gesagt", eyebrow: "Vorlage · Arbeitsschutz", day: "Aktualisiert am 11. Dezember 2026", ledeQ: "Was es ist", panelsLabel: "Die Fragen",
+    q: "Frage", a: "Antwort", w: "Worauf Sie achten", src: "Quelle",
+    title: (n) => `${n}: kostenlose Vorlage, mit Kopie für KI`,
+    desc: (n, q, s) => `Die vollständige Vorlage ${n}: ${q} Fragen in ${s} Abschnitten, mit der Antwortart zu jeder Frage. Kostenlos als Seite, Markdown oder JSON zu kopieren, mit Quellenangabe.`,
+    heading: (n) => `${n}: die vollständige Vorlage, Frage für Frage.`,
+    lede: (n, q, s) => `Dies ist die Vorlage von Quickler für ${n}: ${q} Fragen in ${s} Abschnitt${s === 1 ? "" : "en"}. Zu jeder Frage steht die Antwortart. Sie können sie so übernehmen oder als Ausgangspunkt für Ihre eigene Version nutzen.`,
+    ruleHead: "Die Regel, auf der sie beruht", ruleEyebrow: "Die Regel",
+    copyHead: "Diese Vorlage kopieren", copyEyebrow: "Kopie",
+    copyText: (md, js, lic) => `Einfache Kopien dieser Vorlage: <a href="${md}">Markdown-Checkliste</a> und <a href="${js}">JSON</a>. ${lic}.`,
+    licence: "Frei zu kopieren und anzupassen, mit Quellenangabe und einem Link auf https://quickler.co",
+    guideLabel: (t) => t, guideBlurb: "Der Leitfaden zu dieser Vorlage",
+    indexLabel: "Alle Vorlagen", indexBlurb: "Alle Quickler-Vorlagen auf Deutsch",
+    countries: { DE: "Deutschland" },
+    qCount: (n) => `${n} ${n === 1 ? "Frage" : "Fragen"}`, tCount: (n) => `${n} ${n === 1 ? "Vorlage" : "Vorlagen"}`,
+    idxTitle: "Kostenlose Vorlagen für Inspektionen und Audits, mit Kopien für KI | Quickler",
+    idxDesc: (n) => `${n} kostenlose Vorlagen für Rundgänge und Gefährdungsbeurteilungen, Frage für Frage, jede mit einer Markdown- und einer JSON-Kopie.`,
+    idxHeading: "Kostenlose Vorlagen für Inspektionen und Audits.", idxEyebrow: "Vorlagen",
+    idxLede: (n) => `${n} Vorlagen mit der vollständigen Fragenliste, der Antwortart zu jeder Frage und einfachen Markdown- und JSON-Kopien. Frei zu kopieren und anzupassen, mit Quellenangabe und einem Link auf quickler.co.`,
+    idxCount: (q) => `${q} Fragen`, idxCrumb: "Vorlagen", idxSub: "Frei zu kopieren mit Quellenangabe",
+    copyAll: (u) => `Die ganze Liste als Daten: <a href="${u}">catalogue.json</a>.`,
+  },
 };
 
 function frontMatter(f) {
@@ -212,7 +237,7 @@ function build() {
     const item = { slug: spec.slug, lang: spec.language, name: spec.name, country: spec.country, url, mdUrl, jsonUrl, nQ, nS, guideHref: L.guideUrl(spec.slug), fm, fileUrl: url + "index.html" };
     out.templates.push(item);
     (byLang[spec.language] = byLang[spec.language] || []).push(item);
-    out.byGuide[spec.slug] = { href: url, label: spec.name + " " + ({ en: "template", nl: "sjabloon", es: "plantilla", it: "modello" })[spec.language], blurb: `${nQ} ${({ en: "questions", nl: "vragen", es: "puntos", it: "voci" })[spec.language]}` };
+    if (L.guideLink !== false) out.byGuide[spec.slug] = { href: url, label: spec.name + " " + ({ en: "template", nl: "sjabloon", es: "plantilla", it: "modello" })[spec.language], blurb: `${nQ} ${({ en: "questions", nl: "vragen", es: "puntos", it: "voci" })[spec.language]}` };
   }
 
   for (const lang of Object.keys(byLang)) {

@@ -1,0 +1,379 @@
+{
+ "slug": "brandschutz-checkliste",
+ "name": "Brandschutz im Betrieb",
+ "language": "de",
+ "country": "DE",
+ "kind": "check",
+ "law": {
+  "name": "Arbeitsstättenverordnung (ArbStättV) Anhang Nr. 2.2 und 2.3 sowie §§ 4 und 6; Arbeitsschutzgesetz (ArbSchG) § 10; Technische Regel für Arbeitsstätten ASR A2.2 (Ausgabe Mai 2018, zuletzt geändert 2025); DGUV Vorschrift 1 (Mustertext, Fassung November 2013) § 22",
+  "sources": [
+   "https://www.gesetze-im-internet.de/arbst_ttv_2004/anhang.html",
+   "https://www.gesetze-im-internet.de/arbst_ttv_2004/__4.html",
+   "https://www.gesetze-im-internet.de/arbst_ttv_2004/__6.html",
+   "https://www.gesetze-im-internet.de/arbschg/__10.html",
+   "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-A2-2.pdf?__blob=publicationFile",
+   "https://publikationen.dguv.de/regelwerk/dguv-vorschriften/2909/dguv-vorschrift-1"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Der Bereich",
+   "questions": [
+    {
+     "label": "Welcher Standort oder welcher Bereich wird geprüft?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wie ist die Brandgefährdung in diesem Bereich laut Gefährdungsbeurteilung?",
+     "type": "choice",
+     "options": [
+      "Normale Brandgefährdung",
+      "Erhöhte Brandgefährdung",
+      "Noch nicht festgelegt"
+     ],
+     "help": "Die ASR A2.2 unterscheidet Arbeitsstätten mit normaler und mit erhöhter Brandgefährdung. Beispiele für erhöhte Brandgefährdung stehen in Tabelle 4.",
+     "source": "Punkt 2 Abs. 3 und 4 und Punkt 6.1 ASR A2.2"
+    },
+    {
+     "label": "Wie groß ist die Grundfläche in m²?",
+     "type": "number",
+     "options": [],
+     "help": "Maßgeblich ist die Summe der Grundflächen aller Ebenen. Flächen im Freien können unberücksichtigt bleiben.",
+     "source": "Punkt 5.2 Abs. 2 ASR A2.2"
+    }
+   ]
+  },
+  {
+   "title": "Feuerlöscher",
+   "questions": [
+    {
+     "label": "Sind die Feuerlöscher für die Brandklassen geeignet, die in diesem Bereich vorkommen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Die ASR nennt die Brandklassen A, B, C, D und F. Die Eignung steht auf dem Feuerlöscher.",
+     "source": "Punkt 5.2 Abs. 1 ASR A2.2"
+    },
+    {
+     "label": "Wie viele Löschmitteleinheiten (LE) haben die Feuerlöscher in diesem Bereich zusammen?",
+     "type": "number",
+     "options": [],
+     "help": "Die LE je Gerät ergeben sich aus dem Löschvermögen auf dem Gerät (Tabelle 2 der ASR A2.2). Sie werden je Brandklasse addiert.",
+     "source": "Punkt 4.2 ASR A2.2"
+    },
+    {
+     "label": "Erreichen die Feuerlöscher mindestens die Löschmitteleinheiten, die Tabelle 3 der ASR A2.2 für die Grundfläche nennt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Tabelle 3: bis 50 m² 6 LE, bis 100 m² 9 LE, bis 200 m² 12 LE, bis 300 m² 15 LE, bis 400 m² 18 LE, bis 500 m² 21 LE, und so weiter bis 1000 m² mit 36 LE, danach je weitere 250 m² 6 LE mehr. Im Regelfall werden nur Feuerlöscher mit mindestens 6 LE angerechnet.",
+     "source": "Punkt 5.2 Abs. 2 ASR A2.2"
+    },
+    {
+     "label": "Sind in jedem Geschoss mindestens 6 Löschmitteleinheiten bereitgestellt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn das Gebäude nur ein Geschoss hat.",
+     "source": "Punkt 5.2 Abs. 2 ASR A2.2"
+    },
+    {
+     "label": "Beträgt der tatsächliche Laufweg von jeder Stelle zum nächsten Feuerlöscher höchstens 20 m?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Punkt 5.3 ASR A2.2"
+    },
+    {
+     "label": "Sind die Feuerlöscher gut sichtbar angebracht?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Punkt 5.3 ASR A2.2"
+    },
+    {
+     "label": "Sind die Feuerlöscher leicht erreichbar?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Punkt 5.3 ASR A2.2"
+    },
+    {
+     "label": "Sind die Standorte mit dem Brandschutzzeichen F001 Feuerlöscher gekennzeichnet?",
+     "type": "yes_no",
+     "options": [],
+     "help": "In unübersichtlichen Arbeitsstätten zeigt das Zeichen F001 mit einem Richtungspfeil den nächsten Standort an. Die ASR A1.3 wurde nicht gelesen.",
+     "source": "Punkt 5.3 ASR A2.2"
+    },
+    {
+     "label": "Lassen sich die Feuerlöscher ohne Schwierigkeiten aus der Halterung nehmen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Für die Griffhöhe haben sich 0,80 m bis 1,20 m als zweckmäßig erwiesen.",
+     "source": "Punkt 5.3 ASR A2.2"
+    },
+    {
+     "label": "Sind die Feuerlöscher vor Beschädigung und Witterungseinflüssen geschützt aufgestellt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn kein Schutz nötig ist, etwa in einem geschlossenen Büro.",
+     "source": "Punkt 5.3 ASR A2.2"
+    },
+    {
+     "label": "Zeigt jeder Feuerlöscher einen Instandhaltungsnachweis?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Werden bei der Instandhaltung keine Mängel festgestellt, ist das auf der Feuerlöscheinrichtung kenntlich zu machen, zum Beispiel durch einen Instandhaltungsnachweis.",
+     "source": "Punkt 7.4.1 Abs. 2 ASR A2.2"
+    },
+    {
+     "label": "Wann wurde der Feuerlöscher laut Instandhaltungsnachweis zuletzt gewartet (Monat und Jahr)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Ist die letzte Wartung innerhalb der Frist erfolgt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Die ASR nennt alle zwei Jahre durch einen Fachkundigen. Längere Fristen des Herstellers dürfen herangezogen werden, kürzere Fristen des Herstellers sind zu beachten. Bei starker Beanspruchung können kürzere Zeitabstände nötig sein.",
+     "source": "Punkt 7.4.2 Abs. 1 und 2 ASR A2.2"
+    },
+    {
+     "label": "Wurde die Wartung von einem Fachkundigen durchgeführt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Punkt 7.4.2 Abs. 1 ASR A2.2"
+    },
+    {
+     "label": "Wurden festgestellte Mängel an einer Feuerlöscheinrichtung unverzüglich behoben oder das Gerät ausgetauscht?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn kein Mangel festgestellt wurde.",
+     "source": "Punkt 7.4.1 Abs. 3 ASR A2.2"
+    },
+    {
+     "label": "Sind in Bereichen mit erhöhter Brandgefährdung zusätzliche Maßnahmen getroffen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Die ASR nennt als Beispiele Brandmeldeanlagen, mehr Feuerlöscher und zusätzliche, zur Brandklasse passende Löscheinrichtungen. Mit N/A antworten, wenn es keinen Bereich mit erhöhter Brandgefährdung gibt.",
+     "source": "Punkt 6.1 und 6.2 ASR A2.2"
+    },
+    {
+     "label": "Foto eines Feuerlöschers mit Instandhaltungsnachweis",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Alarm und Meldung",
+   "questions": [
+    {
+     "label": "Können die Beschäftigten im Brandfall unverzüglich gewarnt und zum Verlassen von Gebäuden oder gefährdeten Bereichen aufgefordert werden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Punkt 5.1 Abs. 1 ASR A2.2"
+    },
+    {
+     "label": "Ist die Möglichkeit gewährleistet, Hilfs- und Rettungskräfte zu alarmieren?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Punkt 5.1 Abs. 1 ASR A2.2"
+    },
+    {
+     "label": "Sind die vorhandenen Brandmelde- und Alarmeinrichtungen instand gehalten und auf ihre Funktionsfähigkeit geprüft?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn es keine gibt. Die Ergebnisse der Prüfung sind zu dokumentieren (Punkt 7.4.1 Abs. 1 ASR A2.2).",
+     "source": "§ 4 Abs. 3 ArbStättV"
+    }
+   ]
+  },
+  {
+   "title": "Fluchtwege und Notausgänge",
+   "questions": [
+    {
+     "label": "Sind Verkehrswege, Fluchtwege und Notausgänge ständig frei, sodass sie jederzeit benutzbar sind?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 4 Abs. 4 Satz 1 ArbStättV"
+    },
+    {
+     "label": "Führen die Fluchtwege und Notausgänge auf möglichst kurzem Weg ins Freie oder in einen gesicherten Bereich?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Anhang Nr. 2.3 Abs. 1 Buchst. b ArbStättV"
+    },
+    {
+     "label": "Sind Fluchtwege und Notausgänge in angemessener Form und dauerhaft gekennzeichnet?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Anhang Nr. 2.3 Abs. 1 Buchst. c ArbStättV"
+    },
+    {
+     "label": "Ist eine Sicherheitsbeleuchtung vorhanden, wo das gefahrlose Verlassen der Arbeitsstätte sonst nicht gewährleistet ist?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn das gefahrlose Verlassen auch ohne Sicherheitsbeleuchtung gewährleistet ist, etwa bei Ausfall der allgemeinen Beleuchtung.",
+     "source": "Anhang Nr. 2.3 Abs. 1 Satz 2 ArbStättV"
+    },
+    {
+     "label": "Lassen sich die Türen im Verlauf von Fluchtwegen und die Türen von Notausgängen von innen ohne besondere Hilfsmittel jederzeit leicht öffnen, solange Beschäftigte in der Arbeitsstätte sind?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Anhang Nr. 2.3 Abs. 2 Buchst. a ArbStättV"
+    },
+    {
+     "label": "Lassen sich die Türen von Notausgängen nach außen öffnen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Anhang Nr. 2.3 Abs. 2 Satz 2 ArbStättV"
+    },
+    {
+     "label": "Ist ein Flucht- und Rettungsplan aufgestellt, wo Lage, Ausdehnung und Art der Benutzung der Arbeitsstätte das erfordern?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn die Arbeitsstätte keinen Plan erfordert.",
+     "source": "§ 4 Abs. 4 Satz 3 ArbStättV"
+    },
+    {
+     "label": "Ist der Plan an geeigneten Stellen ausgelegt oder ausgehängt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn kein Plan nötig ist.",
+     "source": "§ 4 Abs. 4 Satz 4 ArbStättV"
+    },
+    {
+     "label": "Wurde entsprechend dem Plan in angemessenen Zeitabständen geübt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Einen festen Zeitabstand nennt die Vorschrift nicht. Mit N/A antworten, wenn kein Plan nötig ist.",
+     "source": "§ 4 Abs. 4 Satz 5 ArbStättV"
+    },
+    {
+     "label": "Wann wurde die Räumung zuletzt geübt?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto vom Fluchtweg oder Notausgang",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Organisation und Menschen",
+   "questions": [
+    {
+     "label": "Sind die Maßnahmen gegen Entstehungsbrände und die Verhaltensregeln im Brandfall festgelegt und dokumentiert?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Punkt 7.1 Abs. 1 ASR A2.2"
+    },
+    {
+     "label": "Hängt an gut zugänglicher Stelle ein Aushang mit den Maßnahmen für alle Personen in der Arbeitsstätte?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Nötig bei erhöhter Brandgefährdung, wenn ein Flucht- und Rettungsplan auszuhängen ist oder wenn sich häufig Besucher oder Fremdfirmen aufhalten. Die ASR nennt als Beispiel die Brandschutzordnung Teil A nach DIN 14096. Die DIN wurde nicht gelesen. Mit N/A antworten, wenn keiner der drei Fälle vorliegt.",
+     "source": "Punkt 7.1 Abs. 2 ASR A2.2"
+    },
+    {
+     "label": "Sind Beschäftigte für die Brandbekämpfung benannt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 10 Abs. 2 Satz 1 ArbSchG"
+    },
+    {
+     "label": "Wurde vor der Benennung der Betriebs- oder Personalrat gehört?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn es keinen Betriebs- oder Personalrat gibt.",
+     "source": "§ 10 Abs. 2 Satz 3 ArbSchG"
+    },
+    {
+     "label": "Wie viele Brandschutzhelfer sind benannt?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Reicht die Zahl der Brandschutzhelfer nach der Gefährdungsbeurteilung?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Die Zahl ergibt sich aus der Gefährdungsbeurteilung. Ein Anteil von 5 % der Beschäftigten ist nach der ASR in der Regel ausreichend. Mehr können bei erhöhter Brandgefährdung, vielen Anwesenden oder großer Ausdehnung nötig sein. Schichtbetrieb, Urlaub, Krankheit und Fortbildung sind zu berücksichtigen.",
+     "source": "Punkt 7.3 Abs. 2 und 3 ASR A2.2"
+    },
+    {
+     "label": "Wurden die Brandschutzhelfer fachkundig unterwiesen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Punkt 7.3 Abs. 4 ASR A2.2"
+    },
+    {
+     "label": "Gehörte zur Unterweisung der Brandschutzhelfer eine praktische Löschübung?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Punkt 7.3 Abs. 5 ASR A2.2"
+    },
+    {
+     "label": "Ist festgelegt, nach welchem Zeitraum die Unterweisung mit Übung wiederholt wird?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Die ASR nennt als bewährt bei normaler Brandgefährdung Abstände von 2 bis 5 Jahren. Das Intervall legt der Arbeitgeber anhand der Gefährdungsbeurteilung fest.",
+     "source": "Punkt 7.3 Hinweis ASR A2.2"
+    },
+    {
+     "label": "Ist eine ausreichende Anzahl von Beschäftigten durch Unterweisung und Übung im Umgang mit Feuerlöscheinrichtungen vertraut gemacht?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Punkt 7.3 Abs. 1 ASR A2.2 und § 22 Abs. 2 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Wurden alle Beschäftigten zu Brandverhütung und Verhalten im Brandfall unterwiesen, insbesondere zur Nutzung der Fluchtwege und Notausgänge?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 3 Satz 1 ArbStättV"
+    },
+    {
+     "label": "Liegt die letzte Unterweisung höchstens ein Jahr zurück?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Unterweisungen sind vor Aufnahme der Tätigkeit und danach mindestens jährlich zu wiederholen.",
+     "source": "§ 6 Abs. 4 Satz 2 ArbStättV"
+    },
+    {
+     "label": "Was ist nach diesem Rundgang zu erledigen, von wem und bis wann?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

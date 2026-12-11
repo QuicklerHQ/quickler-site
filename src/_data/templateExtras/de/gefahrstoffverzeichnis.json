@@ -1,0 +1,28 @@
+{
+ "day": "Aktualisiert am 11. Dezember 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "Die Regel in gewöhnlichen Worten",
+   "heading": "Was § 6 Absatz 12 GefStoffV verlangt",
+   "html": "<p>Der Arbeitgeber führt ein Verzeichnis der im Betrieb verwendeten Gefahrstoffe. Es enthält mindestens fünf Angaben: die Bezeichnung des Gefahrstoffs, seine Einstufung oder Angaben zu den gefährlichen Eigenschaften, die im Betrieb verwendeten Mengenbereiche, die Arbeitsbereiche, in denen Beschäftigte dem Gefahrstoff ausgesetzt sein können, und einen Verweis auf die Sicherheitsdatenblätter. Die Angaben zu Bezeichnung, Einstufung, Arbeitsbereichen und Sicherheitsdatenblatt müssen allen betroffenen Beschäftigten und ihrer Vertretung zugänglich sein.</p><p>Das Verzeichnis entfällt, wenn nur Tätigkeiten mit geringer Gefährdung ausgeübt werden. Geringe Gefährdung liegt nach § 6 Absatz 13 vor, wenn sich aus der Gefährdungsbeurteilung wegen der gefährlichen Eigenschaften, einer geringen Stoffmenge, einer nach Höhe und Dauer niedrigen Exposition und der Arbeitsbedingungen insgesamt nur eine geringe Gefährdung ergibt und die Maßnahmen nach § 8 ausreichen. Eine bestimmte Form schreibt § 6 Absatz 12 nicht vor.</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Nicht gelesen",
+   "heading": "Was diese Vorlage nicht abdeckt",
+   "html": "<p>Die Technischen Regeln für Gefahrstoffe (TRGS), die §§ 8, 9 und 10a GefStoffV und die europäischen Verordnungen REACH und CLP wurden für diese Vorlage nicht gelesen; EUR-Lex lieferte beim Abruf keinen Text. Die Vorlage fragt deshalb nur nach dem, was § 6, § 7 und § 14 GefStoffV in den gelesenen Texten sagen.</p>"
+  },
+  {
+   "eyebrow": "Einordnung",
+   "heading": "Das Verzeichnis ist nicht die Gefährdungsbeurteilung",
+   "html": "<p>Unsere Auslegung, keine amtliche Regel: Das Verzeichnis sagt, welche Gefahrstoffe wo vorkommen. Ob ihre Verwendung sicher ist, klärt die Gefährdungsbeurteilung nach § 6 GefStoffV. Eine saubere Liste ohne Beurteilung erfüllt die Pflicht nicht, und eine Beurteilung ohne Liste lässt Stoffe leicht aus dem Blick geraten.</p>"
+  },
+  {
+   "eyebrow": "Mit Quickler",
+   "heading": "Diese Vorlage in Ihrem Telefon",
+   "html": "<p>Bauen Sie aus einer Vorlage einen Check in Quickler, beantworten Sie die Fragen per WhatsApp oder Telegram, mit Text, Sprachnachricht oder Foto, direkt am Ort. Aus den Antworten entsteht ein Protokoll, das Sie als PDF oder Word-Datei herunterladen können. Die Vorlagen hier sind ein Startpunkt; ergänzen Sie gern Ihre eigenen Fragen, denn die Lizenz erlaubt das Anpassen mit Quellenangabe.</p>"
+  }
+ ]
+}

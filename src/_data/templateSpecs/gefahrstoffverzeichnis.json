@@ -1,0 +1,301 @@
+{
+ "slug": "gefahrstoffverzeichnis",
+ "name": "Gefahrstoffverzeichnis",
+ "language": "de",
+ "country": "DE",
+ "kind": "check",
+ "law": {
+  "name": "Gefahrstoffverordnung (GefStoffV) §§ 6, 7 und 14",
+  "sources": [
+   "https://www.gesetze-im-internet.de/gefstoffv_2010/__6.html",
+   "https://www.gesetze-im-internet.de/gefstoffv_2010/__7.html",
+   "https://www.gesetze-im-internet.de/gefstoffv_2010/__14.html"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Der Bereich",
+   "questions": [
+    {
+     "label": "Welcher Standort, welches Fahrzeug oder welcher Bereich wird geprüft?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Das Verzeichnis",
+   "questions": [
+    {
+     "label": "Wird ein Verzeichnis der im Betrieb verwendeten Gefahrstoffe geführt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Das Verzeichnis gilt nicht, wenn nur Tätigkeiten mit geringer Gefährdung nach Absatz 13 ausgeübt werden (§ 6 Abs. 12 Satz 3).",
+     "source": "§ 6 Abs. 12 Satz 1 GefStoffV"
+    },
+    {
+     "label": "Falls kein Verzeichnis geführt wird: Ergibt die Gefährdungsbeurteilung, dass nur Tätigkeiten mit geringer Gefährdung ausgeübt werden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn ein Verzeichnis geführt wird. Geringe Gefährdung heißt: wegen der gefährlichen Eigenschaften, der geringen Menge, der niedrigen Exposition und der Arbeitsbedingungen insgesamt nur eine geringe Gefährdung (Abs. 13).",
+     "source": "§ 6 Abs. 12 Satz 3 und Abs. 13 GefStoffV"
+    },
+    {
+     "label": "Wann wurde das Verzeichnis zuletzt aktualisiert?",
+     "type": "text",
+     "options": [],
+     "help": "Einen festen Zeitpunkt für die Aktualisierung nennt § 6 Abs. 12 nicht.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Am Regal, im Lager und im Fahrzeug",
+   "questions": [
+    {
+     "label": "Steht jeder Gefahrstoff, den Sie hier sehen, im Verzeichnis?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 12 Satz 1 GefStoffV"
+    },
+    {
+     "label": "Sind selbst angemischte oder umgefüllte Mittel im Verzeichnis erfasst?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Unsere Auslegung, keine amtliche Regel: § 6 Abs. 12 spricht von den im Betrieb verwendeten Gefahrstoffen. § 6 Abs. 3 verlangt, innerbetrieblich hergestellte Stoffe oder Gemische selbst einzustufen oder zumindest die Gefährdungen zu ermitteln.",
+     "source": "§ 6 Abs. 3 und Abs. 12 GefStoffV"
+    },
+    {
+     "label": "Sind Gefahrstoffe erfasst, die bei der Arbeit entstehen oder freigesetzt werden, zum Beispiel Rauch oder Staub?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Unsere Auslegung, keine amtliche Regel: § 6 Abs. 12 spricht von verwendeten Gefahrstoffen. § 6 Abs. 1 verlangt aber, auch zu prüfen, ob bei Tätigkeiten Gefahrstoffe entstehen oder freigesetzt werden können.",
+     "source": "§ 6 Abs. 1 GefStoffV"
+    },
+    {
+     "label": "Sind Produkte, die nicht mehr verwendet werden, aus dem Verzeichnis gestrichen oder entsorgt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Unsere Auslegung, keine amtliche Regel: Die gelesenen Texte sagen das nicht ausdrücklich. Das Verzeichnis soll die im Betrieb verwendeten Gefahrstoffe zeigen.",
+     "source": ""
+    },
+    {
+     "label": "Foto vom Regal oder vom Fahrzeug",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Die Angaben je Eintrag",
+   "questions": [
+    {
+     "label": "Hat jeder Eintrag die Bezeichnung des Gefahrstoffs?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 12 Satz 2 Nr. 1 GefStoffV"
+    },
+    {
+     "label": "Hat jeder Eintrag die Einstufung des Gefahrstoffs oder Angaben zu den gefährlichen Eigenschaften?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 12 Satz 2 Nr. 2 GefStoffV"
+    },
+    {
+     "label": "Hat jeder Eintrag Angaben zu den im Betrieb verwendeten Mengenbereichen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 12 Satz 2 Nr. 3 GefStoffV"
+    },
+    {
+     "label": "Hat jeder Eintrag die Bezeichnung der Arbeitsbereiche, in denen Beschäftigte dem Gefahrstoff ausgesetzt sein können?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 12 Satz 2 Nr. 4 GefStoffV"
+    },
+    {
+     "label": "Hat jeder Eintrag einen Verweis auf das Sicherheitsdatenblatt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 12 Satz 2 Nr. 5 GefStoffV"
+    },
+    {
+     "label": "Liegt zu jedem Eintrag das Sicherheitsdatenblatt an dem Ort, auf den das Verzeichnis verweist?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Der Verweis muss auf das Sicherheitsdatenblatt zeigen. Ob es dort wirklich liegt, prüfen Sie hier.",
+     "source": "§ 6 Abs. 12 Satz 2 Nr. 5 GefStoffV"
+    },
+    {
+     "label": "Foto vom Etikett eines Produkts",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Zugang",
+   "questions": [
+    {
+     "label": "Sind Bezeichnung, Einstufung, Arbeitsbereiche und der Verweis auf das Sicherheitsdatenblatt allen betroffenen Beschäftigten zugänglich?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 12 Satz 4 GefStoffV"
+    },
+    {
+     "label": "Sind dieselben Angaben auch der Vertretung der Beschäftigten zugänglich?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn es keine Vertretung gibt.",
+     "source": "§ 6 Abs. 12 Satz 4 GefStoffV"
+    },
+    {
+     "label": "Haben die Beschäftigten Zugang zu den Sicherheitsdatenblättern der Stoffe und Gemische, mit denen sie arbeiten?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 1 GefStoffV"
+    }
+   ]
+  },
+  {
+   "title": "Gefährdungsbeurteilung",
+   "questions": [
+    {
+     "label": "Ist jede Tätigkeit mit diesen Stoffen in der Gefährdungsbeurteilung beurteilt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 1 GefStoffV"
+    },
+    {
+     "label": "Wurde geprüft, ob ein Gefahrstoff durch einen weniger gefährlichen ersetzt werden kann?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Das Ergebnis der Substitutionsprüfung gehört in die Dokumentation (§ 6 Abs. 8 Nr. 2).",
+     "source": "§ 6 Abs. 1 Satz 2 Nr. 4 GefStoffV"
+    },
+    {
+     "label": "Wurde die Gefährdungsbeurteilung vor Aufnahme der Tätigkeit dokumentiert?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Das gilt unabhängig von der Zahl der Beschäftigten. Bei geringer Gefährdung kann auf eine detaillierte Dokumentation verzichtet werden (§ 6 Abs. 10 Satz 1).",
+     "source": "§ 6 Abs. 8 Satz 1 GefStoffV"
+    },
+    {
+     "label": "Wird die Gefährdungsbeurteilung regelmäßig überprüft und bei Bedarf aktualisiert?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Sie ist umgehend zu aktualisieren, wenn maßgebliche Veränderungen oder neue Informationen es erfordern.",
+     "source": "§ 6 Abs. 10 GefStoffV"
+    },
+    {
+     "label": "Gibt es Tätigkeiten mit krebserzeugenden oder keimzellmutagenen Gefahrstoffen der Kategorie 1A oder 1B?",
+     "type": "choice",
+     "options": [
+      "Ja",
+      "Nein"
+     ],
+     "help": "",
+     "source": "§ 6 Abs. 8 Satz 2 Nr. 5 GefStoffV"
+    },
+    {
+     "label": "Sind die betroffenen Beschäftigten in das Expositionsverzeichnis nach § 10a aufgenommen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "§ 10a wurde nicht gelesen. § 6 Abs. 8 Nr. 5 verlangt in der Dokumentation eine Begründung, wenn Beschäftigte nicht aufgenommen wurden. Mit N/A antworten, wenn es solche Tätigkeiten nicht gibt.",
+     "source": "§ 6 Abs. 8 Satz 2 Nr. 5 GefStoffV"
+    }
+   ]
+  },
+  {
+   "title": "Betriebsanweisung und Unterweisung",
+   "questions": [
+    {
+     "label": "Gibt es eine schriftliche Betriebsanweisung, die der Gefährdungsbeurteilung Rechnung trägt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 1 Satz 1 GefStoffV"
+    },
+    {
+     "label": "Ist die Betriebsanweisung den Beschäftigten in einer verständlichen Form und Sprache zugänglich?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 1 Satz 1 GefStoffV"
+    },
+    {
+     "label": "Enthält sie Informationen über die vorhandenen oder entstehenden Gefahrstoffe, ihre Kennzeichnung und mögliche Gefährdungen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 1 Satz 2 Nr. 1 GefStoffV"
+    },
+    {
+     "label": "Enthält sie Informationen über Vorsichtsmaßregeln und Schutzmaßnahmen, darunter Hygienevorschriften, Verhütung der Exposition und Schutzausrüstung?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 1 Satz 2 Nr. 2 GefStoffV"
+    },
+    {
+     "label": "Enthält sie Informationen über Maßnahmen bei Betriebsstörungen, Unfällen und Notfällen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 1 Satz 2 Nr. 3 GefStoffV"
+    },
+    {
+     "label": "Wurde die Betriebsanweisung bei jeder maßgeblichen Veränderung der Arbeitsbedingungen aktualisiert?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn sich die Arbeitsbedingungen nicht maßgeblich verändert haben.",
+     "source": "§ 14 Abs. 1 Satz 3 GefStoffV"
+    },
+    {
+     "label": "Wurden die Beschäftigten anhand der Betriebsanweisung mündlich unterwiesen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 2 GefStoffV"
+    },
+    {
+     "label": "Gehörte zur Unterweisung eine allgemeine arbeitsmedizinisch-toxikologische Beratung?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 2 GefStoffV"
+    },
+    {
+     "label": "Liegt die letzte arbeitsplatzbezogene Unterweisung höchstens ein Jahr zurück?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Die Unterweisung muss vor Aufnahme der Beschäftigung und danach mindestens jährlich stattfinden.",
+     "source": "§ 14 Abs. 2 GefStoffV"
+    },
+    {
+     "label": "Was ist nach diesem Rundgang zu erledigen, von wem und bis wann?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

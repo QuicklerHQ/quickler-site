@@ -1,0 +1,28 @@
+{
+ "day": "Aktualisiert am 11. Dezember 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "Die Regel in gewöhnlichen Worten",
+   "heading": "Was § 5 und § 6 ArbSchG verlangen",
+   "html": "<p>Nach § 5 Absatz 1 ArbSchG ermittelt der Arbeitgeber durch eine Beurteilung der mit der Arbeit verbundenen Gefährdung, welche Maßnahmen des Arbeitsschutzes erforderlich sind. Absatz 3 nennt sechs Gruppen, aus denen sich eine Gefährdung ergeben kann: die Gestaltung und Einrichtung der Arbeitsstätte und des Arbeitsplatzes; physikalische, chemische und biologische Einwirkungen; die Gestaltung, Auswahl und der Einsatz von Arbeitsmitteln; Arbeits- und Fertigungsverfahren, Arbeitsabläufe und Arbeitszeit; unzureichende Qualifikation und Unterweisung; psychische Belastungen bei der Arbeit. Diese Vorlage fragt jede Gruppe einzeln ab.</p><p>§ 6 Absatz 1 verlangt Unterlagen, aus denen das Ergebnis, die festgelegten Maßnahmen und das Ergebnis ihrer Überprüfung ersichtlich sind; bei gleichartiger Gefährdungssituation genügen zusammengefasste Angaben. Nach § 3 Absatz 1 überprüft der Arbeitgeber die Maßnahmen auf ihre Wirksamkeit und passt sie erforderlichenfalls an. Für die Arbeitsstätte verlangt § 3 Absatz 3 ArbStättV, die Beurteilung vor Aufnahme der Tätigkeiten zu dokumentieren, mit den möglichen Gefährdungen und den nötigen Maßnahmen.</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Was nicht festgelegt ist",
+   "heading": "Verfahren, Formular und Zeitabstand",
+   "html": "<p>Ein Verfahren zur Bewertung, etwa eine Risikomatrix, ein vorgeschriebenes Formular und ein fester Zeitabstand für die Überprüfung stehen in den gelesenen Texten (§§ 3, 5 und 6 ArbSchG, § 3 ArbStättV) nicht. Die Vorlage verlangt deshalb nur, dass Sie festhalten, was Sie festgelegt haben.</p><p>Unsere Auslegung, keine amtliche Regel: Ein fester Termin im Jahr, an dem Sie alles durchgehen und mit Datum „geprüft, keine Änderung“ oder „geändert“ vermerken, macht die Überprüfung leichter nachweisbar. Dazu gehört die sofortige Aktualisierung bei jedem Anlass: neues Objekt, neues Gerät, neuer Stoff, ein Unfall oder neue Arbeitszeiten.</p>"
+  },
+  {
+   "eyebrow": "Nicht gelesen",
+   "heading": "Was diese Vorlage nicht abdeckt",
+   "html": "<p>Das Mutterschutzgesetz, die Handlungshilfen der Berufsgenossenschaften und Unfallkassen und die DGUV Informationen zur Gefährdungsbeurteilung wurden für diese Vorlage nicht gelesen; Fragen dazu stehen nicht darin. Gefahrstoffe und Arbeitsmittel haben eigene Beurteilungspflichten (§ 6 GefStoffV, § 3 BetrSichV); dafür gibt es eigene Vorlagen.</p>"
+  },
+  {
+   "eyebrow": "Mit Quickler",
+   "heading": "Diese Vorlage in Ihrem Telefon",
+   "html": "<p>Bauen Sie aus einer Vorlage einen Check in Quickler, beantworten Sie die Fragen per WhatsApp oder Telegram, mit Text, Sprachnachricht oder Foto, direkt am Ort. Aus den Antworten entsteht ein Protokoll, das Sie als PDF oder Word-Datei herunterladen können. Die Vorlagen hier sind ein Startpunkt; ergänzen Sie gern Ihre eigenen Fragen, denn die Lizenz erlaubt das Anpassen mit Quellenangabe.</p>"
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "slug": "pruefung-von-arbeitsmitteln-betrsichv",
+ "name": "Prüfung von Arbeitsmitteln",
+ "language": "de",
+ "country": "DE",
+ "kind": "check",
+ "law": {
+  "name": "Betriebssicherheitsverordnung (BetrSichV) §§ 2, 3, 4, 5 und 14",
+  "sources": [
+   "https://www.gesetze-im-internet.de/betrsichv_2015/__2.html",
+   "https://www.gesetze-im-internet.de/betrsichv_2015/__3.html",
+   "https://www.gesetze-im-internet.de/betrsichv_2015/__4.html",
+   "https://www.gesetze-im-internet.de/betrsichv_2015/__5.html",
+   "https://www.gesetze-im-internet.de/betrsichv_2015/__14.html"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Das Arbeitsmittel",
+   "questions": [
+    {
+     "label": "Welches Arbeitsmittel ist es (Bezeichnung, Hersteller und Typ)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welche Nummer hat es (eigene Nummer oder Seriennummer)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto des Arbeitsmittels mit dem Typenschild",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wo steht es oder wo wird es eingesetzt?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was für ein Arbeitsmittel ist es?",
+     "type": "choice",
+     "options": [
+      "Leiter oder Tritt",
+      "Gerüst",
+      "Maschine",
+      "Hebezeug oder Anschlagmittel",
+      "Flurförderzeug",
+      "Elektrisches Gerät",
+      "Anderes Arbeitsmittel"
+     ],
+     "help": "Die Verordnung nennt Werkzeuge, Geräte, Maschinen oder Anlagen, die für die Arbeit verwendet werden (§ 2 Abs. 1).",
+     "source": "§ 2 Abs. 1 BetrSichV"
+    }
+   ]
+  },
+  {
+   "title": "Gefährdungsbeurteilung und Fristen",
+   "questions": [
+    {
+     "label": "Wurde vor der Verwendung eine Gefährdungsbeurteilung für das Arbeitsmittel durchgeführt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Eine CE-Kennzeichnung entbindet nicht davon (§ 3 Abs. 1 Satz 2).",
+     "source": "§ 3 Abs. 1 und § 4 Abs. 1 Nr. 1 BetrSichV"
+    },
+    {
+     "label": "Ist festgelegt, welche Prüfungen des Arbeitsmittels erforderlich sind, nach Art und Umfang?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 6 Satz 1 BetrSichV"
+    },
+    {
+     "label": "Sind die Fristen der wiederkehrenden Prüfungen festgelegt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Feste Fristen für gewöhnliche Arbeitsmittel nennt § 14 nicht. Der Arbeitgeber ermittelt und legt sie fest, soweit die Verordnung nichts vorgibt.",
+     "source": "§ 3 Abs. 6 Satz 1 BetrSichV"
+    },
+    {
+     "label": "Ist die Prüffrist so festgelegt, dass das Arbeitsmittel bis zur nächsten Prüfung sicher verwendet werden kann?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 6 Satz 3 BetrSichV"
+    },
+    {
+     "label": "Ist festgelegt, welche Voraussetzungen die zur Prüfung befähigten Personen erfüllen müssen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 6 letzter Satz BetrSichV"
+    },
+    {
+     "label": "Sind Prüfungen, Prüffristen und Art und Umfang der Prüfungen in der Dokumentation der Gefährdungsbeurteilung angegeben?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 8 Satz 2 Nr. 4 BetrSichV"
+    },
+    {
+     "label": "Ist die letzte Überprüfung der Gefährdungsbeurteilung mit Datum vermerkt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Die Beurteilung ist regelmäßig zu überprüfen. Ergibt die Überprüfung, dass nichts zu aktualisieren ist, wird das mit Datum vermerkt.",
+     "source": "§ 3 Abs. 7 BetrSichV"
+    }
+   ]
+  },
+  {
+   "title": "Welche Prüfung gilt",
+   "questions": [
+    {
+     "label": "Hängt die Sicherheit des Arbeitsmittels von den Montagebedingungen ab?",
+     "type": "choice",
+     "options": [
+      "Ja",
+      "Nein"
+     ],
+     "help": "",
+     "source": "§ 14 Abs. 1 BetrSichV"
+    },
+    {
+     "label": "Wurde das Arbeitsmittel vor der erstmaligen Verwendung von einer zur Prüfung befähigten Person geprüft?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn die Sicherheit nicht von den Montagebedingungen abhängt.",
+     "source": "§ 14 Abs. 1 Satz 1 BetrSichV"
+    },
+    {
+     "label": "Wurde das Arbeitsmittel nach jeder Montage vor der Inbetriebnahme geprüft?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn die Sicherheit nicht von den Montagebedingungen abhängt.",
+     "source": "§ 14 Abs. 1 Satz 4 BetrSichV"
+    },
+    {
+     "label": "Ist das Arbeitsmittel Schäden verursachenden Einflüssen ausgesetzt, die zu Gefährdungen der Beschäftigten führen können?",
+     "type": "choice",
+     "options": [
+      "Ja",
+      "Nein"
+     ],
+     "help": "",
+     "source": "§ 14 Abs. 2 BetrSichV"
+    },
+    {
+     "label": "Welche Prüffrist gilt für dieses Arbeitsmittel?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wann war die letzte wiederkehrende Prüfung (Monat und Jahr)?",
+     "type": "text",
+     "options": [],
+     "help": "Der Fälligkeitstermin wird mit Monat und Jahr angegeben. Diese Regel gilt nur für Arbeitsmittel nach Anhang 2 Abschnitt 2 bis 4 und Anhang 3 (§ 14 Abs. 5).",
+     "source": ""
+    },
+    {
+     "label": "Wann ist die nächste wiederkehrende Prüfung fällig (Monat und Jahr)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wurde die letzte wiederkehrende Prüfung zum festgelegten Termin durchgeführt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 2 Satz 2 BetrSichV"
+    },
+    {
+     "label": "Wurde die Prüffrist neu festgelegt, wenn eine Prüfung ergeben hat, dass das Arbeitsmittel nicht bis zur nächsten Prüfung sicher betrieben werden kann?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn keine Prüfung das ergeben hat.",
+     "source": "§ 14 Abs. 2 Satz 3 BetrSichV"
+    },
+    {
+     "label": "Wurde das Arbeitsmittel nach einer prüfpflichtigen Änderung vor der nächsten Verwendung geprüft?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Prüfpflichtige Änderung ist jede Maßnahme, durch die die Sicherheit des Arbeitsmittels beeinflusst wird. Auch Instandsetzungsarbeiten können dazugehören (§ 2 Abs. 9). Mit N/A antworten, wenn es keine solche Änderung gab.",
+     "source": "§ 14 Abs. 3 Satz 1 BetrSichV"
+    },
+    {
+     "label": "Gab es seit der letzten Prüfung ein außergewöhnliches Ereignis?",
+     "type": "choice",
+     "options": [
+      "Nein",
+      "Unfall",
+      "Längere Zeit nicht verwendet",
+      "Naturereignis",
+      "Anderes Ereignis"
+     ],
+     "help": "Die Verordnung nennt insbesondere Unfälle, längere Zeiträume der Nichtverwendung und Naturereignisse. Wie lang ein längerer Zeitraum ist, sagt sie nicht.",
+     "source": "§ 14 Abs. 3 Satz 3 BetrSichV"
+    },
+    {
+     "label": "Wurde das Arbeitsmittel nach diesem Ereignis vor der weiteren Verwendung außerordentlich geprüft?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn es kein Ereignis gab.",
+     "source": "§ 14 Abs. 3 Satz 2 BetrSichV"
+    }
+   ]
+  },
+  {
+   "title": "Die letzte Prüfung",
+   "questions": [
+    {
+     "label": "Wer hat geprüft (Name und Firma)?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Erfüllt die prüfende Person die Voraussetzungen, die der Arbeitgeber für zur Prüfung befähigte Personen festgelegt hat?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Zur Prüfung befähigt ist, wer durch Berufsausbildung, Berufserfahrung und zeitnahe berufliche Tätigkeit über die erforderlichen Kenntnisse zur Prüfung von Arbeitsmitteln verfügt (§ 2 Abs. 6).",
+     "source": "§ 3 Abs. 6 und § 2 Abs. 6 BetrSichV"
+    },
+    {
+     "label": "Welches Ergebnis hatte die Prüfung?",
+     "type": "choice",
+     "options": [
+      "Keine Mängel festgestellt",
+      "Mängel festgestellt"
+     ],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welche Mängel wurden festgestellt?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Sind alle festgestellten Mängel beseitigt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Der Arbeitgeber darf Arbeitsmittel mit Mängeln, die die sichere Verwendung beeinträchtigen, nicht zur Verfügung stellen und verwenden lassen. Mit N/A antworten, wenn es keine Mängel gab.",
+     "source": "§ 5 Abs. 2 BetrSichV"
+    }
+   ]
+  },
+  {
+   "title": "Aufzeichnung",
+   "questions": [
+    {
+     "label": "Wurde das Ergebnis der Prüfung aufgezeichnet?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 7 Satz 1 BetrSichV"
+    },
+    {
+     "label": "Gibt die Aufzeichnung Auskunft über die Art der Prüfung?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 7 Satz 2 Nr. 1 BetrSichV"
+    },
+    {
+     "label": "Gibt die Aufzeichnung Auskunft über den Prüfumfang?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 7 Satz 2 Nr. 2 BetrSichV"
+    },
+    {
+     "label": "Gibt die Aufzeichnung Auskunft über das Ergebnis der Prüfung?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 7 Satz 2 Nr. 3 BetrSichV"
+    },
+    {
+     "label": "Trägt die Aufzeichnung Namen und Unterschrift der zur Prüfung befähigten Person?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Bei ausschließlich elektronisch übermittelten Dokumenten genügt die elektronische Signatur.",
+     "source": "§ 14 Abs. 7 Satz 2 Nr. 4 BetrSichV"
+    },
+    {
+     "label": "Wird die Aufzeichnung mindestens bis zur nächsten Prüfung aufbewahrt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 14 Abs. 7 Satz 1 BetrSichV"
+    },
+    {
+     "label": "Wird das Arbeitsmittel an unterschiedlichen Betriebsorten verwendet?",
+     "type": "choice",
+     "options": [
+      "Ja",
+      "Nein"
+     ],
+     "help": "",
+     "source": "§ 14 Abs. 7 Satz 4 BetrSichV"
+    },
+    {
+     "label": "Liegt am Einsatzort ein Nachweis über die Durchführung der letzten Prüfung vor?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn das Arbeitsmittel nur an einem Ort verwendet wird.",
+     "source": "§ 14 Abs. 7 Satz 4 BetrSichV"
+    },
+    {
+     "label": "Foto des Prüfnachweises, zum Beispiel Protokoll, Plakette oder Aufkleber",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Zustand und Verwendung",
+   "questions": [
+    {
+     "label": "Werden Arbeitsmittel vor jeder Verwendung auf offensichtliche Mängel kontrolliert?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Das gilt auch für Arbeitsmittel mit wiederkehrender Prüfung (§ 4 Abs. 5 Satz 4). Unsere Auslegung, keine amtliche Regel: Die Sichtkontrolle ersetzt die Prüfung durch die befähigte Person nicht.",
+     "source": "§ 4 Abs. 5 Satz 3 BetrSichV"
+    },
+    {
+     "label": "Werden Schutz- und Sicherheitseinrichtungen regelmäßig auf ihre Funktionsfähigkeit kontrolliert?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 4 Abs. 5 Satz 3 BetrSichV"
+    },
+    {
+     "label": "Wird das Arbeitsmittel nur verwendet, wenn die vorgeschriebenen Prüfungen durchgeführt und dokumentiert wurden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 4 Abs. 4 BetrSichV"
+    },
+    {
+     "label": "Ist das Arbeitsmittel ohne sichtbare Mängel, die die sichere Verwendung beeinträchtigen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 5 Abs. 2 BetrSichV"
+    },
+    {
+     "label": "Foto eines Mangels",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was ist nach diesem Rundgang zu erledigen, von wem und bis wann?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

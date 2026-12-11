@@ -1,0 +1,346 @@
+{
+ "slug": "erste-hilfe-im-betrieb-ersthelfer",
+ "name": "Erste Hilfe im Betrieb",
+ "language": "de",
+ "country": "DE",
+ "kind": "check",
+ "law": {
+  "name": "Arbeitsschutzgesetz (ArbSchG) §§ 6 und 10; Arbeitsstättenverordnung (ArbStättV) §§ 4 und 6; DGUV Vorschrift 1 (Mustertext, Fassung November 2013) §§ 24 bis 28; Siebtes Buch Sozialgesetzbuch (SGB VII) § 193",
+  "sources": [
+   "https://www.gesetze-im-internet.de/arbschg/__6.html",
+   "https://www.gesetze-im-internet.de/arbschg/__10.html",
+   "https://www.gesetze-im-internet.de/arbst_ttv_2004/__4.html",
+   "https://www.gesetze-im-internet.de/arbst_ttv_2004/__6.html",
+   "https://publikationen.dguv.de/regelwerk/dguv-vorschriften/2909/dguv-vorschrift-1",
+   "https://www.gesetze-im-internet.de/sgb_7/__193.html"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Ort und Besetzung",
+   "questions": [
+    {
+     "label": "Welcher Standort, welche Baustelle oder welches Fahrzeug wird begangen?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Was für ein Betrieb ist es?",
+     "type": "choice",
+     "options": [
+      "Verwaltungs- oder Handelsbetrieb",
+      "Sonstiger Betrieb",
+      "Kindertageseinrichtung",
+      "Hochschule"
+     ],
+     "help": "Die DGUV Vorschrift 1 nennt je nach Betriebsart verschiedene Mindestzahlen für Ersthelfer.",
+     "source": "§ 26 Abs. 1 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Wie viele Versicherte sind hier gewöhnlich gleichzeitig anwesend?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wie viele Ersthelfer müssen es mindestens sein?",
+     "type": "number",
+     "options": [],
+     "help": "Bei 2 bis zu 20 anwesenden Versicherten ein Ersthelfer. Bei mehr als 20: in Verwaltungs- und Handelsbetrieben 5 %, in sonstigen Betrieben 10 %, in Kindertageseinrichtungen ein Ersthelfer je Kindergruppe, in Hochschulen 10 % der Versicherten nach § 2 Abs. 1 Nr. 1 SGB VII. Unsere Auslegung, keine amtliche Regel: Wie bei Bruchteilen zu runden ist, sagt der Text nicht. Wir empfehlen aufzurunden.",
+     "source": "§ 26 Abs. 1 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Wie viele Ersthelfer sind benannt?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Stehen mindestens so viele Ersthelfer zur Verfügung, wie vorgeschrieben sind?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Von der Zahl bei mehr als 20 Versicherten kann nur im Einvernehmen mit dem Unfallversicherungsträger abgewichen werden.",
+     "source": "§ 26 Abs. 1 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Ist während der Arbeitszeit an diesem Ort immer mindestens ein Ersthelfer anwesend?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Unsere Auslegung, keine amtliche Regel: Die Vorschrift rechnet nach anwesenden Versicherten. Deshalb fragen wir nach jeder Schicht und jedem Einsatzort.",
+     "source": "§ 26 Abs. 1 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Gibt es eine Vertretung für Urlaub und Krankheit?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Unsere Auslegung, keine amtliche Regel: Die gelesenen Texte sagen das für Ersthelfer nicht ausdrücklich. Es folgt aus der Frage, ob immer jemand anwesend ist.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Die Ersthelfer",
+   "questions": [
+    {
+     "label": "Hat der Arbeitgeber die Beschäftigten benannt, die Aufgaben der Ersten Hilfe übernehmen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Der Arbeitgeber kann die Aufgaben auch selbst wahrnehmen, wenn er die nötige Ausbildung und Ausrüstung hat (§ 10 Abs. 2 Satz 5).",
+     "source": "§ 10 Abs. 2 Satz 1 ArbSchG"
+    },
+    {
+     "label": "Wurde vor der Benennung der Betriebs- oder Personalrat gehört?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn es keinen gibt.",
+     "source": "§ 10 Abs. 2 Satz 3 ArbSchG"
+    },
+    {
+     "label": "Haben alle Ersthelfer eine zulässige Ausbildung?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Zulässig ist die Ausbildung bei einer vom Unfallversicherungsträger ermächtigten Stelle. Gleich gelten eine sanitätsdienstliche oder rettungsdienstliche Ausbildung und eine abgeschlossene Ausbildung in einem Beruf des Gesundheitswesens.",
+     "source": "§ 26 Abs. 2 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Liegt für jeden Ersthelfer ein Nachweis über die Fortbildung vor?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Der Unternehmer hat sich Nachweise über die Fortbildung vorlegen zu lassen.",
+     "source": "§ 26 Abs. 3 Satz 4 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Liegt die letzte Fortbildung jedes Ersthelfers höchstens zwei Jahre zurück?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Der Text sagt: in der Regel in Zeitabständen von zwei Jahren. Für Personen mit sanitäts- oder rettungsdienstlicher Ausbildung gilt eine eigene Regel, wenn sie regelmäßig fortgebildet sind oder Erste-Hilfe-Maßnahmen durchführen.",
+     "source": "§ 26 Abs. 3 Satz 1 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Wann ist die nächste Fortbildung eines Ersthelfers fällig?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Haben die Ersthelfer die zusätzliche Aus- und Fortbildung, wenn nach Art des Betriebes Maßnahmen nötig werden, die nicht zur allgemeinen Ausbildung gehören?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Der Text nennt insbesondere den Umgang mit Gefahrstoffen. Mit N/A antworten, wenn das hier nicht zutrifft.",
+     "source": "§ 26 Abs. 4 DGUV Vorschrift 1 (Mustertext)"
+    }
+   ]
+  },
+  {
+   "title": "Mittel zur Ersten Hilfe",
+   "questions": [
+    {
+     "label": "Sind die Mittel zur Ersten Hilfe jederzeit schnell erreichbar und leicht zugänglich?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 25 Abs. 2 DGUV Vorschrift 1 (Mustertext) und § 4 Abs. 5 ArbStättV"
+    },
+    {
+     "label": "Sind die Mittel zur Ersten Hilfe in geeigneten Behältnissen untergebracht?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 25 Abs. 2 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Sind die Mittel zur Ersten Hilfe gegen schädigende Einflüsse geschützt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 25 Abs. 2 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Sind die Mittel zur Ersten Hilfe in ausreichender Menge vorhanden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Richtwerte für die Zahl der Verbandkästen stehen in der DGUV Information 204-022. Sie wurde für diese Vorlage nicht gelesen.",
+     "source": "§ 25 Abs. 2 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Werden die Mittel zur Ersten Hilfe rechtzeitig ergänzt und erneuert?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 25 Abs. 2 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Werden die Mittel und Einrichtungen zur Ersten Hilfe regelmäßig auf Vollständigkeit und Verwendungsfähigkeit geprüft?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 4 Abs. 5 ArbStättV"
+    },
+    {
+     "label": "Gibt es Meldeeinrichtungen und organisatorische Maßnahmen, damit unverzüglich Hilfe herbeigerufen und an den Einsatzort geleitet werden kann?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 25 Abs. 1 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Ist sichergestellt, dass Verletzte sachkundig transportiert werden?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 24 Abs. 3 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Foto des geöffneten Verbandkastens",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Aushang und Notruf",
+   "questions": [
+    {
+     "label": "Gibt es einen Aushang oder eine andere schriftliche Form mit Hinweisen über die Erste Hilfe?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 24 Abs. 5 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Nennt der Aushang den Notruf?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 24 Abs. 5 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Nennt der Aushang die Erste-Hilfe- und Rettungs-Einrichtungen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 24 Abs. 5 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Nennt der Aushang das Erste-Hilfe-Personal?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 24 Abs. 5 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Nennt der Aushang die herbeizuziehenden Ärzte und die anzufahrenden Krankenhäuser?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 24 Abs. 5 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Sind die Hinweise und Angaben aktuell?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 24 Abs. 5 Satz 2 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Foto des Aushangs",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Dokumentation und Unfälle",
+   "questions": [
+    {
+     "label": "Wird jede Erste-Hilfe-Leistung dokumentiert?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Eine bestimmte Form schreibt der Text nicht vor.",
+     "source": "§ 24 Abs. 6 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Wird die Dokumentation fünf Jahre lang verfügbar gehalten?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 24 Abs. 6 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Werden die Dokumente vertraulich behandelt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 24 Abs. 6 Satz 2 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Werden Unfälle unverzüglich der zuständigen betrieblichen Stelle gemeldet?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Ist der Verletzte dazu nicht imstande, meldet der Betriebsangehörige, der zuerst davon erfährt.",
+     "source": "§ 28 Abs. 2 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Erfasst der Arbeitgeber Unfälle, bei denen ein Beschäftigter stirbt oder für mehr als drei Tage arbeitsunfähig wird?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 2 ArbSchG"
+    },
+    {
+     "label": "Gab es seit dem letzten Rundgang einen Unfall mit Todesfolge oder mit mehr als drei Tagen Arbeitsunfähigkeit?",
+     "type": "choice",
+     "options": [
+      "Ja",
+      "Nein"
+     ],
+     "help": "",
+     "source": "§ 193 Abs. 1 SGB VII"
+    },
+    {
+     "label": "Wurde dieser Unfall dem Unfallversicherungsträger binnen drei Tagen nach Kenntnis angezeigt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn es keinen solchen Unfall gab.",
+     "source": "§ 193 Abs. 4 Satz 1 SGB VII"
+    }
+   ]
+  },
+  {
+   "title": "Unterweisung",
+   "questions": [
+    {
+     "label": "Hat sich die Unterweisung auf die Erste Hilfe und die dazu vorgehaltenen Mittel und Einrichtungen erstreckt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 2 Nr. 2 ArbStättV"
+    },
+    {
+     "label": "Liegt die letzte Unterweisung höchstens ein Jahr zurück?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 4 Satz 2 ArbStättV"
+    },
+    {
+     "label": "Was ist nach diesem Rundgang zu erledigen, von wem und bis wann?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "slug": "gefaehrdungsbeurteilung",
+ "name": "Gefährdungsbeurteilung",
+ "language": "de",
+ "country": "DE",
+ "kind": "check",
+ "law": {
+  "name": "Arbeitsschutzgesetz (ArbSchG) §§ 3, 5, 6 und 12; Arbeitsstättenverordnung (ArbStättV) § 3; DGUV Vorschrift 1 (Mustertext, Fassung November 2013) §§ 3 und 4",
+  "sources": [
+   "https://www.gesetze-im-internet.de/arbschg/__3.html",
+   "https://www.gesetze-im-internet.de/arbschg/__5.html",
+   "https://www.gesetze-im-internet.de/arbschg/__6.html",
+   "https://www.gesetze-im-internet.de/arbschg/__12.html",
+   "https://www.gesetze-im-internet.de/arbst_ttv_2004/__3.html",
+   "https://publikationen.dguv.de/regelwerk/dguv-vorschriften/2909/dguv-vorschrift-1"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Der Betrieb",
+   "questions": [
+    {
+     "label": "Welcher Betrieb, welcher Standort oder welches Objekt wird beurteilt?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wie viele Beschäftigte arbeiten hier?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Welche Tätigkeiten kommen hier vor?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Wer hat bei der Beurteilung mitgewirkt?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Wer beurteilt",
+   "questions": [
+    {
+     "label": "Wurde die Gefährdungsbeurteilung fachkundig durchgeführt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 2 ArbStättV"
+    },
+    {
+     "label": "Hat sich der Arbeitgeber fachkundig beraten lassen, soweit ihm selbst die Kenntnisse fehlen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn der Arbeitgeber die Kenntnisse selbst hat.",
+     "source": "§ 3 Abs. 2 ArbStättV"
+    }
+   ]
+  },
+  {
+   "title": "Gefährdungen ermitteln",
+   "questions": [
+    {
+     "label": "Ist die Beurteilung je nach Art der Tätigkeiten vorgenommen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Bei gleichartigen Arbeitsbedingungen reicht die Beurteilung eines Arbeitsplatzes oder einer Tätigkeit (§ 5 Abs. 2 Satz 2).",
+     "source": "§ 5 Abs. 2 Satz 1 ArbSchG"
+    },
+    {
+     "label": "Sind die Gefährdungen durch die Gestaltung und Einrichtung der Arbeitsstätte und des Arbeitsplatzes beurteilt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 5 Abs. 3 Nr. 1 ArbSchG"
+    },
+    {
+     "label": "Sind die Gefährdungen durch physikalische, chemische und biologische Einwirkungen beurteilt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 5 Abs. 3 Nr. 2 ArbSchG"
+    },
+    {
+     "label": "Sind die Gefährdungen durch Gestaltung, Auswahl und Einsatz von Arbeitsmitteln beurteilt, insbesondere von Arbeitsstoffen, Maschinen, Geräten und Anlagen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 5 Abs. 3 Nr. 3 ArbSchG"
+    },
+    {
+     "label": "Sind die Gefährdungen durch Arbeits- und Fertigungsverfahren, Arbeitsabläufe und Arbeitszeit beurteilt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 5 Abs. 3 Nr. 4 ArbSchG"
+    },
+    {
+     "label": "Sind die Gefährdungen durch unzureichende Qualifikation und Unterweisung der Beschäftigten beurteilt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 5 Abs. 3 Nr. 5 ArbSchG"
+    },
+    {
+     "label": "Sind die psychischen Belastungen bei der Arbeit beurteilt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 5 Abs. 3 Nr. 6 ArbSchG"
+    },
+    {
+     "label": "Sind bei der Beurteilung der Arbeitsstätte die physischen Belastungen berücksichtigt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 1 Satz 3 ArbStättV"
+    },
+    {
+     "label": "Sind bei Bildschirmarbeitsplätzen die Belastungen der Augen und die Gefährdung des Sehvermögens berücksichtigt?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn es hier keine Bildschirmarbeitsplätze gibt.",
+     "source": "§ 3 Abs. 1 Satz 3 ArbStättV"
+    },
+    {
+     "label": "Welche Gefährdungen wurden beim Rundgang festgestellt?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Foto einer Stelle, an der eine Gefährdung zu sehen ist",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Maßnahmen und Wirksamkeit",
+   "questions": [
+    {
+     "label": "Ist festgelegt, welche Maßnahmen des Arbeitsschutzes erforderlich sind?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 5 Abs. 1 ArbSchG"
+    },
+    {
+     "label": "Hat jede Maßnahme eine verantwortliche Person und einen Termin?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Unsere Auslegung, keine amtliche Regel: In den gelesenen Texten (§§ 3, 5 und 6 ArbSchG) steht das nicht ausdrücklich. Ohne Verantwortliche und Termin lässt sich aber kaum prüfen, ob eine Maßnahme wirkt.",
+     "source": ""
+    },
+    {
+     "label": "Sind die Maßnahmen umgesetzt, die bis heute fällig waren?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 1 Satz 1 ArbSchG"
+    },
+    {
+     "label": "Wurden die Maßnahmen auf ihre Wirksamkeit überprüft?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 1 Satz 2 ArbSchG"
+    },
+    {
+     "label": "Wurden die Maßnahmen angepasst, wo sich die Gegebenheiten geändert haben?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn sich seit der letzten Überprüfung nichts geändert hat.",
+     "source": "§ 3 Abs. 1 Satz 2 ArbSchG"
+    },
+    {
+     "label": "Wurde die Beurteilung überprüft, seit sich die betrieblichen Gegebenheiten hinsichtlich Sicherheit und Gesundheitsschutz verändert haben?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Mit N/A antworten, wenn sich nichts verändert hat.",
+     "source": "§ 3 Abs. 2 DGUV Vorschrift 1 (Mustertext)"
+    }
+   ]
+  },
+  {
+   "title": "Dokumentation",
+   "questions": [
+    {
+     "label": "Liegen Unterlagen vor, aus denen das Ergebnis der Gefährdungsbeurteilung ersichtlich ist?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Bei gleichartiger Gefährdungssituation reichen zusammengefasste Angaben (§ 6 Abs. 1 Satz 2).",
+     "source": "§ 6 Abs. 1 Satz 1 ArbSchG"
+    },
+    {
+     "label": "Liegen Unterlagen vor, aus denen die festgelegten Maßnahmen des Arbeitsschutzes ersichtlich sind?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 1 Satz 1 ArbSchG"
+    },
+    {
+     "label": "Liegen Unterlagen vor, aus denen das Ergebnis der Überprüfung der Maßnahmen ersichtlich ist?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 1 Satz 1 ArbSchG"
+    },
+    {
+     "label": "Wurde die Gefährdungsbeurteilung der Arbeitsstätte vor Aufnahme der Tätigkeiten dokumentiert?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 3 Satz 1 ArbStättV"
+    },
+    {
+     "label": "Ist in der Dokumentation angegeben, welche Gefährdungen am Arbeitsplatz auftreten können?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 3 Satz 2 ArbStättV"
+    },
+    {
+     "label": "Ist in der Dokumentation angegeben, welche Maßnahmen durchgeführt werden müssen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 3 Abs. 3 Satz 2 ArbStättV"
+    },
+    {
+     "label": "Erfasst der Arbeitgeber Unfälle, bei denen ein Beschäftigter stirbt oder für mehr als drei Tage völlig oder teilweise arbeits- oder dienstunfähig wird?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 6 Abs. 2 ArbSchG"
+    },
+    {
+     "label": "Wann ist die nächste Überprüfung der Beurteilung geplant?",
+     "type": "text",
+     "options": [],
+     "help": "Unsere Auslegung, keine amtliche Regel: In den §§ 3, 5 und 6 ArbSchG steht kein fester Zeitabstand. Tragen Sie den Termin ein, den Sie selbst festgelegt haben.",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Unterweisung",
+   "questions": [
+    {
+     "label": "Wurden die Beschäftigten vor Aufnahme der Tätigkeit unterwiesen?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Das Gesetz nennt die Einstellung, Veränderungen im Aufgabenbereich, die Einführung neuer Arbeitsmittel und neue Technologien.",
+     "source": "§ 12 Abs. 1 Satz 3 ArbSchG"
+    },
+    {
+     "label": "Liegt die letzte Unterweisung höchstens ein Jahr zurück?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Der Mustertext sagt: mindestens einmal jährlich. Verbindlich ist die Fassung Ihrer Berufsgenossenschaft oder Unfallkasse. § 12 Abs. 1 ArbSchG sagt nur: erforderlichenfalls regelmäßig wiederholt.",
+     "source": "§ 4 Abs. 1 DGUV Vorschrift 1 (Mustertext)"
+    },
+    {
+     "label": "Ist die Unterweisung dokumentiert?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "§ 4 Abs. 1 DGUV Vorschrift 1 (Mustertext)"
+    }
+   ]
+  }
+ ]
+}

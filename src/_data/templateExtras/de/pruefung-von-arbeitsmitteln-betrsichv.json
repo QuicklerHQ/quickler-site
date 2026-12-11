@@ -1,0 +1,28 @@
+{
+ "day": "Aktualisiert am 11. Dezember 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "Die Regel in gewöhnlichen Worten",
+   "heading": "Was § 14 BetrSichV verlangt",
+   "html": "<p>Der Arbeitgeber lässt Arbeitsmittel, deren Sicherheit von den Montagebedingungen abhängt, vor der erstmaligen Verwendung von einer zur Prüfung befähigten Person prüfen, und vor jeder Inbetriebnahme nach einer Montage (§ 14 Absatz 1). Arbeitsmittel, die Schäden verursachenden Einflüssen ausgesetzt sind, die zu Gefährdungen führen können, werden wiederkehrend geprüft, in den Fristen, die der Arbeitgeber nach § 3 Absatz 6 ermittelt hat (Absatz 2). Nach prüfpflichtigen Änderungen wird vor der nächsten Verwendung geprüft; nach außergewöhnlichen Ereignissen wie Unfällen, längeren Zeiträumen der Nichtverwendung oder Naturereignissen vor der weiteren Verwendung außerordentlich (Absatz 3).</p><p>Das Ergebnis der Prüfung wird aufgezeichnet und mindestens bis zur nächsten Prüfung aufbewahrt. Die Aufzeichnung gibt Auskunft über Art der Prüfung, Prüfumfang, Ergebnis sowie Name und Unterschrift der zur Prüfung befähigten Person (Absatz 7). Wird ein Arbeitsmittel an unterschiedlichen Betriebsorten verwendet, liegt am Einsatzort ein Nachweis über die letzte Prüfung vor.</p><p>Feste Fristen für gewöhnliche Arbeitsmittel nennt die Verordnung nicht. Ob Sie Ihre Leitern alle sechs oder alle zwölf Monate prüfen lassen, ermitteln und legen Sie in der Gefährdungsbeurteilung fest (§ 3 Absatz 6), und die Frist muss so gewählt sein, dass das Arbeitsmittel bis zur nächsten Prüfung sicher verwendet werden kann.</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Kontrolle und Prüfung",
+   "heading": "Sichtkontrolle vor der Verwendung ist etwas anderes",
+   "html": "<p>§ 4 Absatz 5 BetrSichV verlangt außerdem, dass Arbeitsmittel vor ihrer jeweiligen Verwendung auf offensichtliche Mängel kontrolliert werden und dass Schutz- und Sicherheitseinrichtungen regelmäßig auf ihre Funktion kontrolliert werden. Nach § 5 Absatz 2 darf der Arbeitgeber Arbeitsmittel mit Mängeln, die die sichere Verwendung beeinträchtigen, nicht zur Verfügung stellen und verwenden lassen.</p><p>Unsere Auslegung, keine amtliche Regel: Diese Vorlage ersetzt nicht die Prüfung durch die zur Prüfung befähigte Person. Sie zeigt, ob die Organisation drumherum stimmt: Fristen festgelegt, Nachweise da, Mängel beseitigt.</p>"
+  },
+  {
+   "eyebrow": "Nicht gelesen",
+   "heading": "Was diese Vorlage nicht abdeckt",
+   "html": "<p>Die Anhänge 2 und 3 der BetrSichV mit den Prüfungen für überwachungsbedürftige Anlagen und bestimmte Arbeitsmittel, die §§ 15 bis 17 und die Technischen Regeln für Betriebssicherheit wurden nicht gelesen. Für Aufzüge, Druckanlagen, Krane und ähnliche Arbeitsmittel können dort eigene Prüfer und Fristen vorgeschrieben sein; prüfen Sie das für Ihr Arbeitsmittel selbst.</p>"
+  },
+  {
+   "eyebrow": "Mit Quickler",
+   "heading": "Diese Vorlage in Ihrem Telefon",
+   "html": "<p>Bauen Sie aus einer Vorlage einen Check in Quickler, beantworten Sie die Fragen per WhatsApp oder Telegram, mit Text, Sprachnachricht oder Foto, direkt am Ort. Aus den Antworten entsteht ein Protokoll, das Sie als PDF oder Word-Datei herunterladen können. Die Vorlagen hier sind ein Startpunkt; ergänzen Sie gern Ihre eigenen Fragen, denn die Lizenz erlaubt das Anpassen mit Quellenangabe.</p>"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "day": "Aktualisiert am 11. Dezember 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "Die Regel in gewöhnlichen Worten",
+   "heading": "Was ArbSchG, ArbStättV und DGUV Vorschrift 1 verlangen",
+   "html": "<p>Nach § 10 Absatz 1 ArbSchG trifft der Arbeitgeber entsprechend der Art der Arbeitsstätte, der Tätigkeiten und der Zahl der Beschäftigten die Maßnahmen, die zur Ersten Hilfe erforderlich sind, trägt dabei der Anwesenheit anderer Personen Rechnung und sorgt dafür, dass im Notfall die Verbindungen zu außerbetrieblichen Stellen eingerichtet sind. Nach Absatz 2 benennt er die Beschäftigten, die Aufgaben der Ersten Hilfe übernehmen; Anzahl, Ausbildung und Ausrüstung müssen in einem angemessenen Verhältnis zur Zahl der Beschäftigten und zu den bestehenden besonderen Gefahren stehen, und vor der Benennung hört er den Betriebs- oder Personalrat. Nach § 4 Absatz 5 ArbStättV stellt er Mittel und Einrichtungen zur Ersten Hilfe zur Verfügung und lässt sie regelmäßig auf Vollständigkeit und Verwendungsfähigkeit prüfen.</p><p>Die Einzelheiten stehen in der DGUV Vorschrift 1, §§ 24 bis 28: Zahl und Ausbildung der Ersthelfer, Mittel zur Ersten Hilfe, Aushang, Dokumentation. Der Text, den wir am 11. Dezember 2026 von publikationen.dguv.de gelesen haben, ist der Mustertext der DGUV (Fassung November 2013). Verbindlich ist die Fassung Ihrer Berufsgenossenschaft oder Unfallkasse; die Paragraphen können dort abweichen. Die DGUV schreibt dazu: Die für Sie gültige Vorschrift erhalten Sie bei Ihrem zuständigen Unfallversicherungsträger.</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Nicht gelesen",
+   "heading": "Was diese Vorlage nicht abdeckt",
+   "html": "<p>Die DGUV Information 204-022 „Erste Hilfe im Betrieb“, die Richtwerte für die Zahl der Verbandkästen und die Ausbildungsdauer nennt, die DIN 13157 und 13169 (Verbandkästen) und die ASR A4.3 (Erste-Hilfe-Räume) wurden für diese Vorlage nicht gelesen. Deshalb fragt die Vorlage nur, ob die Mittel in ausreichender Menge vorhanden sind, und nennt keine Stückzahl. Erste-Hilfe-Räume (§ 25 Absatz 4 DGUV Vorschrift 1), Betriebssanitäter (§ 27) und die Liegemöglichkeiten in Kitas, Schulen und Hochschulen (§ 25 Absatz 5) betreffen vor allem größere Einrichtungen und sind hier nicht abgefragt.</p>"
+  },
+  {
+   "eyebrow": "Einordnung",
+   "heading": "Anwesend ist das Stichwort",
+   "html": "<p>§ 26 Absatz 1 DGUV Vorschrift 1 rechnet mit anwesenden Versicherten. Unsere Auslegung, keine amtliche Regel: Beschäftigte, die auf Montage sind, können in der Werkstatt nicht helfen; deshalb fragt die Vorlage auch nach jeder Schicht und jedem Einsatzort. Wie bei Bruchteilen zu runden ist, sagt der gelesene Text nicht; wir empfehlen aufzurunden.</p>"
+  },
+  {
+   "eyebrow": "Mit Quickler",
+   "heading": "Diese Vorlage in Ihrem Telefon",
+   "html": "<p>Bauen Sie aus einer Vorlage einen Check in Quickler, beantworten Sie die Fragen per WhatsApp oder Telegram, mit Text, Sprachnachricht oder Foto, direkt am Ort. Aus den Antworten entsteht ein Protokoll, das Sie als PDF oder Word-Datei herunterladen können. Die Vorlagen hier sind ein Startpunkt; ergänzen Sie gern Ihre eigenen Fragen, denn die Lizenz erlaubt das Anpassen mit Quellenangabe.</p>"
+  }
+ ]
+}
