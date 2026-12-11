@@ -4,7 +4,7 @@
   "appMode": "share",
   "share": {
     "check": "Funktion",
-    "day": "Aktualisiert am 4. Dez. 2026",
+    "day": "Aktualisiert am 11. Dez. 2026",
     "ledeQ": "Die Antwort",
     "introQ": "Zu diesem Leitfaden",
     "introLabel": "Kurz gesagt",
@@ -20,12 +20,12 @@
     "actions": [
       {
         "label": "Demo ausprobieren",
-        "href": "/pages/demo.html",
+        "href": "/de/quickler-testen/",
         "style": "btn-primary"
       },
       {
         "label": "Preise ansehen",
-        "href": "/pages/pricing.html",
+        "href": "/de/preise/",
         "style": "btn-secondary"
       }
     ],
@@ -62,7 +62,7 @@
     {
       "kind": "default",
       "heading": "Eine Zahl bearbeiten",
-      "html": "<p>Ändern Sie eine Tabellenzelle auf der Protokollseite, und die Rechnungen, die davon abhängen, werden neu berechnet, auf der Seite und in jedem Download. Siehe <a href=\"/pages/feature-edit-the-record-page.html\">Die Protokollseite bearbeiten</a>.</p>"
+      "html": "<p>Ändern Sie eine Tabellenzelle auf der Protokollseite, und die Rechnungen, die davon abhängen, werden neu berechnet, auf der Seite und in jedem Download. Siehe <a href=\"/de/inspektionsprotokoll-bearbeiten-in-der-zeile/\">Die Protokollseite bearbeiten</a>.</p>"
     },
     {
       "kind": "default",
@@ -75,31 +75,51 @@
       "html": "<p>Eine Zahl in einem Sicherheitsprotokoll muss stimmen. Weil eine Rechnung schlichter Code ist, ergeben dieselben Antworten immer dieselbe Zahl.</p>"
     },
     {
+      "kind": "default",
+      "heading": "Zahlen, die in Deutschland stimmen müssen",
+      "html": "<p>In einem Sicherheitsprotokoll geht es oft um Zahlen, die bestimmten Regeln folgen. Drei Beispiele aus dem deutschen Recht zeigen, wo eine Rechnung im Check nützlich sein kann.</p><p>Fristen für wiederkehrende Prüfungen: Der Arbeitgeber hat Art und Umfang erforderlicher Prüfungen von Arbeitsmitteln sowie die Fristen wiederkehrender Prüfungen zu ermitteln und festzulegen, soweit die Betriebssicherheitsverordnung dazu nichts vorgibt; die Fristen sind so festzulegen, dass die Arbeitsmittel bis zur nächsten Prüfung sicher verwendet werden können (§ 3 Absatz 6 BetrSichV). Der Fälligkeitstermin wiederkehrender Prüfungen wird mit Monat und Jahr angegeben (§ 14 Absatz 5). Unterweisungen nach der Gefahrstoffverordnung sind vor Aufnahme der Beschäftigung und danach mindestens jährlich durchzuführen (§ 14 Absatz 2 GefStoffV). Technische Schutzmaßnahmen sind regelmäßig, mindestens jedoch jedes dritte Jahr, auf Funktion und Wirksamkeit zu überprüfen (§ 7 Absatz 7).</p><p>Unsere Auslegung, keine amtliche Regel: Welche Frist gilt, legen Sie oder die zuständige Person fest. Eine Rechnung im Check kann eine festgelegte Frist nicht ersetzen, aber sie rechnet aus dem Prüfdatum das Datum der nächsten Prüfung, zum Beispiel ein Jahr später, und rechnet neu, wenn Sie eine Zelle ändern, von der sie abhängt.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Vibration: Auslösewerte und Expositionsgrenzwerte",
+      "html": "<p>Die Lärm- und Vibrations-Arbeitsschutzverordnung legt für Hand-Arm-Vibrationen einen Expositionsgrenzwert von A(8) = 5 m/s² und einen Auslösewert von A(8) = 2,5 m/s² fest. Für Ganzkörper-Vibrationen betragen die Expositionsgrenzwerte A(8) = 1,15 m/s² in X- und Y-Richtung und A(8) = 0,8 m/s² in Z-Richtung, der Auslösewert A(8) = 0,5 m/s² (§ 9). Der Tages-Vibrationsexpositionswert A(8) ist der über die Zeit gemittelte Vibrationsexpositionswert bezogen auf eine Achtstundenschicht (§ 2 Absatz 6).</p><p>Der HAVS-Check in Quickler hat eine Zeile pro Werkzeug und rechnet Gesamtpunkte und eine Stufe aus. Unsere Auslegung, keine amtliche Regel: Die Punkte und Stufen eines Checks sind eine Rechnung, die in diesem Check steht; die gesetzlichen Werte in Deutschland sind die oben genannten Auslösewerte und Expositionsgrenzwerte. Wer mit dem HAVS-Check arbeitet, sollte seine Stufen mit diesen Werten abgleichen.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Eine Rechnung in Worten, geprüft vom Code",
+      "html": "<p>Sie tippen die Rechnung so, wie Sie sie sagen würden, und nennen dabei die eigenen Fragen des Checks, etwa „0,5 mal Masse mal das Quadrat der Geschwindigkeit“. Ein Modell schreibt daraus eine Formel über diese Fragen. Danach behält der Code nur eine Formel, die die Zeichen nutzt, die eine Rechnung braucht, und die Fragen dieses Checks. Das Ergebnis berechnet der Code, nie ein Modell. Dieselben Antworten ergeben darum immer dieselbe Zahl, und das ist bei einem Sicherheitsprotokoll der Punkt: Eine Zahl, die einmal so und einmal anders ausfällt, ist keine Zahl, auf die man sich berufen kann.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Beispiel: Garten- und Landschaftsbau",
+      "html": "<p>Ein Garten- und Landschaftsbaubetrieb arbeitet mit Motorsägen, Heckenscheren und Laubbläsern. Bei der Begehung des Gerätelagers legt der Vorarbeiter pro Gerät eine Zeile an. Der Check rechnet die Gesamtpunkte und die Stufe, und ändert der Vorarbeiter auf der Protokollseite eine Zelle, etwa weil ein Gerät kürzer läuft, als zuerst gesagt, rechnen die Zahlen neu, auf der Seite und in jedem Download. Leere Zeilen können in einer Summe ausgelassen werden, sodass freie Zeilen keine Rolle spielen.</p><p>Dasselbe Muster passt zu Prüffristen. Ein Hausmeisterdienst trägt bei jedem Leiterprüfblatt das Prüfdatum ein; eine Rechnung addiert ein Jahr und zeigt das Datum der nächsten Prüfung. Ob ein Jahr die richtige Frist ist, ist, wie oben gesagt, nicht Sache der Rechnung.</p><p><em>Quellen gelesen am 11. Dezember 2026: Betriebssicherheitsverordnung (§§ 3, 14), Gefahrstoffverordnung (§§ 7, 14) und Lärm- und Vibrations-Arbeitsschutzverordnung (§§ 2, 9) auf gesetze-im-internet.de.</em></p>"
+    },
+    {
       "kind": "faq",
       "heading": "Fragen, beantwortet",
-      "html": "<h3>Kann Quickler eine Summe oder ein Datum berechnen?</h3><p>Ja. Ein Check kann Rechnungen enthalten, etwa ein Prüfdatum ein Jahr später, Summen, Durchschnitte, Prozentsätze und Stufen.</p><h3>Kann ich eine Rechnung in Worten schreiben?</h3><p>Ja. Tippen Sie sie so, wie Sie sie sagen würden. Sie wird in eine Formel über die eigenen Fragen des Checks umgewandelt und per Code geprüft.</p><h3>Rechnet ein KI-Modell?</h3><p>Nein. Ein Modell darf beim Schreiben der Formel helfen; der Code berechnet die Zahl.</p><h3>Was passiert, wenn ich eine Zelle bearbeite?</h3><p>Die Zahlen, die davon abhängen, werden neu berechnet.</p><h3>Hat Quickler einen HAVS-Check?</h3><p>Ja. Sie erfasst eine Zeile pro Werkzeug und berechnet Gesamtpunkte und eine Stufe mit einer Rechnung.</p><h3>Ähnliche Seiten</h3><ul><li><a href=\"/pages/feature-edit-the-record-page.html\">Die Protokollseite bearbeiten</a></li><li><a href=\"/pages/feature-scoring-and-grades.html\">Bewertung und Noten</a></li><li><a href=\"/pages/feature-fault-and-to-do-list.html\">Mängel und die Aufgabenliste</a></li><li><a href=\"/pages/feature-downloads.html\">Downloads</a></li><li><a href=\"/pages/pricing.html\">Preise</a></li><li><a href=\"/pages/help/faq.html\">Hilfe: FAQ</a></li></ul>"
+      "html": "<h3>Kann Quickler eine Summe oder ein Datum berechnen?</h3><p>Ja. Ein Check kann Rechnungen enthalten, etwa ein Prüfdatum ein Jahr später, Summen, Durchschnitte, Prozentsätze und Stufen.</p><h3>Kann ich eine Rechnung in Worten schreiben?</h3><p>Ja. Tippen Sie sie so, wie Sie sie sagen würden. Sie wird in eine Formel über die eigenen Fragen des Checks umgewandelt und per Code geprüft.</p><h3>Rechnet ein KI-Modell?</h3><p>Nein. Ein Modell darf beim Schreiben der Formel helfen; der Code berechnet die Zahl.</p><h3>Was passiert, wenn ich eine Zelle bearbeite?</h3><p>Die Zahlen, die davon abhängen, werden neu berechnet.</p><h3>Hat Quickler einen HAVS-Check?</h3><p>Ja. Sie erfasst eine Zeile pro Werkzeug und berechnet Gesamtpunkte und eine Stufe mit einer Rechnung.</p><h3>Welche Werte gelten in Deutschland für Hand-Arm-Vibrationen?</h3><p>Der Expositionsgrenzwert beträgt A(8) = 5 m/s², der Auslösewert A(8) = 2,5 m/s² (§ 9 Absatz 1 LärmVibrationsArbSchV). A(8) ist der auf eine Achtstundenschicht bezogene Tages-Vibrationsexpositionswert.</p><h3>Wer legt die Frist für die nächste Prüfung fest?</h3><p>Der Arbeitgeber, soweit die Betriebssicherheitsverordnung keine Frist vorgibt (§ 3 Absatz 6 BetrSichV). Eine Rechnung im Check kann das Datum der nächsten Prüfung aus dem Prüfdatum ausrechnen, aber nicht die Frist festlegen.</p><h3>Kann ich die Rechnung selbst nachprüfen?</h3><p>Ja. Die Rechnung ist eine Formel über die Fragen des Checks, und der Code berechnet sie. Dieselben Antworten ergeben immer dieselbe Zahl.</p><h3>Ähnliche Seiten</h3><ul><li><a href=\"/de/inspektionsprotokoll-bearbeiten-in-der-zeile/\">Die Protokollseite bearbeiten</a></li><li><a href=\"/de/bewertung-und-noten/\">Bewertung und Noten</a></li><li><a href=\"/de/maengel-und-liste-zu-erledigen/\">Mängel und die Aufgabenliste</a></li><li><a href=\"/de/protokolle-als-pdf-word-excel-csv-herunterladen/\">Downloads</a></li><li><a href=\"/de/preise/\">Preise</a></li><li><a href=\"/de/hilfe-faq/\">Hilfe: FAQ</a></li></ul>"
     }
   ],
   "relatedLinks": [
     {
       "label": "Die Protokollseite bearbeiten",
-      "href": "/pages/feature-edit-the-record-page.html"
+      "href": "/de/inspektionsprotokoll-bearbeiten-in-der-zeile/"
     },
     {
       "label": "Bewertung und Noten",
-      "href": "/pages/feature-scoring-and-grades.html"
+      "href": "/de/bewertung-und-noten/"
     },
     {
       "label": "Mängel und die Aufgabenliste",
-      "href": "/pages/feature-fault-and-to-do-list.html"
+      "href": "/de/maengel-und-liste-zu-erledigen/"
     },
     {
       "label": "Downloads",
-      "href": "/pages/feature-downloads.html"
+      "href": "/de/protokolle-als-pdf-word-excel-csv-herunterladen/"
     },
     {
       "label": "Preise",
-      "href": "/pages/pricing.html"
+      "href": "/de/preise/"
     }
   ],
   "seo": {
