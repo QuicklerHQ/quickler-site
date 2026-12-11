@@ -24,3 +24,13 @@
     {%- set _first = false %}{% endif %}{%- endfor %}
   </div>
 </div>
+{%- if L.extras %}
+<div class="card">
+  {%- for x in L.extras %}
+  <h2 class="site-h" style="margin:18px 0 6px">{{ x.heading }}</h2>
+  {%- for p in x.paras %}
+  <p class="site-words">{{ p | safe }}</p>
+  {%- endfor %}
+  {%- endfor %}
+</div>
+{%- endif %}
