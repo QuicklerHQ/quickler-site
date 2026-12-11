@@ -195,7 +195,7 @@ und sind auf dem Startbildschirm.
 
 43
 00:02:48.180 --> 00:02:53.410
-Es gibt noch keine Prüfungen, also klicken
+Es gibt noch keine Checks, also klicken
 wir auf "Add".
 
 44
@@ -262,7 +262,7 @@ ein wenig anders.
 
 57
 00:03:43.620 --> 00:03:47.650
-Mit Quickler bauen Sie Ihre eigene Prüfung
+Mit Quickler bauen Sie Ihren eigenen Check
 mit eigenen Fragen,
 
 58
@@ -301,7 +301,7 @@ diese Seite,
 
 65
 00:04:11.140 --> 00:04:14.070
-auf der wir unserer Prüfung
+auf der wir unserem Check
 einen Namen geben.
 
 66
@@ -544,7 +544,7 @@ um jedes Wort samt Bedeutung zu sehen.
 117
 00:07:27.880 --> 00:07:32.650
 Ändern Sie hier den Satz eines Worts,
-gilt er in jedem Protokoll dieser Prüfung.
+gilt er in jedem Protokoll dieses Checks.
 
 118
 00:07:33.000 --> 00:07:37.260
@@ -720,18 +720,18 @@ zitieren wollen.
 
 154
 00:10:10.520 --> 00:10:14.690
-Öffnen Sie eine Prüfung, klicken Sie „Edit“,
+Öffnen Sie einen Check, klicken Sie „Edit“,
 und Sie sind auf der Übersicht.
 
 155
 00:10:15.260 --> 00:10:19.400
-„Duplicate“ kopiert die Prüfung zum Ändern,
+„Duplicate“ kopiert den Check zum Ändern,
 ohne das Original anzutasten.
 
 156
 00:10:19.400 --> 00:10:24.890
 Bei „Edit questions“ steht „Needs setup“,
-bis die Prüfung Fragen hat.
+bis der Check Fragen hat.
 
 157
 00:10:25.720 --> 00:10:30.440
@@ -759,11 +759,11 @@ wo jede Antwort im Layout landet.
 162
 00:10:44.540 --> 00:10:50.390
 Unter „Who and when“ legt „Phone access“
-fest, wann diese Prüfung möglich ist.
+fest, wann dieser Check möglich ist.
 
 163
 00:10:50.880 --> 00:10:53.470
-„Contacts“ legt fest, für wen sie gilt.
+„Contacts“ legt fest, für wen er gilt.
 
 164
 00:10:53.820 --> 00:10:59.750
@@ -791,12 +791,12 @@ wenn „Tell managers“ aktiviert ist.
 
 169
 00:11:16.960 --> 00:11:19.890
-Mehrere können dieselbe Prüfung
+Mehrere können denselben Check
 gleichzeitig machen.
 
 170
 00:11:20.240 --> 00:11:23.030
-„Send now“ schickt die Prüfung
+„Send now“ schickt den Check
 sofort an eine Person.
 
 171
@@ -816,7 +816,7 @@ Namen und speichern.
 
 174
 00:11:35.680 --> 00:11:40.810
-Sie ziehen eine Prüfung in einen Ordner und
+Sie ziehen einen Check in einen Ordner und
 bei Bedarf wieder heraus.
 
 175
@@ -825,7 +825,7 @@ Ordner können Sie umbenennen oder löschen.
 
 176
 00:11:43.680 --> 00:11:46.310
-Prüfungen und Protokolle darin
+Checks und Protokolle darin
 werden nie gelöscht.
 
 177
@@ -893,7 +893,7 @@ Logos, Fußzeilen.
 
 190
 00:12:38.000 --> 00:12:41.590
-Für eine einzelne Prüfung geht auch
+Für einen einzelnen Check geht auch
 ein anderes Logo.
 
 191
@@ -912,17 +912,17 @@ kein Passwort zum Merken.
 
 194
 00:12:50.040 --> 00:12:53.910
-Für eine Prüfung fragt die Person
+Für einen Check fragt die Person
 einfach bei Quickler nach.
 
 195
 00:12:54.420 --> 00:12:56.510
-Viele Prüfungen sind Routine.
+Viele Checks sind Routine.
 
 196
 00:12:56.840 --> 00:13:01.160
 Sagen Sie Quickler Tage und Zeiten,
-und es schickt Ihrem Team die Prüfung
+und es schickt Ihrem Team den Check
 
 197
 00:13:01.160 --> 00:13:02.290
@@ -1250,7 +1250,7 @@ Es wird als Unterschrift erkannt.
 
 266
 00:17:04.120 --> 00:17:06.180
-Und Ihre Prüfung läuft
+Und Ihr Check läuft
 normal weiter
 
 267
@@ -1526,8 +1526,8 @@ gemeinsames Protokoll.
 
 324
 00:20:32.480 --> 00:20:35.750
-Drücken Sie auf der Protokollseite der
-Prüfung „Combine“.
+Drücken Sie auf der Protokollseite des
+Checks „Combine“.
 
 325
 00:20:36.160 --> 00:20:39.670
@@ -1600,8 +1600,8 @@ Quickler hilft.
 
 340
 00:21:19.980 --> 00:21:24.040
-Jede Prüfung hat eine Protokollseite mit
-allem, was sie je erfasst hat.
+Jeder Check hat eine Protokollseite mit
+allem, was er je erfasst hat.
 
 341
 00:21:24.040 --> 00:21:30.590
@@ -1842,7 +1842,7 @@ Mangel kommt auf „Zu erledigen“.
 
 390
 00:24:32.640 --> 00:24:35.680
-Sie planen die Prüfungen
+Sie planen die Checks
 für Ihre Tage
 
 391
@@ -1942,7 +1942,7 @@ und passiert nie versehentlich.
 412
 00:25:33.700 --> 00:25:36.460
 Nach Kündigung laufen Ihre
-Prüfungen weiter
+Checks weiter
 
 413
 00:25:36.460 --> 00:25:38.270
@@ -1993,7 +1993,7 @@ wählen Sie also sorgfältig.
 
 423
 00:26:10.800 --> 00:26:15.010
-Mit Telefonnummer kann die Person Prüfungen
+Mit Telefonnummer kann die Person Checks
 in WhatsApp und Telegram machen.
 
 424
@@ -2004,7 +2004,7 @@ ist nie ein Login nötig.
 425
 00:26:19.300 --> 00:26:23.450
 Nur mit E-Mail muss man nie
-am Handy eine Prüfung machen.
+am Handy einen Check machen.
 
 426
 00:26:23.800 --> 00:26:26.130
