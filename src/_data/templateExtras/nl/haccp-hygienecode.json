@@ -1,4 +1,6 @@
 {
+ "day": "Bijgewerkt op 11 december 2026",
+ "modified": "2026-12-11",
  "before": [
   {
    "eyebrow": "De regel in gewone taal",
@@ -8,7 +10,7 @@
   {
    "eyebrow": "Temperaturen",
    "heading": "De getallen die de NVWA noemt",
-   "html": "<p>Op haar pagina over schoon en veilig werken noemt de NVWA het volgende. Voorverpakt voedsel waarvan het etiket geen bewaartemperatuur noemt, bewaart u op 7 °C of lager, een diepvriesproduct op -18 °C of lager. Onverpakt bederfelijk voedsel krijgt een sticker met de datum van bereiding en gaat in de koelkast (7 °C of lager), de diepvries (-18 °C of lager) of de warmhoudkast of au bain-marie (60 °C of hoger). Kip en gehakt verhit u tot 75 °C of hoger, opwarmen gaat tot 60 °C of hoger, en wie niet direct serveert koelt zo snel mogelijk terug: binnen vijf uur onder de 7 °C. Controleren doet u met een digitale steekthermometer.</p><p>Op bederfelijke producten staat een uiterste consumeerdatum (te gebruiken tot), op de andere de datum van minimale houdbaarheid (ten minste houdbaar tot).</p>"
+   "html": "<p>Op haar pagina over schoon en veilig werken noemt de NVWA het volgende. Voorverpakt voedsel waarvan het etiket geen bewaartemperatuur noemt, bewaart u op 7 °C of lager, een diepvriesproduct op -18 °C of lager. Onverpakt bederfelijk voedsel krijgt een sticker met de datum van bereiding en gaat in de koelkast (7 °C of lager), de diepvries (-18 °C of lager) of de warmhoudkast of au bain-marie (60 °C of hoger). Kip of gehakt verhit u bijvoorbeeld tot 75 °C of hoger, opwarmen gaat tot 60 °C of hoger, en wie niet direct serveert koelt zo snel mogelijk terug: binnen vijf uur onder de 7 °C. Controleren doet u met een digitale steekthermometer.</p><p>Op bederfelijke producten staat een uiterste consumeerdatum (te gebruiken tot), op de andere de datum van minimale houdbaarheid (ten minste houdbaar tot).</p>"
   }
  ],
  "after": [

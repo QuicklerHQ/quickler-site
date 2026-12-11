@@ -167,7 +167,8 @@ function build() {
     const panels = [];
     if (clean.rule) panels.push({ kind: "default", eyebrow: L.ruleEyebrow, heading: L.ruleHead,
       html: `<p>${esc(clean.rule.name)}</p>` + (clean.rule.sources.length ? `<ul>${clean.rule.sources.map((u) => `<li><a href="${esc(u)}" rel="noopener">${esc(u)}</a></li>`).join("")}</ul>` : "") });
-    // Optional hand-written local content per language and template (src/_data/templateExtras/LANG/SLUG.json).
+    // Optional hand-written local content per language and template (src/_data/templateExtras/LANG/SLUG.json),
+    // with an optional own visible date (day) and JSON-LD dateModified (modified) for that page only.
     let extra = null;
     try { extra = JSON.parse(fs.readFileSync(path.join(__dirname, "templateExtras", spec.language, spec.slug + ".json"), "utf8")); } catch (e) { extra = null; }
     const extraPanels = (list) => (list || []).map((x) => ({ kind: "default", eyebrow: x.eyebrow, heading: x.heading, html: x.html }));
@@ -181,7 +182,7 @@ function build() {
     const ld = {
       "@context": "https://schema.org",
       "@graph": [
-        { "@type": "Article", headline: title.slice(0, 110), description: desc, inLanguage: spec.language, datePublished: DAY, dateModified: DAY,
+        { "@type": "Article", headline: title.slice(0, 110), description: desc, inLanguage: spec.language, datePublished: DAY, dateModified: (extra && extra.modified) || DAY,
           mainEntityOfPage: { "@type": "WebPage", "@id": ORIGIN + url }, url: ORIGIN + url,
           author: { "@type": "Organization", "@id": ORIGIN + "/#organization", name: "Quickler", url: ORIGIN + "/" },
           publisher: { "@type": "Organization", "@id": ORIGIN + "/#organization", name: "Quickler", url: ORIGIN + "/", logo: { "@type": "ImageObject", url: ORIGIN + "/assets/icons/apple-touch-icon.png" } },
@@ -197,7 +198,7 @@ function build() {
     const hreflang = [{ lang: L.hreflang, href: ORIGIN + url }];
     if (spec.language === "en") hreflang.push({ lang: "x-default", href: ORIGIN + url });
     const fm = {
-      share: { introLabel: L.intro, check: L.eyebrow, day: L.day, sub: `${L.qCount(nQ)} · ${L.idxSub}`, ledeQ: L.ledeQ, panelsLabel: L.panelsLabel },
+      share: { introLabel: L.intro, check: L.eyebrow, day: (extra && extra.day) || L.day, sub: `${L.qCount(nQ)} · ${L.idxSub}`, ledeQ: L.ledeQ, panelsLabel: L.panelsLabel },
       hero: { eyebrow: L.eyebrow, heading: L.heading(spec.name), lede: L.lede(spec.name, nQ, nS, country) },
       articlePanels: panels,
       relatedLinks: [
@@ -243,12 +244,12 @@ function build() {
     const hreflang = [{ lang: L.hreflang, href: ORIGIN + L.base }];
     if (lang === "en") hreflang.push({ lang: "x-default", href: ORIGIN + L.base });
     out.indexes.push({ lang, url: L.base, fileUrl: L.base + "index.html", count: n, items, fm: {
-      share: { introLabel: L.intro, check: L.eyebrow.split(" · ")[0], day: L.day, sub: L.idxSub, ledeQ: L.ledeQ, panelsLabel: L.idxEyebrow },
+      share: { introLabel: L.intro, check: L.eyebrow.split(" · ")[0], day: (idxExtra && idxExtra.day) || L.day, sub: L.idxSub, ledeQ: L.ledeQ, panelsLabel: L.idxEyebrow },
       hero: { eyebrow: L.idxEyebrow, heading: L.idxHeading, lede: L.idxLede(n) },
       articlePanels: panels, relatedLinks: [],
       altLinks: `<link rel="alternate" type="application/json" href="${catUrl}">`,
       seo: { ogImage: "/assets/og/og-safety.jpg", title: L.idxTitle, description: L.idxDesc(n), canonical: ORIGIN + L.base, keywords: "", hasAuthor: true, hasTwitterDesc: false, hasTwitter: true, hasOg: true,
-        ogType: "website", hasMetaTitle: true, hreflang, lang, ogLocale: L.locale, jsonld: JSON.stringify(ld, null, 2) },
+        ogType: "website", hasMetaTitle: true, hreflang, lang, ogLocale: L.locale, jsonld: JSON.stringify(ld, null, 2), ...(idxExtra && idxExtra.modified ? { dateModified: idxExtra.modified } : {}) },
     } });
     out.langs.push(lang);
   }
