@@ -104,7 +104,7 @@
      "source": "R4227-29"
     },
     {
-     "label": "Les extincteurs sont-ils d'accès et de manipulation faciles ?",
+     "label": "Les extincteurs et les autres dispositifs d'extinction non automatiques sont-ils d'accès et de manipulation faciles ?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -121,7 +121,7 @@
      "label": "Quelle est la date de la dernière vérification des extincteurs ?",
      "type": "text",
      "options": [],
-     "help": "Le Code du travail ne fixe pas de périodicité pour les extincteurs d'un établissement qui relève de ses seules règles : il dit « maintenus en bon état de fonctionnement » (R4227-29) et « périodicité appropriée » pour les dispositifs de sécurité (R4224-17). Les normes NF et les règles APSAD, qui sont payantes, n'ont pas été lues.",
+     "help": "Les articles du Code du travail lus pour ce modèle ne fixent pas de périodicité pour les extincteurs : ils disent « maintenus en bon état de fonctionnement » (R4227-29) et « périodicité appropriée » pour les dispositifs de sécurité (R4224-17). Les normes NF et les règles APSAD, qui sont payantes, n'ont pas été lues.",
      "source": "R4227-29 ; R4224-17"
     },
     {
@@ -137,10 +137,10 @@
    "title": "Les autres moyens d'extinction",
    "questions": [
     {
-     "label": "L'établissement a-t-il un robinet d'incendie armé, une colonne sèche ou humide, une installation fixe d'extinction automatique ou une installation de détection automatique ?",
+     "label": "Si l'établissement en a besoin, est-il équipé de robinets d'incendie armés, de colonnes sèches ou humides, d'installations fixes d'extinction automatique ou d'installations de détection automatique d'incendie ?",
      "type": "yes_no",
      "options": [],
-     "help": "Le texte les prévoit « si nécessaire », sans dire à quelle condition. Notre lecture, pas une règle officielle : ce n'est pas une obligation générale ; demandez-vous, avec votre conseil en prévention, si votre établissement en a besoin.",
+     "help": "Le texte les prévoit « si nécessaire », sans dire à quelle condition. Notre lecture, pas une règle officielle : ce n'est pas une obligation générale ; demandez-vous, avec votre conseil en prévention, si votre établissement en a besoin. Répondez N/A s'il n'en a pas besoin.",
      "source": "R4227-30"
     },
     {
@@ -232,14 +232,14 @@
      "label": "Une consigne de sécurité incendie est-elle établie et affichée de manière très apparente ?",
      "type": "yes_no",
      "options": [],
-     "help": "La consigne est exigée dans les établissements de l'article R4227-34 : plus de cinquante personnes habituellement, ou matières inflammables de l'article R4227-22. Dans les autres établissements, le texte demande des instructions qui permettent d'évacuer les personnes présentes (question suivante).",
+     "help": "La consigne est exigée dans les établissements de l'article R4227-34 : plus de cinquante personnes habituellement, ou matières inflammables de l'article R4227-22. Dans les autres établissements, le texte demande des instructions qui permettent d'évacuer les personnes présentes (question suivante). Répondez N/A si l'établissement n'est pas visé par l'article R4227-34 ; les questions sur l'affichage et le contenu de la consigne, et sur les exercices qu'elle prévoit, ne s'appliquent alors pas non plus.",
      "source": "R4227-37"
     },
     {
      "label": "Dans un établissement qui n'est pas visé par l'article R4227-34, des instructions permettent-elles d'assurer l'évacuation des personnes présentes ?",
      "type": "yes_no",
      "options": [],
-     "help": "Répondez N/A si cela ne s'applique pas à ce lieu.",
+     "help": "Répondez N/A si l'établissement est visé par l'article R4227-34.",
      "source": "R4227-37, dernier alinéa"
     },
     {
@@ -388,7 +388,7 @@
      "source": "R4227-39"
     },
     {
-     "label": "Ce registre est-il tenu à la disposition de l'inspection du travail ?",
+     "label": "Le registre des exercices et des essais est-il tenu à la disposition de l'inspection du travail ?",
      "type": "yes_no",
      "options": [],
      "help": "",

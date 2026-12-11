@@ -56,7 +56,7 @@
      "source": "R4121-1"
     },
     {
-     "label": "Cet inventaire comprend-il les risques liés aux ambiances thermiques ?",
+     "label": "L'inventaire des risques comprend-il les risques liés aux ambiances thermiques ?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -157,7 +157,7 @@
      "source": "R4121-2, 3°"
     },
     {
-     "label": "Le programme annuel de prévention ou la liste des actions de prévention et de protection est-il mis à jour à chaque mise à jour du document unique, si nécessaire ?",
+     "label": "À chaque mise à jour du document unique, le programme annuel de prévention ou la liste des actions de prévention et de protection est-il mis à jour si nécessaire ?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -176,7 +176,7 @@
      "source": "L4121-3-1, III, 1°"
     },
     {
-     "label": "Ce programme fixe-t-il la liste détaillée des mesures à prendre au cours de l'année à venir ?",
+     "label": "Le programme annuel de prévention fixe-t-il la liste détaillée des mesures à prendre au cours de l'année à venir ?",
      "type": "yes_no",
      "options": [],
      "help": "Répondez N/A si l'entreprise compte moins de cinquante salariés.",
@@ -225,7 +225,7 @@
      "source": "L4121-3-1, III, 2°"
     },
     {
-     "label": "Cette liste est-elle consignée dans le document unique et ses mises à jour ?",
+     "label": "La liste d'actions de prévention et de protection est-elle consignée dans le document unique et ses mises à jour ?",
      "type": "yes_no",
      "options": [],
      "help": "Répondez N/A si l'entreprise compte cinquante salariés ou plus.",
@@ -254,11 +254,11 @@
      "label": "Un ou plusieurs salariés compétents sont-ils désignés pour s'occuper des activités de protection et de prévention des risques professionnels ?",
      "type": "yes_no",
      "options": [],
-     "help": "À défaut, si les compétences de l'entreprise ne permettent pas d'organiser ces activités, l'employeur peut faire appel, après avis du CSE, à des intervenants extérieurs en prévention des risques professionnels (L4644-1, I).",
+     "help": "À défaut, si les compétences de l'entreprise ne permettent pas d'organiser ces activités, l'employeur peut faire appel, après avis du CSE, à des intervenants en prévention des risques professionnels (L4644-1, I).",
      "source": "L4644-1, I"
     },
     {
-     "label": "Si l'entreprise fait appel à un intervenant extérieur en prévention, lequel ?",
+     "label": "Si l'entreprise fait appel à un intervenant en prévention des risques professionnels, lequel ?",
      "type": "text",
      "options": [],
      "help": "",
@@ -298,7 +298,7 @@
       "Numérique",
       "Papier et numérique"
      ],
-     "help": "Le texte accepte un document papier ou dématérialisé.",
+     "help": "Le texte accepte un document papier ou dématérialisé, jusqu'à l'entrée en vigueur du dépôt sur le portail numérique.",
      "source": "R4121-4"
     },
     {

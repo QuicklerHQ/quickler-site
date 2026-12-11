@@ -129,7 +129,7 @@
      "label": "L'évaluation tient-elle compte des informations de santé et de sécurité communiquées par le fournisseur ?",
      "type": "yes_no",
      "options": [],
-     "help": "Ces informations viennent notamment de la fiche de données de sécurité.",
+     "help": "Ces informations comprennent la fiche de données de sécurité (R4411-73, cité par R4412-6, 2°).",
      "source": "R4412-6, 2°"
     },
     {
@@ -241,10 +241,10 @@
      "source": "R4412-15"
     },
     {
-     "label": "Quand le risque ne peut pas être supprimé, la substitution par un agent ou un procédé non dangereux ou moins dangereux a-t-elle été recherchée ?",
+     "label": "Quand le risque ne peut pas être supprimé, est-il réduit au minimum par la substitution de l'agent par un agent ou un procédé non dangereux ou moins dangereux ?",
      "type": "yes_no",
      "options": [],
-     "help": "Répondez N/A si le risque est supprimé.",
+     "help": "Si la substitution n'est pas possible, l'article R4412-16 prévoit d'autres mesures, par ordre de priorité. Répondez N/A si le risque est supprimé.",
      "source": "R4412-15"
     },
     {

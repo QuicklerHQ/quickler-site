@@ -42,8 +42,8 @@
       "Temporaires",
       "Les deux"
      ],
-     "help": "Les articles sur les installations temporaires (R4226-21) visent notamment les stands, les chantiers du bâtiment et des travaux publics et les structures de foire.",
-     "source": "R4226-21"
+     "help": "Selon l'arrêté du 26 décembre 2011 (annexe IV), les installations temporaires comprennent notamment les installations de chantier du bâtiment et des travaux publics, les stands d'exposition, les marchés forains et fêtes foraines, et les activités événementielles.",
+     "source": "R4226-21 ; arrêté du 26 décembre 2011, annexe IV"
     }
    ]
   },
@@ -108,7 +108,7 @@
      "label": "La dernière vérification périodique date-t-elle de moins d'un an ?",
      "type": "yes_no",
      "options": [],
-     "help": "L'arrêté fixe la périodicité à un an, à compter de la vérification initiale. Le chef d'établissement peut la porter à deux ans si le rapport précédent ne présente aucune observation ou si, avant l'échéance, il a fait réaliser les travaux de mise en conformité.",
+     "help": "L'arrêté fixe la périodicité à un an, à compter de la vérification initiale. Le chef d'établissement peut la porter à deux ans si le rapport précédent ne présente aucune observation ou si, avant l'échéance, il a fait réaliser les travaux de mise en conformité. Si le délai a été porté à deux ans dans ces conditions, répondez Oui si elle date de moins de deux ans.",
      "source": "Arrêté du 26 décembre 2011, article 3"
     },
     {
@@ -162,35 +162,35 @@
      "source": "Arrêté du 26 décembre 2011, article 6 et annexe III, 1°"
     },
     {
-     "label": "A-t-il mis à sa disposition le plan de masse, avec les prises de terre et les canalisations électriques enterrées ?",
+     "label": "Le chef d'établissement a-t-il mis à la disposition du vérificateur le plan de masse, avec les prises de terre et les canalisations électriques enterrées ?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "Arrêté du 26 décembre 2011, annexe III, 2°"
     },
     {
-     "label": "A-t-il mis à sa disposition les schémas unifilaires des installations ?",
+     "label": "Le chef d'établissement a-t-il mis à la disposition du vérificateur les schémas unifilaires des installations ?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "Arrêté du 26 décembre 2011, annexe III, 4°"
     },
     {
-     "label": "A-t-il mis à sa disposition les notes de calcul justifiant le dimensionnement des canalisations et des dispositifs de protection ?",
+     "label": "Le chef d'établissement a-t-il mis à la disposition du vérificateur les notes de calcul justifiant le dimensionnement des canalisations et des dispositifs de protection ?",
      "type": "yes_no",
      "options": [],
      "help": "",
      "source": "Arrêté du 26 décembre 2011, annexe III, 6°"
     },
     {
-     "label": "A-t-il mis à sa disposition le rapport de vérification initiale et les rapports des vérifications périodiques suivantes ?",
+     "label": "Le chef d'établissement a-t-il mis à la disposition du vérificateur le rapport de vérification initiale et les rapports des vérifications périodiques suivantes ?",
      "type": "yes_no",
      "options": [],
      "help": "Si le rapport de vérification initiale manque, les vérifications périodiques doivent être faites comme des vérifications initiales (annexe III).",
      "source": "Arrêté du 26 décembre 2011, annexe III, 7°"
     },
     {
-     "label": "A-t-il mis à sa disposition l'effectif maximal des différents locaux, nécessaire pour l'éclairage de sécurité ?",
+     "label": "Le chef d'établissement a-t-il mis à la disposition du vérificateur l'effectif maximal des différents locaux, nécessaire pour l'éclairage de sécurité ?",
      "type": "yes_no",
      "options": [],
      "help": "",
