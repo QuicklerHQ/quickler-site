@@ -193,7 +193,7 @@ och då kommer du till startskärmen.
 
 43
 00:02:48.180 --> 00:02:53.410
-Du ser att det inte finns några kontroller
+Du ser att det inte finns några Checks
 än, så vi trycker på "Add".
 
 44
@@ -258,7 +258,7 @@ Varje företag gör saker lite olika.
 57
 00:03:43.620 --> 00:03:47.650
 Med Quickler bygger du din egen
-kontroll med dina egna frågor,
+Check med dina egna frågor,
 
 58
 00:03:47.740 --> 00:03:52.230
@@ -295,7 +295,7 @@ möts vi av den här sidan,
 
 65
 00:04:11.140 --> 00:04:14.070
-där vi kan välja ett namn på kontrollen.
+där vi kan välja ett namn på Checken.
 
 66
 00:04:14.460 --> 00:04:19.620
@@ -536,7 +536,7 @@ protokollet för alla ord och betydelser.
 117
 00:07:27.880 --> 00:07:32.650
 Du kan ändra ett ords mening här, och den
-ändras i alla protokoll för den kontrollen.
+ändras i alla protokoll för den Checken.
 
 118
 00:07:33.000 --> 00:07:37.260
@@ -711,7 +711,7 @@ som du vill hänvisa till.
 
 154
 00:10:10.520 --> 00:10:14.690
-Öppna en kontroll och tryck på edit,
+Öppna en Check och tryck på edit,
 så hamnar du på dess översiktssida.
 
 155
@@ -722,7 +722,7 @@ om och ändra utan att röra originalet.
 156
 00:10:19.400 --> 00:10:24.890
 Edit questions visar needs setup
-tills din kontroll har några frågor.
+tills din Check har några frågor.
 
 157
 00:10:25.720 --> 00:10:30.440
@@ -750,11 +750,11 @@ varje svar hamnar i den layouten.
 162
 00:10:44.540 --> 00:10:50.390
 Under who and when styr phone access
-vilka tider kontrollen kan göras.
+vilka tider Checken kan göras.
 
 163
 00:10:50.880 --> 00:10:53.470
-Contacts styr vem kontrollen är till för.
+Contacts styr vem Checken är till för.
 
 164
 00:10:53.820 --> 00:10:59.750
@@ -782,11 +782,11 @@ när tell managers är på.
 169
 00:11:16.960 --> 00:11:19.890
 Flera personer kan göra
-samma kontroll samtidigt.
+samma Check samtidigt.
 
 170
 00:11:20.240 --> 00:11:23.030
-Send now skickar kontrollen
+Send now skickar Checken
 till en person direkt.
 
 171
@@ -796,7 +796,7 @@ går direkt till cheferna.
 
 172
 00:11:28.160 --> 00:11:31.410
-För att ordna kontrollerna på
+För att ordna Checks på
 startsidan kan du använda en mapp.
 
 173
@@ -806,7 +806,7 @@ du döpa den och spara den.
 
 174
 00:11:35.680 --> 00:11:40.810
-Du kan dra en kontroll till en mapp
+Du kan dra en Check till en mapp
 och ut igen om du inte vill ha den där.
 
 175
@@ -815,7 +815,7 @@ Du kan döpa om en mapp eller radera den.
 
 176
 00:11:43.680 --> 00:11:46.310
-Kontrollerna och protokollen
+Checks och protokollen
 i den raderas aldrig.
 
 177
@@ -883,7 +883,7 @@ logotyper, sidfötter.
 190
 00:12:38.000 --> 00:12:41.590
 Du kan till och med välja en annan
-logotyp för en enskild kontroll.
+logotyp för en enskild Check.
 
 191
 00:12:42.060 --> 00:12:44.250
@@ -901,17 +901,17 @@ inget lösenord att komma ihåg.
 
 194
 00:12:50.040 --> 00:12:53.910
-När det är dags för en kontroll behöver
+När det är dags för en Check behöver
 personen bara be Quickler om den.
 
 195
 00:12:54.420 --> 00:12:56.510
-Många kontroller görs med jämna mellanrum.
+Många Checks görs med jämna mellanrum.
 
 196
 00:12:56.840 --> 00:13:01.160
 Säg vilka dagar och tider du vill ha
-den, så skickas kontrollen till teamet
+den, så skickas Checken till teamet
 
 197
 00:13:01.160 --> 00:13:02.290
@@ -1227,7 +1227,7 @@ Den känns igen som en signatur.
 
 266
 00:17:04.120 --> 00:17:06.180
-Och du kan fortsätta kontrollen som vanligt
+Och du kan fortsätta Checken som vanligt
 
 267
 00:17:06.180 --> 00:17:10.170
@@ -1379,7 +1379,7 @@ där den behövs.
 
 298
 00:19:02.360 --> 00:19:04.650
-Med Quickler har du alltid kontrollen.
+Med Quickler har du alltid Checken.
 
 299
 00:19:04.840 --> 00:19:08.930
@@ -1500,7 +1500,7 @@ protokoll som samlar allt.
 
 324
 00:20:32.480 --> 00:20:35.750
-På kontrollens protokollsida
+På Checkens protokollsida
 trycker du på combine.
 
 325
@@ -1573,7 +1573,7 @@ Quickler fixar det.
 
 340
 00:21:19.980 --> 00:21:24.040
-Varje kontroll har en protokollsida
+Varje Check har en protokollsida
 med allt den någonsin har samlat in.
 
 341
@@ -1809,7 +1809,7 @@ lägger varje brist i Att göra-listan.
 
 390
 00:24:32.640 --> 00:24:35.680
-Du kan schemalägga kontrollerna
+Du kan schemalägga Checks
 för de dagar du behöver
 
 391
@@ -1905,7 +1905,7 @@ så det kan aldrig ske av misstag.
 
 412
 00:25:33.700 --> 00:25:36.460
-Säger du upp körs dina kontroller
+Säger du upp körs dina Checks
 
 413
 00:25:36.460 --> 00:25:38.270
@@ -1957,7 +1957,7 @@ administratörer, så välj noga.
 423
 00:26:10.800 --> 00:26:15.010
 Med ett telefonnummer kan personen göra
-kontroller i WhatsApp och Telegram.
+Checks i WhatsApp och Telegram.
 
 424
 00:26:15.600 --> 00:26:18.990
@@ -1967,7 +1967,7 @@ behöver personen aldrig logga in.
 425
 00:26:19.300 --> 00:26:23.450
 Med bara en e-postadress behöver personen
-aldrig göra en kontroll i telefonen.
+aldrig göra en Check i telefonen.
 
 426
 00:26:23.800 --> 00:26:26.130
