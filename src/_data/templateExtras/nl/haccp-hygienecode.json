@@ -1,0 +1,36 @@
+{
+ "before": [
+  {
+   "eyebrow": "De regel in gewone taal",
+   "heading": "Wat de NVWA van uw keuken vraagt",
+   "html": "<p>Volgens de Nederlandse Voedsel- en Warenautoriteit (NVWA) is werken met een voedselveiligheidsplan op basis van HACCP verplicht voor elk bedrijf dat met levensmiddelen werkt, zoals horeca, ambacht en retail. U kunt zelf een plan opstellen, waaraan Verordening (EG) nr. 852/2004 de voorwaarden stelt, of werken met een door de NVWA goedgekeurde hygiënecode van uw branchevereniging. Werkt u met zo'n goedgekeurde code, dan voldoet u aan uw plicht om een HACCP-plan te gebruiken. De NVWA noemt onder meer de hygiënecode voor de horeca (KHN), voor de brood- en banketbakkerij, voor het slagers- en poeliersbedrijf, voor de visdetailhandel en voor kleine instellingen in de kinderopvang, welzijn en jeugdzorg, naast een code voor zorginstellingen.</p><p>HACCP draait om zeven basisprincipes: de gevaren inventariseren, de kritische beheerspunten bepalen, daarvoor kritische grenzen vaststellen, die monitoren, vastleggen welke acties nodig zijn bij een dreigende overschrijding, regelmatig controleren of de aanpak werkt, en alles vastleggen. De gevaren zijn microbiologisch, chemisch, fysiek of allergenen.</p>"
+  },
+  {
+   "eyebrow": "Temperaturen",
+   "heading": "De getallen die de NVWA noemt",
+   "html": "<p>Op haar pagina over schoon en veilig werken noemt de NVWA het volgende. Voorverpakt voedsel waarvan het etiket geen bewaartemperatuur noemt, bewaart u op 7 °C of lager, een diepvriesproduct op -18 °C of lager. Onverpakt bederfelijk voedsel krijgt een sticker met de datum van bereiding en gaat in de koelkast (7 °C of lager), de diepvries (-18 °C of lager) of de warmhoudkast of au bain-marie (60 °C of hoger). Kip en gehakt verhit u tot 75 °C of hoger, opwarmen gaat tot 60 °C of hoger, en wie niet direct serveert koelt zo snel mogelijk terug: binnen vijf uur onder de 7 °C. Controleren doet u met een digitale steekthermometer.</p><p>Op bederfelijke producten staat een uiterste consumeerdatum (te gebruiken tot), op de andere de datum van minimale houdbaarheid (ten minste houdbaar tot).</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Allergenen",
+   "heading": "Wat de klant vóór aankoop moet weten",
+   "html": "<p>Volgens de NVWA moet u klanten informeren over de 14 allergenen uit Europese verordening 1169/2011: glutenbevattende granen, ei, vis, pinda, noten, soja, melk (inclusief lactose), schaaldieren, weekdieren, selderij, mosterd, sesamzaad, sulfiet en lupine. Bij voorverpakte producten staat dat op het etiket. Bij onverpakte producten, zoals in horeca, bij bakkers, slagers en groenteboeren, kan het via schapkaartjes en menukaarten; mondeling mag ook, maar dan moet er ergens staan dat klanten ernaar kunnen vragen. Consumenten moeten de informatie vóór aankoop hebben. Volgens een nieuwsbericht van de NVWA gelden vanaf 1 januari 2026 nieuwe regels voor etiketten met allergeneninformatie en start zij in 2026 met toezicht daarop.</p>"
+  },
+  {
+   "eyebrow": "Inspectie en vastleggen",
+   "heading": "Wat er gebeurt als de NVWA binnenloopt",
+   "html": "<p>De inspecteurs komen onaangekondigd en u bent verplicht mee te werken. In de keuken vraagt de inspecteur naar uw hygiënecode of voedselveiligheidsplan en kijkt hij of zij naar de bewaring, de schoonmaak, de wanden en vloeren en naar gaten en kieren waar ongedierte door kan. Afhankelijk van de overtreding lost u een lichte overtreding op zonder waarschuwing, krijgt u een officiële schriftelijke waarschuwing, een boete (volgens de NVWA van enkele honderden tot duizenden euro's) of, bij een direct gevaar voor de volksgezondheid, een tijdelijke of definitieve sluiting. De NVWA maakt de inspectieresultaten van horeca, ambacht en retail openbaar. Zij neemt alleen per brief of e-mail contact op over inspecties, niet via WhatsApp of telefoon.</p><p>Starters die meerdere keren per jaar voedsel verkopen registreren zich bij de NVWA in MijnNVWA; de NVWA raadt aan wekelijks de checklist Voedselveilig werken in te vullen en wijst op registratielijsten zoals een schoonmaakplan of temperatuurregistratieformulier. Dat is wat dit sjabloon naar uw telefoon brengt.</p>"
+  },
+  {
+   "eyebrow": "In de praktijk",
+   "heading": "De ronde per dag, en wat u kunt laten zien",
+   "html": "<p>Onze lezing, geen officiële regel: een broodbakkerij met een winkel kan de koeling en de vitrine bij opening vastleggen met een foto van de thermometer, en bij sluiting de schoonmaakronde. Een kleine kinderopvanglocatie met een eigen keuken heeft een andere hygiënecode dan een restaurant, maar dezelfde vraag: kan de eigenaar aantonen dat er gisteren is gecontroleerd? Een foto van de temperatuur met datum en naam is voor een inspecteur sneller te beoordelen dan een schrift.</p>"
+  },
+  {
+   "eyebrow": "Met Quickler",
+   "heading": "Dit sjabloon in uw telefoon",
+   "html": "<p>In Quickler stelt u deze vragen één voor één via WhatsApp. Het antwoord geeft u met een tekst, een spraakbericht of een foto, op de plek zelf, en de Registratie die daaruit komt kunt u downloaden als PDF of Word-bestand. Foto's zoals die in dit sjabloon staan horen bij de vraag waarvoor ze zijn gemaakt.</p>"
+  }
+ ]
+}

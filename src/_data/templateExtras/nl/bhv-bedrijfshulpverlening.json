@@ -1,0 +1,31 @@
+{
+ "before": [
+  {
+   "eyebrow": "De regel in gewone taal",
+   "heading": "Wat de Arbowet over bedrijfshulpverlening vraagt",
+   "html": "<p>Artikel 15 van de Arbowet zegt dat de werkgever zich laat bijstaan door een of meer werknemers die hij heeft aangewezen als bedrijfshulpverleners, kortweg bhv'ers. Hun taken zijn in elk geval eerste hulp bij ongevallen, het beperken en bestrijden van brand en het beperken van de gevolgen van ongevallen, en het alarmeren en evacueren van alle werknemers en andere personen in het bedrijf. Volgens het derde lid van dat artikel hebben de bhv'ers een zodanige opleiding en uitrusting, zijn zij in een zodanig aantal beschikbaar en zodanig georganiseerd dat zij die taken naar behoren kunnen vervullen.</p><p>Hoeveel bhv'ers dat zijn, staat niet als vast getal in de wet. Het Arboportaal schrijft dat het aantal afhangt van de grootte van het bedrijf en van de risico's uit de RI&E. Het Ondernemersplein voegt toe dat er altijd genoeg bhv'ers moeten zijn, ook bij ziekte en vakantie, en dat u daarbij let op het aantal medewerkers en het aantal bezoekers of klanten. Dat is ook de reden dat dit sjabloon vraagt wie de bhv'ers zijn en wie wie vervangt.</p>"
+  },
+  {
+   "eyebrow": "Opleiding en uitrusting",
+   "heading": "Wat u zelf mag bepalen en wat de Inspectie verwacht",
+   "html": "<p>Over de vorm en de inhoud van de opleiding bestaan volgens het Arboportaal geen regels. U mag de opleiding afstemmen op uw RI&E; belangrijk is dat de training aansluit op de praktijk, dat er geoefend wordt en dat er nascholing is. De Nederlandse Arbeidsinspectie noemt als aandachtspunten dat bhv'ers ongeveer één keer per jaar een herhalingscursus volgen en één keer per jaar een ontruimingsoefening organiseren. Dat zijn aandachtspunten van de Inspectie, geen artikel in de wet.</p><p>Over de uitrusting noemt het Arboportaal veiligheidshesjes, brandblussers, zaklampen en communicatieapparatuur, afhankelijk van wat uw risico's vragen. Het Ondernemersplein schrijft dat u de kosten van materiaal en opleiding vergoedt, binnen en buiten de normale werktijd. Een bhv-plan is voor de meeste bedrijven niet verplicht, een ontruimingsplan wel zodra u een brandmeldinstallatie of brandmeldcentrale heeft. Een AED is niet verplicht, maar het Arboportaal noemt een AED in de buurt een veiligere werkplek.</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Vluchtwegen en blusmiddelen",
+   "heading": "Wat het Arbobesluit vraagt van deuren, routes en blussers",
+   "html": "<p>De vragen over vluchtwegen in dit sjabloon volgen artikel 3.7 van het Arbobesluit. Vluchtwegen en nooduitgangen zijn vrij van obstakels. Nooduitgangen kunnen te allen tijde worden geopend. Deuren van nooduitgangen en deuren op het traject van de vluchtwegen gaan van binnenuit eenvoudig naar buiten open. Schuif- en draaideuren worden niet als nooduitgang gebruikt. Vluchtwegen die bij het uitvallen van de verlichting slecht zichtbaar zijn, hebben noodverlichting, en routes en uitgangen zijn gemarkeerd met de voorgeschreven signalering.</p><p>Voor blusmiddelen geldt artikel 3.8: er zijn voldoende passende brandbestrijdingsmiddelen, afhankelijk van de aard van het werk, de gevaren en het aantal aanwezige personen. Niet-automatische middelen zijn gemakkelijk bereikbaar en gemakkelijk te bedienen, en voorzien van duurzame signalering op de juiste plaats. Daarom staan in het sjabloon vragen over bereikbaarheid, een bord bij elk blusmiddel en een foto van de onderhoudssticker.</p>"
+  },
+  {
+   "eyebrow": "In de praktijk",
+   "heading": "Zo loopt u de rondgang, en wat bij een bouwplaats anders is",
+   "html": "<p>Een voorbeeld, als onze lezing en geen officiële regel: een bakkerij met zes medewerkers in twee ploegen. De eigenaar loopt de rondgang op de eerste werkdag van de maand, begint bij de voordeur en eindigt bij de achteruitgang waar de bakkers het deeg leveren. Wat er stond, krijgt een foto. Een vluchtdeur die klemt of een kar voor de nooduitgang is precies het soort afwijking dat daarna op een lijst hoort met een naam en een datum. Wie nooit een ronde loopt, ontdekt het pas bij een ontruiming of een bezoek van de Inspectie.</p><p>Werkt u op een bouwplaats, dan gelden aanvullende afspraken. Het Ondernemersplein schrijft dat aannemers en onderaannemers samen zorgen voor de bedrijfshulpverlening, dat de gezamenlijke afspraken in het veiligheids- en gezondheidsplan (V&G-plan) komen en dat het hoofd BHV verantwoordelijk is voor een goed BHV-plan dat in het V&G-plan past. Staan twee of drie medewerkers bij een particulier te werken, dan is dat ook een bouwplaats; een V&G-plan is in dat geval niet verplicht. Artikel 19 van de Arbowet vraagt bovendien dat verschillende werkgevers in één bedrijf of inrichting op doelmatige wijze samenwerken om de naleving van de wet te verzekeren. Daarom vraagt het sjabloon ook naar afspraken met klanten in wier pand uw mensen werken.</p><p>Is de BHV niet in orde, dan kan de Arbeidsinspectie volgens haar eigen pagina maatregelen nemen en kunt u zelfs een boete krijgen. Vrijwillige bhv'ers werken volgens de Inspectie meestal beter dan werknemers die het moeten; die gedachte zit in de vraag of de bhv'ers vrijwillig zijn geworden.</p>"
+  },
+  {
+   "eyebrow": "Met Quickler",
+   "heading": "Dit sjabloon in uw telefoon",
+   "html": "<p>In Quickler stelt u deze vragen één voor één via WhatsApp. Het antwoord geeft u met een tekst, een spraakbericht of een foto, op de plek zelf, en de Registratie die daaruit komt kunt u downloaden als PDF of Word-bestand. Foto's zoals die in dit sjabloon staan horen bij de vraag waarvoor ze zijn gemaakt. Zo hoeft de rondgang niet bij het bureau te eindigen: de bhv'er die de ronde loopt, stuurt de foto van de blusser meteen mee. Kiest u in de Check dat een Nee een Gebrek is, dan komt er per Gebrek één regel in de Taaklijst van die Registratie.</p>"
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "before": [
+  {
+   "eyebrow": "Het VIB",
+   "heading": "Wat een veiligheidsinformatieblad is en wie het moet leveren",
+   "html": "<p>Een veiligheidsinformatieblad (VIB) is volgens het Arboportaal een gestructureerd document met informatie over de risico's van een gevaarlijke stof of een mengsel en aanbevelingen voor veilig gebruik op het werk. De producent of leverancier van een gevaarlijk product moet het leveren, en het is wettelijk verplicht dat de leverancier het goed invult. Klopt er iets niet of ontbreekt er iets, dan kan dat gevaar opleveren voor uw medewerkers. De Nederlandse Arbeidsinspectie en de Inspectie Leefomgeving en Transport hebben daarom de VIB-check gemaakt, waarmee u kunt nagaan of een VIB voldoet aan de belangrijkste eisen uit de Europese verordeningen REACH en CLP die met gezond en veilig werken te maken hebben.</p><p>Het VIB is niet het enige dat u ziet. Op de verpakking staat een gevaarsymbool, staan H-zinnen voor de gevaren en P-zinnen voor de aanbevolen voorzorgsmaatregelen. Niet elke gevaarlijke stof heeft een etiket: lasrook, dieselmotoremissie, kwartsstof en houtstof ontstaan tijdens het werk en komen niet in een pot of fles bij u binnen. Ook die horen in uw overzicht.</p>"
+  },
+  {
+   "eyebrow": "Van blad naar beoordeling",
+   "heading": "Waarom u het VIB niet klakkeloos overneemt",
+   "html": "<p>Artikel 4.2 van het Arbobesluit vraagt dat u in het kader van de RI&E de aard, de mate en de duur van de blootstelling beoordeelt. Daarbij betrekt u in elk geval de informatie van de leverancier, de omstandigheden tijdens het werk (waaronder de hoeveelheid), voorzienbare gebeurtenissen die de blootstelling flink kunnen verhogen en de effectiviteit van de maatregelen. Zijn er meerdere stoffen, dan baseert u de beoordeling op het risico dat ze samen opleveren. En de beoordeling wordt regelmatig herzien, in elk geval als u met nieuwe werkzaamheden met gevaarlijke stoffen begint.</p><p>De Arbeidsinspectie is er duidelijk over dat het blootstellingsscenario in een VIB niet zonder meer voor uw bedrijf geldt. Het is volgens haar toegesneden op een denkbeeldig bedrijf en houdt er bijvoorbeeld geen rekening mee dat uw medewerkers op één dag aan verschillende stoffen worden blootgesteld. Staat er in het scenario dat persoonlijke beschermingsmiddelen nodig zijn, dan betekent dat niet automatisch dat u de volgorde van maatregelen heeft gevolgd. Krijgt u geen VIB terwijl dat wel hoort, dan bent u zelf verantwoordelijk voor de informatie en vraagt u het VIB alsnog op bij uw leverancier. Ook de nieuwste versie in huis hebben blijft uw taak, zegt de Inspectie.</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Maatregelen en voorlichting",
+   "heading": "De volgorde van maatregelen en wat uw mensen moeten weten",
+   "html": "<p>Blijkt uit de beoordeling dat er gevaar is, dan volgt u de arbeidshygiënische strategie uit artikel 4.4 van het Arbobesluit, in het Arboportaal samengevat als STOP: eerst substitutie (de stof vervangen door een minder gevaarlijke), dan technische maatregelen, dan organisatorische maatregelen en pas daarna persoonlijke beschermingsmiddelen. Wilt u van die volgorde afwijken, dan onderbouwt u dat, schrijft de Arbeidsinspectie.</p><p>Voorlichting en onderricht zijn een eigen plicht. Artikel 4.10d van het Arbobesluit noemt onder meer de gevaren, de aard van de blootstelling, de voorzorgsmaatregelen, de hygiënische maatregelen, het dragen van de juiste beschermingsmiddelen en wat te doen als er iets misgaat. Lid 2 vraagt daarnaast dat u uw medewerkers op de hoogte brengt van de veiligheids- en gezondheidsinformatie van de leverancier, dus van wat er in het VIB staat. Voorlichting en onderricht worden bijgewerkt als de omstandigheden veranderen.</p>"
+  },
+  {
+   "eyebrow": "In de praktijk",
+   "heading": "Een beoordeling per product, vanaf de werkvloer",
+   "html": "<p>Een voorbeeld, als onze lezing en geen officiële regel: een schildersbedrijf met vier mensen dat een nieuwe lak in het assortiment neemt. Wie het blik opent, fotografeert het etiket en de gegevens van het VIB; de eigenaar of werkvoorbereider loopt daarna de vragen van dit sjabloon door en legt vast wat er moet gebeuren voordat de lak op een bouwplaats komt. Zo staat het product met zijn VIB in uw overzicht vóór het wordt gebruikt, niet pas na de eerste klacht.</p><p>Het Arboportaal noemt schoonmaak, bouw, industrie, landbouw, bakkerij en zorg als branches waar gevaarlijke stoffen veel voorkomen, en producten als schoonmaakmiddelen, kitten, verven en smeermiddelen. In al die branches is het hetzelfde probleem: de stof komt de deur in met een blad dat iemand moet lezen, en wat iemand heeft gelezen moet ergens terug te vinden zijn.</p>"
+  },
+  {
+   "eyebrow": "Met Quickler",
+   "heading": "Dit sjabloon in uw telefoon",
+   "html": "<p>In Quickler stelt u deze vragen één voor één via WhatsApp. Het antwoord geeft u met een tekst, een spraakbericht of een foto, op de plek zelf, en de Registratie die daaruit komt kunt u downloaden als PDF of Word-bestand. Foto's zoals die in dit sjabloon staan horen bij de vraag waarvoor ze zijn gemaakt.</p>"
+  }
+ ]
+}

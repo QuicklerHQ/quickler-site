@@ -167,7 +167,13 @@ function build() {
     const panels = [];
     if (clean.rule) panels.push({ kind: "default", eyebrow: L.ruleEyebrow, heading: L.ruleHead,
       html: `<p>${esc(clean.rule.name)}</p>` + (clean.rule.sources.length ? `<ul>${clean.rule.sources.map((u) => `<li><a href="${esc(u)}" rel="noopener">${esc(u)}</a></li>`).join("")}</ul>` : "") });
+    // Optional hand-written local content per language and template (src/_data/templateExtras/LANG/SLUG.json).
+    let extra = null;
+    try { extra = JSON.parse(fs.readFileSync(path.join(__dirname, "templateExtras", spec.language, spec.slug + ".json"), "utf8")); } catch (e) { extra = null; }
+    const extraPanels = (list) => (list || []).map((x) => ({ kind: "default", eyebrow: x.eyebrow, heading: x.heading, html: x.html }));
+    panels.push(...extraPanels(extra && extra.before));
     panels.push(...sectionPanels);
+    panels.push(...extraPanels(extra && extra.after));
     panels.push({ kind: "default", eyebrow: L.copyEyebrow, heading: L.copyHead, html: `<p>${L.copyText(mdUrl, jsonUrl, esc(L.licence))}</p>` });
 
     const title = L.title(spec.name);
@@ -214,11 +220,16 @@ function build() {
     const n = items.length;
     const countries = [...new Set(items.map((i) => i.country))];
     const panels = [];
+    let idxExtra = null;
+    try { idxExtra = JSON.parse(fs.readFileSync(path.join(__dirname, "templateExtras", lang, "_index.json"), "utf8")); } catch (e) { idxExtra = null; }
+    const idxPanels = (list) => (list || []).map((x) => ({ kind: "default", eyebrow: x.eyebrow, heading: x.heading, html: x.html }));
+    panels.push(...idxPanels(idxExtra && idxExtra.before));
     for (const c of countries) {
       const list = items.filter((i) => i.country === c);
       panels.push({ kind: "default", eyebrow: L.tCount(list.length), heading: L.countries[c] || c,
         html: `<ul>${list.map((i) => `<li><a href="${i.url}">${esc(i.name)}</a>: ${esc(L.idxCount(i.nQ))}</li>`).join("")}</ul>` });
     }
+    panels.push(...idxPanels(idxExtra && idxExtra.after));
     const catUrl = L.base + "catalogue.json";
     panels.push({ kind: "default", eyebrow: L.copyEyebrow, heading: L.copyHead, html: `<p>${L.copyAll(catUrl)} ${esc(L.licence)}.</p>` });
     out.files.push({ url: catUrl, content: JSON.stringify({ publisher: "Quickler, https://quickler.co", license: L.licence, language: lang, templates: items.map((i) => ({

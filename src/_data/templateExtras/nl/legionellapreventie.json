@@ -1,0 +1,31 @@
+{
+ "before": [
+  {
+   "eyebrow": "Wie eronder valt",
+   "heading": "Prioritaire locaties en andere werkgevers",
+   "html": "<p>Welke organisaties legionellapreventie moeten doen, staat in artikel 35 van het Drinkwaterbesluit. De Inspectie Leefomgeving en Transport (ILT) noemt in haar informatieblad ziekenhuizen, zorginstellingen, inrichtingen met een logiesfunctie zoals hotels, bed and breakfasts met meer dan vijf personen, (mini)campings, bungalowparken en jachthavens, zwembaden, sauna's en andere locaties met baden, celinrichtingen en asielzoekerscentra, en truckstops, benzinestations en wegrestaurants met douchefaciliteiten. Niet-prioritaire organisaties moeten voldoen aan de zorgplicht en staan niet onder toezicht van de ILT.</p><p>Het RIVM legt uit waarom de lijst zo is opgebouwd: na de uitbraak in 1999 is op basis van jarenlange bronopsporing gekeken welke locaties vaker een bevestigde bron zijn. Sauna's en verblijfsaccommodaties werden relatief vaak genoemd en herhaaldelijk als bron bevestigd; sportlocaties zelden. Dat is geen vrijbrief voor andere werkgevers. De Rijksoverheid schrijft dat u als werkgever, ook buiten die lijst, met een risicoanalyse in beeld brengt waar mogelijke besmettingsbronnen zitten, zoals natte koeltorens, spoelmachines, fonteinen, vernevelingsinstallaties in kassen en autowasstraten, dat u zich daarbij laat adviseren door een gecertificeerde arbodienst of deskundige en dat de Arbeidsinspectie controleert of u de juiste maatregelen neemt.</p>"
+  },
+  {
+   "eyebrow": "Controle",
+   "heading": "Waarop de ILT let, en wat er gebeurt bij een gebrek",
+   "html": "<p>De ILT controleert volgens haar eigen pagina of u een risicoanalyse en een beheersplan heeft, of uw drinkwaterinstallatie voldoet aan de NEN 1006, of u periodiek monsters laat nemen, of u een normoverschrijding boven 1000 kve/l meldt en of u de gebruiker beschermt. Het drinkwaterbedrijf kondigt de controle aan met een brief; alle documenten moeten ter plekke zijn. Bij kleine onrechtmatigheden krijgt u een brief om de gebreken te verhelpen, bij risicovolle gebreken een waarschuwingsbrief en een gebrekenrapport met een datum voor hercontrole. Ernstige tekortkomingen gaan naar de ILT, die een last onder dwangsom kan opleggen en soms proces-verbaal opmaakt.</p><p>Het informatieblad van de ILT noemt als aanleiding voor de regels de uitbraak in Bovenkarspel in 1999, waarbij ruim 200 mensen ziek werden en 32 overleden, en schrijft dat elk jaar honderden mensen legionella oplopen.</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Getallen",
+   "heading": "Monsters, normen en bewaartermijn",
+   "html": "<p>Volgens de ILT en het Ondernemersplein laat u elk half jaar monsters nemen door een geaccrediteerde organisatie of persoon en analyseren door een geaccrediteerd laboratorium. Het aantal meetpunten hangt af van het aantal tappunten: tot 50 tappunten twee meetpunten, 51 tot 100 vier, 101 tot 200 zes, 201 tot 400 acht, 401 tot 800 tien, 801 tot 1.600 twaalf en meer dan 1.600 veertien.</p><p>De uitslag bepaalt wat u doet. Bij 0 tot 100 kve/l hoeft u niets te doen, bij 100 tot 1000 kve/l neemt u de maatregelen uit het beheersplan, en bij meer dan 1000 kve/l meldt u dit zo snel mogelijk bij de ILT (het Ondernemersplein schrijft: binnen 48 uur), neemt u de maatregelen en laat u opnieuw bemonsteren. Wie een overschrijding niet meldt, is volgens de ILT in overtreding. Het logboek met de logbladen en de analyserapporten bewaart u drie jaar. Risicoanalyse en beheersplan laat u maken door een bedrijf met een BRL 6010-certificaat.</p>"
+  },
+  {
+   "eyebrow": "Thermisch beheer",
+   "heading": "Waarom spoelen, temperatuur en stilstand in de vragen staan",
+   "html": "<p>Volgens de ILT is thermisch beheer de gebruikelijke aanpak: koud water blijft koud genoeg (onder 25 °C), warm water blijft warm genoeg (boven 60 °C) en er is voldoende doorstroming. In de risicoanalyse horen onder meer een overzicht van alle tappunten, van leidingdelen die niet minimaal wekelijks worden ververst en van warmwatertappunten waar 60 °C niet wordt gehaald. In haar voorlichtingsfilm laat de ILT zien waarom stilstand telt: een doucheruimte die even niet wordt gebruikt is een risicovolle situatie, want stilstaand water is gunstig voor de bacterie, en na een verbouwing, waarbij leidingen worden verlegd of verlengd, ontstaat een nieuwe situatie met mogelijk nieuwe risico's. Een koudwaterleiding mag niet opwarmen, dus houd afstand tot warme plekken zoals een sauna of verwarming.</p><p>Onze lezing, geen officiële regel: een camping die in de winter dicht is, heeft in het voorjaar een andere startlijst nodig dan in een gewoon drukke week. Eerst spoelen en loggen, dan pas gasten, en een foto van het logblad bij elke spoelronde.</p>"
+  },
+  {
+   "eyebrow": "Met Quickler",
+   "heading": "Dit sjabloon in uw telefoon",
+   "html": "<p>In Quickler stelt u deze vragen één voor één via WhatsApp. Het antwoord geeft u met een tekst, een spraakbericht of een foto, op de plek zelf, en de Registratie die daaruit komt kunt u downloaden als PDF of Word-bestand. Foto's zoals die in dit sjabloon staan horen bij de vraag waarvoor ze zijn gemaakt.</p>"
+  }
+ ]
+}

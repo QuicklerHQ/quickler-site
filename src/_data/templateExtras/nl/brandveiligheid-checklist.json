@@ -1,0 +1,31 @@
+{
+ "before": [
+  {
+   "eyebrow": "Gebruik van het pand",
+   "heading": "Zorgplicht, gebruiksmelding en de drempel in personen",
+   "html": "<p>Wie een bedrijfspand heeft of gebruikt, moet volgens het Ondernemersplein brand voorkomen en beperken: maatregelen als een rookverbod, een brandveilige inrichting, rook- en brandmelders, een vluchtplan met vluchtroutes, blusmiddelen en een goede toegang voor hulpverleners. Artikel 6.4 van het Besluit bouwwerken leefomgeving (Bbl) legt een specifieke zorgplicht op: wie een bouwwerk gebruikt of laat gebruiken, voorkomt brandgevaar, een gevaarlijke situatie bij brand, belemmering van melding, alarmering en bestrijding, en belemmering van vluchtmogelijkheden of redding van personen of dieren. Welke regels voor u gelden, hangt af van de gebruiksfunctie (zorg, kantoor, kinderdagverblijf, horeca, hotel), het aantal personen en de gevaarlijke stoffen waarmee u werkt.</p><p>Een gebruiksmelding brandveilig gebruik is volgens het IPLO verplicht bij een woonfunctie voor kamergewijze verhuur of voor zorg, en bij een niet-woonfunctie alleen als het totale aantal personen groter is dan het aantal uit tabel 6.6 van het Bbl. Bij meerdere gebruiksfuncties telt u de personen bij elkaar op en bepaalt de functie met het laagste aantal de drempel. Het IPLO geeft een voorbeeld: 45 personen in een bijeenkomstfunctie, 5 in een industriefunctie en 2 in een kantoorfunctie is 52 personen, meer dan de 50 van de bijeenkomstfunctie, dus melden. De melding gaat minstens vier weken vóór ingebruikname naar de gemeente, met een plattegrond met de brandveiligheidsvoorzieningen; een onvolledige melding is geen melding.</p>"
+  },
+  {
+   "eyebrow": "Installaties",
+   "heading": "Certificaten en onderhoudstermijnen in het Bbl",
+   "html": "<p>Het IPLO noemt een aantal termijnen voor voorgeschreven installaties. Een brandmeldinstallatie of ontruimingsalarminstallatie die het Bbl voorschrijft, heeft een geldig inspectiecertificaat volgens het CCV-inspectieschema Brandbeveiliging; dat certificaat is drie jaar geldig, bij verplichte doormelding naar de brandweer één jaar. Voorgeschreven draagbare of verrijdbare blustoestellen en brandslanghaspels worden ten minste eens in de twee jaar onderhouden en op goede werking gecontroleerd (artikel 6.35 Bbl). Een droge blusleiding met pomp wordt bij oplevering en daarna eens per vijf jaar getest. Voor blustoestellen die alleen op grond van Arbo-regels zijn aangebracht, geldt dat artikel 6.35 niet.</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Arbo en BHV",
+   "heading": "Wat daar nog bij komt vanuit de Arbowetgeving",
+   "html": "<p>Naast het Bbl gelden voor werkgevers de artikelen 3.6 tot en met 3.9 van het Arbobesluit over vluchtwegen, nooduitgangen, brandmelding, brandbestrijding en noodverlichting, en artikel 15 van de Arbowet over bedrijfshulpverlening. Het Arboportaal schrijft dat een ontruimingsplan verplicht is als er een brandmeldcentrale is. Daarom lopen de vragen over uitgangen, blussers en bhv'ers door in dit sjabloon, en komen sommige terug in het BHV-sjabloon.</p>"
+  },
+  {
+   "eyebrow": "In de praktijk",
+   "heading": "Een vaste ronde voor wat niemand ziet tot er iets gebeurt",
+   "html": "<p>Onze lezing, geen officiële regel: een winkel met een magazijn erachter loopt de vluchtroute het best vast, bijvoorbeeld elke zaterdag bij sluiting, en maakt een foto van wat er in de gang staat. Een verpleeghuis of kinderdagverblijf doet het vaker. Het IPLO noemt als onderdeel van de specifieke zorgplicht onder meer de opslag van brandbare goederen in stookruimten: wat daar in de loop van een jaar bij komt te staan, is een goed onderwerp voor een foto.</p><p>De gemeente kan met een maatwerkvoorschrift extra eisen stellen aan het gebruik van het pand; het sjabloon mag u aanpassen (zie de licentie) om die eisen als eigen vraag toe te voegen. Wijzigingen of een verbouwing geven een nieuwe situatie: een nieuwe melding is dan meestal niet nodig, wel levert u gegevens over de nieuwe situatie aan.</p>"
+  },
+  {
+   "eyebrow": "Met Quickler",
+   "heading": "Dit sjabloon in uw telefoon",
+   "html": "<p>In Quickler stelt u deze vragen één voor één via WhatsApp. Het antwoord geeft u met een tekst, een spraakbericht of een foto, op de plek zelf, en de Registratie die daaruit komt kunt u downloaden als PDF of Word-bestand. Foto's zoals die in dit sjabloon staan horen bij de vraag waarvoor ze zijn gemaakt.</p>"
+  }
+ ]
+}

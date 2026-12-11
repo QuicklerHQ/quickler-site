@@ -1,0 +1,24 @@
+{
+ "nl": [
+  {
+   "type": "prose",
+   "heading": "Hoe u deze gidsen gebruikt",
+   "html": "<p>Dit zijn praktische gidsen voor Nederlandse werkgevers, geschreven voor wie een zaak runt en niet naast de wet woont. Ze beschrijven in gewone woorden wat de regel vraagt, wat dat betekent voor een klein bedrijf en hoe u het in de praktijk bijhoudt. Het zijn geen juridisch advies: de gids vertelt u wat er op de datum bovenaan stond, en u controleert bij de bron of het nog zo is. De meeste gidsen sluiten af met een checklist voor uw ronde en een lijst veelgestelde vragen.</p><p>Heeft u maar één vraag, begin dan bij de situatie hieronder. Wilt u alles op orde hebben, begin dan bij de RI&E: wat daar staat, bepaalt hoeveel bhv'ers u nodig heeft, hoe vaak u keurt en welke stoffen op uw lijst horen.</p>"
+  },
+  {
+   "type": "prose",
+   "heading": "Welke gids bij welke situatie",
+   "html": "<p>Heeft u personeel en weet u niet zeker of uw papieren in orde zijn, dan is de gids over de RI&E het eerste wat u opent. Artikel 5 van de Arbowet vraagt dat de werkgever schriftelijk vastlegt welke risico's de arbeid meebrengt, inclusief een plan van aanpak. Daarna volgt de gids over bedrijfshulpverlening, want de bhv hoort volgens de Arbowet bij het arbobeleid en het aantal bhv'ers volgt uit de RI&E.</p><p>Werkt u met schoonmaakmiddelen, verf, kit of andere producten met een gevarensymbool, dan zijn er twee gidsen: de gids over het veiligheidsinformatieblad (wat het is, hoe u het controleert en gebruikt) en de gids over het register van gevaarlijke stoffen (wat in het overzicht moet en wat de Arbeidsinspectie wil zien). Gebruikt u ladders, steigers, machines of hijsgereedschap, dan is er de gids over de keuring van arbeidsmiddelen. Wie een bedrijfspand heeft, leest de gids over brandveiligheid, en wie een zorginstelling, hotel, camping, sauna of andere prioritaire locatie beheert, ook die over legionellapreventie. In een keuken, bakkerij of kinderopvang met eigen keuken is de gids over HACCP en de hygiënecode de plek om te beginnen.</p><p>Voor de bouw zijn er drie praktische gidsen: het dagrapport van de bouwplaats, de opleverpuntenlijst en de VGM-veiligheidsrondgang. Heeft u bedrijfsauto's of bestelbussen, dan is er een sjabloon voor de dagelijkse of wekelijkse voertuigcontrole. En wilt u een inspectierapport opstellen, dan staat de opbouw van een bruikbaar rapport in de gids over het inspectierapport, dat u ook kunt inspreken via WhatsApp.</p>"
+  },
+  {
+   "type": "prose",
+   "heading": "Waar de gidsen op rusten",
+   "html": "<p>De gidsen verwijzen naar de bron zelf: de Arbeidsomstandighedenwet en het Arbeidsomstandighedenbesluit, het Drinkwaterbesluit en de Regeling legionellapreventie, het Besluit bouwwerken leefomgeving, Verordening (EG) nr. 852/2004 voor voedselhygiëne en de REACH-verordening voor chemische stoffen. Daarnaast gebruiken ze de uitleg van de uitvoerders en toezichthouders zelf: het Arboportaal, het Ondernemersplein, de Nederlandse Arbeidsinspectie, de Inspectie Leefomgeving en Transport (ILT), de Nederlandse Voedsel- en Warenautoriteit (NVWA) en het IPLO.</p><p>Eén voorbeeld van hoe de regels in elkaar grijpen: artikel 4.2 van het Arbobesluit zegt dat de gevaarlijke stoffen worden opgenomen in een overzicht dat bij de RI&E wordt gevoegd, met per stof een verwijzing naar het veiligheidsinformatieblad. Het register, het VIB en de RI&E zijn dus drie kanten van dezelfde plicht. Zo geldt ook voor de keuring van arbeidsmiddelen dat het Arboportaal aanraadt de uitkomsten van de RI&E te betrekken bij de keuringsfrequentie. Daarom raden we aan de gidsen niet los van elkaar te lezen, maar de links naar verwante gidsen te volgen.</p>"
+  },
+  {
+   "type": "prose",
+   "heading": "Van gids naar ronde",
+   "html": "<p>Bij veel gidsen hoort een gratis sjabloon: de vragen van de checklist, met het antwoordtype per vraag, als pagina, Markdown of JSON. Wie liever niet met papier loopt, bouwt er een Check van in Quickler: de vragen komen één voor één via WhatsApp, u antwoordt met een tekst, een spraakbericht of een foto, en de Registratie is daarna te downloaden als PDF of Word-bestand. De gidsen leggen uit wat de regel vraagt; het sjabloon helpt u om het elke keer op dezelfde manier te doen.</p>"
+  }
+ ]
+}
