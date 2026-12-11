@@ -6,7 +6,7 @@ Démarrer avec Quickler est simple.
 
 2
 00:00:02.700 --> 00:00:04.660
-D'abord, il faut créer un Contrôle.
+D'abord, il faut créer un Check.
 
 3
 00:00:04.660 --> 00:00:10.640
@@ -30,7 +30,7 @@ le numéro de téléphone de chaque personne.
 7
 00:00:22.560 --> 00:00:26.500
 Vous choisissez aussi qui
-fait quel Contrôle et quand.
+fait quel Check et quand.
 
 8
 00:00:27.100 --> 00:00:30.760

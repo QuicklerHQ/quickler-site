@@ -198,7 +198,7 @@ et cela vous mènera à l'écran d'accueil.
 
 43
 00:02:48.180 --> 00:02:53.410
-Il n'y a pas encore de Contrôles :
+Il n'y a pas encore de Checks :
 nous devons appuyer sur "Add".
 
 44
@@ -265,7 +265,7 @@ un peu à sa façon.
 57
 00:03:43.620 --> 00:03:47.650
 Avec Quickler, vous pouvez créer votre
-propre Contrôle, avec vos questions,
+propre Check, avec vos questions,
 
 58
 00:03:47.740 --> 00:03:52.230
@@ -303,7 +303,7 @@ nous arrivons sur cette page,
 65
 00:04:11.140 --> 00:04:14.070
 où nous pouvons choisir
-un nom pour notre Contrôle.
+un nom pour notre Check.
 
 66
 00:04:14.460 --> 00:04:19.620
@@ -547,7 +547,7 @@ voir chaque mot et sa signification.
 117
 00:07:27.880 --> 00:07:32.650
 Vous changez la phrase d'un mot ici, et elle
-change sur chaque rapport de ce Contrôle.
+change sur chaque rapport de ce Check.
 
 118
 00:07:33.000 --> 00:07:37.260
@@ -722,7 +722,7 @@ que vous voulez mentionner.
 
 154
 00:10:10.520 --> 00:10:14.690
-Ouvrez un Contrôle, appuyez sur Modifier,
+Ouvrez un Check, appuyez sur Modifier,
 et vous arrivez sur sa Vue d'ensemble.
 
 155
@@ -733,7 +733,7 @@ et changez sans toucher à l'original.
 156
 00:10:19.400 --> 00:10:24.890
 Modifier les questions indique À configurer
-tant que le Contrôle est sans questions.
+tant que le Check est sans questions.
 
 157
 00:10:25.720 --> 00:10:30.440
@@ -761,12 +761,12 @@ montre où chaque réponse atterrit.
 162
 00:10:44.540 --> 00:10:50.390
 Sous Qui et quand, Accès téléphone fixe
-les heures où ce Contrôle peut être fait.
+les heures où ce Check peut être fait.
 
 163
 00:10:50.880 --> 00:10:53.470
 Contacts définit à qui
-s'adresse ce Contrôle.
+s'adresse ce Check.
 
 164
 00:10:53.820 --> 00:10:59.750
@@ -795,11 +795,11 @@ quand Prévenir les responsables est activé.
 169
 00:11:16.960 --> 00:11:19.890
 Plusieurs personnes peuvent faire
-le même Contrôle en même temps.
+le même Check en même temps.
 
 170
 00:11:20.240 --> 00:11:23.030
-Envoyer maintenant envoie le Contrôle
+Envoyer maintenant envoie le Check
 à une personne tout de suite.
 
 171
@@ -809,7 +809,7 @@ est envoyée aux responsables immédiatement.
 
 172
 00:11:28.160 --> 00:11:31.410
-Pour ranger vos Contrôles sur la page
+Pour ranger vos Checks sur la page
 d'accueil, utilisez un dossier.
 
 173
@@ -819,7 +819,7 @@ lui donner un nom et l'enregistrer.
 
 174
 00:11:35.680 --> 00:11:40.810
-Vous pouvez faire glisser un Contrôle
+Vous pouvez faire glisser un Check
 dans un dossier, et l'en ressortir.
 
 175
@@ -829,7 +829,7 @@ un dossier ou le supprimer.
 
 176
 00:11:43.680 --> 00:11:46.310
-Contrôles et rapports
+Checks et rapports
 restent toujours intacts.
 
 177
@@ -897,7 +897,7 @@ logos, pieds de page.
 190
 00:12:38.000 --> 00:12:41.590
 Vous pouvez même utiliser un autre
-logo pour un seul Contrôle, si besoin.
+logo pour un seul Check, si besoin.
 
 191
 00:12:42.060 --> 00:12:44.250
@@ -916,17 +916,17 @@ et aucun mot de passe à retenir.
 
 194
 00:12:50.040 --> 00:12:53.910
-Au moment d'un Contrôle, il lui
+Au moment d'un Check, il lui
 suffit de le demander à Quickler.
 
 195
 00:12:54.420 --> 00:12:56.510
-Beaucoup de Contrôles sont routiniers.
+Beaucoup de Checks sont routiniers.
 
 196
 00:12:56.840 --> 00:13:01.160
 Dites à Quickler quels jours et heures,
-et il enverra le Contrôle à votre équipe
+et il enverra le Check à votre équipe
 
 197
 00:13:01.160 --> 00:13:02.290
@@ -1246,7 +1246,7 @@ Elle sera reconnue comme une signature.
 266
 00:17:04.120 --> 00:17:06.180
 Et vous poursuivez votre
-Contrôle normalement,
+Check normalement,
 
 267
 00:17:06.180 --> 00:17:10.170
@@ -1521,7 +1521,7 @@ un seul rapport qui les réunit.
 
 324
 00:20:32.480 --> 00:20:35.750
-Sur la page Rapports du Contrôle,
+Sur la page Rapports du Check,
 appuyez sur Combiner.
 
 325
@@ -1595,7 +1595,7 @@ Quickler gère tout.
 
 340
 00:21:19.980 --> 00:21:24.040
-Chaque Contrôle a une page Rapports,
+Chaque Check a une page Rapports,
 avec tout ce qu'il a collecté.
 
 341
@@ -1836,7 +1836,7 @@ chaque défaut dans la liste À faire.
 
 390
 00:24:32.640 --> 00:24:35.680
-Planifiez les contrôles aux jours voulus,
+Planifiez les Checks aux jours voulus,
 
 391
 00:24:35.680 --> 00:24:37.640
@@ -1931,7 +1931,7 @@ donc jamais par accident.
 
 412
 00:25:33.700 --> 00:25:36.460
-Si vous résiliez, vos Contrôles continuent
+Si vous résiliez, vos Checks continuent
 
 413
 00:25:36.460 --> 00:25:38.270
@@ -1983,7 +1983,7 @@ devient administrateur : choisissez bien.
 423
 00:26:10.800 --> 00:26:15.010
 Avec un numéro de téléphone, elle peut faire
-des Contrôles sur WhatsApp et Telegram.
+des Checks sur WhatsApp et Telegram.
 
 424
 00:26:15.600 --> 00:26:18.990
@@ -1993,7 +1993,7 @@ jamais besoin de se connecter.
 425
 00:26:19.300 --> 00:26:23.450
 Avec un e-mail seul, elle ne fait
-jamais de Contrôle sur son téléphone.
+jamais de Check sur son téléphone.
 
 426
 00:26:23.800 --> 00:26:26.130
