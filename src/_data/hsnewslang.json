@@ -1,262 +1,59 @@
 {
-  "de": {
-    "kind": "Arbeitsschutz-Nachrichten",
-    "crumb": "Nachrichten",
-    "ogLocale": "de_DE",
-    "dateFmt": "{d}. {m} {y}",
-    "months": [
-      "Januar",
-      "Februar",
-      "März",
-      "April",
-      "Mai",
-      "Juni",
-      "Juli",
-      "August",
-      "September",
-      "Oktober",
-      "November",
-      "Dezember"
-    ],
-    "h1": "Arbeitsschutz-Nachrichten aus aller Welt.",
-    "intro": "Jeden Tag eine Meldung aus dem Arbeitsschutz irgendwo auf der Welt, erklärt nach deutschem Recht: was geschehen ist, was Arbeitsschutzgesetz, Gefahrstoffverordnung und DGUV dazu sagen und was Sie diese Woche im Betrieb prüfen können. Allgemeine Information, keine Rechtsberatung.",
-    "seoTitle": "Arbeitsschutz-Nachrichten nach deutschem Recht | Quickler",
-    "seoDesc": "Eine Arbeitsschutz-Meldung pro Tag aus aller Welt, erklärt nach deutschem Recht, mit Prüfpunkten für diese Woche.",
-    "back": "Mehr in den <a href=\"/de/news/health-and-safety/\">Arbeitsschutz-Nachrichten</a>.",
-    "extras": [
-      {
-        "heading": "So lesen wir einen Fall aus dem Ausland",
-        "paras": [
-          "Jeder Artikel dieser Rubrik geht von einer amtlichen Meldung der britischen Arbeitsschutzbehörde HSE aus, veröffentlicht am Tag der Verurteilung oder einige Tage danach. Wir geben die Tatsachen so wieder, wie die Meldung sie nennt, mit dem Namen des Unternehmens und der Höhe der Geldstrafe, und stellen dann die Frage, die sich ein deutscher Arbeitgeber stellen sollte: Was sagen das Arbeitsschutzgesetz und die dazugehörigen Verordnungen zu genau diesem Punkt, und was können Sie diese Woche im Betrieb nachsehen?",
-          "Die zitierten deutschen Vorschriften stammen von gesetze-im-internet.de, die Angaben zur gesetzlichen Unfallversicherung von der Seite der DGUV zur Prävention, beides gelesen am 11. Dezember 2026. Wo wir etwas folgern, das im Text so nicht steht, schreiben wir es aus: „Unsere Auslegung, keine amtliche Regel“. Was wir nicht gelesen haben, steht am Ende jedes Artikels. Nichts davon ist Rechtsberatung. Was für Ihren Betrieb gilt, hängt von Ihrer Tätigkeit, der Zahl Ihrer Beschäftigten und der geltenden Fassung der Texte ab."
-        ]
-      },
-      {
-        "heading": "Drei Fälle, drei Fragen, die jeder Arbeitgeber kennt",
-        "paras": [
-          "Die drei Fälle vom Dezember 2026 gleichen sich nicht, und doch stellen sie verwandte Fragen. Im ersten wird eine Schmiede aus Sheffield zu 220.000 Pfund verurteilt: Ein Dorn von etwa 680 kg löste sich von einem Hubmagneten, dessen Grenze bei 500 kg lag. Die deutsche Frage: Trägt das Hebezeug einen deutlich sichtbaren Hinweis auf die zulässige Tragfähigkeit (Anhang 1 Nummer 2.2 BetrSichV), stehen Informationen über Eigenschaften und zulässige Einsatzgebiete des Lastaufnahmemittels zur Verfügung (Nummer 2.5 Buchstabe d), und kennt die Person, die hebt, das Gewicht? Im zweiten wird das Stahlwerk Port Talbot zu 750.000 Pfund verurteilt: Ein Entlastungsventil in einer Notfallanweisung blies Hochofengas dorthin, wo Menschen arbeiteten. Die deutsche Frage: Wurden die Notfallmaßnahmen festgelegt, ist der Gefahrenbereich bestimmt, und gibt es Warnsysteme (§ 13 GefStoffV)? Unsere Einschätzung: Dazu gehört auch die Frage, wohin ein Ventil im Störfall bläst. Im dritten wird ein Solarunternehmen zu 134.000 Pfund verurteilt: Ein Monteur stürzte durch ein nicht durchtrittsicheres Dachlicht aus Faserzement. Die deutsche Frage: Wurde vorher geklärt, welche Dachflächen nicht durchtrittsicher sind, und steht für das Betreten die Ausrüstung bereit, die ein sicheres Arbeiten ermöglicht (Anhang Nummer 1.5 Absatz 4 ArbStättV)?",
-          "Die drei Geldstrafen zusammen ergeben 1.104.000 Pfund, die Verfahrenskosten 133.627 Pfund. Nicht die Höhe verbindet die Fälle. Unsere Auslegung, keine amtliche Regel: In jedem beschreibt die HSE ein Risiko, das sich vorher erkennen ließ und nicht erkannt wurde oder zu spät. In zweien geht die HSE außerdem in der Zeit zurück: ein ähnlicher Unfall 2020 in derselben Werkstatt bei der Schmiede, ein Ventil, das um 2008 ohne Bewertung in die Notfallanweisung kam, beim Stahlwerk."
-        ]
-      },
-      {
-        "heading": "Was in jedem Artikel steht",
-        "paras": [
-          "Jeder Artikel folgt demselben Aufbau, damit Sie ihn schnell lesen können. Zuerst steht, was geschehen ist, nach der HSE-Meldung. Dann folgt, wie das deutsche Recht auf so einen Fall blickt, mit den Paragrafen, die wir gelesen haben. Danach kommt ein erfundenes Beispiel, das einen Betrieb zeigt, der die Frage schon beantwortet hat, ohne dass dabei etwas Echtes beschrieben wird. Es folgen die Punkte, die Sie diese Woche prüfen können, und am Ende, was wir nicht gelesen haben und wo Sie weiterlesen können.",
-          "Unsere Einschätzung: Fälle aus dem Ausland sind nützlich, weil sich Unfallursachen über Grenzen hinweg ähneln. Ein nicht gekennzeichnetes Lastaufnahmemittel, eine Notfallanweisung, die niemand neu bewertet hat, ein Dach, das niemand vor dem Aufstieg angesehen hat: Das sind keine britischen Probleme. Die Meldungen der HSE sind aber in englischer Sprache, deshalb verlinkt jeder Artikel auf die Originalmeldung und fasst sie auf Deutsch zusammen."
-        ]
-      },
-      {
-        "heading": "Wer in Deutschland hinschaut",
-        "paras": [
-          "Die Überwachung des Arbeitsschutzes nach dem Arbeitsschutzgesetz ist staatliche Aufgabe; die zuständigen Behörden haben die Einhaltung zu überwachen und die Arbeitgeber bei der Erfüllung ihrer Pflichten zu beraten (§ 21 Absatz 1 ArbSchG). Ab dem Kalenderjahr 2026 haben die zuständigen Landesbehörden außerdem sicherzustellen, dass im Laufe eines Kalenderjahres mindestens 5 Prozent der im Land vorhandenen Betriebe besichtigt werden (§ 21 Absatz 1a ArbSchG). Daneben haben die Unfallversicherungsträger die Durchführung der Maßnahmen zur Verhütung von Arbeitsunfällen zu überwachen und die Unternehmer und die Versicherten zu beraten (§ 17 Absatz 1 SGB VII). Laut der DGUV nehmen die Berufsgenossenschaften und Unfallkassen diesen gesetzlichen Präventionsauftrag wahr, ihr erklärtes Ziel ist die Vision Zero.",
-          "Zum Vergleich der Zahlen: Nach § 25 ArbSchG kann eine Geldbuße bis zu 5.000 Euro verhängt werden, wenn jemand vorsätzlich oder fahrlässig einer Rechtsverordnung nach § 18 Absatz 1 oder § 19 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder als Beschäftigter einer vollziehbaren Anordnung nach § 22 Absatz 3 zuwiderhandelt, und bis zu 30.000 Euro, wenn Arbeitgeber oder verantwortliche Personen einer solchen vollziehbaren Anordnung zuwiderhandeln (§ 25 Absatz 1 und 2 ArbSchG). Die Bußgeldvorschriften der einzelnen Verordnungen und weitere Straf- und Bußgeldvorschriften haben wir nicht ausgewertet. Vergleichen Sie diese Zahlen darum nicht mit den Pfundbeträgen der britischen Fälle."
-        ]
-      },
-      {
-        "heading": "So nutzen Sie die Prüfpunkte",
-        "paras": [
-          "Jeder Artikel endet mit Fragen für diese Woche. Unser Vorschlag: Nehmen Sie sich pro Woche einen Punkt vor, nicht alle auf einmal, und halten Sie fest, was Sie gesehen haben, mit Datum, Ort und einem Foto. Eine Antwort wie „Hebezettel vorhanden, zuletzt vor drei Wochen benutzt“ ist mehr wert als ein Haken. Wenn Sie keine Antwort finden, ist das ein Ergebnis: Dann haben Sie eine Frage für Ihre Gefährdungsbeurteilung.",
-          "Die Artikel ersetzen weder Ihre Gefährdungsbeurteilung noch die Beratung durch Ihre Fachkraft für Arbeitssicherheit. Nach dem Arbeitsschutzgesetz ermittelt der Arbeitgeber durch eine Beurteilung der mit der Arbeit verbundenen Gefährdung, welche Maßnahmen des Arbeitsschutzes erforderlich sind (§ 5 Absatz 1 ArbSchG), und er hat die Maßnahmen auf ihre Wirksamkeit zu überprüfen und erforderlichenfalls sich ändernden Gegebenheiten anzupassen (§ 3 Absatz 1 ArbSchG). Unsere Auslegung, keine amtliche Regel: Eine Meldung, die Ihnen eine neue Frage zeigt, ist ein Anlass, die Beurteilung dort zu prüfen, wo diese Frage Ihren Betrieb berührt."
-        ]
-      }
-    ]
-  },
-  "it": {
-    "kind": "Notizie sulla sicurezza sul lavoro",
-    "crumb": "Notizie",
-    "ogLocale": "it_IT",
-    "dateFmt": "{d} {m} {y}",
-    "months": [
-      "gennaio",
-      "febbraio",
-      "marzo",
-      "aprile",
-      "maggio",
-      "giugno",
-      "luglio",
-      "agosto",
-      "settembre",
-      "ottobre",
-      "novembre",
-      "dicembre"
-    ],
-    "h1": "Notizie sulla sicurezza sul lavoro dal mondo.",
-    "intro": "Ogni giorno una notizia di sicurezza sul lavoro da qualche parte nel mondo, letta alla luce della normativa italiana: che cosa è successo, che cosa dice il D.Lgs. 81/2008 e che cosa potete verificare questa settimana in azienda. Informazione generale, non consulenza legale.",
-    "seoTitle": "Notizie sulla sicurezza sul lavoro secondo la legge italiana | Quickler",
-    "seoDesc": "Una notizia al giorno sulla sicurezza sul lavoro dal mondo, spiegata con il D.Lgs. 81/2008 e con le verifiche da fare questa settimana.",
-    "back": "Altre notizie nella <a href=\"/it/news/health-and-safety/\">sezione sicurezza sul lavoro</a>."
-  },
-  "pt": {
-    "kind": "Notícias de segurança e saúde no trabalho",
-    "crumb": "Notícias",
-    "ogLocale": "pt_PT",
-    "dateFmt": "{d} de {m} de {y}",
-    "months": [
-      "janeiro",
-      "fevereiro",
-      "março",
-      "abril",
-      "maio",
-      "junho",
-      "julho",
-      "agosto",
-      "setembro",
-      "outubro",
-      "novembro",
-      "dezembro"
-    ],
-    "h1": "Notícias de segurança e saúde no trabalho pelo mundo.",
-    "intro": "Todos os dias uma notícia de segurança e saúde no trabalho de qualquer parte do mundo, explicada pela lei portuguesa: o que aconteceu, o que dizem a Lei n.º 102/2009 e o Código do Trabalho e o que pode verificar esta semana na empresa. Informação geral, não é aconselhamento jurídico.",
-    "seoTitle": "Notícias de segurança no trabalho pela lei portuguesa | Quickler",
-    "seoDesc": "Uma notícia por dia de segurança e saúde no trabalho, vista pela lei portuguesa, com o que verificar esta semana.",
-    "back": "Mais em <a href=\"/pt/news/health-and-safety/\">notícias de segurança e saúde no trabalho</a>.",
-    "extras": [
-      {
-        "heading": "Como lemos um caso estrangeiro",
-        "paras": [
-          "Cada notícia desta secção parte de um comunicado oficial da autoridade britânica de segurança no trabalho, a HSE, publicado no dia da condenação ou pouco depois. Contamos os factos como o comunicado os dá, com o nome da empresa e o valor da multa, e depois fazemos a pergunta que um empregador português deveria fazer: o que dizem a lei portuguesa e os decretos-leis aplicáveis sobre este ponto, e o que pode verificar na sua empresa esta semana?",
-          "Os artigos que citamos vêm dos textos publicados no Diário da República, lidos a 11 de dezembro de 2026. Quando tiramos uma conclusão que não está escrita em nenhum texto, dizemo-lo por extenso: «a nossa leitura, não é uma regra oficial». O que não lemos fica dito no fim de cada artigo. Nada disto é aconselhamento jurídico: o que se aplica à sua empresa depende da atividade, da dimensão e da versão em vigor dos textos."
-        ]
-      },
-      {
-        "heading": "Três casos, três perguntas que qualquer empregador faz",
-        "paras": [
-          "Os três casos publicados em dezembro de 2026 não se parecem, mas põem perguntas vizinhas. No primeiro, uma empresa de forjamento de Sheffield é multada em 220 000 libras: uma ferramenta de cerca de 680 kg soltou-se de um íman de elevação que aguentava, no máximo, 500 kg. A pergunta portuguesa: antes de elevar, sabia-se o peso da peça e o que o acessório suportava (Decreto-Lei n.º 50/2005, artigos 28.º e 35.º)? No segundo, a siderurgia de Port Talbot é multada em 750 000 libras: uma válvula que passou a fazer parte do procedimento de emergência libertou gás de alto-forno onde havia gente a trabalhar. A pergunta: a mudança do procedimento foi avaliada (Lei n.º 102/2009, artigo 15.º, e Decreto-Lei n.º 24/2012, artigos 7.º e 12.º)? No terceiro, uma empresa de painéis solares é multada em 134 000 libras: um trabalhador caiu através de uma claraboia frágil. A pergunta: sabia-se, antes de subir, onde estavam as superfícies frágeis (Decreto-Lei n.º 50/2005, artigos 36.º e 37.º)?",
-          "As três multas somam 1 104 000 libras e as custas do processo 133 627 libras. Não é o valor que aproxima os casos. A nossa leitura, não é uma regra oficial: em cada um, a HSE descreve um risco que podia ser visto com antecedência e não foi, ou foi tarde de mais. Em dois deles a HSE volta atrás no tempo: um incidente parecido em 2020 na mesma oficina, no caso da forja, e uma válvula acrescentada ao procedimento de emergência por volta de 2008 sem avaliação, no caso da siderurgia."
-        ]
-      },
-      {
-        "heading": "O que a lei portuguesa diz sobre infrações",
-        "paras": [
-          "Os textos que lemos classificam as infrações. O artigo 15.º, n.º 14, da Lei n.º 102/2009 diz que a violação das obrigações gerais do empregador, dos n.os 1 a 12, é contraordenação muito grave. O artigo 7.º do Decreto-Lei n.º 24/2012 classifica como muito grave a violação do dever de avaliar os riscos dos agentes químicos perigosos (n.º 2) e como grave a violação do dever de registar a avaliação, de a justificar e de a atualizar (n.os 3 a 6). O artigo 12.º do mesmo diploma classifica como muito grave a falta de plano de ação para acidentes com agentes químicos e como grave a falta de exercícios periódicos.",
-          "Não indicamos valores de coimas nesta página, nem dizemos que sanção cada um dos três casos teria tido em Portugal: não lemos o regime de coimas do Código do Trabalho para este fim, e uma multa em libras de um tribunal britânico e uma coima portuguesa não se comparam linha a linha. A nossa leitura, não é uma regra oficial: o que se compara é a pergunta que um inspetor faz primeiro, que é o que avaliou, quando, e o que fez a seguir."
-        ]
-      },
-      {
-        "heading": "Como usar esta página todas as semanas",
-        "paras": [
-          "A nossa leitura, não é uma regra oficial: escolha um artigo por semana e um único ponto a verificar. Leia a lista «O que verificar esta semana», fique com a ou as duas perguntas que dizem respeito à sua atividade e faça a ronda correspondente antes do fim da semana. Uma ronda de um quarto de hora que acontece todas as semanas vale mais do que uma auditoria anual que se vai adiando. Anote o que encontrou, a data e o que corrigiu: é também matéria para o dever de consultar por escrito, pelo menos uma vez por ano, os representantes dos trabalhadores ou os próprios trabalhadores sobre a avaliação dos riscos e as medidas de prevenção (Lei n.º 102/2009, artigo 18.º, n.º 1), com registo em livro próprio, nomeadamente em suporte informático (n.º 6).",
-          "Se registar as suas rondas com o Quickler, a pessoa no local regista a verificação por mensagem de voz ou foto no WhatsApp, e você recebe um Registo para descarregar."
-        ]
-      },
-      {
-        "heading": "O que não lemos",
-        "paras": [
-          "Não lemos as decisões dos tribunais, só os comunicados da HSE, e não dizemos nada do direito britânico para além do que eles dizem. A ACT, a autoridade que fiscaliza as condições de trabalho em Portugal, não pôde ser consultada a partir dos nossos sistemas, pelo que nada dizemos da sua prática. Uma notícia por dia é o nosso ritmo, não uma promessa de cobrir todos os acidentes: um caso que não está nesta lista não é um caso sem interesse."
-        ]
-      }
-    ]
-  },
-  "nl": {
-    "kind": "Arbo-nieuws",
-    "crumb": "Nieuws",
-    "ogLocale": "nl_NL",
-    "dateFmt": "{d} {m} {y}",
-    "months": [
-      "januari",
-      "februari",
-      "maart",
-      "april",
-      "mei",
-      "juni",
-      "juli",
-      "augustus",
-      "september",
-      "oktober",
-      "november",
-      "december"
-    ],
-    "h1": "Arbo-nieuws uit de hele wereld.",
-    "intro": "Elke dag één bericht over veiligheid en gezondheid op het werk, ergens ter wereld, uitgelegd vanuit de Nederlandse wet: wat er gebeurde, wat de Arbowet en het Arbobesluit zeggen en wat u deze week kunt controleren. Algemene informatie, geen juridisch advies.",
-    "seoTitle": "Arbo-nieuws volgens de Nederlandse wet | Quickler",
-    "seoDesc": "Elke dag een arbobericht uit de hele wereld, uitgelegd met de Arbowet en met punten om deze week te controleren.",
-    "back": "Meer in het <a href=\"/nl/news/health-and-safety/\">arbo-nieuws</a>."
-  },
-  "es": {
-    "kind": "Noticias de prevención de riesgos laborales",
-    "crumb": "Noticias",
-    "ogLocale": "es_ES",
-    "dateFmt": "{d} de {m} de {y}",
-    "months": [
-      "enero",
-      "febrero",
-      "marzo",
-      "abril",
-      "mayo",
-      "junio",
-      "julio",
-      "agosto",
-      "septiembre",
-      "octubre",
-      "noviembre",
-      "diciembre"
-    ],
-    "h1": "Noticias de prevención de riesgos laborales del mundo.",
-    "intro": "Cada día una noticia de seguridad y salud en el trabajo de cualquier lugar del mundo, explicada con la ley española: qué ocurrió, qué dice la Ley 31/1995 de Prevención de Riesgos Laborales y qué puede comprobar esta semana en su empresa. Información general, no asesoramiento jurídico.",
-    "seoTitle": "Noticias de prevención de riesgos laborales según la ley española | Quickler",
-    "seoDesc": "Una noticia al día de seguridad y salud en el trabajo, explicada con la ley española y con puntos para comprobar esta semana.",
-    "back": "Más en <a href=\"/es/news/health-and-safety/\">noticias de prevención de riesgos laborales</a>."
-  },
-  "fr": {
-    "kind": "Actualités santé et sécurité au travail",
-    "crumb": "Actualités",
-    "ogLocale": "fr_FR",
-    "dateFmt": "{d} {m} {y}",
-    "months": [
-      "janvier",
-      "février",
-      "mars",
-      "avril",
-      "mai",
-      "juin",
-      "juillet",
-      "août",
-      "septembre",
-      "octobre",
-      "novembre",
-      "décembre"
-    ],
-    "h1": "L'actualité de la santé et de la sécurité au travail dans le monde.",
-    "intro": "Chaque jour, une information de santé et sécurité au travail venue d'ailleurs, lue à travers le droit français : ce qui s'est passé, ce que disent le Code du travail et le document unique, et ce que vous pouvez vérifier cette semaine. Information générale, pas un avis juridique.",
-    "seoTitle": "Actualité santé et sécurité au travail selon le droit français | Quickler",
-    "seoDesc": "Une information par jour sur la santé et la sécurité au travail dans le monde, lue à travers le Code du travail, avec des points à vérifier cette semaine.",
-    "back": "Plus d'informations dans l'<a href=\"/fr/news/health-and-safety/\">actualité santé et sécurité</a>.",
-    "extras": [
-      {
-        "heading": "Comment nous lisons une affaire étrangère",
-        "paras": [
-          "Chaque article de cette rubrique part d'un communiqué officiel de l'autorité britannique de sécurité au travail, la HSE, publié le jour de la condamnation ou peu après. Nous reprenons les faits tels que le communiqué les donne, avec le nom de l'entreprise et le montant de l'amende, puis nous posons la question qu'un employeur français devrait se poser : que dit le Code du travail sur ce point précis, et que pourriez-vous vérifier chez vous cette semaine ?",
-          "Les articles du Code du travail cités viennent du Code du travail numérique (code.travail.gouv.fr), consultés le 11 décembre 2026 ; les pages de l'INRS qui les complètent sont citées par leur sujet. Quand nous tirons une conclusion qui ne figure pas dans un texte, nous l'écrivons en toutes lettres : « Notre lecture, pas une règle officielle ». Ce que nous n'avons pas lu est dit à la fin de chaque article. Rien de tout cela n'est un conseil juridique : ce qui s'applique à votre entreprise dépend de votre activité, de votre effectif et de la version en vigueur des textes."
-        ]
-      },
-      {
-        "heading": "Trois affaires, trois questions que se pose tout employeur",
-        "paras": [
-          "Les trois affaires publiées en décembre 2026 ne se ressemblent pas, et pourtant elles posent des questions voisines. Dans la première, une entreprise de forge de Sheffield est condamnée à 220 000 livres d'amende : un mandrin d'environ 680 kg s'est détaché d'un aimant de levage dont la limite était de 500 kg. La question française : connaît-on le poids de la pièce et la limite de l'accessoire avant de lever (article R4323-33) ? Dans la deuxième, l'aciérie de Port Talbot est condamnée à 750 000 livres : une vanne intégrée à une procédure d'urgence a libéré du gaz de haut fourneau là où des gens travaillaient. La question : la modification d'une procédure a-t-elle été évaluée (articles R4412-5 et R4121-2) ? Dans la troisième, une entreprise d'installation de panneaux solaires est condamnée à 134 000 livres : un ouvrier est passé à travers un lanterneau fragile. La question : a-t-on repéré les matériaux fragiles avant de monter (articles R4224-8 et R4534-88) ?",
-          "Les trois amendes réunies font 1 104 000 livres, et les frais de poursuite 133 627 livres. Ce n'est pas le montant qui rapproche ces affaires. Notre lecture, pas une règle officielle : dans chacune, la HSE décrit un risque qui pouvait être vu à l'avance et qui ne l'a pas été, ou qui l'a été trop tard. Dans deux d'entre elles, la HSE remonte aussi dans le temps : un incident semblable en 2020 dans le même atelier pour la forge, une vanne ajoutée à la procédure d'urgence vers 2008 sans évaluation pour l'aciérie."
-        ]
-      },
-      {
-        "heading": "Ce que le Code du travail dit des sanctions",
-        "paras": [
-          "Selon l'article L4741-1 du Code du travail, l'employeur ou son délégataire qui méconnaît par sa faute personnelle les dispositions que l'article énumère, et celles des décrets en Conseil d'État pris pour leur application, est puni d'une amende de 10 000 euros. La récidive est punie d'un an d'emprisonnement et de 30 000 euros d'amende. L'amende est appliquée autant de fois qu'il y a de travailleurs de l'entreprise concernés, indépendamment du nombre d'infractions relevées dans le procès-verbal. Nous n'avons pas rapproché la liste de dispositions de l'article des trois affaires : nous ne disons donc pas quelle sanction chacune aurait entraînée en France.",
-          "L'INRS donne un autre repère à propos du document unique : l'absence de formalisation des résultats de l'évaluation des risques dans ce document est passible, écrit-il, d'une amende de 1 500 euros, doublée en cas de récidive. Selon l'article R4121-4, le document unique et ses versions antérieures sont tenus pendant 40 ans à la disposition notamment des travailleurs et anciens travailleurs, des membres de la délégation du personnel du comité social et économique, du service de prévention et de santé au travail et des agents de l'inspection du travail.",
-          "Une amende britannique en livres et une amende française en euros ne se comparent pas ligne à ligne, et la manière de juger n'est pas la même : nous ne l'essayons pas. Notre lecture, pas une règle officielle : ce qui se compare, c'est la question qu'un contrôleur pose en premier, à savoir ce que vous avez évalué, quand, et ce que vous avez fait ensuite."
-        ]
-      },
-      {
-        "heading": "Comment utiliser cette page chaque semaine",
-        "paras": [
-          "Notre lecture, pas une règle officielle : choisissez un article par semaine et un seul point à vérifier. Lisez la liste « Ce que vous pouvez vérifier cette semaine », gardez les une ou deux questions qui concernent votre activité et faites la visite correspondante avant la fin de la semaine. Une visite d'un quart d'heure qui a lieu chaque semaine vaut mieux qu'un audit annuel dont on repousse la date. Notez ce que vous avez trouvé, la date et ce que vous avez corrigé : c'est aussi la matière de la mise à jour du document unique que l'article R4121-2 prévoit lorsqu'une information supplémentaire intéressant l'évaluation d'un risque est portée à la connaissance de l'employeur.",
-          "Si vous enregistrez vos visites avec Quickler, la personne sur place consigne le contrôle par message vocal ou photo sur WhatsApp, et vous recevez un Rapport à télécharger."
-        ]
-      },
-      {
-        "heading": "Ce que nous ne lisons pas",
-        "paras": [
-          "Nous ne lisons pas les décisions de justice elles-mêmes, seulement le communiqué de la HSE, et nous ne disons rien du droit britannique au-delà de ce que ce communiqué en dit. Légifrance refuse la lecture automatique par nos outils et nous n'avons pas contourné ce refus : certains arrêtés cités par les articles du Code du travail restent donc non lus, et chaque article le dit quand c'est le cas. Une information par jour est notre rythme, pas une promesse de couvrir tous les accidents : une affaire absente de cette liste n'est pas une affaire sans intérêt."
-        ]
-      }
-    ]
-  }
+ "de": {
+  "kind": "Arbeitsschutz-Nachrichten", "crumb": "Nachrichten", "ogLocale": "de_DE", "dateFmt": "{d}. {m} {y}",
+  "months": ["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],
+  "h1": "Arbeitsschutz-Nachrichten aus aller Welt.",
+  "intro": "Jeden Tag eine Meldung aus dem Arbeitsschutz irgendwo auf der Welt, erklärt nach deutschem Recht: was geschehen ist, was Arbeitsschutzgesetz, Gefahrstoffverordnung und DGUV dazu sagen und was Sie diese Woche im Betrieb prüfen können. Allgemeine Information, keine Rechtsberatung.",
+  "seoTitle": "Arbeitsschutz-Nachrichten nach deutschem Recht | Quickler",
+  "seoDesc": "Eine Arbeitsschutz-Meldung pro Tag aus aller Welt, erklärt nach deutschem Recht, mit Prüfpunkten für diese Woche.",
+  "back": "Mehr in den <a href=\"/de/news/health-and-safety/\">Arbeitsschutz-Nachrichten</a>.",
+  "extras": [{"heading": "So lesen wir einen Fall aus dem Ausland", "paras": ["Jeder Artikel dieser Rubrik geht von einer amtlichen Meldung der britischen Arbeitsschutzbehörde HSE aus, veröffentlicht am Tag der Verurteilung oder einige Tage danach. Wir geben die Tatsachen so wieder, wie die Meldung sie nennt, mit dem Namen des Unternehmens und der Höhe der Geldstrafe, und stellen dann die Frage, die sich ein deutscher Arbeitgeber stellen sollte: Was sagen das Arbeitsschutzgesetz und die dazugehörigen Verordnungen zu genau diesem Punkt, und was können Sie diese Woche im Betrieb nachsehen?", "Die zitierten deutschen Vorschriften stammen von gesetze-im-internet.de, die Angaben zur gesetzlichen Unfallversicherung von der Seite der DGUV zur Prävention, beides gelesen am 11. Dezember 2026. Wo wir etwas folgern, das im Text so nicht steht, schreiben wir es aus: „Unsere Auslegung, keine amtliche Regel“. Was wir nicht gelesen haben, steht am Ende jedes Artikels. Nichts davon ist Rechtsberatung. Was für Ihren Betrieb gilt, hängt von Ihrer Tätigkeit, der Zahl Ihrer Beschäftigten und der geltenden Fassung der Texte ab."]}, {"heading": "Drei Fälle, drei Fragen, die jeder Arbeitgeber kennt", "paras": ["Die drei Fälle vom Dezember 2026 gleichen sich nicht, und doch stellen sie verwandte Fragen. Im ersten wird eine Schmiede aus Sheffield zu 220.000 Pfund verurteilt: Ein Dorn von etwa 680 kg löste sich von einem Hubmagneten, dessen Grenze bei 500 kg lag. Die deutsche Frage: Trägt das Hebezeug einen deutlich sichtbaren Hinweis auf die zulässige Tragfähigkeit (Anhang 1 Nummer 2.2 BetrSichV), stehen Informationen über Eigenschaften und zulässige Einsatzgebiete des Lastaufnahmemittels zur Verfügung (Nummer 2.5 Buchstabe d), und kennt die Person, die hebt, das Gewicht? Im zweiten wird das Stahlwerk Port Talbot zu 750.000 Pfund verurteilt: Ein Entlastungsventil in einer Notfallanweisung blies Hochofengas dorthin, wo Menschen arbeiteten. Die deutsche Frage: Wurden die Notfallmaßnahmen festgelegt, ist der Gefahrenbereich bestimmt, und gibt es Warnsysteme (§ 13 GefStoffV)? Unsere Einschätzung: Dazu gehört auch die Frage, wohin ein Ventil im Störfall bläst. Im dritten wird ein Solarunternehmen zu 134.000 Pfund verurteilt: Ein Monteur stürzte durch ein nicht durchtrittsicheres Dachlicht aus Faserzement. Die deutsche Frage: Wurde vorher geklärt, welche Dachflächen nicht durchtrittsicher sind, und steht für das Betreten die Ausrüstung bereit, die ein sicheres Arbeiten ermöglicht (Anhang Nummer 1.5 Absatz 4 ArbStättV)?", "Die drei Geldstrafen zusammen ergeben 1.104.000 Pfund, die Verfahrenskosten 133.627 Pfund. Nicht die Höhe verbindet die Fälle. Unsere Auslegung, keine amtliche Regel: In jedem beschreibt die HSE ein Risiko, das sich vorher erkennen ließ und nicht erkannt wurde oder zu spät. In zweien geht die HSE außerdem in der Zeit zurück: ein ähnlicher Unfall 2020 in derselben Werkstatt bei der Schmiede, ein Ventil, das um 2008 ohne Bewertung in die Notfallanweisung kam, beim Stahlwerk."]}, {"heading": "Was in jedem Artikel steht", "paras": ["Jeder Artikel folgt demselben Aufbau, damit Sie ihn schnell lesen können. Zuerst steht, was geschehen ist, nach der HSE-Meldung. Dann folgt, wie das deutsche Recht auf so einen Fall blickt, mit den Paragrafen, die wir gelesen haben. Danach kommt ein erfundenes Beispiel, das einen Betrieb zeigt, der die Frage schon beantwortet hat, ohne dass dabei etwas Echtes beschrieben wird. Es folgen die Punkte, die Sie diese Woche prüfen können, und am Ende, was wir nicht gelesen haben und wo Sie weiterlesen können.", "Unsere Einschätzung: Fälle aus dem Ausland sind nützlich, weil sich Unfallursachen über Grenzen hinweg ähneln. Ein nicht gekennzeichnetes Lastaufnahmemittel, eine Notfallanweisung, die niemand neu bewertet hat, ein Dach, das niemand vor dem Aufstieg angesehen hat: Das sind keine britischen Probleme. Die Meldungen der HSE sind aber in englischer Sprache, deshalb verlinkt jeder Artikel auf die Originalmeldung und fasst sie auf Deutsch zusammen."]}, {"heading": "Wer in Deutschland hinschaut", "paras": ["Die Überwachung des Arbeitsschutzes nach dem Arbeitsschutzgesetz ist staatliche Aufgabe; die zuständigen Behörden haben die Einhaltung zu überwachen und die Arbeitgeber bei der Erfüllung ihrer Pflichten zu beraten (§ 21 Absatz 1 ArbSchG). Ab dem Kalenderjahr 2026 haben die zuständigen Landesbehörden außerdem sicherzustellen, dass im Laufe eines Kalenderjahres mindestens 5 Prozent der im Land vorhandenen Betriebe besichtigt werden (§ 21 Absatz 1a ArbSchG). Daneben haben die Unfallversicherungsträger die Durchführung der Maßnahmen zur Verhütung von Arbeitsunfällen zu überwachen und die Unternehmer und die Versicherten zu beraten (§ 17 Absatz 1 SGB VII). Laut der DGUV nehmen die Berufsgenossenschaften und Unfallkassen diesen gesetzlichen Präventionsauftrag wahr, ihr erklärtes Ziel ist die Vision Zero.", "Zum Vergleich der Zahlen: Nach § 25 ArbSchG kann eine Geldbuße bis zu 5.000 Euro verhängt werden, wenn jemand vorsätzlich oder fahrlässig einer Rechtsverordnung nach § 18 Absatz 1 oder § 19 zuwiderhandelt, soweit sie für einen bestimmten Tatbestand auf diese Bußgeldvorschrift verweist, oder als Beschäftigter einer vollziehbaren Anordnung nach § 22 Absatz 3 zuwiderhandelt, und bis zu 30.000 Euro, wenn Arbeitgeber oder verantwortliche Personen einer solchen vollziehbaren Anordnung zuwiderhandeln (§ 25 Absatz 1 und 2 ArbSchG). Die Bußgeldvorschriften der einzelnen Verordnungen und weitere Straf- und Bußgeldvorschriften haben wir nicht ausgewertet. Vergleichen Sie diese Zahlen darum nicht mit den Pfundbeträgen der britischen Fälle."]}, {"heading": "So nutzen Sie die Prüfpunkte", "paras": ["Jeder Artikel endet mit Fragen für diese Woche. Unser Vorschlag: Nehmen Sie sich pro Woche einen Punkt vor, nicht alle auf einmal, und halten Sie fest, was Sie gesehen haben, mit Datum, Ort und einem Foto. Eine Antwort wie „Hebezettel vorhanden, zuletzt vor drei Wochen benutzt“ ist mehr wert als ein Haken. Wenn Sie keine Antwort finden, ist das ein Ergebnis: Dann haben Sie eine Frage für Ihre Gefährdungsbeurteilung.", "Die Artikel ersetzen weder Ihre Gefährdungsbeurteilung noch die Beratung durch Ihre Fachkraft für Arbeitssicherheit. Nach dem Arbeitsschutzgesetz ermittelt der Arbeitgeber durch eine Beurteilung der mit der Arbeit verbundenen Gefährdung, welche Maßnahmen des Arbeitsschutzes erforderlich sind (§ 5 Absatz 1 ArbSchG), und er hat die Maßnahmen auf ihre Wirksamkeit zu überprüfen und erforderlichenfalls sich ändernden Gegebenheiten anzupassen (§ 3 Absatz 1 ArbSchG). Unsere Auslegung, keine amtliche Regel: Eine Meldung, die Ihnen eine neue Frage zeigt, ist ein Anlass, die Beurteilung dort zu prüfen, wo diese Frage Ihren Betrieb berührt."]}]
+ },
+ "it": {
+  "kind": "Notizie sulla sicurezza sul lavoro", "crumb": "Notizie", "ogLocale": "it_IT", "dateFmt": "{d} {m} {y}",
+  "months": ["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"],
+  "h1": "Notizie sulla sicurezza sul lavoro dal mondo.",
+  "intro": "Ogni giorno una notizia di sicurezza sul lavoro da qualche parte nel mondo, letta alla luce della normativa italiana: che cosa è successo, che cosa dice il D.Lgs. 81/2008 e che cosa potete verificare questa settimana in azienda. Informazione generale, non consulenza legale.",
+  "seoTitle": "Notizie sulla sicurezza sul lavoro secondo la legge italiana | Quickler",
+  "seoDesc": "Una notizia al giorno sulla sicurezza sul lavoro dal mondo, spiegata con il D.Lgs. 81/2008 e con le verifiche da fare questa settimana.",
+  "back": "Altre notizie nella <a href=\"/it/news/health-and-safety/\">sezione sicurezza sul lavoro</a>."
+ },
+ "pt": {
+  "kind": "Notícias de segurança e saúde no trabalho", "crumb": "Notícias", "ogLocale": "pt_PT", "dateFmt": "{d} de {m} de {y}",
+  "months": ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"],
+  "h1": "Notícias de segurança e saúde no trabalho pelo mundo.",
+  "intro": "Todos os dias uma notícia de segurança e saúde no trabalho de qualquer parte do mundo, explicada pela lei portuguesa: o que aconteceu, o que dizem a Lei n.º 102/2009 e o Código do Trabalho e o que pode verificar esta semana na empresa. Informação geral, não é aconselhamento jurídico.",
+  "seoTitle": "Notícias de segurança no trabalho pela lei portuguesa | Quickler",
+  "seoDesc": "Uma notícia por dia de segurança e saúde no trabalho, vista pela lei portuguesa, com o que verificar esta semana.",
+  "back": "Mais em <a href=\"/pt/news/health-and-safety/\">notícias de segurança e saúde no trabalho</a>.",
+  "extras": [{"heading": "Como lemos um caso estrangeiro", "paras": ["Cada notícia desta secção parte de um comunicado oficial da autoridade britânica de segurança no trabalho, a HSE, publicado no dia da condenação ou pouco depois. Contamos os factos como o comunicado os dá, com o nome da empresa e o valor da multa, e depois fazemos a pergunta que um empregador português deveria fazer: o que dizem a lei portuguesa e os decretos-leis aplicáveis sobre este ponto, e o que pode verificar na sua empresa esta semana?", "Os artigos que citamos vêm dos textos publicados no Diário da República, lidos a 11 de dezembro de 2026. Quando tiramos uma conclusão que não está escrita em nenhum texto, dizemo-lo por extenso: «a nossa leitura, não é uma regra oficial». O que não lemos fica dito no fim de cada artigo. Nada disto é aconselhamento jurídico: o que se aplica à sua empresa depende da atividade, da dimensão e da versão em vigor dos textos."]}, {"heading": "Três casos, três perguntas que qualquer empregador faz", "paras": ["Os três casos publicados em dezembro de 2026 não se parecem, mas põem perguntas vizinhas. No primeiro, uma empresa de forjamento de Sheffield é multada em 220 000 libras: uma ferramenta de cerca de 680 kg soltou-se de um íman de elevação que aguentava, no máximo, 500 kg. A pergunta portuguesa: antes de elevar, sabia-se o peso da peça e o que o acessório suportava (Decreto-Lei n.º 50/2005, artigos 28.º e 35.º)? No segundo, a siderurgia de Port Talbot é multada em 750 000 libras: uma válvula que passou a fazer parte do procedimento de emergência libertou gás de alto-forno onde havia gente a trabalhar. A pergunta: a mudança do procedimento foi avaliada (Lei n.º 102/2009, artigo 15.º, e Decreto-Lei n.º 24/2012, artigos 7.º e 12.º)? No terceiro, uma empresa de painéis solares é multada em 134 000 libras: um trabalhador caiu através de uma claraboia frágil. A pergunta: sabia-se, antes de subir, onde estavam as superfícies frágeis (Decreto-Lei n.º 50/2005, artigos 36.º e 37.º)?", "As três multas somam 1 104 000 libras e as custas do processo 133 627 libras. Não é o valor que aproxima os casos. A nossa leitura, não é uma regra oficial: em cada um, a HSE descreve um risco que podia ser visto com antecedência e não foi, ou foi tarde de mais. Em dois deles a HSE volta atrás no tempo: um incidente parecido em 2020 na mesma oficina, no caso da forja, e uma válvula acrescentada ao procedimento de emergência por volta de 2008 sem avaliação, no caso da siderurgia."]}, {"heading": "O que a lei portuguesa diz sobre infrações", "paras": ["Os textos que lemos classificam as infrações. O artigo 15.º, n.º 14, da Lei n.º 102/2009 diz que a violação das obrigações gerais do empregador, dos n.os 1 a 12, é contraordenação muito grave. O artigo 7.º do Decreto-Lei n.º 24/2012 classifica como muito grave a violação do dever de avaliar os riscos dos agentes químicos perigosos (n.º 2) e como grave a violação dos n.os 3 a 6, que tratam do registo e da justificação da avaliação, da sua atualização e da inclusão de atividades como a manutenção (n.º 8). O artigo 12.º do mesmo diploma classifica como muito grave a falta de plano de ação para acidentes com agentes químicos e como grave a falta de exercícios periódicos.", "Não indicamos valores de coimas nesta página, nem dizemos que sanção cada um dos três casos teria tido em Portugal: não lemos o regime de coimas do Código do Trabalho para este fim, e uma multa em libras de um tribunal britânico e uma coima portuguesa não se comparam linha a linha. A nossa leitura, não é uma regra oficial: o que se compara é a pergunta que um inspetor faz primeiro, que é o que avaliou, quando, e o que fez a seguir."]}, {"heading": "Como usar esta página todas as semanas", "paras": ["A nossa leitura, não é uma regra oficial: escolha um artigo por semana e um único ponto a verificar. Leia a lista «O que verificar esta semana», fique com a ou as duas perguntas que dizem respeito à sua atividade e faça a ronda correspondente antes do fim da semana. Uma ronda de um quarto de hora que acontece todas as semanas vale mais do que uma auditoria anual que se vai adiando. Anote o que encontrou, a data e o que corrigiu: é também matéria para o dever de consultar por escrito, pelo menos uma vez por ano, os representantes dos trabalhadores ou os próprios trabalhadores sobre a avaliação dos riscos e as medidas de prevenção (Lei n.º 102/2009, artigo 18.º, n.º 1), com registo em livro próprio, nomeadamente em suporte informático (n.º 6).", "Se registar as suas rondas com o Quickler, a pessoa no local regista a verificação por mensagem de voz ou foto no WhatsApp, e recebe um Registo para descarregar."]}, {"heading": "O que não lemos", "paras": ["Não lemos as decisões dos tribunais, só os comunicados da HSE, e não dizemos nada do direito britânico para além do que eles dizem. A ACT, a autoridade que fiscaliza as condições de trabalho em Portugal, não pôde ser consultada a partir dos nossos sistemas, pelo que nada dizemos da sua prática. Uma notícia por dia é o nosso ritmo, não uma promessa de cobrir todos os acidentes: um caso que não está nesta lista não é um caso sem interesse."]}]
+ },
+ "nl": {
+  "kind": "Arbo-nieuws", "crumb": "Nieuws", "ogLocale": "nl_NL", "dateFmt": "{d} {m} {y}",
+  "months": ["januari","februari","maart","april","mei","juni","juli","augustus","september","oktober","november","december"],
+  "h1": "Arbo-nieuws uit de hele wereld.",
+  "intro": "Elke dag één bericht over veiligheid en gezondheid op het werk, ergens ter wereld, uitgelegd vanuit de Nederlandse wet: wat er gebeurde, wat de Arbowet en het Arbobesluit zeggen en wat u deze week kunt controleren. Algemene informatie, geen juridisch advies.",
+  "seoTitle": "Arbo-nieuws volgens de Nederlandse wet | Quickler",
+  "seoDesc": "Elke dag een arbobericht uit de hele wereld, uitgelegd met de Arbowet en met punten om deze week te controleren.",
+  "back": "Meer in het <a href=\"/nl/news/health-and-safety/\">arbo-nieuws</a>."
+ },
+ "es": {
+  "kind": "Noticias de prevención de riesgos laborales", "crumb": "Noticias", "ogLocale": "es_ES", "dateFmt": "{d} de {m} de {y}",
+  "months": ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"],
+  "h1": "Noticias de prevención de riesgos laborales del mundo.",
+  "intro": "Cada día una noticia de seguridad y salud en el trabajo de cualquier lugar del mundo, explicada con la ley española: qué ocurrió, qué dice la Ley 31/1995 de Prevención de Riesgos Laborales y qué puede comprobar esta semana en su empresa. Información general, no asesoramiento jurídico.",
+  "seoTitle": "Noticias de prevención de riesgos laborales según la ley española | Quickler",
+  "seoDesc": "Una noticia al día de seguridad y salud en el trabajo, explicada con la ley española y con puntos para comprobar esta semana.",
+  "back": "Más en <a href=\"/es/news/health-and-safety/\">noticias de prevención de riesgos laborales</a>."
+ },
+ "fr": {
+  "kind": "Actualités santé et sécurité au travail", "crumb": "Actualités", "ogLocale": "fr_FR", "dateFmt": "{d} {m} {y}",
+  "months": ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"],
+  "h1": "L'actualité de la santé et de la sécurité au travail dans le monde.",
+  "intro": "Chaque jour, une information de santé et sécurité au travail venue d'ailleurs, lue à travers le droit français : ce qui s'est passé, ce que disent le Code du travail et le document unique, et ce que vous pouvez vérifier cette semaine. Information générale, pas un avis juridique.",
+  "seoTitle": "Actualité santé et sécurité au travail selon le droit français | Quickler",
+  "seoDesc": "Une information par jour sur la santé et la sécurité au travail dans le monde, lue à travers le Code du travail, avec des points à vérifier cette semaine.",
+  "back": "Plus d'informations dans l'<a href=\"/fr/news/health-and-safety/\">actualité santé et sécurité</a>.",
+  "extras": [{"heading": "Comment nous lisons une affaire étrangère", "paras": ["Chaque article de cette rubrique part d'un communiqué officiel de l'autorité britannique de sécurité au travail, la HSE, publié le jour de la condamnation ou peu après. Nous reprenons les faits tels que le communiqué les donne, avec le nom de l'entreprise et le montant de l'amende, puis nous posons la question qu'un employeur français devrait se poser : que dit le Code du travail sur ce point précis, et que pourriez-vous vérifier chez vous cette semaine ?", "Les articles du Code du travail cités viennent du Code du travail numérique (code.travail.gouv.fr), consultés le 11 décembre 2026 ; les pages de l'INRS qui les complètent sont citées par leur sujet. Quand nous tirons une conclusion qui ne figure pas dans un texte, nous l'écrivons en toutes lettres : « Notre lecture, pas une règle officielle ». Ce que nous n'avons pas lu est dit à la fin de chaque article. Rien de tout cela n'est un conseil juridique : ce qui s'applique à votre entreprise dépend de votre activité, de votre effectif et de la version en vigueur des textes."]}, {"heading": "Trois affaires, trois questions que se pose tout employeur", "paras": ["Les trois affaires publiées en décembre 2026 ne se ressemblent pas, et pourtant elles posent des questions voisines. Dans la première, une entreprise de forge de Sheffield est condamnée à 220 000 livres d'amende : un mandrin d'environ 680 kg s'est détaché d'un aimant de levage dont la limite était de 500 kg. La question française : connaît-on le poids de la pièce et la limite de l'accessoire avant de lever (article R4323-33) ? Dans la deuxième, l'aciérie de Port Talbot est condamnée à 750 000 livres : une vanne intégrée à une procédure d'urgence a libéré du gaz de haut fourneau là où des gens travaillaient. La question : la modification d'une procédure a-t-elle été évaluée (articles R4412-5 et R4121-2) ? Dans la troisième, une entreprise d'installation de panneaux solaires est condamnée à 134 000 livres : un ouvrier est passé à travers un lanterneau fragile. La question : a-t-on repéré les matériaux fragiles avant de monter (articles R4224-8 et R4534-88) ?", "Les trois amendes réunies font 1 104 000 livres, et les frais de poursuite 133 627 livres. Ce n'est pas le montant qui rapproche ces affaires. Notre lecture, pas une règle officielle : dans chacune, la HSE décrit un risque qui pouvait être vu à l'avance et qui ne l'a pas été, ou qui l'a été trop tard. Dans deux d'entre elles, la HSE remonte aussi dans le temps : un incident semblable en 2020 dans le même atelier pour la forge, une vanne ajoutée à la procédure d'urgence vers 2008 sans évaluation pour l'aciérie."]}, {"heading": "Ce que le Code du travail dit des sanctions", "paras": ["Selon l'article L4741-1 du Code du travail, l'employeur ou son délégataire qui méconnaît par sa faute personnelle les dispositions que l'article énumère, et celles des décrets en Conseil d'État pris pour leur application, est puni d'une amende de 10 000 euros. La récidive est punie d'un an d'emprisonnement et de 30 000 euros d'amende. L'amende est appliquée autant de fois qu'il y a de travailleurs de l'entreprise concernés, indépendamment du nombre d'infractions relevées dans le procès-verbal. Nous n'avons pas rapproché la liste de dispositions de l'article des trois affaires : nous ne disons donc pas quelle sanction chacune aurait entraînée en France.", "L'INRS donne un autre repère à propos du document unique : l'absence de formalisation des résultats de l'évaluation des risques dans ce document est passible, écrit-il, d'une amende de 1 500 euros, doublée en cas de récidive. Selon l'article R4121-4, le document unique et ses versions antérieures sont tenus pendant 40 ans à la disposition notamment des travailleurs et anciens travailleurs, des membres de la délégation du personnel du comité social et économique, du service de prévention et de santé au travail et des agents de l'inspection du travail.", "Une amende britannique en livres et une amende française en euros ne se comparent pas ligne à ligne, et la manière de juger n'est pas la même : nous ne l'essayons pas. Notre lecture, pas une règle officielle : ce qui se compare, c'est la question qu'un contrôleur pose en premier, à savoir ce que vous avez évalué, quand, et ce que vous avez fait ensuite."]}, {"heading": "Comment utiliser cette page chaque semaine", "paras": ["Notre lecture, pas une règle officielle : choisissez un article par semaine et un seul point à vérifier. Lisez la liste « Ce que vous pouvez vérifier cette semaine », gardez les une ou deux questions qui concernent votre activité et faites la visite correspondante avant la fin de la semaine. Une visite d'un quart d'heure qui a lieu chaque semaine vaut mieux qu'un audit annuel dont on repousse la date. Notez ce que vous avez trouvé, la date et ce que vous avez corrigé : c'est aussi la matière de la mise à jour du document unique que l'article R4121-2 prévoit lorsqu'une information supplémentaire intéressant l'évaluation d'un risque est portée à la connaissance de l'employeur.", "Si vous enregistrez vos visites avec Quickler, la personne sur place consigne le contrôle par message vocal ou photo sur WhatsApp, et vous recevez un Rapport à télécharger."]}, {"heading": "Ce que nous ne lisons pas", "paras": ["Nous ne lisons pas les décisions de justice elles-mêmes, seulement le communiqué de la HSE, et nous ne disons rien du droit britannique au-delà de ce que ce communiqué en dit. Légifrance refuse la lecture automatique par nos outils et nous n'avons pas contourné ce refus : certains arrêtés cités par les articles du Code du travail restent donc non lus, et chaque article le dit quand c'est le cas. Une information par jour est notre rythme, pas une promesse de couvrir tous les accidents : une affaire absente de cette liste n'est pas une affaire sans intérêt."]}]
+ }
 }
