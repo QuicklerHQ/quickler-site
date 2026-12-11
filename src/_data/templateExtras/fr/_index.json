@@ -15,7 +15,7 @@
   {
    "eyebrow": "Mode d'emploi",
    "heading": "Comment lire une ligne d'un modèle",
-   "html": "<p>Chaque modèle est découpé en rubriques, et chaque rubrique est un tableau. La colonne « Question » est ce que la personne qui fait la visite regarde. La colonne « Réponse » donne le type de réponse : Oui, Non ou N/A, Texte, Nombre, Choix unique ou Photo. La colonne « À quoi faire attention » apparaît quand une question a besoin d'une précision, et la colonne « Source » quand la question renvoie à un article précis.</p><p>Notre lecture, pas une règle officielle : une ligne sans « Source » ne renvoie à aucun article précis et ne doit pas être lue comme une obligation légale. Lisez d'abord les lignes qui ont une source, puis décidez des autres selon votre activité. Ajoutez, retirez et reformulez librement : c'est le sens de la licence indiquée en bas de chaque page de modèle.</p>"
+   "html": "<p>Chaque modèle est découpé en rubriques, et chaque rubrique est un tableau. La colonne « Question » dit ce que la personne qui fait la visite vérifie. La colonne « Réponse » donne le type de réponse attendu : « Oui, Non ou N/A », « Texte », « Nombre », « Choix unique » ou « Photo ». La colonne « À quoi faire attention » est remplie quand une question a besoin d'une précision, et la colonne « Source » quand la question renvoie à un article précis.</p><p>Notre lecture, pas une règle officielle : une ligne sans « Source » ne renvoie à aucun article précis et ne doit pas être lue comme une obligation légale. Lisez d'abord les lignes qui ont une source, puis décidez des autres selon votre activité. Ajoutez, retirez et reformulez librement : c'est le sens de la licence mentionnée en bas de chaque page de modèle.</p>"
   }
  ],
  "after": [
