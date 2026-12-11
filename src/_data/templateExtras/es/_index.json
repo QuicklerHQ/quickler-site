@@ -1,0 +1,43 @@
+{
+ "day": "Actualizado el 11 de diciembre de 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "Qué encontrará aquí",
+   "heading": "Una plantilla es la lista completa de lo que se comprueba, punto por punto",
+   "html": "<p>Cada plantilla de esta página es una lista completa de puntos para una ronda: qué mirar, qué tipo de respuesta lleva (Sí, No o N/A, texto, número, una opción o una foto) y, cuando hace falta, una aclaración. No es un impreso para rellenar a bolígrafo: es la estructura de preguntas que una empresa española puede copiar tal cual, o adaptar a su caso, y usar para hacer la ronda respondiendo por WhatsApp o Telegram.</p><p>Puede leer cada plantilla como página, descargarla como lista sencilla en Markdown o cargarla como JSON en un sistema propio. Es libre para copiar y adaptar, citando la fuente y con un enlace a quickler.co. Las páginas de plantillas son información práctica, no asesoramiento jurídico: lo que vale para su empresa depende de lo que haga, de cuántas personas trabajen con usted y de los locales que use.</p>"
+  },
+  {
+   "eyebrow": "El punto de partida",
+   "heading": "Hoy hay una plantilla, y parte del artículo 16 de la Ley 31/1995",
+   "html": "<p>La plantilla disponible es la ronda de evaluación de riesgos laborales. Se empieza por ahí porque la evaluación es el instrumento del que cuelga casi todo lo demás. Según el artículo 16.2.a de la Ley 31/1995, el empresario debe hacer una evaluación inicial de los riesgos, teniendo en cuenta «la naturaleza de la actividad, las características de los puestos de trabajo existentes y de los trabajadores que deban desempeñarlos», y actualizarla cuando cambien las condiciones de trabajo.</p><p>La plantilla no sustituye el documento y no decide qué riesgos tiene usted. Le da la lista de preguntas que conviene hacerse al recorrer un puesto: quién hace la evaluación, qué información se reunió antes, qué riesgos tiene el puesto, cómo se valoran, qué medidas se planifican, si se consultó y se formó a las personas, y cómo se revisa y se registra. Lo que conteste sigue siendo decisión del empresario.</p>"
+  },
+  {
+   "eyebrow": "Las personas que nombra la ley",
+   "heading": "Quién es quién en la ley: empresario, trabajadores, delegados de prevención",
+   "html": "<p>Varios puntos de las plantillas piden comprobar que alguien fue informado, consultado o designado. Para orientarse, esto es lo que dice el texto de cada uno:</p><ul><li><strong>El empresario</strong> debe garantizar la seguridad y la salud de los trabajadores a su servicio en todos los aspectos relacionados con el trabajo y, según el artículo 16.1, integrar la prevención en el sistema general de gestión de la empresa mediante un plan de prevención (Ley 31/1995, artículos 14.2 y 16.1).</li><li><strong>Los trabajadores</strong> deben velar, según sus posibilidades, por su propia seguridad y salud y por la de las personas a las que puedan afectar sus actos y omisiones, y informar de inmediato a su superior de cualquier situación que, por motivos razonables, entrañe un riesgo (artículo 29.1 y 29.2.4.º).</li><li><strong>Los delegados de prevención</strong> están facultados, entre otras cosas, para acompañar a los técnicos en las evaluaciones de carácter preventivo y para tener acceso a la información y documentación relativa a las condiciones de trabajo, en particular a la de los artículos 18 y 23 (artículo 36.2.a y b).</li><li><strong>El empresario también debe consultar</strong> a los trabajadores y permitir su participación en todas las cuestiones que afecten a la seguridad y la salud (artículo 18.2).</li></ul><p>En una empresa pequeña muchas de estas figuras pueden coincidir en la misma persona. Nuestra lectura, no una norma oficial: la plantilla le ayuda a comprobar, punto por punto, que cada una de esas obligaciones tiene un nombre al lado y una fecha.</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Después de la ronda",
+   "heading": "Qué hacer con el documento: papel o digital, y durante cuánto tiempo",
+   "html": "<p>El artículo 23.1 de la Ley 31/1995 manda al empresario «elaborar y conservar a disposición de la autoridad laboral» el plan de prevención, la evaluación de riesgos (incluido el resultado de los controles periódicos), la planificación de la actividad preventiva, la práctica de los controles de salud y la relación de accidentes y enfermedades profesionales con incapacidad de más de un día. El artículo no dice en qué soporte. Lo que sí dice el Real Decreto 39/1997 en su artículo 7 es qué datos deben reflejarse, para cada puesto cuya evaluación muestre la necesidad de alguna medida: la identificación del puesto, los riesgos y los trabajadores afectados, el resultado de la evaluación con las medidas preventivas, y la referencia de los criterios y métodos de medición cuando sea el caso.</p><p>Una ronda hecha con una plantilla, descargada en PDF y archivada, es una forma sencilla de tener esa traza ordenada. El artículo 23 no fija un plazo de conservación para el plan ni para la evaluación. Nuestra lectura, no una norma oficial: guárdelo mientras sea la evaluación vigente y mientras pueda importar a una inspección o a una reclamación.</p>"
+  },
+  {
+   "eyebrow": "Un ejemplo inventado",
+   "heading": "Una empresa pequeña que empieza de cero",
+   "html": "<p><strong>Aviso:</strong> es un ejemplo inventado para ver cómo se usa una plantilla. No describe a ninguna empresa real.</p><p>Una titular imaginaria abre una pequeña pastelería con cuatro empleados. Lo primero es que el artículo 2.4 del Real Decreto 39/1997 permite a las empresas de hasta 50 trabajadores que no desarrollen actividades del anexo I reflejar el plan de prevención, la evaluación y la planificación en un único documento, de extensión reducida y fácil comprensión, adaptado a su actividad y su tamaño. Ella abre la plantilla de la ronda de evaluación de riesgos y la usa como guion: recorre el obrador, el mostrador y el almacén con el teléfono, responde a cada punto y fotografía lo que ve. Anota qué puestos hay, qué riesgos tiene cada uno y qué medidas va a tomar, con un plazo y una persona responsable, como pide el artículo 16.2.b. El documento final lo redacta ella, con su propio asesor, a su manera.</p>"
+  },
+  {
+   "eyebrow": "Lo que arriesga quien no lo hace",
+   "heading": "Las sanciones que el texto liga a estas obligaciones",
+   "html": "<p>La Ley sobre Infracciones y Sanciones en el Orden Social (Real Decreto Legislativo 5/2000) tipifica como infracción grave, en su artículo 12.1.b, no llevar a cabo las evaluaciones de riesgos y sus actualizaciones y revisiones, ni los controles periódicos que procedan, ni las actividades de prevención que hicieran necesarias los resultados, y en el 12.4, no registrar y archivar los datos obtenidos en las evaluaciones y controles. Para las infracciones graves en materia de prevención, su artículo 40.2.b fija multas de 2.451 a 9.830 euros en grado mínimo, de 9.831 a 24.585 en grado medio y de 24.586 a 49.180 en grado máximo.</p><p>Son los importes que escribe el artículo. Nuestra lectura, no una norma oficial: sirven para entender el peso de la obligación, no para calcular cuánto se arriesga, porque la sanción concreta depende de las circunstancias de cada caso.</p><p><em>Fuentes leídas el 11 de diciembre de 2026 en el BOE (texto consolidado): Ley 31/1995, artículos 14, 16, 18, 23, 29 y 36; Real Decreto 39/1997, artículos 2 y 7; Real Decreto Legislativo 5/2000, artículos 12 y 40.</em></p>"
+  },
+  {
+   "eyebrow": "Al hacerla en Quickler",
+   "heading": "De la plantilla a la ronda",
+   "html": "<p>Si construye con una plantilla un Check en Quickler, las preguntas llegan una a una por WhatsApp, usted responde con texto, con una nota de voz o con una foto, y cada Registro puede descargarse en PDF o en Word. Las plantillas de esta página son un punto de partida: añada sus propias preguntas, porque la licencia permite adaptarlas citando la fuente.</p>"
+  }
+ ]
+}
