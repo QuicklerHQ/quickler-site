@@ -75,7 +75,7 @@
      "source": "§ 3 Abs. 1 und § 4 Abs. 1 Nr. 1 BetrSichV"
     },
     {
-     "label": "Ist festgelegt, welche Prüfungen des Arbeitsmittels erforderlich sind, nach Art und Umfang?",
+     "label": "Sind Art und Umfang der erforderlichen Prüfungen des Arbeitsmittels festgelegt?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -100,10 +100,10 @@
      "type": "yes_no",
      "options": [],
      "help": "",
-     "source": "§ 3 Abs. 6 letzter Satz BetrSichV"
+     "source": "§ 3 Abs. 6 Satz 6 BetrSichV"
     },
     {
-     "label": "Sind Prüfungen, Prüffristen und Art und Umfang der Prüfungen in der Dokumentation der Gefährdungsbeurteilung angegeben?",
+     "label": "Sind Art und Umfang der erforderlichen Prüfungen und die Prüffristen in der Dokumentation der Gefährdungsbeurteilung angegeben?",
      "type": "yes_no",
      "options": [],
      "help": "",
@@ -166,21 +166,21 @@
      "label": "Wann war die letzte wiederkehrende Prüfung (Monat und Jahr)?",
      "type": "text",
      "options": [],
-     "help": "Der Fälligkeitstermin wird mit Monat und Jahr angegeben. Diese Regel gilt nur für Arbeitsmittel nach Anhang 2 Abschnitt 2 bis 4 und Anhang 3 (§ 14 Abs. 5).",
+     "help": "",
      "source": ""
     },
     {
      "label": "Wann ist die nächste wiederkehrende Prüfung fällig (Monat und Jahr)?",
      "type": "text",
      "options": [],
-     "help": "",
+     "help": "Die Verordnung gibt den Fälligkeitstermin mit Monat und Jahr an, aber nur für Arbeitsmittel nach Anhang 2 Abschnitt 2 bis 4 und Anhang 3 (§ 14 Abs. 5).",
      "source": ""
     },
     {
      "label": "Wurde die letzte wiederkehrende Prüfung zum festgelegten Termin durchgeführt?",
      "type": "yes_no",
      "options": [],
-     "help": "",
+     "help": "Mit N/A antworten, wenn das Arbeitsmittel nicht wiederkehrend geprüft werden muss.",
      "source": "§ 14 Abs. 2 Satz 2 BetrSichV"
     },
     {

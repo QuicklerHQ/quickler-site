@@ -21,7 +21,7 @@
    "title": "Ort und Besetzung",
    "questions": [
     {
-     "label": "Welcher Standort, welche Baustelle oder welches Fahrzeug wird begangen?",
+     "label": "Welcher Standort oder welche Baustelle wird begangen?",
      "type": "text",
      "options": [],
      "help": "",
@@ -118,7 +118,7 @@
      "label": "Liegt die letzte Fortbildung jedes Ersthelfers höchstens zwei Jahre zurück?",
      "type": "yes_no",
      "options": [],
-     "help": "Der Text sagt: in der Regel in Zeitabständen von zwei Jahren. Für Personen mit sanitäts- oder rettungsdienstlicher Ausbildung gilt eine eigene Regel, wenn sie regelmäßig fortgebildet sind oder Erste-Hilfe-Maßnahmen durchführen.",
+     "help": "Der Text sagt: in der Regel in Zeitabständen von zwei Jahren. Personen mit sanitäts- oder rettungsdienstlicher Ausbildung oder einer entsprechenden Qualifikation in einem Beruf des Gesundheitswesens gelten als fortgebildet, wenn sie regelmäßig an vergleichbaren Fortbildungen teilnehmen oder bei ihrer Tätigkeit regelmäßig Erste-Hilfe-Maßnahmen durchführen.",
      "source": "§ 26 Abs. 3 Satz 1 DGUV Vorschrift 1 (Mustertext)"
     },
     {
@@ -145,7 +145,7 @@
      "type": "yes_no",
      "options": [],
      "help": "",
-     "source": "§ 25 Abs. 2 DGUV Vorschrift 1 (Mustertext) und § 4 Abs. 5 ArbStättV"
+     "source": "§ 25 Abs. 2 DGUV Vorschrift 1 (Mustertext)"
     },
     {
      "label": "Sind die Mittel zur Ersten Hilfe in geeigneten Behältnissen untergebracht?",
@@ -291,7 +291,7 @@
      "source": "§ 28 Abs. 2 DGUV Vorschrift 1 (Mustertext)"
     },
     {
-     "label": "Erfasst der Arbeitgeber Unfälle, bei denen ein Beschäftigter stirbt oder für mehr als drei Tage arbeitsunfähig wird?",
+     "label": "Erfasst der Arbeitgeber Unfälle, bei denen ein Beschäftigter stirbt oder für mehr als drei Tage völlig oder teilweise arbeits- oder dienstunfähig wird?",
      "type": "yes_no",
      "options": [],
      "help": "",

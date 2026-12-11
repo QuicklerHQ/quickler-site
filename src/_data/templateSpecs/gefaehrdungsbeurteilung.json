@@ -73,7 +73,7 @@
    "title": "Gefährdungen ermitteln",
    "questions": [
     {
-     "label": "Ist die Beurteilung je nach Art der Tätigkeiten vorgenommen?",
+     "label": "Wurde die Beurteilung je nach Art der Tätigkeiten vorgenommen?",
      "type": "yes_no",
      "options": [],
      "help": "Bei gleichartigen Arbeitsbedingungen reicht die Beurteilung eines Arbeitsplatzes oder einer Tätigkeit (§ 5 Abs. 2 Satz 2).",

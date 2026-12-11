@@ -58,17 +58,17 @@
      "source": "Punkt 5.2 Abs. 1 ASR A2.2"
     },
     {
-     "label": "Wie viele Löschmitteleinheiten (LE) haben die Feuerlöscher in diesem Bereich zusammen?",
+     "label": "Wie viele Löschmitteleinheiten (LE) für die Brandklasse A haben die Feuerlöscher in diesem Bereich zusammen?",
      "type": "number",
      "options": [],
-     "help": "Die LE je Gerät ergeben sich aus dem Löschvermögen auf dem Gerät (Tabelle 2 der ASR A2.2). Sie werden je Brandklasse addiert.",
+     "help": "Die LE je Gerät ergeben sich aus dem Löschvermögen auf dem Gerät (Tabelle 2 der ASR A2.2). Sie werden je Brandklasse addiert; umgerechnet wird nur für die Brandklassen A und B. Gibt es hier auch Brandklasse B, rechnen Sie diese getrennt.",
      "source": "Punkt 4.2 ASR A2.2"
     },
     {
      "label": "Erreichen die Feuerlöscher mindestens die Löschmitteleinheiten, die Tabelle 3 der ASR A2.2 für die Grundfläche nennt?",
      "type": "yes_no",
      "options": [],
-     "help": "Tabelle 3: bis 50 m² 6 LE, bis 100 m² 9 LE, bis 200 m² 12 LE, bis 300 m² 15 LE, bis 400 m² 18 LE, bis 500 m² 21 LE, und so weiter bis 1000 m² mit 36 LE, danach je weitere 250 m² 6 LE mehr. Im Regelfall werden nur Feuerlöscher mit mindestens 6 LE angerechnet.",
+     "help": "Tabelle 3: bis 50 m² 6 LE, bis 100 m² 9 LE, bis 200 m² 12 LE, bis 300 m² 15 LE, bis 400 m² 18 LE, bis 500 m² 21 LE, und so weiter bis 1000 m² mit 36 LE, danach je weitere 250 m² 6 LE mehr. Die Summe muss für jede vorhandene Brandklasse erreicht werden. Im Regelfall werden nur Feuerlöscher mit mindestens 6 LE angerechnet.",
      "source": "Punkt 5.2 Abs. 2 ASR A2.2"
     },
     {
@@ -121,14 +121,14 @@
      "source": "Punkt 5.3 ASR A2.2"
     },
     {
-     "label": "Zeigt jeder Feuerlöscher einen Instandhaltungsnachweis?",
+     "label": "Ist an jedem Feuerlöscher kenntlich gemacht, dass bei der letzten Instandhaltung keine Mängel festgestellt wurden, zum Beispiel durch einen Instandhaltungsnachweis?",
      "type": "yes_no",
      "options": [],
      "help": "Werden bei der Instandhaltung keine Mängel festgestellt, ist das auf der Feuerlöscheinrichtung kenntlich zu machen, zum Beispiel durch einen Instandhaltungsnachweis.",
      "source": "Punkt 7.4.1 Abs. 2 ASR A2.2"
     },
     {
-     "label": "Wann wurde der Feuerlöscher laut Instandhaltungsnachweis zuletzt gewartet (Monat und Jahr)?",
+     "label": "Wann wurden die Feuerlöscher laut Instandhaltungsnachweis zuletzt gewartet (Monat und Jahr, bei mehreren der älteste Termin)?",
      "type": "text",
      "options": [],
      "help": "",
@@ -189,7 +189,7 @@
      "source": "Punkt 5.1 Abs. 1 ASR A2.2"
     },
     {
-     "label": "Sind die vorhandenen Brandmelde- und Alarmeinrichtungen instand gehalten und auf ihre Funktionsfähigkeit geprüft?",
+     "label": "Werden die vorhandenen Brandmelde- und Alarmeinrichtungen in regelmäßigen Abständen auf ihre Funktionsfähigkeit geprüft?",
      "type": "yes_no",
      "options": [],
      "help": "Mit N/A antworten, wenn es keine gibt. Die Ergebnisse der Prüfung sind zu dokumentieren (Punkt 7.4.1 Abs. 1 ASR A2.2).",
@@ -225,7 +225,7 @@
      "label": "Ist eine Sicherheitsbeleuchtung vorhanden, wo das gefahrlose Verlassen der Arbeitsstätte sonst nicht gewährleistet ist?",
      "type": "yes_no",
      "options": [],
-     "help": "Mit N/A antworten, wenn das gefahrlose Verlassen auch ohne Sicherheitsbeleuchtung gewährleistet ist, etwa bei Ausfall der allgemeinen Beleuchtung.",
+     "help": "Mit N/A antworten, wenn das gefahrlose Verlassen auch ohne Sicherheitsbeleuchtung gewährleistet ist, auch bei Ausfall der allgemeinen Beleuchtung.",
      "source": "Anhang Nr. 2.3 Abs. 1 Satz 2 ArbStättV"
     },
     {

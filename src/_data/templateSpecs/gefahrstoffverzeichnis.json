@@ -40,7 +40,7 @@
      "label": "Falls kein Verzeichnis geführt wird: Ergibt die Gefährdungsbeurteilung, dass nur Tätigkeiten mit geringer Gefährdung ausgeübt werden?",
      "type": "yes_no",
      "options": [],
-     "help": "Mit N/A antworten, wenn ein Verzeichnis geführt wird. Geringe Gefährdung heißt: wegen der gefährlichen Eigenschaften, der geringen Menge, der niedrigen Exposition und der Arbeitsbedingungen insgesamt nur eine geringe Gefährdung (Abs. 13).",
+     "help": "Mit N/A antworten, wenn ein Verzeichnis geführt wird. Geringe Gefährdung heißt: wegen der gefährlichen Eigenschaften, der geringen Menge, der niedrigen Exposition und der Arbeitsbedingungen insgesamt nur eine geringe Gefährdung, und die Maßnahmen nach § 8 reichen aus (Abs. 13).",
      "source": "§ 6 Abs. 12 Satz 3 und Abs. 13 GefStoffV"
     },
     {
@@ -77,7 +77,7 @@
      "source": "§ 6 Abs. 1 GefStoffV"
     },
     {
-     "label": "Sind Produkte, die nicht mehr verwendet werden, aus dem Verzeichnis gestrichen oder entsorgt?",
+     "label": "Sind Produkte, die nicht mehr verwendet werden, aus dem Verzeichnis gestrichen?",
      "type": "yes_no",
      "options": [],
      "help": "Unsere Auslegung, keine amtliche Regel: Die gelesenen Texte sagen das nicht ausdrücklich. Das Verzeichnis soll die im Betrieb verwendeten Gefahrstoffe zeigen.",
@@ -180,7 +180,7 @@
      "type": "yes_no",
      "options": [],
      "help": "",
-     "source": "§ 6 Abs. 1 GefStoffV"
+     "source": "§ 6 Abs. 1 und § 7 Abs. 1 GefStoffV"
     },
     {
      "label": "Wurde geprüft, ob ein Gefahrstoff durch einen weniger gefährlichen ersetzt werden kann?",
@@ -214,10 +214,10 @@
      "source": "§ 6 Abs. 8 Satz 2 Nr. 5 GefStoffV"
     },
     {
-     "label": "Sind die betroffenen Beschäftigten in das Expositionsverzeichnis nach § 10a aufgenommen?",
+     "label": "Sind die betroffenen Beschäftigten in das Expositionsverzeichnis aufgenommen, oder ist in der Dokumentation begründet, warum nicht?",
      "type": "yes_no",
      "options": [],
-     "help": "§ 10a wurde nicht gelesen. § 6 Abs. 8 Nr. 5 verlangt in der Dokumentation eine Begründung, wenn Beschäftigte nicht aufgenommen wurden. Mit N/A antworten, wenn es solche Tätigkeiten nicht gibt.",
+     "help": "Das verlangt § 6 Abs. 8 Satz 2 Nr. 5 für die Dokumentation. Das Expositionsverzeichnis selbst regelt § 10a; er wurde nicht gelesen. Mit N/A antworten, wenn es solche Tätigkeiten nicht gibt.",
      "source": "§ 6 Abs. 8 Satz 2 Nr. 5 GefStoffV"
     }
    ]
