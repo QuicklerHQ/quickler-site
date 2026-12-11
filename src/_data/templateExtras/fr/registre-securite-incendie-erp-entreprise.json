@@ -1,0 +1,33 @@
+{
+ "day": "Mis à jour le 11 décembre 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "La règle en mots simples",
+   "heading": "Ce que demandent les articles R4227-28 à R4227-40",
+   "html": "<p>L'employeur prend les mesures nécessaires pour que tout commencement d'incendie puisse être rapidement et efficacement combattu (R4227-28). Le premier secours est assuré par des extincteurs en nombre suffisant et en bon état, avec au moins un extincteur portatif à eau pulvérisée de 6 litres pour 200 mètres carrés de plancher et au moins un appareil par niveau (R4227-29). Un système d'alarme sonore est exigé au-delà de cinquante personnes présentes habituellement, ou quand des matières inflammables de l'article R4227-22 sont mises en œuvre (R4227-34), et le signal d'alarme générale doit être distinct, audible partout et autonome cinq minutes (R4227-36).</p><p>La consigne de sécurité incendie est affichée de manière très apparente (R4227-37), indique huit éléments (R4227-38), et est communiquée à l'inspection du travail (R4227-40). Elle prévoit des essais et exercices au moins tous les six mois, dont la date et les observations sont consignées sur un registre tenu à disposition de l'inspection du travail (R4227-39).</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Deux registres à ne pas confondre",
+   "heading": "Le registre des exercices et le registre de sécurité d'un ERP",
+   "html": "<p>Le registre de l'article R4227-39 est celui des exercices et essais dans une entreprise. Dans un établissement recevant du public, l'exploitant tient en plus un registre de sécurité, où figurent notamment le personnel du service d'incendie, les consignes, les dates des contrôles et celles des travaux (Service-Public Entreprendre, fiche vérifiée le 30 avril 2025). Un ERP qui emploie du personnel relève des deux, puisque le chapitre du Code du travail ne fait pas obstacle aux dispositions plus contraignantes pour les ERP (R4227-1).</p>"
+  },
+  {
+   "eyebrow": "Ce que le texte ne fixe pas",
+   "heading": "La périodicité de vérification des extincteurs",
+   "html": "<p>Les articles lus parlent de matériel « maintenu en bon état de fonctionnement » et de vérifications « suivant une périodicité appropriée », sans chiffre. La périodicité usuelle des extincteurs vient de normes NF et de règles APSAD, payantes et non lues, ou du règlement de sécurité des ERP, non lu non plus.</p><p>Notre lecture, pas une règle officielle : fixez une périodicité écrite avec votre vérificateur, notez-la dans le dossier de l'article R4224-17 et faites-la apparaître dans votre planning de visites.</p>"
+  },
+  {
+   "eyebrow": "Non lu",
+   "heading": "Ce que ce modèle ne couvre pas",
+   "html": "<p>Les articles R4227-22 (matières inflammables) et R4227-24, les dégagements et issues de secours, l'éclairage de sécurité, le désenfumage, le règlement de sécurité des ERP, les immeubles de grande hauteur, les normes NF et les règles APSAD n'ont pas été lus ou sont payants.</p>"
+  },
+  {
+   "eyebrow": "Avec Quickler",
+   "heading": "Ce modèle dans votre téléphone",
+   "html": "<p>Si vous créez un Check Quickler à partir d'un modèle, vous répondez aux questions par WhatsApp ou Telegram, par texte, message vocal ou photo, directement sur place. Les réponses forment un Rapport que vous téléchargez en PDF ou en Word. Les modèles de cette page sont un point de départ : ajoutez vos propres questions, la licence autorise l'adaptation avec mention de la source.</p>"
+  }
+ ]
+}

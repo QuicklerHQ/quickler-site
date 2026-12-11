@@ -1,0 +1,412 @@
+{
+ "slug": "registre-securite-incendie-erp-entreprise",
+ "name": "Sécurité incendie au travail",
+ "language": "fr",
+ "country": "FR",
+ "kind": "check",
+ "law": {
+  "name": "Code du travail, articles R4227-1, R4227-28 à R4227-40 et R4224-17 ; Service-Public Entreprendre (ERP)",
+  "sources": [
+   "https://code.travail.gouv.fr/code-du-travail/r4227-1",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-28",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-29",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-30",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-31",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-32",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-33",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-34",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-35",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-36",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-37",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-38",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-39",
+   "https://code.travail.gouv.fr/code-du-travail/r4227-40",
+   "https://code.travail.gouv.fr/code-du-travail/r4224-17",
+   "https://entreprendre.service-public.gouv.fr/vosdroits/F31684"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Le lieu",
+   "questions": [
+    {
+     "label": "Quel bâtiment, quel établissement ou quel niveau est visité ?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Le lieu est-il un établissement recevant du public (ERP) ou un immeuble de grande hauteur (IGH) ?",
+     "type": "choice",
+     "options": [
+      "Ni l'un ni l'autre",
+      "ERP",
+      "IGH",
+      "Je ne sais pas"
+     ],
+     "help": "Les dispositions du chapitre du Code du travail ne font pas obstacle aux dispositions plus contraignantes prévues pour les ERP. Elles ne s'appliquent pas aux immeubles de grande hauteur, qui ont des dispositions spécifiques (R4227-1). Ce modèle suit le chapitre du Code du travail.",
+     "source": "R4227-1"
+    },
+    {
+     "label": "Combien de personnes peuvent être occupées ou réunies habituellement dans l'établissement ?",
+     "type": "number",
+     "options": [],
+     "help": "Le seuil de cinquante personnes compte pour l'alarme sonore (R4227-34), et celui de cinq personnes par local pour l'affichage de la consigne (R4227-37).",
+     "source": "R4227-34 ; R4227-37"
+    }
+   ]
+  },
+  {
+   "title": "Les extincteurs",
+   "questions": [
+    {
+     "label": "Les extincteurs sont-ils en nombre suffisant ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le premier secours contre l'incendie est assuré par des extincteurs en nombre suffisant et maintenus en bon état de fonctionnement.",
+     "source": "R4227-29"
+    },
+    {
+     "label": "Quelle est la surface de plancher, en mètres carrés ?",
+     "type": "number",
+     "options": [],
+     "help": "",
+     "source": "R4227-29"
+    },
+    {
+     "label": "Y a-t-il au moins un extincteur portatif à eau pulvérisée d'une capacité minimale de 6 litres pour 200 mètres carrés de plancher ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-29"
+    },
+    {
+     "label": "Y a-t-il au moins un extincteur par niveau ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-29"
+    },
+    {
+     "label": "Les extincteurs sont-ils maintenus en bon état de fonctionnement ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-29"
+    },
+    {
+     "label": "Les locaux à risques d'incendie particuliers, notamment électriques, ont-ils des extincteurs dont le nombre et le type sont appropriés aux risques ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si cela ne s'applique pas à ce lieu.",
+     "source": "R4227-29"
+    },
+    {
+     "label": "Les extincteurs sont-ils d'accès et de manipulation faciles ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-31"
+    },
+    {
+     "label": "Les installations d'extinction font-elles l'objet d'une signalisation durable aux endroits appropriés ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-33"
+    },
+    {
+     "label": "Quelle est la date de la dernière vérification des extincteurs ?",
+     "type": "text",
+     "options": [],
+     "help": "Le Code du travail ne fixe pas de périodicité pour les extincteurs d'un établissement qui relève de ses seules règles : il dit « maintenus en bon état de fonctionnement » (R4227-29) et « périodicité appropriée » pour les dispositifs de sécurité (R4224-17). Les normes NF et les règles APSAD, qui sont payantes, n'ont pas été lues.",
+     "source": "R4227-29 ; R4224-17"
+    },
+    {
+     "label": "Photo d'un extincteur avec son étiquette de vérification",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Les autres moyens d'extinction",
+   "questions": [
+    {
+     "label": "L'établissement a-t-il un robinet d'incendie armé, une colonne sèche ou humide, une installation fixe d'extinction automatique ou une installation de détection automatique ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte les prévoit « si nécessaire », sans dire à quelle condition. Notre lecture, pas une règle officielle : ce n'est pas une obligation générale ; demandez-vous, avec votre conseil en prévention, si votre établissement en a besoin.",
+     "source": "R4227-30"
+    },
+    {
+     "label": "Une quantité de sable ou de terre meuble, avec un moyen de projection, est-elle conservée à proximité des emplacements de travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte la prévoit quand la nécessité l'impose, en proportion de l'importance de l'établissement, de la disposition des locaux et de la nature des travaux. Répondez N/A si cela ne s'applique pas à ce lieu.",
+     "source": "R4227-32"
+    }
+   ]
+  },
+  {
+   "title": "L'entretien et les vérifications",
+   "questions": [
+    {
+     "label": "Les installations et dispositifs techniques et de sécurité du lieu de travail sont-ils entretenus et vérifiés selon une périodicité appropriée ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "L'INRS cite comme exemples l'éclairage, la ventilation, le désenfumage et les garde-corps en toiture. L'article ne fixe pas de durée.",
+     "source": "R4224-17"
+    },
+    {
+     "label": "La périodicité des contrôles et les interventions sont-elles consignées dans un dossier ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Ce dossier est, le cas échéant, annexé au dossier de maintenance des lieux de travail.",
+     "source": "R4224-17"
+    },
+    {
+     "label": "Toute défectuosité susceptible d'affecter la santé et la sécurité des travailleurs est-elle éliminée le plus rapidement possible ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A s'il n'y a aucune défectuosité en cours.",
+     "source": "R4224-17"
+    },
+    {
+     "label": "Quelles défectuosités sont en cours de traitement ?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "L'alarme",
+   "questions": [
+    {
+     "label": "L'établissement est-il équipé d'un système d'alarme sonore ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Il est exigé quand plus de cinquante personnes peuvent être occupées ou réunies habituellement, et quel que soit l'effectif quand des matières inflammables mentionnées à l'article R4227-22 sont manipulées ou mises en œuvre. L'article R4227-22 n'a pas été lu. Répondez N/A si cela ne s'applique pas à ce lieu.",
+     "source": "R4227-34"
+    },
+    {
+     "label": "Dans un établissement de plusieurs bâtiments isolés entre eux, l'alarme générale est-elle donnée par bâtiment ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si cela ne s'applique pas à ce lieu.",
+     "source": "R4227-35"
+    },
+    {
+     "label": "Le signal sonore d'alarme générale est-il distinct des autres signalisations utilisées dans l'établissement ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte demande qu'il ne permette pas la confusion avec ces autres signalisations.",
+     "source": "R4227-36"
+    },
+    {
+     "label": "Le signal est-il audible de tout point du bâtiment pendant le temps nécessaire à l'évacuation ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-36"
+    },
+    {
+     "label": "Le signal d'alarme a-t-il une autonomie minimale de cinq minutes ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-36"
+    }
+   ]
+  },
+  {
+   "title": "La consigne de sécurité incendie",
+   "questions": [
+    {
+     "label": "Une consigne de sécurité incendie est-elle établie et affichée de manière très apparente ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "La consigne est exigée dans les établissements de l'article R4227-34 : plus de cinquante personnes habituellement, ou matières inflammables de l'article R4227-22. Dans les autres établissements, le texte demande des instructions qui permettent d'évacuer les personnes présentes (question suivante).",
+     "source": "R4227-37"
+    },
+    {
+     "label": "Dans un établissement qui n'est pas visé par l'article R4227-34, des instructions permettent-elles d'assurer l'évacuation des personnes présentes ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si cela ne s'applique pas à ce lieu.",
+     "source": "R4227-37, dernier alinéa"
+    },
+    {
+     "label": "La consigne est-elle affichée dans chaque local dont l'effectif est supérieur à cinq personnes ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte cite aussi les locaux mentionnés à l'article R4227-24, qui n'a pas été lu.",
+     "source": "R4227-37, 1°"
+    },
+    {
+     "label": "Pour les autres locaux, la consigne est-elle affichée dans chaque local ou dans chaque dégagement qui dessert un groupe de locaux ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-37, 2°"
+    },
+    {
+     "label": "La consigne indique-t-elle le matériel d'extinction et de secours qui se trouve dans le local ou à ses abords ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-38, 1°"
+    },
+    {
+     "label": "La consigne indique-t-elle les personnes chargées de mettre ce matériel en action ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-38, 2°"
+    },
+    {
+     "label": "La consigne indique-t-elle, pour chaque local, les personnes chargées de diriger l'évacuation des travailleurs et éventuellement du public ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-38, 3°"
+    },
+    {
+     "label": "La consigne indique-t-elle les mesures spécifiques liées à la présence de personnes handicapées, dont le nombre et la localisation des espaces d'attente sécurisés ou des espaces équivalents ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-38, 4°"
+    },
+    {
+     "label": "La consigne indique-t-elle les moyens d'alerte ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-38, 5°"
+    },
+    {
+     "label": "La consigne indique-t-elle les personnes chargées d'aviser les sapeurs-pompiers dès le début d'un incendie ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-38, 6°"
+    },
+    {
+     "label": "La consigne indique-t-elle l'adresse et le numéro d'appel téléphonique du service de secours de premier appel, en caractères apparents ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-38, 7°"
+    },
+    {
+     "label": "La consigne rappelle-t-elle le devoir, pour toute personne qui aperçoit un début d'incendie, de donner l'alarme et de mettre en œuvre les moyens de premier secours sans attendre l'arrivée des travailleurs désignés ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-38, 8°"
+    },
+    {
+     "label": "La consigne de sécurité incendie a-t-elle été communiquée à l'inspection du travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-40"
+    },
+    {
+     "label": "Photo de la consigne affichée",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Les exercices et les essais",
+   "questions": [
+    {
+     "label": "La consigne prévoit-elle des essais et des visites périodiques du matériel et des exercices ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-39"
+    },
+    {
+     "label": "Les exercices et les essais périodiques ont-ils lieu au moins tous les six mois ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-39"
+    },
+    {
+     "label": "Quelle est la date du dernier exercice ?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": "R4227-39"
+    },
+    {
+     "label": "Les exercices apprennent-ils aux travailleurs à reconnaître le signal sonore d'alarme générale ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-39"
+    },
+    {
+     "label": "Les exercices apprennent-ils aux travailleurs à localiser et à utiliser les espaces d'attente sécurisés ou les espaces équivalents ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si cela ne s'applique pas à ce lieu.",
+     "source": "R4227-39"
+    },
+    {
+     "label": "Les exercices apprennent-ils aux travailleurs à se servir des moyens de premier secours ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-39"
+    },
+    {
+     "label": "Les exercices apprennent-ils aux travailleurs à exécuter les diverses manœuvres nécessaires ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-39"
+    },
+    {
+     "label": "La date de chaque exercice et ses observations sont-elles consignées sur un registre ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-39"
+    },
+    {
+     "label": "Ce registre est-il tenu à la disposition de l'inspection du travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4227-39"
+    }
+   ]
+  },
+  {
+   "title": "Si le lieu est un ERP",
+   "questions": [
+    {
+     "label": "L'exploitant tient-il un registre de sécurité ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Selon Service-Public Entreprendre, l'exploitant d'un ERP tient un registre de sécurité où figurent notamment la liste du personnel chargé du service d'incendie, les consignes en cas d'incendie, les dates des contrôles et vérifications et celles des travaux. Le règlement de sécurité (arrêté du 25 juin 1980) n'a pas été lu. Répondez N/A si le lieu n'est pas un ERP.",
+     "source": "Service-Public Entreprendre, fiche F31684 (vérifiée le 30 avril 2025)"
+    }
+   ]
+  }
+ ]
+}

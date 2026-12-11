@@ -1,0 +1,349 @@
+{
+ "slug": "document-unique-duerp-obligations",
+ "name": "Document unique d'évaluation des risques professionnels (DUERP)",
+ "language": "fr",
+ "country": "FR",
+ "kind": "check",
+ "law": {
+  "name": "Code du travail, articles L4121-1 à L4121-3-1 et R4121-1 à R4121-4",
+  "sources": [
+   "https://code.travail.gouv.fr/code-du-travail/l4121-1",
+   "https://code.travail.gouv.fr/code-du-travail/l4121-3",
+   "https://code.travail.gouv.fr/code-du-travail/l4121-3-1",
+   "https://code.travail.gouv.fr/code-du-travail/r4121-1",
+   "https://code.travail.gouv.fr/code-du-travail/r4121-2",
+   "https://code.travail.gouv.fr/code-du-travail/r4121-3",
+   "https://code.travail.gouv.fr/code-du-travail/r4121-4",
+   "https://code.travail.gouv.fr/code-du-travail/l4644-1"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Le périmètre",
+   "questions": [
+    {
+     "label": "Quel établissement ou quelle entreprise cette vérification concerne-t-elle ?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Combien de salariés l'entreprise compte-t-elle ?",
+     "type": "number",
+     "options": [],
+     "help": "Deux seuils comptent dans les textes lus : onze salariés pour le rythme de mise à jour (R4121-2) et cinquante salariés pour la forme du plan d'actions (L4121-3-1, III). Les articles lus ne fixent pas de seuil d'effectif pour l'obligation d'évaluer elle-même.",
+     "source": "R4121-2 ; L4121-3-1, III"
+    }
+   ]
+  },
+  {
+   "title": "Le document",
+   "questions": [
+    {
+     "label": "Un document unique d'évaluation des risques professionnels existe-t-il ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "L'employeur transcrit et met à jour dans un document unique les résultats de l'évaluation des risques (R4121-1). Les articles lus ne prescrivent pas de modèle de document.",
+     "source": "R4121-1 ; L4121-3-1, I"
+    },
+    {
+     "label": "Le document unique contient-il un inventaire des risques identifiés dans chaque unité de travail de l'entreprise ou de l'établissement ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4121-1"
+    },
+    {
+     "label": "Cet inventaire comprend-il les risques liés aux ambiances thermiques ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4121-1"
+    },
+    {
+     "label": "Le document unique répertorie-t-il l'ensemble des risques professionnels auxquels les travailleurs sont exposés ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte ajoute que le document assure la traçabilité collective de ces expositions.",
+     "source": "L4121-3-1, I"
+    },
+    {
+     "label": "Quelle est la date de la version en vigueur du document unique ?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Ce que l'évaluation couvre",
+   "questions": [
+    {
+     "label": "L'évaluation des risques couvre-t-elle le choix des procédés de fabrication ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise n'a pas de procédé de fabrication.",
+     "source": "L4121-3"
+    },
+    {
+     "label": "L'évaluation des risques couvre-t-elle le choix des équipements de travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "L4121-3"
+    },
+    {
+     "label": "L'évaluation des risques couvre-t-elle le choix des substances ou préparations chimiques ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise n'utilise aucun produit chimique.",
+     "source": "L4121-3"
+    },
+    {
+     "label": "L'évaluation des risques couvre-t-elle l'aménagement ou le réaménagement des lieux de travail ou des installations ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "L4121-3"
+    },
+    {
+     "label": "L'évaluation des risques couvre-t-elle l'organisation du travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "L4121-3"
+    },
+    {
+     "label": "L'évaluation des risques couvre-t-elle la définition des postes de travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "L4121-3"
+    },
+    {
+     "label": "L'évaluation tient-elle compte de l'impact différencié de l'exposition au risque en fonction du sexe ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "L4121-3"
+    }
+   ]
+  },
+  {
+   "title": "La mise à jour",
+   "questions": [
+    {
+     "label": "Le document unique a-t-il été mis à jour au cours des douze derniers mois ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte dit « au moins chaque année » dans les entreprises d'au moins onze salariés. Notre lecture, pas une règle officielle : « chaque année » est pris ici comme douze mois. Répondez N/A en dessous de onze salariés. L'article L4121-3 dit que la mise à jour peut alors être moins fréquente, à des conditions fixées par un décret en Conseil d'État que nous n'avons pas lu.",
+     "source": "R4121-2, 1° ; L4121-3"
+    },
+    {
+     "label": "Le document unique a-t-il été mis à jour après chaque décision d'aménagement important modifiant les conditions de santé et de sécurité ou les conditions de travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A s'il n'y a eu aucune décision de ce type depuis la dernière version.",
+     "source": "R4121-2, 2°"
+    },
+    {
+     "label": "Le document unique a-t-il été mis à jour dès qu'une information supplémentaire intéressant l'évaluation d'un risque est parvenue à l'employeur ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si aucune information de ce type n'est parvenue à l'employeur depuis la dernière version.",
+     "source": "R4121-2, 3°"
+    },
+    {
+     "label": "Le programme annuel de prévention ou la liste des actions de prévention et de protection est-il mis à jour à chaque mise à jour du document unique, si nécessaire ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4121-2, dernier alinéa"
+    }
+   ]
+  },
+  {
+   "title": "Le programme annuel ou la liste d'actions",
+   "questions": [
+    {
+     "label": "Un programme annuel de prévention des risques professionnels et d'amélioration des conditions de travail est-il établi ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise compte moins de cinquante salariés.",
+     "source": "L4121-3-1, III, 1°"
+    },
+    {
+     "label": "Ce programme fixe-t-il la liste détaillée des mesures à prendre au cours de l'année à venir ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise compte moins de cinquante salariés.",
+     "source": "L4121-3-1, III, 1°, a"
+    },
+    {
+     "label": "Pour chaque mesure, le programme indique-t-il ses conditions d'exécution ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise compte moins de cinquante salariés.",
+     "source": "L4121-3-1, III, 1°, a"
+    },
+    {
+     "label": "Pour chaque mesure, le programme indique-t-il des indicateurs de résultat ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise compte moins de cinquante salariés.",
+     "source": "L4121-3-1, III, 1°, a"
+    },
+    {
+     "label": "Pour chaque mesure, le programme indique-t-il l'estimation de son coût ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise compte moins de cinquante salariés.",
+     "source": "L4121-3-1, III, 1°, a"
+    },
+    {
+     "label": "Le programme identifie-t-il les ressources de l'entreprise pouvant être mobilisées ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise compte moins de cinquante salariés.",
+     "source": "L4121-3-1, III, 1°, b"
+    },
+    {
+     "label": "Le programme comprend-il un calendrier de mise en œuvre ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise compte moins de cinquante salariés.",
+     "source": "L4121-3-1, III, 1°, c"
+    },
+    {
+     "label": "Une liste d'actions de prévention des risques et de protection des salariés est-elle définie ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise compte cinquante salariés ou plus.",
+     "source": "L4121-3-1, III, 2°"
+    },
+    {
+     "label": "Cette liste est-elle consignée dans le document unique et ses mises à jour ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise compte cinquante salariés ou plus.",
+     "source": "L4121-3-1, III, 2°"
+    }
+   ]
+  },
+  {
+   "title": "Les salariés et les instances",
+   "questions": [
+    {
+     "label": "Le comité social et économique (CSE) a-t-il été consulté sur le document unique et sur ses mises à jour ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A s'il n'y a pas de comité social et économique (CSE).",
+     "source": "L4121-3"
+    },
+    {
+     "label": "Le document unique sert-il à établir le rapport annuel prévu au 1° de l'article L2312-27 ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Cela vaut dans les établissements dotés d'un CSE. Répondez N/A s'il n'y a pas de comité social et économique (CSE). L'article L2312-27 n'a pas été lu.",
+     "source": "R4121-3"
+    },
+    {
+     "label": "Un ou plusieurs salariés compétents sont-ils désignés pour s'occuper des activités de protection et de prévention des risques professionnels ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "À défaut, si les compétences de l'entreprise ne permettent pas d'organiser ces activités, l'employeur peut faire appel, après avis du CSE, à des intervenants extérieurs en prévention des risques professionnels (L4644-1, I).",
+     "source": "L4644-1, I"
+    },
+    {
+     "label": "Si l'entreprise fait appel à un intervenant extérieur en prévention, lequel ?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": "L4644-1, I"
+    },
+    {
+     "label": "Le document unique est-il transmis, à chaque mise à jour, au service de prévention et de santé au travail auquel l'entreprise adhère ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "L4121-3-1, VI"
+    }
+   ]
+  },
+  {
+   "title": "La conservation et l'accès",
+   "questions": [
+    {
+     "label": "Toutes les versions successives du document unique sont-elles conservées ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "L4121-3-1, V, A ; R4121-4"
+    },
+    {
+     "label": "Les versions du document unique sont-elles conservées pendant 40 ans à compter de leur élaboration ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "L'article L4121-3-1, V, A parle d'une durée qui ne peut pas être inférieure à quarante ans.",
+     "source": "R4121-4"
+    },
+    {
+     "label": "Sous quelle forme les versions sont-elles conservées ?",
+     "type": "choice",
+     "options": [
+      "Papier",
+      "Numérique",
+      "Papier et numérique"
+     ],
+     "help": "Le texte accepte un document papier ou dématérialisé.",
+     "source": "R4121-4"
+    },
+    {
+     "label": "Le document unique est-il tenu à la disposition des travailleurs et des anciens travailleurs, pour les versions en vigueur pendant leur période d'activité ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4121-4, 1°"
+    },
+    {
+     "label": "Le document unique est-il tenu à la disposition des membres de la délégation du personnel du CSE ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A s'il n'y a pas de comité social et économique (CSE).",
+     "source": "R4121-4, 2°"
+    },
+    {
+     "label": "Le document unique est-il tenu à la disposition des agents de l'inspection du travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "L'article R4121-4 cite d'autres personnes et instances : le service de prévention et de santé au travail, les agents des services de prévention des organismes de sécurité sociale, les agents des organismes professionnels de santé, de sécurité et des conditions de travail et, pour certaines expositions, les inspecteurs de la radioprotection.",
+     "source": "R4121-4, 4°"
+    },
+    {
+     "label": "Un avis indiquant comment les travailleurs accèdent au document unique est-il affiché à une place convenable et aisément accessible ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Dans une entreprise dotée d'un règlement intérieur, l'avis est affiché au même emplacement que celui du règlement intérieur.",
+     "source": "R4121-4"
+    },
+    {
+     "label": "Photo de l'avis affiché",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Le document unique et ses mises à jour sont-ils déposés sur le portail numérique prévu par la loi ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte lu prévoit ce dépôt à compter du 1er juillet 2023 pour les entreprises d'au moins cent cinquante salariés et, au plus tard, à compter du 1er juillet 2024 pour les autres, à des dates fixées par décret. Nous n'avons pas lu ce décret : vérifiez la version en vigueur. Répondez N/A si l'obligation ne s'applique pas encore à votre entreprise.",
+     "source": "L4121-3-1, V, B"
+    }
+   ]
+  }
+ ]
+}

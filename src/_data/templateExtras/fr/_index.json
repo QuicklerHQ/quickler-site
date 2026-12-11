@@ -1,0 +1,28 @@
+{
+ "day": "Mis à jour le 11 décembre 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "Ce que vous trouvez ici",
+   "heading": "Quatre modèles, chacun construit sur une règle française",
+   "html": "<p>Chaque modèle de cette page est une liste complète de questions pour une visite dans votre entreprise : ce que vous vérifiez, le type de réponse (Oui, Non ou N/A, texte, nombre, un choix ou une photo) et, quand cela aide, l'article d'où vient la question. Ils s'adressent aux employeurs en France et s'appuient sur le Code du travail, sur un arrêté publié au Journal officiel et sur des pages de l'INRS et de Service-Public Entreprendre. Sur chaque page de modèle, la rubrique « La règle dont il part » donne les liens vers les textes, pour que vous les lisiez vous-même.</p><p>Vous pouvez lire un modèle comme page, l'emporter comme liste Markdown simple ou le charger en JSON dans votre propre système. Vous pouvez le copier et l'adapter librement, avec mention de la source et un lien vers quickler.co. Ce sont des informations pratiques, pas un conseil juridique. Ce qui s'applique à votre entreprise dépend de votre activité, de votre effectif et de la version en vigueur des textes.</p>"
+  },
+  {
+   "eyebrow": "Choisir",
+   "heading": "Quel modèle pour quelle entreprise",
+   "html": "<p>Le document unique concerne toute entreprise qui emploie des salariés : l'article L4121-3 ne cite pas de seuil pour l'obligation d'évaluer les risques. La sécurité incendie et la vérification des installations électriques concernent les lieux de travail dans lesquels vous employez des salariés. L'évaluation du risque chimique concerne toute activité dans laquelle des travailleurs sont exposés, ou susceptibles de l'être, à des agents chimiques dangereux (R4412-1), des produits de nettoyage aux peintures et aux solvants.</p><p>Notre lecture, pas une règle officielle : une entreprise de six salariés commence par le document unique, passe ensuite la sécurité incendie et les installations électriques en revue, et ajoute l'évaluation du risque chimique dès qu'un nouveau produit entre dans l'atelier. Vous construisez votre propre série à partir des quatre, sans tout vouloir à la fois.</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Fréquences",
+   "heading": "Quel rythme pour quelle visite : ce que les textes lus disent eux-mêmes",
+   "html": "<p>On veut surtout savoir à quelle fréquence agir. Les textes ne donnent pas toujours un chiffre. Quand un texte lu en donne un, il figure ici avec son article. Quand c'est à l'employeur de décider, c'est écrit aussi.</p><table><thead><tr><th>Sujet</th><th>Ce que dit le texte</th><th>Référence</th></tr></thead><tbody><tr><td>Mise à jour du document unique</td><td>au moins chaque année dans les entreprises d'au moins onze salariés, et lors d'un aménagement important ou d'une information nouvelle sur un risque</td><td>R4121-2</td></tr><tr><td>Conservation du document unique et de ses versions</td><td>40 ans à compter de leur élaboration</td><td>R4121-4</td></tr><tr><td>Exercices et essais d'incendie</td><td>au moins tous les six mois, avec date et observations consignées sur un registre</td><td>R4227-39</td></tr><tr><td>Autonomie du signal d'alarme générale</td><td>cinq minutes au minimum</td><td>R4227-36</td></tr><tr><td>Extincteurs, installations et dispositifs de sécurité</td><td>« maintenus en bon état de fonctionnement » et vérifiés « suivant une périodicité appropriée » : aucun chiffre dans ces articles</td><td>R4227-29 et R4224-17</td></tr><tr><td>Vérification périodique des installations électriques</td><td>un an à compter de la vérification initiale, portée à deux ans sous conditions</td><td>Arrêté du 26 décembre 2011, article 3</td></tr><tr><td>Évaluation du risque chimique</td><td>renouvelée « périodiquement » et après toute modification importante des conditions : aucune durée n'est fixée</td><td>R4412-5</td></tr></tbody></table><p>Notre lecture, pas une règle officielle : mettez vos visites dans un rythme fixe et faites-le coïncider avec les échéances ci-dessus. Une visite qui a toujours lieu le même jour est moins souvent oubliée qu'une visite « bientôt due ».</p>"
+  },
+  {
+   "eyebrow": "Non lu",
+   "heading": "Ce que nous n'avons pas lu pour ces modèles",
+   "html": "<p>Non lus, donc absents des questions : Légifrance (le site refuse la lecture automatique, nous n'avons pas contourné ce refus : les articles viennent du Code du travail numérique, code.travail.gouv.fr), le règlement de sécurité contre l'incendie dans les ERP (arrêté du 25 juin 1980), les normes NF et les règles APSAD (payantes), les articles R4227-22 et R4227-24, l'article L2312-27, le décret sur le dépôt du document unique sur le portail numérique, les articles R4412-17 à R4412-36 sur les mesures de prévention détaillées, les arrêtés sur l'accréditation et sur la compétence de la personne qualifiée pour les installations électriques, ainsi que la brochure INRS ED 828 sur les principales vérifications périodiques. Nous n'avons pas de modèle pour les premiers secours ni pour la vérification périodique des équipements de travail.</p>"
+  }
+ ]
+}

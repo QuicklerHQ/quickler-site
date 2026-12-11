@@ -1,0 +1,343 @@
+{
+ "slug": "verification-installations-electriques-code-du-travail",
+ "name": "Vérification des installations électriques",
+ "language": "fr",
+ "country": "FR",
+ "kind": "check",
+ "law": {
+  "name": "Code du travail, articles R4226-7, R4226-14 à R4226-21 et D4711-2 ; arrêté du 26 décembre 2011",
+  "sources": [
+   "https://code.travail.gouv.fr/code-du-travail/r4226-7",
+   "https://code.travail.gouv.fr/code-du-travail/r4226-14",
+   "https://code.travail.gouv.fr/code-du-travail/r4226-15",
+   "https://code.travail.gouv.fr/code-du-travail/r4226-16",
+   "https://code.travail.gouv.fr/code-du-travail/r4226-17",
+   "https://code.travail.gouv.fr/code-du-travail/r4226-18",
+   "https://code.travail.gouv.fr/code-du-travail/r4226-19",
+   "https://code.travail.gouv.fr/code-du-travail/r4226-20",
+   "https://code.travail.gouv.fr/code-du-travail/r4226-21",
+   "https://code.travail.gouv.fr/code-du-travail/d4711-2",
+   "https://code.travail.gouv.fr/code-du-travail/l4711-5",
+   "https://sstie.ineris.fr/node/1348",
+   "https://www.inrs.fr/publications/juridique/focus-juridiques/focus-juridique-controle-periodiques-equipements-obligations-employeur.html"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Le lieu",
+   "questions": [
+    {
+     "label": "Quel établissement ou quelle installation est vérifié ?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Les installations sont-elles permanentes ou temporaires ?",
+     "type": "choice",
+     "options": [
+      "Permanentes",
+      "Temporaires",
+      "Les deux"
+     ],
+     "help": "Les articles sur les installations temporaires (R4226-21) visent notamment les stands, les chantiers du bâtiment et des travaux publics et les structures de foire.",
+     "source": "R4226-21"
+    }
+   ]
+  },
+  {
+   "title": "La vérification initiale",
+   "questions": [
+    {
+     "label": "Une vérification initiale a-t-elle été faite à la mise en service des installations ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4226-14"
+    },
+    {
+     "label": "Une vérification initiale a-t-elle été faite après chaque modification de structure des installations ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "L'arrêté du 26 décembre 2011 (article 2) cite comme modifications de structure : la modification du schéma des liaisons à la terre, de la puissance de court-circuit de la source, des circuits de distribution (modification ou adjonction), et la création ou le réaménagement d'une partie d'installation. Répondez N/A s'il n'y a eu aucune modification.",
+     "source": "R4226-14"
+    },
+    {
+     "label": "La vérification initiale a-t-elle été réalisée par un organisme accrédité ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4226-15"
+    },
+    {
+     "label": "Le rapport de la vérification initiale est-il parvenu au chef d'établissement dans les cinq semaines suivant la fin de la vérification ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Arrêté du 26 décembre 2011, article 2"
+    },
+    {
+     "label": "Quelle est la date de la vérification initiale ?",
+     "type": "text",
+     "options": [],
+     "help": "L'arrêté prend cette date comme point de départ de la périodicité (article 3).",
+     "source": "Arrêté du 26 décembre 2011, article 3"
+    }
+   ]
+  },
+  {
+   "title": "Les vérifications périodiques",
+   "questions": [
+    {
+     "label": "Les installations sont-elles vérifiées périodiquement ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le but est de s'assurer qu'elles restent conformes aux règles de santé et de sécurité qui leur sont applicables.",
+     "source": "R4226-16"
+    },
+    {
+     "label": "Quelle est la date de la dernière vérification périodique ?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": "R4226-16"
+    },
+    {
+     "label": "La dernière vérification périodique date-t-elle de moins d'un an ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "L'arrêté fixe la périodicité à un an, à compter de la vérification initiale. Le chef d'établissement peut la porter à deux ans si le rapport précédent ne présente aucune observation ou si, avant l'échéance, il a fait réaliser les travaux de mise en conformité.",
+     "source": "Arrêté du 26 décembre 2011, article 3"
+    },
+    {
+     "label": "Si le délai entre deux vérifications est de deux ans, le rapport précédent ne présentait-il aucune observation, ou les travaux répondant aux observations ont-ils été faits avant l'échéance ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si la vérification est annuelle.",
+     "source": "Arrêté du 26 décembre 2011, article 3"
+    },
+    {
+     "label": "Si le délai entre deux vérifications est de deux ans, l'inspecteur du travail a-t-il été informé par lettre recommandée avec accusé de réception, avec les éléments prouvant qu'il n'y a pas de non-conformité ou qu'elles ont été levées ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte demande aussi, le cas échéant, l'avis des membres du CHSCT ou des délégués du personnel. Notre lecture, pas une règle officielle : ces instances sont aujourd'hui remplacées par le CSE. Répondez N/A si la vérification est annuelle.",
+     "source": "Arrêté du 26 décembre 2011, article 3"
+    },
+    {
+     "label": "Qui fait les vérifications périodiques ?",
+     "type": "choice",
+     "options": [
+      "Un organisme accrédité",
+      "Une personne qualifiée de l'entreprise"
+     ],
+     "help": "",
+     "source": "R4226-17"
+    },
+    {
+     "label": "Si c'est une personne qualifiée de l'entreprise, l'employeur a-t-il apprécié sa compétence au regard des critères fixés par arrêté ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Ces critères sont fixés par un arrêté que nous n'avons pas lu. Répondez N/A si un organisme accrédité fait les vérifications.",
+     "source": "R4226-17"
+    },
+    {
+     "label": "Si un organisme accrédité fait la vérification périodique, son rapport est-il parvenu au chef d'établissement dans les cinq semaines suivant la fin de la vérification ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si la vérification est faite par une personne de l'entreprise.",
+     "source": "Arrêté du 26 décembre 2011, article 3"
+    }
+   ]
+  },
+  {
+   "title": "Ce que le vérificateur reçoit",
+   "questions": [
+    {
+     "label": "Le chef d'établissement a-t-il mis à la disposition du vérificateur le plan des locaux, avec l'indication des locaux à risques particuliers, notamment d'incendie et d'explosion ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "La liste complète des éléments à fournir est à l'annexe III de l'arrêté. Si certains manquent, l'annexe indique ce que le vérificateur doit faire.",
+     "source": "Arrêté du 26 décembre 2011, article 6 et annexe III, 1°"
+    },
+    {
+     "label": "A-t-il mis à sa disposition le plan de masse, avec les prises de terre et les canalisations électriques enterrées ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Arrêté du 26 décembre 2011, annexe III, 2°"
+    },
+    {
+     "label": "A-t-il mis à sa disposition les schémas unifilaires des installations ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Arrêté du 26 décembre 2011, annexe III, 4°"
+    },
+    {
+     "label": "A-t-il mis à sa disposition les notes de calcul justifiant le dimensionnement des canalisations et des dispositifs de protection ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Arrêté du 26 décembre 2011, annexe III, 6°"
+    },
+    {
+     "label": "A-t-il mis à sa disposition le rapport de vérification initiale et les rapports des vérifications périodiques suivantes ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Si le rapport de vérification initiale manque, les vérifications périodiques doivent être faites comme des vérifications initiales (annexe III).",
+     "source": "Arrêté du 26 décembre 2011, annexe III, 7°"
+    },
+    {
+     "label": "A-t-il mis à sa disposition l'effectif maximal des différents locaux, nécessaire pour l'éclairage de sécurité ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Arrêté du 26 décembre 2011, annexe III, 9°"
+    },
+    {
+     "label": "Le chef d'établissement a-t-il assuré la présence du personnel nécessaire à la réalisation des vérifications ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Arrêté du 26 décembre 2011, article 6"
+    }
+   ]
+  },
+  {
+   "title": "Le rapport de vérification",
+   "questions": [
+    {
+     "label": "Le rapport est-il daté ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "D4711-2"
+    },
+    {
+     "label": "Le rapport indique-t-il l'identité de la personne ou de l'organisme chargé de la vérification ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "D4711-2"
+    },
+    {
+     "label": "Le rapport indique-t-il l'identité de la personne qui a réalisé la vérification ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "D4711-2"
+    },
+    {
+     "label": "Le rapport localise-t-il nettement les points sur lesquels les installations s'écartent des dispositions applicables ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Arrêté du 26 décembre 2011, annexe II, 1"
+    },
+    {
+     "label": "Le rapport motive-t-il les observations en se référant aux articles concernés ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "Arrêté du 26 décembre 2011, annexe II, 1"
+    },
+    {
+     "label": "Le rapport signale-t-il les parties de l'installation qui n'ont pas été vérifiées et les motifs ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si toute l'installation a été vérifiée.",
+     "source": "Arrêté du 26 décembre 2011, annexe II, 1"
+    },
+    {
+     "label": "Pour un organisme accrédité, le rapport contient-il une référence à l'accréditation ou le logo Cofrac ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si la vérification est faite par une personne de l'entreprise.",
+     "source": "Arrêté du 26 décembre 2011, annexe II, 1"
+    },
+    {
+     "label": "Photo de la première page du dernier rapport",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "Le registre",
+   "questions": [
+    {
+     "label": "Les résultats des vérifications sont-ils consignés sur un registre ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4226-19"
+    },
+    {
+     "label": "Les justifications des travaux et modifications faits pour porter remède aux défectuosités constatées sont-elles consignées sur le registre ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A s'il n'y a eu aucune défectuosité.",
+     "source": "R4226-19"
+    },
+    {
+     "label": "Les rapports des vérifications faites par un organisme accrédité sont-ils annexés au registre ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si aucune vérification n'a été faite par un organisme accrédité.",
+     "source": "R4226-19"
+    },
+    {
+     "label": "Le registre est-il tenu à la disposition des agents de l'inspection du travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "L'INRS indique que les documents de vérification sont tenus à la disposition de l'inspection du travail et des agents des services de prévention des organismes de sécurité sociale.",
+     "source": "INRS, focus juridique sur les contrôles périodiques"
+    },
+    {
+     "label": "Le registre est-il présenté au médecin du travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "INRS, focus juridique sur les contrôles périodiques"
+    },
+    {
+     "label": "Le registre est-il présenté au comité social et économique (CSE) ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A s'il n'y a pas de CSE.",
+     "source": "INRS, focus juridique sur les contrôles périodiques"
+    },
+    {
+     "label": "Quelles observations du dernier rapport restent ouvertes ?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "La surveillance et les installations temporaires",
+   "questions": [
+    {
+     "label": "Les installations et les matériels électriques font-ils l'objet de mesures de surveillance et de maintenance en temps utile ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4226-7"
+    },
+    {
+     "label": "Pour une installation temporaire, un processus de vérification spécifique est-il appliqué ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte demande de s'assurer que l'installation est conforme et le reste malgré ses modifications. Un arrêté détermine les cas où il faut faire appel à un organisme accrédité ou à une personne qualifiée. Répondez N/A s'il n'y a pas d'installation temporaire.",
+     "source": "R4226-21"
+    }
+   ]
+  }
+ ]
+}

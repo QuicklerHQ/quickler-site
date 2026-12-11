@@ -1,0 +1,28 @@
+{
+ "day": "Mis à jour le 11 décembre 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "La règle en mots simples",
+   "heading": "Ce que demandent les articles R4121-1 à R4121-4",
+   "html": "<p>L'employeur évalue les risques pour la santé et la sécurité des travailleurs, y compris dans le choix des procédés, des équipements, des substances chimiques, de l'aménagement des lieux, de l'organisation du travail et des postes (L4121-3). Il transcrit les résultats dans un document unique, avec un inventaire des risques de chaque unité de travail (R4121-1). Le document est mis à jour au moins chaque année à partir de onze salariés, après tout aménagement important et dès qu'une information nouvelle sur un risque lui parvient (R4121-2).</p><p>L'évaluation débouche, à partir de cinquante salariés, sur un programme annuel de prévention et, en dessous, sur une liste d'actions de prévention et de protection consignée dans le document unique (L4121-3-1, III). Le document et ses versions antérieures sont tenus à disposition pendant 40 ans, et un avis indique comment les travailleurs y accèdent (R4121-4). Chaque mise à jour est transmise au service de prévention et de santé au travail (L4121-3-1, VI).</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Ce que les textes ne fixent pas",
+   "heading": "Modèle, méthode et cotation",
+   "html": "<p>Les articles lus ne prescrivent ni modèle de document, ni méthode de cotation des risques, ni forme du plan d'actions en dessous de cinquante salariés. Le modèle ne vous demande donc que de dire ce que vous avez établi.</p><p>Notre lecture, pas une règle officielle : une date fixe dans l'année, où vous reprenez le document et notez « revu, sans changement » ou « modifié », rend la mise à jour plus facile à prouver. Ajoutez-y une mise à jour immédiate à chaque événement : nouveau local, nouvelle machine, nouveau produit, accident ou nouveaux horaires.</p>"
+  },
+  {
+   "eyebrow": "Non lu",
+   "heading": "Ce que ce modèle ne couvre pas",
+   "html": "<p>Le décret qui fixe les conditions de mise à jour allégée en dessous de onze salariés, le décret sur le dépôt du document unique sur le portail numérique, l'article L2312-27 sur le rapport annuel du CSE et les guides des branches professionnelles n'ont pas été lus. Les risques particuliers, comme le risque chimique ou le risque électrique, ont leurs propres articles et leurs propres modèles ici.</p>"
+  },
+  {
+   "eyebrow": "Avec Quickler",
+   "heading": "Ce modèle dans votre téléphone",
+   "html": "<p>Si vous créez un Check Quickler à partir d'un modèle, vous répondez aux questions par WhatsApp ou Telegram, par texte, message vocal ou photo, directement sur place. Les réponses forment un Rapport que vous téléchargez en PDF ou en Word. Les modèles de cette page sont un point de départ : ajoutez vos propres questions, la licence autorise l'adaptation avec mention de la source.</p>"
+  }
+ ]
+}

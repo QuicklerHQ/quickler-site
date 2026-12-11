@@ -1,0 +1,28 @@
+{
+ "day": "Mis à jour le 11 décembre 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "La règle en mots simples",
+   "heading": "Ce que demandent les articles R4412-1 et suivants",
+   "html": "<p>Les articles R4412-1 et suivants s'appliquent dès que des travailleurs sont exposés, ou susceptibles de l'être, à des agents chimiques dangereux (R4412-1). L'employeur évalue les risques pour toute activité susceptible de les exposer, et renouvelle cette évaluation périodiquement, notamment à chaque modification importante des conditions (R4412-5). Il prend en compte dix éléments au minimum, dont les propriétés dangereuses des agents, les informations du fournisseur, la nature, le degré et la durée de l'exposition, les valeurs limites et les conclusions du médecin du travail (R4412-6).</p><p>Quand l'évaluation révèle un risque, l'employeur met en œuvre six séries de dispositions : les mesures de prévention des articles R4412-15 à R4412-22, les vérifications des installations de protection collective, le contrôle de l'exposition, les mesures en cas d'accident, la notice de poste et le suivi de l'état de santé (R4412-12). Le risque doit d'abord être supprimé ; sinon il est réduit au minimum, par substitution, puis, par ordre de priorité, par des procédés et contrôles techniques, des équipements adéquats, une protection collective et, en dernier lieu, des équipements de protection individuelle (R4412-15 et R4412-16).</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Ce que le texte ne dit pas",
+   "heading": "La quantité faible et les dispositions allégées",
+   "html": "<p>Quand l'évaluation montre qu'un agent chimique n'est présent qu'en quantité qui ne présente qu'un risque faible, et que les mesures de prévention de base suffisent, les dispositions de l'article R4412-12 ne s'appliquent pas (R4412-13). Ce n'est pas le cas pour les agents faisant l'objet d'une interdiction (R4412-14, non utilisé ici). Les textes lus ne disent pas à partir de quelle quantité un risque est « faible ».</p><p>Notre lecture, pas une règle officielle : une fiche de données de sécurité ne remplace pas l'évaluation : elle donne les dangers du produit, mais ni la tâche, ni sa durée, ni sa fréquence. Ces éléments viennent de l'activité sur place, que ce modèle vous aide à noter.</p>"
+  },
+  {
+   "eyebrow": "Non lu",
+   "heading": "Ce que ce modèle ne couvre pas",
+   "html": "<p>Les articles R4412-17 à R4412-36 (mesures et moyens de prévention détaillés, vérifications des installations, contrôle de l'exposition, mesures en cas d'accident), les articles sur les agents cancérogènes, mutagènes ou toxiques pour la reproduction, les valeurs limites d'exposition fixées par décret et les règlements REACH et CLP n'ont pas été lus. La méthode en quatre étapes de l'INRS est citée seulement pour l'inventaire.</p>"
+  },
+  {
+   "eyebrow": "Avec Quickler",
+   "heading": "Ce modèle dans votre téléphone",
+   "html": "<p>Si vous créez un Check Quickler à partir d'un modèle, vous répondez aux questions par WhatsApp ou Telegram, par texte, message vocal ou photo, directement sur place. Les réponses forment un Rapport que vous téléchargez en PDF ou en Word. Les modèles de cette page sont un point de départ : ajoutez vos propres questions, la licence autorise l'adaptation avec mention de la source.</p>"
+  }
+ ]
+}

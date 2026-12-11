@@ -117,7 +117,7 @@ function checksSection(pages) {
 
 // Template library (4 Dec 2026): src/_data/templateLib.js. One list per language, each template with its page,
 // Markdown and JSON copy. withCopies = llms-full.txt also carries every Markdown copy in full.
-const TPL_HEAD = { en: "Templates (English)", nl: "Sjablonen (Nederlands)", es: "Plantillas (Español)", it: "Modelli (Italiano)", de: "Vorlagen (Deutsch)" };
+const TPL_HEAD = { en: "Templates (English)", nl: "Sjablonen (Nederlands)", es: "Plantillas (Español)", it: "Modelli (Italiano)", de: "Vorlagen (Deutsch)", fr: "Modèles (Français)" };
 function templatesSection(withCopies) {
   let lib;
   try { lib = require(path.join(__dirname, "..", "src", "_data", "templateLib.js")); } catch (e) { return ""; }

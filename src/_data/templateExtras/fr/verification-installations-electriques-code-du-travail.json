@@ -1,0 +1,28 @@
+{
+ "day": "Mis à jour le 11 décembre 2026",
+ "modified": "2026-12-11",
+ "before": [
+  {
+   "eyebrow": "La règle en mots simples",
+   "heading": "Ce que demandent les articles R4226-14 à R4226-21",
+   "html": "<p>L'employeur fait faire une vérification initiale des installations électriques à la mise en service et après une modification de structure (R4226-14), par un organisme accrédité (R4226-15). Il fait ensuite vérifier les installations périodiquement (R4226-16), par un organisme accrédité ou par une personne qualifiée de l'entreprise dont il apprécie la compétence (R4226-17). Les résultats, et les justifications des travaux faits contre les défectuosités, sont consignés sur un registre ; les rapports des organismes accrédités y sont annexés (R4226-19).</p><p>La périodicité vient de l'arrêté du 26 décembre 2011 (article 3) : un an à compter de la vérification initiale. Le chef d'établissement peut la porter à deux ans si le rapport précédent ne présente aucune observation ou si les travaux ont été faits avant l'échéance, en informant l'inspecteur du travail par lettre recommandée. Les rapports sont datés et indiquent l'identité de la personne ou de l'organisme et celle de la personne qui a fait la vérification (D4711-2).</p>"
+  }
+ ],
+ "after": [
+  {
+   "eyebrow": "Tenue du registre",
+   "heading": "Un seul registre est possible",
+   "html": "<p>Quand plusieurs registres sont prévus, l'employeur peut en réunir les informations dans un registre unique, si cela facilite leur conservation et leur consultation (L4711-5). Le registre et les rapports peuvent être tenus et conservés dans les conditions de l'article L8113-6 (R4226-20), article qui n'a pas été lu.</p>"
+  },
+  {
+   "eyebrow": "Non lu",
+   "heading": "Ce que ce modèle ne couvre pas",
+   "html": "<p>Le contenu complet des annexes de l'arrêté du 26 décembre 2011 (méthodes et étendue des vérifications, processus pour chaque type d'installation temporaire), l'arrêté du 22 décembre 2011 sur la compétence de la personne qualifiée, l'arrêté du 21 décembre 2011 sur l'accréditation, les articles de conception des installations (R4215-1 et suivants) et l'article L8113-6 n'ont pas été lus ou ne sont pas repris dans les questions. Le modèle ne remplace pas le rapport d'un vérificateur : il aide à contrôler l'organisation autour de lui.</p>"
+  },
+  {
+   "eyebrow": "Avec Quickler",
+   "heading": "Ce modèle dans votre téléphone",
+   "html": "<p>Si vous créez un Check Quickler à partir d'un modèle, vous répondez aux questions par WhatsApp ou Telegram, par texte, message vocal ou photo, directement sur place. Les réponses forment un Rapport que vous téléchargez en PDF ou en Word. Les modèles de cette page sont un point de départ : ajoutez vos propres questions, la licence autorise l'adaptation avec mention de la source.</p>"
+  }
+ ]
+}

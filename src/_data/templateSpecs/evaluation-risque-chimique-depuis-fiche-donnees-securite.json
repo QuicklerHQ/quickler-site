@@ -1,0 +1,396 @@
+{
+ "slug": "evaluation-risque-chimique-depuis-fiche-donnees-securite",
+ "name": "Évaluation du risque chimique",
+ "language": "fr",
+ "country": "FR",
+ "kind": "check",
+ "law": {
+  "name": "Code du travail, articles R4412-1, R4412-2, R4412-5 à R4412-7, R4412-11 à R4412-13, R4412-15, R4412-16, R4412-37 à R4412-39, R4412-50 et R4411-73 ; méthode de l'INRS",
+  "sources": [
+   "https://code.travail.gouv.fr/code-du-travail/r4412-1",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-2",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-5",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-6",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-7",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-11",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-12",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-13",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-15",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-16",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-37",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-38",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-39",
+   "https://code.travail.gouv.fr/code-du-travail/r4412-50",
+   "https://code.travail.gouv.fr/code-du-travail/r4411-73",
+   "https://code.travail.gouv.fr/code-du-travail/r4121-1",
+   "https://www.inrs.fr/risques/chimiques/evaluation-risques.html"
+  ]
+ },
+ "license": "Free to copy and adapt with credit and a link to https://quickler.co",
+ "sections": [
+  {
+   "title": "Le lieu et les produits",
+   "questions": [
+    {
+     "label": "Quel atelier, quel chantier ou quel local est évalué ?",
+     "type": "text",
+     "options": [],
+     "help": "",
+     "source": ""
+    },
+    {
+     "label": "Quelle activité expose à des produits chimiques ici ?",
+     "type": "text",
+     "options": [],
+     "help": "Le texte vise toute activité dans laquelle des travailleurs sont exposés ou susceptibles de l'être à des agents chimiques dangereux (R4412-1).",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "L'inventaire",
+   "questions": [
+    {
+     "label": "Les produits chimiques utilisés, stockés ou éliminés sont-ils inventoriés ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "L'inventaire est la première des quatre étapes de la méthode de l'INRS. Ce n'est pas un article du Code du travail.",
+     "source": "INRS, évaluation des risques chimiques, étape 1"
+    },
+    {
+     "label": "L'inventaire comprend-il les produits émis par les procédés, comme les fumées, les poussières ou les brouillards ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le Code du travail définit l'agent chimique comme tout élément ou composé, utilisé ou libéré du fait d'une activité professionnelle, qu'il soit produit intentionnellement ou non (R4412-2). L'INRS cite en exemple les poussières de bois, les fumées de soudage et les gaz d'échappement.",
+     "source": "R4412-2 ; INRS, évaluation des risques chimiques"
+    },
+    {
+     "label": "L'inventaire comprend-il les déchets ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "R4412-2 cite expressément les agents chimiques sous forme de déchet.",
+     "source": "R4412-2 ; INRS, évaluation des risques chimiques"
+    },
+    {
+     "label": "L'inventaire est-il tenu à jour ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "INRS, évaluation des risques chimiques, étape 1"
+    },
+    {
+     "label": "Photo du local de stockage des produits",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "L'évaluation des risques",
+   "questions": [
+    {
+     "label": "Les risques ont-ils été évalués pour chaque activité susceptible d'exposer à des agents chimiques dangereux ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-5"
+    },
+    {
+     "label": "L'évaluation est-elle renouvelée périodiquement ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte dit « périodiquement » sans fixer de durée.",
+     "source": "R4412-5"
+    },
+    {
+     "label": "L'évaluation a-t-elle été renouvelée après chaque modification importante des conditions pouvant affecter la santé ou la sécurité des travailleurs ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A s'il n'y a eu aucune modification importante depuis la dernière évaluation.",
+     "source": "R4412-5"
+    },
+    {
+     "label": "L'évaluation inclut-elle l'entretien et la maintenance ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-7"
+    },
+    {
+     "label": "L'évaluation tient-elle compte des propriétés dangereuses des agents chimiques présents ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-6, 1°"
+    },
+    {
+     "label": "L'évaluation tient-elle compte des informations de santé et de sécurité communiquées par le fournisseur ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Ces informations viennent notamment de la fiche de données de sécurité.",
+     "source": "R4412-6, 2°"
+    },
+    {
+     "label": "Des renseignements complémentaires ont-ils été demandés au fournisseur ou trouvés ailleurs quand la fiche ne suffisait pas ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si les fiches ont suffi.",
+     "source": "R4412-6, 3°"
+    },
+    {
+     "label": "L'évaluation tient-elle compte de la nature, du degré et de la durée de l'exposition ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-6, 4°"
+    },
+    {
+     "label": "L'évaluation tient-elle compte des conditions dans lesquelles se déroulent les activités, y compris le nombre et le volume de chaque agent ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-6, 5°"
+    },
+    {
+     "label": "L'évaluation tient-elle compte des effets combinés des agents quand l'exposition est simultanée ou successive ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si les travailleurs ne sont exposés qu'à un seul agent.",
+     "source": "R4412-6, 6°"
+    },
+    {
+     "label": "L'évaluation tient-elle compte des valeurs limites d'exposition professionnelle et des valeurs limites biologiques ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-6, 7°"
+    },
+    {
+     "label": "L'évaluation tient-elle compte de l'effet des mesures de prévention prises ou à prendre ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-6, 8°"
+    },
+    {
+     "label": "L'évaluation tient-elle compte des conclusions du médecin du travail sur le suivi de l'état de santé des travailleurs ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-6, 9°"
+    },
+    {
+     "label": "L'évaluation tient-elle compte des travaux et des propositions des intervenants en prévention des risques professionnels ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si l'entreprise n'a fait appel à aucun intervenant.",
+     "source": "R4412-6, 10°"
+    },
+    {
+     "label": "Les résultats de l'évaluation sont-ils transcrits dans le document unique ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4121-1 ; INRS, évaluation des risques chimiques"
+    }
+   ]
+  },
+  {
+   "title": "Les fiches de données de sécurité",
+   "questions": [
+    {
+     "label": "Chaque produit dangereux a-t-il une fiche de données de sécurité remise par le fournisseur ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le fournisseur d'une substance ou d'un mélange dangereux doit la remettre au destinataire, conforme au règlement européen REACH.",
+     "source": "R4411-73"
+    },
+    {
+     "label": "Les travailleurs ont-ils accès aux fiches de données de sécurité des agents chimiques qu'ils utilisent ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-38, 2°"
+    },
+    {
+     "label": "Le comité social et économique (CSE) a-t-il accès aux fiches de données de sécurité ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A s'il n'y a pas de comité social et économique (CSE).",
+     "source": "R4412-38, 2°"
+    },
+    {
+     "label": "Photo d'une fiche de données de sécurité",
+     "type": "photo",
+     "options": [],
+     "help": "",
+     "source": ""
+    }
+   ]
+  },
+  {
+   "title": "La prévention",
+   "questions": [
+    {
+     "label": "Le risque que présente chaque agent chimique dangereux est-il supprimé quand c'est possible ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-15"
+    },
+    {
+     "label": "Quand le risque ne peut pas être supprimé, la substitution par un agent ou un procédé non dangereux ou moins dangereux a-t-elle été recherchée ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si le risque est supprimé.",
+     "source": "R4412-15"
+    },
+    {
+     "label": "Quand la substitution est impossible, le risque est-il réduit par des procédés de travail conçus à cet effet et des contrôles techniques appropriés ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte demande de mettre en œuvre ces mesures par ordre de priorité. Répondez N/A si le risque est supprimé ou substitué.",
+     "source": "R4412-16, 1°"
+    },
+    {
+     "label": "Quand la substitution est impossible, des équipements et matériels adéquats évitent-ils ou réduisent-ils le plus possible la libération d'agents chimiques ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si le risque est supprimé ou substitué.",
+     "source": "R4412-16, 2°"
+    },
+    {
+     "label": "Quand la substitution est impossible, des mesures de protection collective sont-elles appliquées à la source du risque, comme une bonne ventilation ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si le risque est supprimé ou substitué.",
+     "source": "R4412-16, 3°"
+    },
+    {
+     "label": "Les équipements de protection individuelle sont-ils utilisés seulement quand l'exposition ne peut pas être réduite par d'autres moyens ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si le risque est supprimé ou substitué.",
+     "source": "R4412-16, 4°"
+    },
+    {
+     "label": "Le nombre de travailleurs exposés ou susceptibles de l'être est-il réduit au minimum, en tenant compte du travailleur isolé ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-11, 3°"
+    },
+    {
+     "label": "La durée et l'intensité de l'exposition sont-elles réduites au minimum ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-11, 4°"
+    },
+    {
+     "label": "Des mesures d'hygiène appropriées sont-elles imposées ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-11, 5°"
+    },
+    {
+     "label": "La quantité d'agents chimiques présents sur le lieu de travail est-elle réduite au minimum nécessaire pour le travail concerné ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-11, 6°"
+    },
+    {
+     "label": "Des procédures de travail adéquates assurent-elles la sécurité lors de la manutention, du stockage et du transport sur le lieu de travail des agents chimiques dangereux et des déchets qui en contiennent ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-11, 7°"
+    },
+    {
+     "label": "Le matériel adéquat est-il prévu, avec des procédures d'entretien régulières qui protègent la santé et la sécurité des travailleurs ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-11, 2°"
+    }
+   ]
+  },
+  {
+   "title": "L'information et la notice de poste",
+   "questions": [
+    {
+     "label": "Une notice de poste existe-t-elle pour chaque poste ou situation de travail exposant à des agents chimiques dangereux ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-39"
+    },
+    {
+     "label": "La notice de poste est-elle actualisée en tant que de besoin ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-39"
+    },
+    {
+     "label": "La notice de poste rappelle-t-elle les règles d'hygiène applicables ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-39"
+    },
+    {
+     "label": "La notice de poste rappelle-t-elle, le cas échéant, les consignes d'emploi des équipements de protection collective ou individuelle ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A s'il n'y a pas d'équipement de protection.",
+     "source": "R4412-39"
+    },
+    {
+     "label": "Les travailleurs reçoivent-ils des informations, périodiquement actualisées, sur les agents chimiques dangereux présents, leurs risques et, le cas échéant, les valeurs limites d'exposition ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-38, 1°"
+    },
+    {
+     "label": "Les travailleurs reçoivent-ils une formation et des informations sur les précautions à prendre pour leur protection et celle des autres ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-38, 3°"
+    },
+    {
+     "label": "Les informations sur les mesures d'urgence sont-elles disponibles, notamment pour les services d'intervention internes ou externes ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "",
+     "source": "R4412-37"
+    }
+   ]
+  },
+  {
+   "title": "Le suivi de la santé",
+   "questions": [
+    {
+     "label": "Le médecin du travail est-il informé par l'employeur des absences pour maladie de plus de dix jours des travailleurs exposés ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Le texte vise les travailleurs exposés aux agents chimiques mentionnés à l'article R4412-44, c'est-à-dire dangereux pour la santé.",
+     "source": "R4412-50"
+    },
+    {
+     "label": "Un travailleur exposé qui se déclare incommodé par ses travaux est-il examiné par le médecin du travail ?",
+     "type": "yes_no",
+     "options": [],
+     "help": "Répondez N/A si aucun travailleur ne s'est déclaré incommodé.",
+     "source": "R4412-50"
+    }
+   ]
+  }
+ ]
+}
