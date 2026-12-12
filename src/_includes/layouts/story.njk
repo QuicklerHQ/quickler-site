@@ -282,7 +282,7 @@
     <h1 class="hey-h1 hey-h1-page">{{ hero.heading | safe }}</h1>
     {%- if hero.lede %}<p class="hey-sub hey-sub-page">{{ hero.lede | priceTokens | safe }}</p>{% endif %}
     {%- set a0 = (hero.actions or [])[0] %}{% if a0 %}<a class="hey-btn" href="{{ a0.href }}"{% if '//' in a0.href and site.domain not in a0.href %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ a0.label }}</a>{% endif %}
-    {%- if a0 and 'signup' in a0.href %}<div class="hey-note">No card, no contract. Cancel any time.</div>{% elif hero.actionNote %}<div class="hey-note">{{ hero.actionNote }}</div>{% endif %}
+    {%- if a0 and 'signup' in a0.href %}<div class="hey-note">{{ 'No card, no contract. Cancel any time.' | tr(seo.lang) }}</div>{% elif hero.actionNote %}<div class="hey-note">{{ hero.actionNote }}</div>{% endif %}
     {%- set a1 = (hero.actions or [])[1] %}
     {%- if hero.demoLine %}<div class="hey-note"><a href="{{ hero.demoLine.href }}">{{ hero.demoLine.label }}</a></div>{% elif a1 and 'demo.html' in a1.href %}<div class="hey-note"><a href="{{ a1.href }}">See a real Record in 60 seconds</a></div>{% endif %}
   </div>
