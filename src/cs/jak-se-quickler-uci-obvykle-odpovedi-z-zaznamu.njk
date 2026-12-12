@@ -51,33 +51,63 @@
     },
     {
       "kind": "default",
-      "heading": "Co se učí",
-      "html": "<p>Když znovu a znovu vyberete nebo napíšete stejnou odpověď, Quickler se ji naučí jako obvyklou odpověď. Čte vaše uložené Záznamy tak, jak nyní vypadají, po vašich úpravách, takže se počítá i oprava, kterou jste udělali. Odpověď vypočítá pokaždé znovu, takže nic nezůstane, když se vaše odpovědi změní.</p>"
+      "heading": "Co se Quickler učí",
+      "html": "<p>Když v Záznamech znovu a znovu vybíráte nebo píšete stejnou odpověď, Quickler se ji může naučit jako Obvyklou odpověď. Čte vaše uložené Záznamy tak, jak nyní vypadají po vašich úpravách, takže se počítá i oprava, kterou jste udělali ručně. Odpověď vypočítá pokaždé znovu. Nic proto „nezůstane viset“, když se vaše odpovědi časem změní.</p><p>Učí se jen jedna věc: napsaná odpověď, která se opakuje. Jak Obvyklé odpovědi fungují a kde je nastavíte, vysvětluje stránka <a href=\"/pages/feature-usual-answers.html\">Obvyklé odpovědi</a>.</p>"
     },
     {
       "kind": "default",
-      "heading": "Pravidla",
-      "html": "<ul><li>Odpověď musí být přesně stejná slova (mezery a velká písmena se ignorují) v polovině nebo více uložených Záznamů Checku.</li><li>Pokud se Check dělá na mnoha místech, každé místo se počítá jednou, s nejnovějším Záznamem, takže jedno často navštěvované místo nemůže určit odpověď pro všechna místa.</li><li>Pokud jste nastavili vlastní Obvyklou odpověď, nikdy se nenahradí.</li><li>Pokud se Záznamy neshodují, nenaučí se nic.</li></ul>"
+      "heading": "Pravidla krok za krokem",
+      "html": "<p>Odpověď musí být přesně stejná slova, přičemž mezery a velká písmena se ignorují, a musí se objevit v polovině nebo ve více uložených Záznamech daného Checku. Dvě různé odpovědi, každá přesně v polovině Záznamů, nenaučí nic. Když se odpovědi přestanou shodovat, otázka se vrátí k tomu, že žádnou Obvyklou odpověď nemá.</p><p>Příklad, vymyšlený: Příkladová úklidová firma, s.r.o. má Check na obchůzku kanceláří a má deset uložených Záznamů. U otázky na odpadkové koše je v šesti z nich napsáno „Koše jsou vyprázdněné.“ Šest z deseti je polovina nebo víc, takže se z té věty stane Obvyklá odpověď. Kdyby ji měly jen tři Záznamy z deseti, nenaučí se nic. Kdyby měly dvě různé věty po pěti, taky nic, protože žádná z nich nepřevažuje.</p><p>Pravidlo je záměrně přísné. Má se naučit jen to, co je opravdu obvyklé. Že je odpověď jednou napsaná jinak, nevadí: otázka se při dalším čtení Záznamů prostě přepočítá.</p>"
     },
     {
       "kind": "default",
-      "heading": "Co se neučí",
-      "html": "<p>Neučí se prosté Ano, Ne nebo N/A jako napsanou odpověď. Neučí se odpovědi na konkrétní obsah, jako je místo nebo jméno. Neučí se u otázek s hodnocením, podpisem, polohou, počasím, datem, časem nebo fotkou ani u otázek s výběrem ze seznamu.</p>"
+      "heading": "Víc provozoven, jedno pravidlo",
+      "html": "<p>Pokud se Check dělá na mnoha místech, každé místo se počítá jednou, a to s nejnovějším Záznamem. Jedno často navštěvované místo tak nemůže určit odpověď pro všechna ostatní. U firmy s několika provozovnami, třeba se třemi pekárnami nebo čtyřmi domovy pro seniory, to znamená, že se stává Obvyklou odpovědí to, co platí na většině míst, a ne to, co někdo opakoval dvacetkrát u sebe.</p><p>Stejné pravidlo chrání i opačný případ. Pobočka, kde se obchází denně, nepřebije pobočku, kde se obchází jednou týdně. Každá počítá za jednu.</p>"
     },
     {
       "kind": "default",
-      "heading": "Zůstáváte pod kontrolou",
-      "html": "<p>Naučená Obvyklá odpověď se zobrazí u otázky, takže ji vidíte. Vymažte její slova a přestane platit. To, co se řekne ten den, vždy vyhrává nad jakoukoli Obvyklou odpovědí. Viz <a href=\"/pages/feature-usual-answers.html\">Obvyklé odpovědi</a>.</p>"
+      "heading": "Příklad se čtyřmi provozovnami",
+      "html": "<p>Příklad, vymyšlený: Příkladová pekárna, s.r.o. má čtyři provozovny a každá dělá Check na ranní kontrolu. U otázky na sklad mouky je v nejnovějším Záznamu tří provozoven napsáno „Sklad je uzavřený a čistý.“ a čtvrtá napsala něco jiného. Tři ze čtyř míst jsou víc než polovina, takže se věta stane Obvyklou odpovědí a čtvrté provozovně se objeví jako výchozí, dokud tam někdo neřekne něco jiného.</p><p>Kdyby dvě provozovny napsaly větu A a dvě větu B, nenaučilo by se nic. Kdyby dvě napsaly větu A a zbylé dvě každá něco jiného, věta A má přesně polovinu a stává se obvyklou. Počítají se místa, ne návštěvy, takže pekárna, kde se obchází třikrát denně, má stejný hlas jako ta, kam se chodí jednou týdně.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Úpravy učí, když jsou jednotné",
+      "html": "<p>Quickler čte Záznamy po vašich úpravách. Pokud vedoucí při čtení Záznamu opraví stejnou odpověď vždy na stejné znění, začne se toto znění v Záznamech opakovat a může se stát Obvyklou odpovědí. Jednotná úprava tak učí víc než deset různě formulovaných odpovědí.</p><p>Jestli to chcete využít, dohodněte se v týmu na jedné větě pro obvyklý stav a při úpravách ji používejte. Žádné jiné nastavení není potřeba, jen zvyk.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "První týdny s novým Checkem",
+      "html": "<p>U Checku, který máte krátce, je uložených Záznamů málo a odpovědi se ještě mohou od návštěvy k návštěvě lišit. Nečekejte tedy, že se hned něco naučí.</p><p>V prvních týdnech proto pište Obvyklé odpovědi sami u otázek, o kterých to víte předem. Naučené věty se přidají časem a vy je při nejbližší příležitosti přečtete a rozhodnete, zda je ponecháte.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Co se neučí a proč",
+      "html": "<p>Neučí se prosté Ano, Ne nebo N/A jako napsaná odpověď. Neučí se odpovědi na konkrétní obsah, například místo, jméno nebo výrobek. Neučí se u otázek s hodnocením, podpisem, polohou, počasím, datem, časem nebo fotkou ani u otázek s výběrem ze seznamu.</p><p>Důvod je jednoduchý. To jsou věci dne. Počasí, čas a poloha se mění pokaždé a podpis je podpis daného člověka. Obvyklá odpověď by u nich byla zavádějící. U jména nebo místa by naopak věta, která platila minule, nemusela platit dnes. Quickler tedy věty, které by měl nést každý Záznam znovu, nepřebírá.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Vy zůstáváte pod kontrolou",
+      "html": "<p>Naučená Obvyklá odpověď se zobrazí u otázky, takže ji vidíte. Vymažete-li její slova, přestane platit. Vaše vlastní Obvyklá odpověď se nikdy nenahradí naučenou. To, co se řekne ten den, vždy vyhrává nad jakoukoli Obvyklou odpovědí, naučenou i napsanou.</p><p>Kdo Quickler zavádí, často zjistí, že se po pár týdnech objeví věty, které by sám nenapsal. To je v pořádku. Přečtěte si je při nejbližší příležitosti a rozhodněte se, zda je ponecháte, upravíte nebo vymažete. Je to rychlé a Check se tím zpřesní. Praktický postup: jednou za čas, třeba při roční prověrce, otevřete Check, podívejte se, které věty se naučily, a ty, které už neplatí, vymažte. Pokud se provoz změnil, změnila se i obvyklá věta.</p>"
     },
     {
       "kind": "default",
       "heading": "Opětovné přečtení Checku",
-      "html": "<p>Pokud už Check má otázky, jeho opětovné přečtení z „Co tato kontrola pokrývá?“ zachová každou otázku a jen přidá nové. Otázky maže jen vy.</p>"
+      "html": "<p>Pokud už Check má otázky, jeho opětovné přečtení z pole „Co tato kontrola pokrývá?“ zachová každou otázku a jen přidá nové. Otázky maže jen vy. Opětovné přečtení tedy nic nesmaže.</p><p>Prakticky to znamená, že můžete Check doplnit o nové otázky, aniž by se vám ztratily ty stávající.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Naučené věty a péče vedoucího",
+      "html": "<p>Zákoník práce řadí péči o bezpečnost a ochranu zdraví mezi nedílné a rovnocenné pracovní povinnosti vedoucích zaměstnanců na všech stupních řízení (§ 101 odst. 2 zákona č. 262/2006 Sb., zákoník práce, znění od 1. 11. 2026). Vedoucí zaměstnanci jsou dále povinni řídit a kontrolovat práci podřízených zaměstnanců a vytvářet příznivé pracovní podmínky a zajišťovat bezpečnost a ochranu zdraví při práci (§ 302 písm. a) a c) téhož zákona).</p><p>Náš výklad, nikoli oficiální pravidlo: naučená věta je pohodlí, ne kontrola. Nenahrazuje to, že vedoucí Záznamy čte a že se na místo někdo skutečně podívá. Hodí se ale k tomu, aby Záznam sloužil jako přehled toho, co se na obchůzkách opakuje. Zaměstnavatel je podle téhož zákona povinen organizovat nejméně jednou ročně prověrky BOZP na všech pracovištích (§ 108 odst. 5). U takové prověrky je dobré si projít i naučené věty u klíčových otázek a ověřit, zda stále platí.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Když se nenaučí nic",
+      "html": "<p>Že se Quickler u některé otázky nic nenaučí, nic nezlobí. Je to znamení, že odpovědi na tu otázku nejsou jednotné, a to je informace sama o sobě. Pokud se odpovědi liší jen formulací, sjednoťte je při příští obchůzce a pravidlo se dostane přes polovinu.</p><p>Naopak věta, která se naučila příliš snadno, může být příznakem, že lidé odpovídají zbrkle. Pokud se u otázky na rizika všichni po měsíce shodnou na jedné větě, stojí za to na místě ověřit, zda je opravdu pravdivá, a pak ji případně vymazat.</p><p><em>Zdroje přečtené 12. 12. 2026: zákoník práce č. 262/2006 Sb. (znění od 1. 11. 2026), ze soukromé konsolidace na webu zakonyprolidi.cz, nikoli z e-Sbírky.</em></p>"
     },
     {
       "kind": "faq",
       "heading": "Otázky a odpovědi",
-      "html": "<h3>Učí se Quickler z mých úprav?</h3><p>Ano, jedním konkrétním způsobem: napsaná odpověď, která se slovo od slova objeví v polovině nebo více uložených Záznamů Checku, tak jak nyní vypadají po vašich úpravách, se stane Obvyklou odpovědí té otázky.</p><h3>Mohu to zastavit?</h3><p>Ano. Vaše vlastní Obvyklá odpověď vždy vyhrává a vymazání slov naučené odpovědi ji zastaví.</p><h3>Naučí se místo nebo jméno?</h3><p>Ne. Neučí se konkrétní obsah, jako je místo, jméno nebo výrobek.</p><h3>Související stránky</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Obvyklé odpovědi</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Několik Checků a několik lidí</a></li><li><a href=\"/pages/pricing.html\">Ceník</a></li><li><a href=\"/pages/help/faq.html\">Nápověda: Časté dotazy</a></li></ul>"
+      "html": "<h3>Učí se Quickler z mých úprav?</h3><p>Ano, jedním konkrétním způsobem: napsaná odpověď, která se slovo od slova objeví v polovině nebo více uložených Záznamů Checku, tak jak nyní vypadají po vašich úpravách, se stane Obvyklou odpovědí té otázky.</p><h3>Mohu to zastavit?</h3><p>Ano. Vaše vlastní Obvyklá odpověď vždy vyhrává a vymazání slov naučené odpovědi ji zastaví.</p><h3>Naučí se místo nebo jméno?</h3><p>Ne. Neučí se konkrétní obsah, jako je místo, jméno nebo výrobek.</p><h3>Kolik Záznamů musí odpověď obsahovat, aby se ji Quickler naučil?</h3><p>Přesně stejná slova, ignorují se mezery a velká písmena, v polovině nebo ve více uložených Záznamech Checku. U Checku, který se dělá na mnoha místech, se každé místo počítá jednou, s nejnovějším Záznamem.</p><h3>Naučí se Quickler odpověď, která se u každého Záznamu liší jen jedním slovem?</h3><p>Ne. Odpovědi musí být přesně stejná slova. Sjednoťte formulaci a pravidlo se dostane přes polovinu.</p><h3>Mám naučené věty kontrolovat?</h3><p>Náš výklad, nikoli oficiální pravidlo: ano, občas. Při roční prověrce BOZP (§ 108 odst. 5 zákona č. 262/2006 Sb., znění od 1. 11. 2026) je to dobrý okamžik, protože tam projdete pracoviště i dokumentaci stejně.</p><h3>Související stránky</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Obvyklé odpovědi</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Několik Checků a několik lidí</a></li><li><a href=\"/pages/pricing.html\">Ceník</a></li><li><a href=\"/pages/help/faq.html\">Nápověda: Časté dotazy</a></li></ul>"
     }
   ],
   "relatedLinks": [
