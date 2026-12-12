@@ -21,7 +21,7 @@
   }
 }
 ---
-{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{%- from "partials/record.njk" import head, titleCard, todo, answers with context %}
 {{ head("Zo meldt u zich aan", "Quickler-gids", "", "Quickler") }}
 
 <div class="sm-submission sm-share sd-skin sd-red" style="margin-bottom:20px;">

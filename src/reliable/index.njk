@@ -67,7 +67,7 @@
   }
 }
 ---
-{%- from "partials/record.njk" import head, titleCard, todo, answers %}
+{%- from "partials/record.njk" import head, titleCard, todo, answers with context %}
 {%- set rows = [] %}{% for r in rec.rows %}{% set rows = (rows.push({ q: r.q, a: r.a, note: (r.note | statTokens) }), rows) %}{% endfor %}
 {{ head(rec.check, rec.day, "", rec.who) }}
 

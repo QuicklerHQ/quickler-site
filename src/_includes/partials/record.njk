@@ -43,7 +43,7 @@
     <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
       <div class="sm-score-verdict" style="flex:1;min-width:0;">
         <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
-          <h2 style="font-size:1.35rem;margin:0;font-weight:700;color:#b91c1c;">&#9888; {{ heading or 'To do list' }}</h2>
+          <h2 style="font-size:1.35rem;margin:0;font-weight:700;color:#b91c1c;">&#9888; {{ heading or ('To do list' | tr(seo.lang)) }}</h2>
         </div>
       </div>
       <div class="sm-score-tiles" style="display:flex;gap:10px;flex-shrink:0;align-items:stretch;">

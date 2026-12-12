@@ -58,7 +58,7 @@ preload are identical on every page -> defined ONCE here. -#}
   <meta property="og:image" content="{{ ogImg }}">
   <meta property="og:image:width" content="{{ seo.ogImageWidth or 1200 }}">
   <meta property="og:image:height" content="{{ seo.ogImageHeight or 630 }}">
-  <meta property="og:image:alt" content="{{ seo.ogImageAlt or 'Quickler, inspections and audits done on WhatsApp' }}">
+  <meta property="og:image:alt" content="{{ seo.ogImageAlt or ('Quickler, inspections and audits done on WhatsApp' | tr(seo.lang)) }}">
   <meta name="twitter:image" content="{{ ogImg }}">
   <meta property="og:locale" content="{{ seo.ogLocale or 'en_GB' }}">
   {%- if seo.ogLocaleAlt %}

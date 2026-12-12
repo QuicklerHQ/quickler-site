@@ -88,10 +88,10 @@
   <div class="site-raw">{{ b.html | priceTokens | statTokens | safe }}</div>
 {%- elif b.type == "video" and b.video %}
   {%- if b.text %}<p class="site-words">{{ b.text | priceTokens | safe }}</p>{% endif %}
-  <div class="story-video-embed yt-lite{% if b.portrait %} portrait{% endif %}" data-yt="{{ b.video }}" role="button" tabindex="0" aria-label="Play the Quickler walkthrough video">
+  <div class="story-video-embed yt-lite{% if b.portrait %} portrait{% endif %}" data-yt="{{ b.video }}" role="button" tabindex="0" aria-label="{{ 'Play the Quickler walkthrough video' | tr(seo.lang) }}">
     {%- if b.portrait %}<img class="yt-lite-thumb" src="https://i.ytimg.com/vi/{{ b.video }}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/{{ b.video }}/hqdefault.jpg'" alt="" loading="lazy" width="405" height="720">
     {%- else %}<img class="yt-lite-thumb" src="https://i.ytimg.com/vi/{{ b.video }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">{% endif %}
-    <button type="button" class="yt-lite-play" aria-label="Play video"><svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path fill="#f00" d="M66.5 7.7a8 8 0 0 0-5.6-5.7C56 .6 34 .6 34 .6S12 .6 7.1 2a8 8 0 0 0-5.6 5.7A83 83 0 0 0 0 24a83 83 0 0 0 1.5 16.3 8 8 0 0 0 5.6 5.7C12 47.4 34 47.4 34 47.4s22 0 26.9-1.4a8 8 0 0 0 5.6-5.7A83 83 0 0 0 68 24a83 83 0 0 0-1.5-16.3z"/><path fill="#fff" d="M27 34l18-10-18-10z"/></svg></button>
+    <button type="button" class="yt-lite-play" aria-label="{{ 'Play video' | tr(seo.lang) }}"><svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path fill="#f00" d="M66.5 7.7a8 8 0 0 0-5.6-5.7C56 .6 34 .6 34 .6S12 .6 7.1 2a8 8 0 0 0-5.6 5.7A83 83 0 0 0 0 24a83 83 0 0 0 1.5 16.3 8 8 0 0 0 5.6 5.7C12 47.4 34 47.4 34 47.4s22 0 26.9-1.4a8 8 0 0 0 5.6-5.7A83 83 0 0 0 68 24a83 83 0 0 0-1.5-16.3z"/><path fill="#fff" d="M27 34l18-10-18-10z"/></svg></button>
   </div>
 {%- endif %}
 {%- endmacro %}
@@ -147,7 +147,7 @@
     {%- if hero.sub %}<p class="hey-sub">{{ hero.sub | safe }}</p>{% endif %}
     {%- if hero.lede %}<p class="hey-lede">{{ hero.lede | safe }}</p>{% endif %}
     {%- set a0 = (hero.actions or [])[0] %}{% if a0 %}<a class="hey-btn" href="{{ a0.href }}">{{ a0.label }}</a>{% endif %}
-    <div class="hey-note">{{ ui.note or "No card, no contract. Cancel any time." }}</div>
+    <div class="hey-note">{{ ui.note or ("No card, no contract. Cancel any time." | tr(seo.lang)) }}</div>
     {%- if homeVideo %}
     {#- HEY's frame (Philip 5 Nov 2026 12:45): a still from the video itself
         (the real app, Philip 12:52) under a colour wash, with one white "See how Quickler works" pill; pressing it
@@ -284,7 +284,7 @@
     {%- set a0 = (hero.actions or [])[0] %}{% if a0 %}<a class="hey-btn" href="{{ a0.href }}"{% if '//' in a0.href and site.domain not in a0.href %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ a0.label }}</a>{% endif %}
     {%- if a0 and 'signup' in a0.href %}<div class="hey-note">{{ 'No card, no contract. Cancel any time.' | tr(seo.lang) }}</div>{% elif hero.actionNote %}<div class="hey-note">{{ hero.actionNote }}</div>{% endif %}
     {%- set a1 = (hero.actions or [])[1] %}
-    {%- if hero.demoLine %}<div class="hey-note"><a href="{{ hero.demoLine.href }}">{{ hero.demoLine.label }}</a></div>{% elif a1 and 'demo.html' in a1.href %}<div class="hey-note"><a href="{{ a1.href }}">See a real Record in 60 seconds</a></div>{% endif %}
+    {%- if hero.demoLine %}<div class="hey-note"><a href="{{ hero.demoLine.href }}">{{ hero.demoLine.label }}</a></div>{% elif a1 and 'demo.html' in a1.href %}<div class="hey-note"><a href="{{ a1.href }}">{{ 'See a real Record in 60 seconds' | tr(seo.lang) }}</a></div>{% endif %}
   </div>
   {#- Below the HEY hero, the page's parts sit in the app's own Checks panel
       (Philip 5 Nov 2026 12:17): a panel title like "All FAQs", a button top
@@ -292,8 +292,8 @@
       clicked to show its explanation, with a short answer at the right where
       the app shows the time. A block whose words hold <h3> questions becomes
       one tile per question. -#}
-  {%- set _ptitle = panelTitle or ('All ' + (hero.eyebrow or 'about Quickler')) %}
-  {%- set _pbtn = panelButton or {label: 'Contact', href: 'mailto:hello@quickler.co'} %}
+  {%- set _ptitle = panelTitle or ((hero.eyebrow if (hero.eyebrow and (seo.lang or 'en') != 'en') else ('All ' + (hero.eyebrow or 'about Quickler')))) %}
+  {%- set _pbtn = panelButton or {label: ('Contact' | tr(seo.lang)), href: 'mailto:hello@quickler.co'} %}
   <div class="card hey-panel" id="wf-section-card">
     <div class="wf-section-head hey-panel-head">
       <div class="dash-section-title">{{ _ptitle }}</div>
@@ -443,7 +443,7 @@
 {%- if _r | length %}{% set groups = (groups.push({ label: sh.introLabel or 'In short', id: 'in-short', rows: _r }), groups) %}{% endif %}
 {%- set _r = [] %}
 {%- for b in blocks or [] %}{% if not (loop.index0 in (sh.skipBlocks or [])) %}
-  {%- set _a %}{% if b.type == 'prose' %}{{ (b.html or b.text) | priceTokens | statTokens | safe }}{% elif b.type == 'split' %}{{ b.text | priceTokens | safe }}{% elif b.type == 'steps' %}{% if b.text %}{{ b.text | priceTokens | safe }}{% endif %}<ol>{% for it in b.items %}<li><strong>{{ it.title | safe }}</strong><br>{{ it.text | priceTokens | safe }}</li>{% endfor %}</ol>{% elif b.type == 'cards' %}{% if b.text %}{{ b.text | priceTokens | safe }}{% endif %}<ul>{% for it in b.items %}<li>{% if it.kicker %}{{ it.kicker }}: {% endif %}<strong>{% if it.href %}<a href="{{ it.href }}">{{ it.title | safe }}</a>{% else %}{{ it.title | safe }}{% endif %}</strong><br>{{ it.text | priceTokens | safe }}</li>{% endfor %}</ul>{% elif b.type == 'tags' %}{% if b.text %}{{ b.text | priceTokens | safe }}<br>{% endif %}{% for it in b.items %}{% if it.href %}<a href="{{ it.href }}">{{ it.label }}</a>{% else %}{{ it.label }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}{% elif b.type == 'cta' %}{{ b.text | priceTokens | safe }}{% elif b.type == 'raw' %}{{ b.html | priceTokens | statTokens | safe }}{% elif b.type == 'video' and b.video %}{% if b.text %}{{ b.text | priceTokens | safe }}{% endif %}<div class="story-video-embed yt-lite{% if b.portrait %} portrait{% endif %}" data-yt="{{ b.video }}" role="button" tabindex="0" aria-label="Play the Quickler walkthrough video"><img class="yt-lite-thumb" src="https://i.ytimg.com/vi/{{ b.video }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><button type="button" class="yt-lite-play" aria-label="Play video"><svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path fill="#f00" d="M66.5 7.7a8 8 0 0 0-5.6-5.7C56 .6 34 .6 34 .6S12 .6 7.1 2a8 8 0 0 0-5.6 5.7A83 83 0 0 0 0 24a83 83 0 0 0 1.5 16.3 8 8 0 0 0 5.6 5.7C12 47.4 34 47.4 34 47.4s22 0 26.9-1.4a8 8 0 0 0 5.6-5.7A83 83 0 0 0 68 24a83 83 0 0 0-1.5-16.3z"/><path fill="#fff" d="M27 34l18-10-18-10z"/></svg></button></div>{% endif %}{% endset %}
+  {%- set _a %}{% if b.type == 'prose' %}{{ (b.html or b.text) | priceTokens | statTokens | safe }}{% elif b.type == 'split' %}{{ b.text | priceTokens | safe }}{% elif b.type == 'steps' %}{% if b.text %}{{ b.text | priceTokens | safe }}{% endif %}<ol>{% for it in b.items %}<li><strong>{{ it.title | safe }}</strong><br>{{ it.text | priceTokens | safe }}</li>{% endfor %}</ol>{% elif b.type == 'cards' %}{% if b.text %}{{ b.text | priceTokens | safe }}{% endif %}<ul>{% for it in b.items %}<li>{% if it.kicker %}{{ it.kicker }}: {% endif %}<strong>{% if it.href %}<a href="{{ it.href }}">{{ it.title | safe }}</a>{% else %}{{ it.title | safe }}{% endif %}</strong><br>{{ it.text | priceTokens | safe }}</li>{% endfor %}</ul>{% elif b.type == 'tags' %}{% if b.text %}{{ b.text | priceTokens | safe }}<br>{% endif %}{% for it in b.items %}{% if it.href %}<a href="{{ it.href }}">{{ it.label }}</a>{% else %}{{ it.label }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}{% elif b.type == 'cta' %}{{ b.text | priceTokens | safe }}{% elif b.type == 'raw' %}{{ b.html | priceTokens | statTokens | safe }}{% elif b.type == 'video' and b.video %}{% if b.text %}{{ b.text | priceTokens | safe }}{% endif %}<div class="story-video-embed yt-lite{% if b.portrait %} portrait{% endif %}" data-yt="{{ b.video }}" role="button" tabindex="0" aria-label="{{ 'Play the Quickler walkthrough video' | tr(seo.lang) }}"><img class="yt-lite-thumb" src="https://i.ytimg.com/vi/{{ b.video }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><button type="button" class="yt-lite-play" aria-label="{{ 'Play video' | tr(seo.lang) }}"><svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path fill="#f00" d="M66.5 7.7a8 8 0 0 0-5.6-5.7C56 .6 34 .6 34 .6S12 .6 7.1 2a8 8 0 0 0-5.6 5.7A83 83 0 0 0 0 24a83 83 0 0 0 1.5 16.3 8 8 0 0 0 5.6 5.7C12 47.4 34 47.4 34 47.4s22 0 26.9-1.4a8 8 0 0 0 5.6-5.7A83 83 0 0 0 68 24a83 83 0 0 0-1.5-16.3z"/><path fill="#fff" d="M27 34l18-10-18-10z"/></svg></button></div>{% endif %}{% endset %}
   {%- set _n = '' %}{% if b.type == 'cta' %}{% set _bl = [] %}{% for a in b.actions or [] %}{% set _bl = (_bl.push('<a href="' + a.href + '">' + a.label + '</a>'), _bl) %}{% endfor %}{% set _n = _bl | join(' · ') %}{% endif %}
   {%- set _r = (_r.push({ q: b.heading or b.videoName or b.eyebrow, a: _a, note: _n, id: (b.heading or b.videoName or b.eyebrow or 'more') | striptags | slugify }), _r) %}
 {%- endif %}{% endfor %}
@@ -513,7 +513,7 @@
 
   {%- if _todo %}
   <div class="card site-todo">
-    <div class="site-todo-head"><span class="site-todo-title">{{ _todo.heading or 'To do list' }}</span></div>
+    <div class="site-todo-head"><span class="site-todo-title">{{ _todo.heading or ('To do list' | tr(seo.lang)) }}</span></div>
     <div class="sm-issues-list">
     <div class="site-todo-body">{{ _todo.html | priceTokens | safe }}</div>
     </div>
