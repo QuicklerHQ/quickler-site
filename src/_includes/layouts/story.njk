@@ -62,7 +62,7 @@
   {%- if b.text %}<p class="site-words">{{ b.text | priceTokens | safe }}</p>{% endif %}
   <div class="wf-q-read">
   {%- for it in b.items %}
-    <div class="q-row"><span class="q-label">{{ it.title | safe }}</span><span class="q-type">Step {{ loop.index }}</span></div>
+    <div class="q-row"><span class="q-label">{{ it.title | safe }}</span><span class="q-type">{{ 'Step' | tr(seo.lang) }} {{ loop.index }}</span></div>
     <p class="site-q-words">{{ it.text | priceTokens | safe }}</p>
   {%- endfor %}
   </div>
