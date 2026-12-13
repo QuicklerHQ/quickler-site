@@ -309,6 +309,10 @@ module.exports = function (eleventyConfig) {
     while ((m = re.exec(faq.html)) !== null) {
       const q = _plain(m[1]);
       const a = _plain(m[2]);
+      // A block that is only a list of links ("Related pages" in any language)
+      // is navigation, not an answer: leave it out of the FAQPage data.
+      const linkless = _plain(m[2].replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi, ""));
+      if (!linkless.replace(/[\s.,;:·|-]+/g, "")) continue;
       if (q && a) qa.push({
         "@type": "Question",
         name: q,
