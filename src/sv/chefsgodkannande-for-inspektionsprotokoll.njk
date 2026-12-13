@@ -25,7 +25,7 @@
       },
       {
         "label": "Se priser",
-        "href": "/pages/pricing.html",
+        "href": "/sv/priser/",
         "style": "btn-secondary"
       }
     ],
@@ -36,7 +36,7 @@
       "type": "prose",
       "eyebrow": "Kort sagt",
       "heading": "Chefsgodkännande: en chef godkänner eller avvisar via e-post.",
-      "text": "Chefsgodkännande är en omkopplare per Check."
+      "text": "Chefsgodkännande sätts per Check och finns bara kvar på Checkar som redan hade det."
     }
   ],
   "articlePanels": [
@@ -47,12 +47,12 @@
     {
       "kind": "takeaways",
       "heading": "Den korta versionen",
-      "html": "<ul><li>Chefsgodkännande är en omkopplare per Check.</li><li>De chefer som är angivna för den Checken får en sammanfattning med länkar för Godkänn och Avvisa via e-post.</li><li>Personen får veta när den arkiverar att Protokollet har gått till chefen för granskning.</li><li>Ett godkännande tar ett beslut; ett andra klick ändrar ingenting.</li><li>Personen får resultatet som meddelande.</li></ul>"
+      "html": "<ul><li>Chefsgodkännande sätts per Check och finns bara kvar på Checkar som redan hade det.</li><li>De chefer som är angivna för den Checken får en sammanfattning med länkar för Godkänn och Avvisa via e-post.</li><li>Personen får veta när den arkiverar att Protokollet har gått till chefen för granskning.</li><li>Ett godkännande tar ett beslut; ett andra klick ändrar ingenting.</li><li>Personen får resultatet som meddelande.</li></ul>"
     },
     {
       "kind": "default",
-      "heading": "Att slå på det",
-      "html": "<p>En administratör slår på Kräver godkännande för en Check i dess inställningar. Det är per Check.</p>"
+      "heading": "Var det gäller",
+      "html": "<p>Godkännande sätts per Check. Sidan för en Check har inte längre någon omkopplare för Kräver godkännande, så det går inte att slå på för en ny Check. Det finns kvar för Checkar som redan hade det, tills Informera chefer slås av för den Checken.</p>"
     },
     {
       "kind": "default",
@@ -72,39 +72,74 @@
     {
       "kind": "default",
       "heading": "Informera chefer är något annat",
-      "html": "<p>Informera chefer är en annan omkopplare. Den mejlar cheferna varje Protokoll när det kommer in, med det som verkar viktigt överst, och skickar något brådskande, som en säkerhetsbrist eller att någon lämnar en Check ofärdig, direkt. Se <a href=\"/pages/feature-schedules-send-now-chasing.html\">Scheman, Skicka nu och påminnelser</a>.</p>"
+      "html": "<p>Informera chefer är en annan omkopplare. Den mejlar cheferna varje Protokoll när det kommer in, med det som verkar viktigt överst, och skickar något brådskande, som en säkerhetsbrist eller att någon lämnar en Check ofärdig, direkt. Se <a href=\"/sv/schemalagda-kontroller-skicka-nu-och-paminnelser/\">Scheman, Skicka nu och påminnelser</a>.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Ansvaret ligger kvar hos arbetsgivaren",
+      "html": "<p>Enligt AFS 2023:1 (Arbetsmiljöverkets föreskrifter om systematiskt arbetsmiljöarbete, i kraft 1 januari 2025, läst på av.se 13 dec 2026) ska arbetsgivaren fördela uppgifterna i det systematiska arbetsmiljöarbetet till en eller flera chefer, arbetsledare eller andra arbetstagare. De som får uppgifterna ska vara tillräckligt många, ha de befogenheter och resurser som behövs och ha tillräckliga kunskaper. Uppgiftsfördelningen ska vara skriftlig om det finns tio eller fler arbetstagare i verksamheten. De allmänna råden säger att arbetsgivaren alltid har kvar ansvaret för arbetsmiljön, även när uppgifter har fördelats.</p><p>Vår tolkning, inte en officiell regel: att en chef godkänner ett Protokoll i Quickler är en arbetsrutin hos er. Den flyttar inte arbetsgivarens ansvar, och den ersätter inte en uppgiftsfördelning som ni har skrivit ner.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Befogenheter, resurser och rätten att lämna tillbaka en uppgift",
+      "html": "<p>I de allmänna råden till AFS 2023:1 står att det vid en fördelad uppgift ska vara klart vilka befogenheter som följer med, alltså rätten att fatta beslut och vidta åtgärder, och vilka resurser, till exempel ekonomiska medel, personal, utrustning, lokaler, tid och kunskaper. Om befogenheterna eller resurserna inte räcker är det viktigt att den som fått uppgiften kan vända sig till sin chef och begära en förändring eller frånsäga sig uppgiften.</p><p>Vår tolkning, inte en officiell regel: en chef som ska godkänna Protokoll behöver kunna agera på det som står i dem. Om ett avvisat Protokoll visar en brist som chefen inte kan åtgärda själv, är det en fråga för uppgiftsfördelningen och inte för Quickler.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Vad den som har arbetsmiljöuppgifter ska få ta del av",
+      "html": "<p>Bilaga 1 till AFS 2023:1 säger att de som får uppgifter i arbetsmiljöarbetet ska få tillgång till anmälda arbetsskador, få tillgång till information om de förebyggande åtgärderna i verksamheten, känna till eventuella krav på åtgärder från Arbetsmiljöverket och få lämna synpunkter till arbetsgivaren, till exempel om riskbedömningar, åtgärder för att förebygga ohälsa och olycksfall och personlig skyddsutrustning.</p><p>Vår tolkning, inte en officiell regel: sammanfattningen som cheferna får i e-postmeddelandet med Godkänn- och Avvisa-länkarna är ett sätt att hålla dem informerade om vad som kommer in. Den räcker inte ensam för att uppfylla bilagans krav, som gäller mer än ett enskilt Protokoll.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Åtgärder som inte görs direkt",
+      "html": "<p>AFS 2023:1 säger att åtgärder som inte genomförs omedelbart ska dokumenteras skriftligt i en handlingsplan, där det framgår när varje åtgärd ska vara genomförd och vem som ska se till att den genomförs. Genomförda åtgärder ska kontrolleras. Arbetsgivaren ska enligt arbetsmiljölagen (1977:1160, ändrad t.o.m. SFS 2026:1001, 3 kap. 2 a §) tidsplanera åtgärder som inte kan vidtas omedelbart och dokumentera arbetsmiljön och arbetet med den i den utsträckning verksamheten kräver, och handlingsplaner ska upprättas.</p><p>Vår tolkning, inte en officiell regel: ett avvisat Protokoll i Quickler berättar för personen att det behöver åtgärdas och att personen ska kontrollera direkt med chefen. Vem som gör vad och när, och att det följs upp, hör hemma i en handlingsplan hos er.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Det brådskande går direkt, men det är ingen anmälan",
+      "html": "<p>Arbetsmiljölagen (1977:1160, ändrad t.o.m. SFS 2026:1001) säger i 3 kap. 3 a § att en arbetsgivare utan dröjsmål ska underrätta den myndighet som regeringen bestämmer om dödsfall eller svårare personskada i samband med arbetets utförande, om skador som drabbat flera arbetstagare samtidigt och om tillbud som inneburit allvarlig fara för liv och hälsa. Arbetsmiljöverket skriver på sin sida att anmälningar görs till Arbetsmiljöverket, och att anmälan utan dröjsmål helst betyder samma dag (vägledning om anmälan, läst 13 dec 2026).</p><p>Vår tolkning, inte en officiell regel: ett brådskande e-postmeddelande från Informera chefer, till exempel om en säkerhetsbrist, är inte en anmälan till myndigheten. Om en händelse omfattas av 3 kap. 3 a § är det en anmälan som arbetsgivaren själv ska göra.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "När skyddsombudet begär åtgärder",
+      "html": "<p>Enligt arbetsmiljölagen (1977:1160, ändrad t.o.m. SFS 2026:1001, 6 kap. 6 a §) ska ett skyddsombud som anser att åtgärder behövs vända sig till arbetsgivaren och begära dem. På framställning ska arbetsgivaren genast lämna en skriftlig bekräftelse på att begäran mottagits och utan dröjsmål lämna besked. Arbetsmiljöverket råder arbetsgivaren att kvittera begäran skriftligt och att innan svarstiden är slut ge information om vilka åtgärder som är planerade eller genomförda (vägledning, läst 13 dec 2026).</p><p>Vår tolkning, inte en officiell regel: ett Protokoll som en chef har godkänt eller avvisat är ett av flera underlag som kan behövas för att svara skyddsombudet. Själva svaret och bekräftelsen sköts utanför Quickler.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Exempel: städfirman som godkänner veckorundaen (påhittat)",
+      "html": "<p>Exempel, påhittat: Exempelstäd AB har en Check för veckorundaen på ett kontor där godkännande redan var på. När städaren säger ”Done” får hon besked om att Protokollet har gått till hennes chef. Områdeschefen får ett e-postmeddelande med rubriken Godkännande behövs, med en sammanfattning av svaren och länkarna Godkänn och Avvisa. Länken öppnar först en bekräftelsesida. Chefen avvisar, och städaren får veta att Protokollet har granskats och behöver åtgärdas, och att hon ska kontrollera direkt med chefen. Ett andra klick på samma länk visar att Protokollet redan är beslutat. Firman och personerna är påhittade.</p><p><em>Källor, lästa 13 dec 2026: arbetsmiljölagen (1977:1160, ändrad t.o.m. SFS 2026:1001) på Riksdagens webbplats, Arbetsmiljöverkets föreskrifter AFS 2023:1 (text på av.se) och Arbetsmiljöverkets vägledningssidor om anmälan av svåra personskador och om begäran om åtgärder (vägledning, inte föreskrifter).</em></p>"
     },
     {
       "kind": "faq",
       "heading": "Frågor och svar",
-      "html": "<h3>Kan en chef godkänna ett Protokoll innan det skickas ut?</h3><p>Ja. Slå på Kräver godkännande för Checken. Cheferna får länkar för Godkänn och Avvisa via e-post.</p><h3>Behöver chefen logga in?</h3><p>Länkarna Godkänn och Avvisa i e-postmeddelandet öppnar en bekräftelsesida. Chefen bekräftar beslutet där.</p><h3>Får personen veta?</h3><p>Ja. Personen får veta när den arkiverar, och får beslutet som meddelande.</p><h3>Kan det beslutas två gånger?</h3><p>Nej. Ett godkännande tar ett beslut.</p><h3>Vem får e-postmeddelandet?</h3><p>De chefer som är angivna för den Checken.</p><h3>Relaterade sidor</h3><ul><li><a href=\"/pages/feature-schedules-send-now-chasing.html\">Scheman, Skicka nu och påminnelser</a></li><li><a href=\"/pages/feature-shareable-link.html\">Den delbara Länken</a></li><li><a href=\"/pages/feature-reopen-a-filed-record.html\">Öppna ett arkiverat Protokoll igen</a></li><li><a href=\"/pages/feature-downloads.html\">Nedladdningar</a></li><li><a href=\"/pages/pricing.html\">Priser</a></li><li><a href=\"/pages/help/faq.html\">Hjälp: Vanliga frågor</a></li></ul>"
+      "html": "<h3>Kan en chef godkänna ett Protokoll innan det skickas ut?</h3><p>Ja, på en Check som redan har godkännande. Cheferna får länkar för Godkänn och Avvisa via e-post när personen säger ”Done”.</p><h3>Behöver chefen logga in?</h3><p>Länkarna Godkänn och Avvisa i e-postmeddelandet öppnar en bekräftelsesida. Chefen bekräftar beslutet där.</p><h3>Får personen veta?</h3><p>Ja. Personen får veta när den arkiverar, och får beslutet som meddelande.</p><h3>Kan det beslutas två gånger?</h3><p>Nej. Ett godkännande tar ett beslut.</p><h3>Vem får e-postmeddelandet?</h3><p>De chefer som är angivna för den Checken.</p><h3>Kan jag slå på godkännande för en ny Check?</h3><p>Nej. Sidan för en Check har inte längre någon omkopplare för Kräver godkännande. Godkännande finns kvar för Checkar som redan hade det, tills Informera chefer slås av för den Checken. Att slå på Informera chefer slår aldrig på godkännande.</p><h3>Flyttar ett godkännande ansvaret från arbetsgivaren?</h3><p>Nej. Enligt de allmänna råden till AFS 2023:1 har arbetsgivaren alltid kvar ansvaret för arbetsmiljön, även när uppgifter har fördelats till chefer och andra.</p><h3>Relaterade sidor</h3><ul><li><a href=\"/sv/schemalagda-kontroller-skicka-nu-och-paminnelser/\">Scheman, Skicka nu och påminnelser</a></li><li><a href=\"/sv/delbar-rapportlank-ingen-inloggning/\">Den delbara Länken</a></li><li><a href=\"/sv/oppna-ett-arkiverat-inspektionsprotokoll-igen/\">Öppna ett arkiverat Protokoll igen</a></li><li><a href=\"/sv/ladda-ner-protokoll-som-pdf-word-excel-och-csv/\">Nedladdningar</a></li><li><a href=\"/sv/priser/\">Priser</a></li><li><a href=\"/sv/hjalp-vanliga-fragor/\">Hjälp: Vanliga frågor</a></li></ul>"
     }
   ],
   "relatedLinks": [
     {
       "label": "Scheman, Skicka nu och påminnelser",
-      "href": "/pages/feature-schedules-send-now-chasing.html"
+      "href": "/sv/schemalagda-kontroller-skicka-nu-och-paminnelser/"
     },
     {
       "label": "Den delbara Länken",
-      "href": "/pages/feature-shareable-link.html"
+      "href": "/sv/delbar-rapportlank-ingen-inloggning/"
     },
     {
       "label": "Öppna ett arkiverat Protokoll igen",
-      "href": "/pages/feature-reopen-a-filed-record.html"
+      "href": "/sv/oppna-ett-arkiverat-inspektionsprotokoll-igen/"
     },
     {
       "label": "Nedladdningar",
-      "href": "/pages/feature-downloads.html"
+      "href": "/sv/ladda-ner-protokoll-som-pdf-word-excel-och-csv/"
     },
     {
       "label": "Priser",
-      "href": "/pages/pricing.html"
+      "href": "/sv/priser/"
     }
   ],
   "seo": {
     "title": "Chefsgodkännande för inspektionsprotokoll | Quickler",
-    "description": "Slå på chefsgodkännande för en Quickler-Check: cheferna får länkar för Godkänn och Avvisa via e-post, och personen får beslutet som meddelande.",
+    "description": "Hur chefsgodkännande fungerar på en Quickler-Check som redan har det: cheferna får länkar för Godkänn och Avvisa via e-post, och personen får beslutet som meddelande.",
     "canonical": "https://quickler.co/sv/chefsgodkannande-for-inspektionsprotokoll/",
     "keywords": "",
     "hasAuthor": true,
