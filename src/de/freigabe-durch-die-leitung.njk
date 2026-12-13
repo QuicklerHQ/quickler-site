@@ -36,7 +36,7 @@
       "type": "prose",
       "eyebrow": "Kurz gesagt",
       "heading": "Freigabe durch die Leitung: Die Leitung gibt per E-Mail frei oder lehnt ab.",
-      "text": "Die Freigabe durch die Leitung ist ein Schalter pro Check."
+      "text": "Die Freigabe durch die Leitung gilt pro Check, und nur für Checks, die sie schon hatten."
     }
   ],
   "articlePanels": [
@@ -47,12 +47,12 @@
     {
       "kind": "takeaways",
       "heading": "Die Kurzfassung",
-      "html": "<ul><li>Die Freigabe durch die Leitung ist ein Schalter pro Check.</li><li>Die für diesen Check festgelegte Leitung bekommt per E-Mail eine Zusammenfassung mit Links zum Freigeben und Ablehnen.</li><li>Die Person erfährt beim Ablegen, dass es zur Prüfung an ihre Leitung gegangen ist.</li><li>Eine Freigabe nimmt eine Entscheidung an; ein zweiter Klick ändert nichts.</li><li>Die Person bekommt das Ergebnis per Nachricht.</li></ul>"
+      "html": "<ul><li>Die Freigabe durch die Leitung gilt pro Check, und nur für Checks, die sie schon hatten.</li><li>Die für diesen Check festgelegte Leitung bekommt per E-Mail eine Zusammenfassung mit Links zum Freigeben und Ablehnen.</li><li>Die Person erfährt beim Ablegen, dass es zur Prüfung an ihre Leitung gegangen ist.</li><li>Eine Freigabe nimmt eine Entscheidung an; ein zweiter Klick ändert nichts.</li><li>Die Person bekommt das Ergebnis per Nachricht.</li></ul>"
     },
     {
       "kind": "default",
-      "heading": "Einschalten",
-      "html": "<p>Ein Admin schaltet in den Einstellungen eines Checks „Freigabe nötig“ ein. Es gilt pro Check.</p>"
+      "heading": "Für welche Checks die Freigabe gilt",
+      "html": "<p>Die Freigabe gilt pro Check. Die Check-Seite hat keinen Schalter für die Freigabe mehr, deshalb lässt sie sich für einen neuen Check nicht einschalten. Für Checks, die sie schon hatten, läuft sie weiter, bis „Manager informieren“ für diesen Check ausgeschaltet wird.</p>"
     },
     {
       "kind": "default",
@@ -71,8 +71,8 @@
     },
     {
       "kind": "default",
-      "heading": "„Manager informieren“ ist getrennt",
-      "html": "<p>„Manager informieren“ ist ein anderer Schalter. Er mailt der Leitung jedes Protokoll, sobald es eingeht, mit allem Wichtigen oben, und sendet etwas Dringendes, etwa einen Sicherheitsmangel oder jemanden, der einen Check unfertig liegen lässt, sofort. Siehe <a href=\"/de/zeitplaene-jetzt-senden-erinnerungen/\">Zeitpläne, „Jetzt senden“ und Erinnerungen</a>.</p>"
+      "heading": "„Manager informieren“ und die Freigabe",
+      "html": "<p>„Manager informieren“ ist der Schalter AN / AUS dafür, was die Leitung erfährt. Wird er ausgeschaltet, endet die Freigabe für diesen Check, ebenso die Protokoll-E-Mail und die Warnungen. Wird er eingeschaltet, schaltet das die Freigabe nie ein. Ist er an, mailt er der Leitung jedes Protokoll, sobald es eingeht, mit allem Wichtigen oben, und sendet etwas Dringendes, etwa einen Sicherheitsmangel oder jemanden, der einen Check unfertig liegen lässt, sofort. Siehe <a href=\"/de/zeitplaene-jetzt-senden-erinnerungen/\">Zeitpläne, „Jetzt senden“ und Erinnerungen</a>.</p>"
     },
     {
       "kind": "default",
@@ -87,7 +87,7 @@
     {
       "kind": "default",
       "heading": "Ein erfundenes Beispiel: der Elektrobetrieb",
-      "html": "<p>Ein erfundener Elektrobetrieb („Beispiel Elektro“, acht Beschäftigte) lässt die Sichtprüfung ortsveränderlicher Geräte als Check laufen und hat „Freigabe nötig“ eingeschaltet. Als Leitung sind der Inhaber und die Meisterin eingetragen. Die Person im Außendienst sagt „Done“ und bekommt zurück: „Abgelegt. Es ist zur Prüfung an Ihre Leitung gegangen. Ich sende Ihnen gleich den Link.“ Die Meisterin öffnet die E-Mail mit dem Titel „Freigabe nötig“, liest die Zusammenfassung der Antworten und wählt den Link zum Freigeben. Zuerst öffnet sich eine Bestätigungsseite, und erst mit der Bestätigung gilt die Entscheidung. Öffnet der Inhaber danach ebenfalls den Link, sieht er nur, dass über das Protokoll schon entschieden wurde. Die Person im Außendienst bekommt die Nachricht, dass ihr Check von ihrer Leitung freigegeben wurde.</p>"
+      "html": "<p>Ein erfundener Elektrobetrieb („Beispiel Elektro“, acht Beschäftigte) lässt die Sichtprüfung ortsveränderlicher Geräte als Check laufen und hatte für diesen Check schon die Freigabe. Als Leitung sind der Inhaber und die Meisterin eingetragen. Die Person im Außendienst sagt „Done“ und bekommt zurück: „Abgelegt. Es ist zur Prüfung an Ihre Leitung gegangen. Ich sende Ihnen gleich den Link.“ Die Meisterin öffnet die E-Mail mit dem Titel „Freigabe nötig“, liest die Zusammenfassung der Antworten und wählt den Link zum Freigeben. Zuerst öffnet sich eine Bestätigungsseite, und erst mit der Bestätigung gilt die Entscheidung. Öffnet der Inhaber danach ebenfalls den Link, sieht er nur, dass über das Protokoll schon entschieden wurde. Die Person im Außendienst bekommt die Nachricht, dass ihr Check von ihrer Leitung freigegeben wurde.</p>"
     },
     {
       "kind": "default",
@@ -97,7 +97,7 @@
     {
       "kind": "faq",
       "heading": "Fragen, beantwortet",
-      "html": "<h3>Kann eine Leitung ein Protokoll freigeben, bevor es rausgeht?</h3><p>Ja. Schalten Sie für den Check „Freigabe nötig“ ein. Die Leitung bekommt per E-Mail Links zum Freigeben und Ablehnen.</p><h3>Muss die Leitung sich anmelden?</h3><p>Die Links zum Freigeben und Ablehnen in der E-Mail öffnen eine Bestätigungsseite. Dort bestätigt die Leitung die Entscheidung.</p><h3>Erfährt es die Person?</h3><p>Ja. Sie erfährt es beim Ablegen und bekommt die Entscheidung per Nachricht.</p><h3>Kann zweimal entschieden werden?</h3><p>Nein. Eine Freigabe nimmt eine Entscheidung an.</p><h3>Wer bekommt die E-Mail?</h3><p>Die für diesen Check festgelegte Leitung.</p><h3>Ist die Freigabe in Quickler eine Beauftragung nach dem Arbeitsschutzgesetz?</h3><p>Nein. Die Beauftragung zuverlässiger und fachkundiger Personen mit Aufgaben des Arbeitgebers erfolgt schriftlich (§ 13 Absatz 2 ArbSchG). Die Freigabe in Quickler ist ein Schritt im Ablauf eines Checks.</p><h3>Darf die Leitung das Ergebnis einer Prüfung vorgeben?</h3><p>Bei Prüfungen nach der Betriebssicherheitsverordnung unterliegen zur Prüfung befähigte Personen keinen fachlichen Weisungen des Arbeitgebers (§ 14 Absatz 6 BetrSichV). Unsere Auslegung, keine amtliche Regel: Die Freigabe prüft das Protokoll, nicht das Ergebnis.</p><h3>Kann mehr als eine Person die Freigabe-E-Mail bekommen?</h3><p>Ja. Sie geht an die für den Check festgelegte Leitung. Eine Freigabe nimmt eine Entscheidung an; ein späterer Klick zeigt nur, dass schon entschieden wurde.</p><h3>Ähnliche Seiten</h3><ul><li><a href=\"/de/zeitplaene-jetzt-senden-erinnerungen/\">Zeitpläne, „Jetzt senden“ und Erinnerungen</a></li><li><a href=\"/de/berichtslink-zum-teilen-ohne-login/\">Der Link zum Teilen</a></li><li><a href=\"/de/abgelegtes-inspektionsprotokoll-wieder-oeffnen/\">Ein abgelegtes Protokoll wieder öffnen</a></li><li><a href=\"/de/protokolle-als-pdf-word-excel-csv-herunterladen/\">Downloads</a></li><li><a href=\"/de/preise/\">Preise</a></li><li><a href=\"/de/hilfe-faq/\">Hilfe: FAQ</a></li></ul>"
+      "html": "<h3>Kann eine Leitung ein Protokoll freigeben, bevor es rausgeht?</h3><p>Ja, bei einem Check, der schon eine Freigabe hat. Die Leitung bekommt per E-Mail Links zum Freigeben und Ablehnen.</p><h3>Muss die Leitung sich anmelden?</h3><p>Die Links zum Freigeben und Ablehnen in der E-Mail öffnen eine Bestätigungsseite. Dort bestätigt die Leitung die Entscheidung.</p><h3>Erfährt es die Person?</h3><p>Ja. Sie erfährt es beim Ablegen und bekommt die Entscheidung per Nachricht.</p><h3>Kann zweimal entschieden werden?</h3><p>Nein. Eine Freigabe nimmt eine Entscheidung an.</p><h3>Wer bekommt die E-Mail?</h3><p>Die für diesen Check festgelegte Leitung.</p><h3>Ist die Freigabe in Quickler eine Beauftragung nach dem Arbeitsschutzgesetz?</h3><p>Nein. Die Beauftragung zuverlässiger und fachkundiger Personen mit Aufgaben des Arbeitgebers erfolgt schriftlich (§ 13 Absatz 2 ArbSchG). Die Freigabe in Quickler ist ein Schritt im Ablauf eines Checks.</p><h3>Darf die Leitung das Ergebnis einer Prüfung vorgeben?</h3><p>Bei Prüfungen nach der Betriebssicherheitsverordnung unterliegen zur Prüfung befähigte Personen keinen fachlichen Weisungen des Arbeitgebers (§ 14 Absatz 6 BetrSichV). Unsere Auslegung, keine amtliche Regel: Die Freigabe prüft das Protokoll, nicht das Ergebnis.</p><h3>Kann mehr als eine Person die Freigabe-E-Mail bekommen?</h3><p>Ja. Sie geht an die für den Check festgelegte Leitung. Eine Freigabe nimmt eine Entscheidung an; ein späterer Klick zeigt nur, dass schon entschieden wurde.</p><h3>Ähnliche Seiten</h3><ul><li><a href=\"/de/zeitplaene-jetzt-senden-erinnerungen/\">Zeitpläne, „Jetzt senden“ und Erinnerungen</a></li><li><a href=\"/de/berichtslink-zum-teilen-ohne-login/\">Der Link zum Teilen</a></li><li><a href=\"/de/abgelegtes-inspektionsprotokoll-wieder-oeffnen/\">Ein abgelegtes Protokoll wieder öffnen</a></li><li><a href=\"/de/protokolle-als-pdf-word-excel-csv-herunterladen/\">Downloads</a></li><li><a href=\"/de/preise/\">Preise</a></li><li><a href=\"/de/hilfe-faq/\">Hilfe: FAQ</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -124,7 +124,7 @@
   ],
   "seo": {
     "title": "Freigabe durch die Leitung für Inspektionsprotokolle | Quickler",
-    "description": "Schalten Sie die Freigabe durch die Leitung für einen Quickler-Check ein: Die Leitung bekommt per E-Mail Links zum Freigeben und Ablehnen, und die Person bekommt die Entscheidung per Nachricht.",
+    "description": "So funktioniert die Freigabe durch die Leitung bei einem Quickler-Check, der sie hat: Die Leitung bekommt per E-Mail Links zum Freigeben und Ablehnen, und die Person bekommt die Entscheidung per Nachricht.",
     "canonical": "https://quickler.co/de/freigabe-durch-die-leitung/",
     "keywords": "",
     "hasAuthor": true,

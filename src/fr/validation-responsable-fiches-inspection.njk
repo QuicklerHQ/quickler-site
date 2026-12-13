@@ -36,7 +36,7 @@
       "type": "prose",
       "eyebrow": "En bref",
       "heading": "Validation par le responsable : un responsable approuve ou rejette par e-mail.",
-      "text": "La validation par le responsable est un interrupteur par Check."
+      "text": "La validation par le responsable se règle par Check, et seulement sur les Checks qui l'avaient déjà."
     }
   ],
   "articlePanels": [
@@ -47,12 +47,12 @@
     {
       "kind": "takeaways",
       "heading": "La version courte",
-      "html": "<ul><li>La validation par le responsable est un interrupteur par Check.</li><li>Les responsables définis pour ce Check reçoivent par e-mail un résumé avec des liens Approuver et Rejeter.</li><li>La personne est informée, au moment du classement, que le Rapport est parti chez son responsable pour relecture.</li><li>Une validation ne prend qu'une décision ; un second clic ne change rien.</li><li>La personne reçoit le résultat par message.</li></ul>"
+      "html": "<ul><li>La validation par le responsable se règle par Check, et seulement sur les Checks qui l'avaient déjà.</li><li>Les responsables définis pour ce Check reçoivent par e-mail un résumé avec des liens Approuver et Rejeter.</li><li>La personne est informée, au moment du classement, que le Rapport est parti chez son responsable pour relecture.</li><li>Une validation ne prend qu'une décision ; un second clic ne change rien.</li><li>La personne reçoit le résultat par message.</li></ul>"
     },
     {
       "kind": "default",
-      "heading": "L'activer",
-      "html": "<p>Un administrateur active Nécessite une validation pour un Check dans ses paramètres. C'est Check par Check.</p>"
+      "heading": "Où elle s'applique",
+      "html": "<p>La validation se règle par Check. La page du Check n'a plus d'interrupteur pour exiger une validation, donc on ne peut pas l'activer pour un nouveau Check. Elle continue pour les Checks qui l'avaient déjà, jusqu'à ce que Prévenir les responsables soit désactivé pour ce Check.</p>"
     },
     {
       "kind": "default",
@@ -71,8 +71,8 @@
     },
     {
       "kind": "default",
-      "heading": "Prévenir les responsables est distinct",
-      "html": "<p>Prévenir les responsables est un autre interrupteur. Il envoie par e-mail aux responsables chaque Rapport à mesure qu'il arrive, avec ce qui paraît important en haut, et envoie tout de suite ce qui est urgent, comme un Défaut de sécurité ou quelqu'un qui laisse un Check inachevé. Voir <a href=\"/fr/controles-programmes-envoi-immediat-rappels/\">Plannings, Envoyer maintenant et relances</a>.</p>"
+      "heading": "Prévenir les responsables et la validation",
+      "html": "<p>Prévenir les responsables est l'interrupteur ACTIVÉ / DÉSACTIVÉ de ce qui est signalé aux responsables. Le désactiver met fin à la validation pour ce Check, avec l'e-mail du Rapport et les alertes. L'activer n'active jamais la validation. Quand il est activé, il envoie par e-mail aux responsables chaque Rapport à mesure qu'il arrive, avec ce qui paraît important en haut, et envoie tout de suite ce qui est urgent, comme un Défaut de sécurité ou quelqu'un qui laisse un Check inachevé. Voir <a href=\"/fr/controles-programmes-envoi-immediat-rappels/\">Plannings, Envoyer maintenant et relances</a>.</p>"
     },
     {
       "kind": "default",
@@ -97,7 +97,7 @@
     {
       "kind": "faq",
       "heading": "Des réponses à vos questions",
-      "html": "<h3>Un responsable peut-il approuver un Rapport avant qu'il ne parte ?</h3><p>Oui. Activez Nécessite une validation pour le Check. Les responsables reçoivent par e-mail des liens Approuver et Rejeter.</p><h3>Le responsable doit-il se connecter ?</h3><p>Les liens Approuver et Rejeter de l'e-mail ouvrent une page de confirmation. Le responsable y confirme la décision.</p><h3>La personne est-elle informée ?</h3><p>Oui. Elle est informée au moment du classement, et reçoit la décision par message.</p><h3>Peut-on décider deux fois ?</h3><p>Non. Une validation ne prend qu'une décision.</p><h3>Qui reçoit l'e-mail ?</h3><p>Les responsables définis pour ce Check.</p><h3>La validation par le responsable est-elle obligatoire en France ?</h3><p>Les articles lus n'imposent pas ce dispositif. C'est un réglage de Quickler, activé Check par Check, pour les structures qui veulent une relecture avant de classer.</p><h3>Qui peut être le responsable désigné ?</h3><p>Les responsables définis pour le Check, et abonnés à celui-ci. Le choix des personnes reste le vôtre.</p><h3>Que voit la personne si le Rapport est rejeté ?</h3><p>Un message lui dit que son Check a été relu et demande son attention, et l'invite à voir directement avec son responsable.</p><h3>Pages liées</h3><ul><li><a href=\"/fr/controles-programmes-envoi-immediat-rappels/\">Plannings, Envoyer maintenant et relances</a></li><li><a href=\"/fr/lien-rapport-partageable-sans-connexion/\">Le lien de partage</a></li><li><a href=\"/fr/rouvrir-fiche-inspection-classee/\">Rouvrir un Rapport classé</a></li><li><a href=\"/fr/telecharger-fiches-pdf-word-excel-csv/\">Téléchargements</a></li><li><a href=\"/fr/tarifs-quickler/\">Tarifs</a></li><li><a href=\"/fr/aide-faq/\">Aide : FAQ</a></li></ul>"
+      "html": "<h3>Un responsable peut-il approuver un Rapport avant qu'il ne parte ?</h3><p>Oui, sur un Check qui a déjà la validation. Les responsables reçoivent par e-mail des liens Approuver et Rejeter.</p><h3>Le responsable doit-il se connecter ?</h3><p>Les liens Approuver et Rejeter de l'e-mail ouvrent une page de confirmation. Le responsable y confirme la décision.</p><h3>La personne est-elle informée ?</h3><p>Oui. Elle est informée au moment du classement, et reçoit la décision par message.</p><h3>Peut-on décider deux fois ?</h3><p>Non. Une validation ne prend qu'une décision.</p><h3>Qui reçoit l'e-mail ?</h3><p>Les responsables définis pour ce Check.</p><h3>La validation par le responsable est-elle obligatoire en France ?</h3><p>Les articles lus n'imposent pas ce dispositif. C'est un réglage de Quickler, propre à chaque Check, qui continue sur les Checks qui l'avaient déjà.</p><h3>Qui peut être le responsable désigné ?</h3><p>Les responsables définis pour le Check, et abonnés à celui-ci. Le choix des personnes reste le vôtre.</p><h3>Que voit la personne si le Rapport est rejeté ?</h3><p>Un message lui dit que son Check a été relu et demande son attention, et l'invite à voir directement avec son responsable.</p><h3>Pages liées</h3><ul><li><a href=\"/fr/controles-programmes-envoi-immediat-rappels/\">Plannings, Envoyer maintenant et relances</a></li><li><a href=\"/fr/lien-rapport-partageable-sans-connexion/\">Le lien de partage</a></li><li><a href=\"/fr/rouvrir-fiche-inspection-classee/\">Rouvrir un Rapport classé</a></li><li><a href=\"/fr/telecharger-fiches-pdf-word-excel-csv/\">Téléchargements</a></li><li><a href=\"/fr/tarifs-quickler/\">Tarifs</a></li><li><a href=\"/fr/aide-faq/\">Aide : FAQ</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -124,7 +124,7 @@
   ],
   "seo": {
     "title": "Validation par le responsable pour les Rapports d'inspection | Quickler",
-    "description": "Activez la validation par le responsable pour un Check Quickler : les responsables reçoivent des liens Approuver et Rejeter par e-mail, et la personne reçoit la décision par message.",
+    "description": "Comment fonctionne la validation par le responsable sur un Check Quickler qui l'a : les responsables reçoivent des liens Approuver et Rejeter par e-mail, et la personne reçoit la décision par message.",
     "canonical": "https://quickler.co/fr/validation-responsable-fiches-inspection/",
     "keywords": "",
     "hasAuthor": true,

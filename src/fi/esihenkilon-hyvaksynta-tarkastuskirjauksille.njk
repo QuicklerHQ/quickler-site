@@ -36,7 +36,7 @@
       "type": "prose",
       "eyebrow": "Lyhyesti",
       "heading": "Esihenkilön hyväksyntä: esihenkilö hyväksyy tai hylkää sähköpostilla.",
-      "text": "Esihenkilön hyväksyntä on kytkin kullekin Checkille."
+      "text": "Esihenkilön hyväksyntä koskee yhtä Checkiä kerrallaan, ja vain Checkejä, joilla se oli jo."
     }
   ],
   "articlePanels": [
@@ -47,12 +47,12 @@
     {
       "kind": "takeaways",
       "heading": "Lyhyt versio",
-      "html": "<ul><li>Esihenkilön hyväksyntä on kytkin kullekin Checkille.</li><li>Kyseiselle Checkille asetetuille esihenkilöille lähetetään sähköpostilla yhteenveto, jossa on Hyväksy- ja Hylkää-linkit.</li><li>Henkilölle kerrotaan arkistoinnin yhteydessä, että pöytäkirja on mennyt hänen esihenkilönsä tarkistettavaksi.</li><li>Yksi hyväksyntä tekee yhden päätöksen; toinen napsautus ei muuta mitään.</li><li>Henkilölle lähetetään viesti tuloksesta.</li></ul>"
+      "html": "<ul><li>Esihenkilön hyväksyntä koskee yhtä Checkiä kerrallaan, ja vain Checkejä, joilla se oli jo.</li><li>Kyseiselle Checkille asetetuille esihenkilöille lähetetään sähköpostilla yhteenveto, jossa on Hyväksy- ja Hylkää-linkit.</li><li>Henkilölle kerrotaan arkistoinnin yhteydessä, että pöytäkirja on mennyt hänen esihenkilönsä tarkistettavaksi.</li><li>Yksi hyväksyntä tekee yhden päätöksen; toinen napsautus ei muuta mitään.</li><li>Henkilölle lähetetään viesti tuloksesta.</li></ul>"
     },
     {
       "kind": "default",
-      "heading": "Kytkeminen päälle",
-      "html": "<p>Ylläpitäjä kytkee Checkin asetuksissa päälle Vaatii hyväksynnän. Se koskee yhtä Checkiä kerrallaan.</p>"
+      "heading": "Missä hyväksyntä on käytössä",
+      "html": "<p>Hyväksyntä koskee yhtä Checkiä kerrallaan. Checkin sivulla ei enää ole hyväksynnän vaatimisen kytkintä, joten sitä ei voi kytkeä päälle uudelle Checkille. Se jatkuu Checkeillä, joilla se oli jo, kunnes Kerro esihenkilöille kytketään pois päältä kyseiselle Checkille.</p>"
     },
     {
       "kind": "default",
@@ -71,13 +71,13 @@
     },
     {
       "kind": "default",
-      "heading": "Kerro esihenkilöille on erillinen",
-      "html": "<p>Kerro esihenkilöille on eri kytkin. Se lähettää esihenkilöille sähköpostilla jokaisen pöytäkirjan sen saapuessa, tärkeältä näyttävät asiat ylimpänä, ja lähettää kiireellisen asian, kuten turvallisuuspuutteen tai Checkin keskeneräisenä jättävän henkilön, heti. Katso <a href=\"/pages/feature-schedules-send-now-chasing.html\">Aikataulut, Lähetä nyt ja muistutukset</a>.</p>"
+      "heading": "Kerro esihenkilöille ja hyväksyntä",
+      "html": "<p>Kerro esihenkilöille on Checkin sivun PÄÄLLE / POIS -kytkin sille, mitä esihenkilöille kerrotaan. Sen kytkeminen pois päättää kyseisen Checkin hyväksynnän sekä pöytäkirjasähköpostin ja hälytykset. Sen kytkeminen päälle ei koskaan kytke hyväksyntää päälle. Kun se on päällä, se lähettää esihenkilöille sähköpostilla jokaisen pöytäkirjan sen saapuessa, tärkeältä näyttävät asiat ylimpänä, ja lähettää kiireellisen asian, kuten turvallisuuspuutteen tai Checkin keskeneräisenä jättävän henkilön, heti. Katso <a href=\"/pages/feature-schedules-send-now-chasing.html\">Aikataulut, Lähetä nyt ja muistutukset</a>.</p>"
     },
     {
       "kind": "faq",
       "heading": "Kysymyksiä ja vastauksia",
-      "html": "<h3>Voiko esihenkilö hyväksyä pöytäkirjan ennen kuin se lähtee?</h3><p>Kyllä. Kytke Checkille päälle Vaatii hyväksynnän. Esihenkilöille lähetetään sähköpostilla Hyväksy- ja Hylkää-linkit.</p><h3>Tarvitseeko esihenkilön kirjautua?</h3><p>Sähköpostin Hyväksy- ja Hylkää-linkit avaavat vahvistussivun. Esihenkilö vahvistaa päätöksen siellä.</p><h3>Kerrotaanko henkilölle?</h3><p>Kyllä. Hänelle kerrotaan arkistoinnin yhteydessä, ja hänelle lähetetään päätös viestinä.</p><h3>Voiko päätöksen tehdä kahdesti?</h3><p>Ei. Yksi hyväksyntä tekee yhden päätöksen.</p><h3>Kuka saa sähköpostin?</h3><p>Kyseiselle Checkille asetetut esihenkilöt.</p><h3>Aiheeseen liittyvät sivut</h3><ul><li><a href=\"/pages/feature-schedules-send-now-chasing.html\">Aikataulut, Lähetä nyt ja muistutukset</a></li><li><a href=\"/pages/feature-shareable-link.html\">Jaettava Linkki</a></li><li><a href=\"/pages/feature-reopen-a-filed-record.html\">Avaa arkistoitu pöytäkirja uudelleen</a></li><li><a href=\"/pages/feature-downloads.html\">Lataukset</a></li><li><a href=\"/pages/pricing.html\">Hinnat</a></li><li><a href=\"/pages/help/faq.html\">Ohje: UKK</a></li></ul>"
+      "html": "<h3>Voiko esihenkilö hyväksyä pöytäkirjan ennen kuin se lähtee?</h3><p>Kyllä, Checkillä, jolla hyväksyntä jo on. Esihenkilöille lähetetään sähköpostilla Hyväksy- ja Hylkää-linkit.</p><h3>Tarvitseeko esihenkilön kirjautua?</h3><p>Sähköpostin Hyväksy- ja Hylkää-linkit avaavat vahvistussivun. Esihenkilö vahvistaa päätöksen siellä.</p><h3>Kerrotaanko henkilölle?</h3><p>Kyllä. Hänelle kerrotaan arkistoinnin yhteydessä, ja hänelle lähetetään päätös viestinä.</p><h3>Voiko päätöksen tehdä kahdesti?</h3><p>Ei. Yksi hyväksyntä tekee yhden päätöksen.</p><h3>Kuka saa sähköpostin?</h3><p>Kyseiselle Checkille asetetut esihenkilöt.</p><h3>Aiheeseen liittyvät sivut</h3><ul><li><a href=\"/pages/feature-schedules-send-now-chasing.html\">Aikataulut, Lähetä nyt ja muistutukset</a></li><li><a href=\"/pages/feature-shareable-link.html\">Jaettava Linkki</a></li><li><a href=\"/pages/feature-reopen-a-filed-record.html\">Avaa arkistoitu pöytäkirja uudelleen</a></li><li><a href=\"/pages/feature-downloads.html\">Lataukset</a></li><li><a href=\"/pages/pricing.html\">Hinnat</a></li><li><a href=\"/pages/help/faq.html\">Ohje: UKK</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -104,7 +104,7 @@
   ],
   "seo": {
     "title": "Esihenkilön hyväksyntä tarkastuspöytäkirjoille | Quickler",
-    "description": "Kytke Quicklerin Checkille esihenkilön hyväksyntä: esihenkilöt saavat Hyväksy- ja Hylkää-linkit sähköpostilla, ja henkilölle lähetetään päätös viestinä.",
+    "description": "Miten esihenkilön hyväksyntä toimii Quicklerin Checkillä, jolla se on: esihenkilöt saavat Hyväksy- ja Hylkää-linkit sähköpostilla, ja henkilölle lähetetään päätös viestinä.",
     "canonical": "https://quickler.co/fi/esihenkilon-hyvaksynta-tarkastuskirjauksille/",
     "keywords": "",
     "hasAuthor": true,
