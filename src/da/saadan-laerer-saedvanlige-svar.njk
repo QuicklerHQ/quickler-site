@@ -16,7 +16,7 @@
   "hero": {
     "eyebrow": "Funktion",
     "heading": "Sådan lærer Quickler af dine rettelser.",
-    "lede": "Quickler lærer sædvanlige svar fra dine arkiverede protokoller, læst som de står nu efter dine rettelser. Når det samme skrevne svar står i halvdelen eller flere af en Checks protokoller, bliver det det spørgsmåls sædvanlige svar. Du bestemmer selv: Din egen ordlyd vinder altid, og du kan rydde et indlært svar.",
+    "lede": "Quickler lærer sædvanlige svar til spørgsmål med en valgliste fra dine arkiverede protokoller, læst som de står nu efter dine rettelser. Når det samme valg står i halvdelen eller flere af et Checks protokoller, og i mindst 2 af dem, bliver det det spørgsmåls sædvanlige svar. Det lærer aldrig skrevne svar. Du bestemmer selv: Din egen ordlyd vinder altid, og du kan rydde et indlært svar.",
     "actions": [
       {
         "label": "Prøv demoen",
@@ -36,33 +36,33 @@
       "type": "prose",
       "eyebrow": "Kort sagt",
       "heading": "Sådan lærer Quickler af dine rettelser.",
-      "text": "Et skrevet spørgsmål uden dit eget sædvanlige svar kan lære et ud fra dine protokoller."
+      "text": "Et spørgsmål med en valgliste uden dit eget sædvanlige svar kan lære et ud fra dine protokoller. Skrevne svar bliver aldrig lært."
     }
   ],
   "articlePanels": [
     {
       "kind": "lede",
-      "html": "<p>Quickler lærer sædvanlige svar fra dine arkiverede protokoller, læst som de står nu efter dine rettelser. Når det samme skrevne svar står i halvdelen eller flere af en Checks protokoller, bliver det det spørgsmåls sædvanlige svar. Du bestemmer selv: Din egen ordlyd vinder altid, og du kan rydde et indlært svar.</p>"
+      "html": "<p>Quickler lærer sædvanlige svar til spørgsmål med en valgliste fra dine arkiverede protokoller, læst som de står nu efter dine rettelser. Når det samme valg står i halvdelen eller flere af et Checks protokoller, og i mindst 2 af dem, bliver det det spørgsmåls sædvanlige svar. Det lærer aldrig skrevne svar. Du bestemmer selv: Din egen ordlyd vinder altid, og du kan rydde et indlært svar.</p>"
     },
     {
       "kind": "takeaways",
       "heading": "Den korte version",
-      "html": "<ul><li>Et skrevet spørgsmål uden dit eget sædvanlige svar kan lære et ud fra dine protokoller.</li><li>Svaret skal være ord for ord det samme i halvdelen eller flere af Checkets arkiverede protokoller, som de står nu efter dine rettelser.</li><li>To forskellige svar, der står lige med en halvdel hver, lærer intet.</li><li>Hvis svarene holder op med at stemme overens, har spørgsmålet igen intet.</li><li>Dit eget sædvanlige svar vinder altid, og at rydde ordlyden i et indlært svar stopper det.</li></ul>"
+      "html": "<ul><li>Et spørgsmål med en valgliste uden dit eget sædvanlige svar kan lære et ud fra dine protokoller. Skrevne svar bliver aldrig lært.</li><li>Valget skal være det samme i halvdelen eller flere af Checkets arkiverede protokoller, og i mindst 2 af dem, som de står nu efter dine rettelser.</li><li>To forskellige svar, der står lige med en halvdel hver, lærer intet.</li><li>Hvis svarene holder op med at stemme overens, har spørgsmålet igen intet.</li><li>Dit eget sædvanlige svar vinder altid, og at rydde ordlyden i et indlært svar stopper det.</li></ul>"
     },
     {
       "kind": "default",
       "heading": "Hvad det lærer",
-      "html": "<p>Når du vælger eller skriver det samme svar igen og igen, lærer Quickler det som et sædvanligt svar. Den læser dine arkiverede protokoller, som de står nu, efter dine rettelser, så en rettelse, du har lavet, tæller med. Den regner svaret ud på ny hver gang, så intet hænger fast, hvis dit svar ændrer sig.</p>"
+      "html": "<p>Når du igen og igen vælger det samme svar fra et spørgsmåls egen liste, lærer Quickler det som et sædvanligt svar. Den læser dine arkiverede protokoller, som de står nu, efter dine rettelser, så en rettelse, du har lavet, tæller med. Den regner svaret ud på ny hver gang, så intet hænger fast, hvis dit svar ændrer sig.</p>"
     },
     {
       "kind": "default",
       "heading": "Reglerne",
-      "html": "<ul><li>Svaret skal være nøjagtig de samme ord (mellemrum og store bogstaver ignoreres) i halvdelen eller flere af Checkets arkiverede protokoller.</li><li>Hvis et Check udføres mange steder, tæller hvert sted én gang, med sin nyeste protokol, så ét sted, der besøges ofte, ikke kan bestemme svaret for alle steder.</li><li>Hvis du har sat dit eget sædvanlige svar, bliver det aldrig erstattet.</li><li>Hvis protokollerne er uenige, bliver intet lært.</li></ul>"
+      "html": "<ul><li>Valget skal være den samme tekst (mellemrum og store bogstaver ignoreres) i halvdelen eller flere af Checkets arkiverede protokoller, og i mindst 2 af dem.</li><li>Hvis et Check udføres mange steder, tæller hvert sted én gang, med sin nyeste protokol, så ét sted, der besøges ofte, ikke kan bestemme svaret for alle steder.</li><li>Hvis du har sat dit eget sædvanlige svar, bliver det aldrig erstattet.</li><li>Et valg, som Checket markerer som en mangel, bliver aldrig lært eller udfyldt.</li><li>Hvis protokollerne er uenige, bliver intet lært.</li></ul>"
     },
     {
       "kind": "default",
       "heading": "Hvad det ikke lærer",
-      "html": "<p>Det lærer ikke et rent Ja, Nej eller N/A som et skrevet svar. Det lærer ikke svar på specifikt indhold som et sted eller et navn. Det lærer ikke på spørgsmål med karakter, underskrift, placering, vejr, dato, klokkeslæt eller foto eller på spørgsmål med en valgliste.</p>"
+      "html": "<p>Det lærer ikke skrevne svar, så intet, der er skrevet eller sagt frit, som et sted, et navn eller et produkt, bliver et sædvanligt svar. Det lærer ikke på Ja/Nej-spørgsmål eller på spørgsmål om underskrift, placering, vejr, dato, klokkeslæt eller foto. Hvis et spørgsmål tillader flere valg, bliver de valg ikke lært som ét svar.</p>"
     },
     {
       "kind": "default",
@@ -77,7 +77,7 @@
     {
       "kind": "faq",
       "heading": "Spørgsmål, besvaret",
-      "html": "<h3>Lærer Quickler af mine rettelser?</h3><p>Ja, på én bestemt måde: et skrevet svar, der står ord for ord i halvdelen eller flere af en Checks arkiverede protokoller, som de står nu efter dine rettelser, bliver det spørgsmåls sædvanlige svar.</p><h3>Kan jeg stoppe det?</h3><p>Ja. Dit eget sædvanlige svar vinder altid, og at rydde ordlyden i et indlært svar stopper det.</p><h3>Lærer den et sted eller et navn?</h3><p>Nej. Den lærer ikke specifikt indhold såsom et sted, et navn eller et produkt.</p><h3>Relaterede sider</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Sædvanlige svar</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Flere Checks og flere personer</a></li><li><a href=\"/pages/pricing.html\">Priser</a></li><li><a href=\"/pages/help/faq.html\">Hjælp: Ofte stillede spørgsmål</a></li></ul>"
+      "html": "<h3>Lærer Quickler af mine rettelser?</h3><p>Ja, på én bestemt måde: et valg fra et spørgsmåls egen liste, der står i halvdelen eller flere af et Checks arkiverede protokoller, og i mindst 2 af dem, som de står nu efter dine rettelser, bliver det spørgsmåls sædvanlige svar. Skrevne svar bliver aldrig lært.</p><h3>Kan jeg stoppe det?</h3><p>Ja. Dit eget sædvanlige svar vinder altid, og at rydde ordlyden i et indlært svar stopper det.</p><h3>Lærer den et sted eller et navn?</h3><p>Nej. Den lærer ikke specifikt indhold såsom et sted, et navn eller et produkt.</p><h3>Relaterede sider</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Sædvanlige svar</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Flere Checks og flere personer</a></li><li><a href=\"/pages/pricing.html\">Priser</a></li><li><a href=\"/pages/help/faq.html\">Hjælp: Ofte stillede spørgsmål</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -96,7 +96,7 @@
   ],
   "seo": {
     "title": "Sådan lærer Quickler sædvanlige svar af dine protokoller",
-    "description": "Når det samme skrevne svar står i halvdelen eller flere af en Checks protokoller, lærer Quickler det som et sædvanligt svar. Dit eget valg vinder altid, og du kan rydde det.",
+    "description": "Når det samme valg står i halvdelen eller flere af et Checks protokoller, lærer Quickler det som et sædvanligt svar. Dit eget valg vinder altid, og du kan rydde det.",
     "canonical": "https://quickler.co/da/saadan-laerer-saedvanlige-svar/",
     "keywords": "",
     "hasAuthor": true,

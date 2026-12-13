@@ -16,7 +16,7 @@
   "hero": {
     "eyebrow": "Ominaisuus",
     "heading": "Miten Quickler oppii muokkauksistasi.",
-    "lede": "Quickler oppii tavalliset vastaukset arkistoiduista pöytäkirjoistasi sellaisina kuin ne ovat nyt muokkaustesi jälkeen. Kun sama kirjoitettu vastaus esiintyy puolessa tai useammassa Checkin pöytäkirjoista, siitä tulee kyseisen kysymyksen Tavallinen vastaus. Pidät ohjat käsissäsi: oma sanamuotosi voittaa aina, ja voit tyhjentää opitun vastauksen.",
+    "lede": "Quickler oppii tavalliset vastaukset valintalistakysymyksiin arkistoiduista pöytäkirjoistasi sellaisina kuin ne ovat nyt muokkaustesi jälkeen. Kun sama valinta esiintyy puolessa tai useammassa Checkin pöytäkirjoista ja vähintään kahdessa niistä, siitä tulee kyseisen kysymyksen Tavallinen vastaus. Se ei koskaan opi kirjoitettuja vastauksia. Pidät ohjat käsissäsi: oma sanamuotosi voittaa aina, ja voit tyhjentää opitun vastauksen.",
     "actions": [
       {
         "label": "Kokeile demoa",
@@ -36,33 +36,33 @@
       "type": "prose",
       "eyebrow": "Lyhyesti",
       "heading": "Miten Quickler oppii muokkauksistasi.",
-      "text": "Kirjoitettu kysymys, jolla ei ole omaa tavallista vastausta, voi oppia sellaisen pöytäkirjoistasi."
+      "text": "Kysymys, jossa on valintalista ja jolla ei ole omaa tavallista vastausta, voi oppia sellaisen pöytäkirjoistasi. Kirjoitettuja vastauksia ei opita koskaan."
     }
   ],
   "articlePanels": [
     {
       "kind": "lede",
-      "html": "<p>Quickler oppii tavalliset vastaukset arkistoiduista pöytäkirjoistasi sellaisina kuin ne ovat nyt muokkaustesi jälkeen. Kun sama kirjoitettu vastaus esiintyy puolessa tai useammassa Checkin pöytäkirjoista, siitä tulee kyseisen kysymyksen Tavallinen vastaus. Pidät ohjat käsissäsi: oma sanamuotosi voittaa aina, ja voit tyhjentää opitun vastauksen.</p>"
+      "html": "<p>Quickler oppii tavalliset vastaukset valintalistakysymyksiin arkistoiduista pöytäkirjoistasi sellaisina kuin ne ovat nyt muokkaustesi jälkeen. Kun sama valinta esiintyy puolessa tai useammassa Checkin pöytäkirjoista ja vähintään kahdessa niistä, siitä tulee kyseisen kysymyksen Tavallinen vastaus. Se ei koskaan opi kirjoitettuja vastauksia. Pidät ohjat käsissäsi: oma sanamuotosi voittaa aina, ja voit tyhjentää opitun vastauksen.</p>"
     },
     {
       "kind": "takeaways",
       "heading": "Lyhyt versio",
-      "html": "<ul><li>Kirjoitettu kysymys, jolla ei ole omaa tavallista vastausta, voi oppia sellaisen pöytäkirjoistasi.</li><li>Vastauksen on oltava sanasta sanaan sama puolessa tai useammassa Checkin arkistoiduista pöytäkirjoista sellaisina kuin ne ovat nyt muokkaustesi jälkeen.</li><li>Kaksi eri vastausta tasan puoliksi ei opeta mitään.</li><li>Jos vastaukset lakkaavat täsmäämästä, kysymys palaa tilaan, jossa sillä ei ole mitään.</li><li>Oma Tavallinen vastauksesi voittaa aina, ja opitun vastauksen sanojen tyhjentäminen pysäyttää sen.</li></ul>"
+      "html": "<ul><li>Kysymys, jossa on valintalista ja jolla ei ole omaa tavallista vastausta, voi oppia sellaisen pöytäkirjoistasi. Kirjoitettuja vastauksia ei opita koskaan.</li><li>Valinnan on oltava sama puolessa tai useammassa Checkin arkistoiduista pöytäkirjoista ja vähintään kahdessa niistä sellaisina kuin ne ovat nyt muokkaustesi jälkeen.</li><li>Kaksi eri vastausta tasan puoliksi ei opeta mitään.</li><li>Jos vastaukset lakkaavat täsmäämästä, kysymys palaa tilaan, jossa sillä ei ole mitään.</li><li>Oma Tavallinen vastauksesi voittaa aina, ja opitun vastauksen sanojen tyhjentäminen pysäyttää sen.</li></ul>"
     },
     {
       "kind": "default",
       "heading": "Mitä se oppii",
-      "html": "<p>Kun valitset tai kirjoitat saman vastauksen yhä uudelleen, Quickler oppii sen tavalliseksi vastaukseksi. Se lukee arkistoidut pöytäkirjasi sellaisina kuin ne ovat nyt muokkaustesi jälkeen, joten tekemäsi korjaus lasketaan. Se selvittää vastauksen uudelleen joka kerta, joten mikään ei jää voimaan, jos vastauksesi muuttuvat.</p>"
+      "html": "<p>Kun valitset saman vastauksen kysymyksen omalta listalta yhä uudelleen, Quickler oppii sen tavalliseksi vastaukseksi. Se lukee arkistoidut pöytäkirjasi sellaisina kuin ne ovat nyt muokkaustesi jälkeen, joten tekemäsi korjaus lasketaan. Se selvittää vastauksen uudelleen joka kerta, joten mikään ei jää voimaan, jos vastauksesi muuttuvat.</p>"
     },
     {
       "kind": "default",
       "heading": "Säännöt",
-      "html": "<ul><li>Vastauksen on oltava täsmälleen samat sanat (välilyönnit ja isot kirjaimet huomiotta jättäen) puolessa tai useammassa Checkin arkistoiduista pöytäkirjoista.</li><li>Jos Check tehdään monessa kohteessa, kukin kohde lasketaan kerran sen uusimmalla pöytäkirjalla, joten yksi usein käyty kohde ei voi määrätä vastausta kaikille kohteille.</li><li>Jos olet asettanut oman tavallisen vastauksen, sitä ei koskaan korvata.</li><li>Jos pöytäkirjat ovat eri mieltä, mitään ei opita.</li></ul>"
+      "html": "<ul><li>Valinnan on oltava sama nimike (välilyönnit ja isot kirjaimet huomiotta jättäen) puolessa tai useammassa Checkin arkistoiduista pöytäkirjoista ja vähintään kahdessa niistä.</li><li>Jos Check tehdään monessa kohteessa, kukin kohde lasketaan kerran sen uusimmalla pöytäkirjalla, joten yksi usein käyty kohde ei voi määrätä vastausta kaikille kohteille.</li><li>Jos olet asettanut oman tavallisen vastauksen, sitä ei koskaan korvata.</li><li>Valintaa, jonka Check merkitsee puutteeksi, ei koskaan opita eikä täytetä.</li><li>Jos pöytäkirjat ovat eri mieltä, mitään ei opita.</li></ul>"
     },
     {
       "kind": "default",
       "heading": "Mitä se ei opi",
-      "html": "<p>Se ei opi pelkkää Kyllä, Ei tai N/A -vastausta kirjoitettuna vastauksena. Se ei opi vastauksia täsmälliseen sisältöön, kuten paikkaan tai nimeen. Se ei opi arvosana-, allekirjoitus-, sijainti-, sää-, päivämäärä-, kellonaika- tai kuvakysymyksissä eikä kysymyksissä, joissa on valintalista.</p>"
+      "html": "<p>Se ei opi kirjoitettuja vastauksia, joten mikään vapaasti kirjoitettu tai sanottu, kuten paikka, nimi tai tuote, ei muutu tavalliseksi vastaukseksi. Se ei opi Kyllä/Ei-, allekirjoitus-, sijainti-, sää-, päivämäärä-, kellonaika- tai kuvakysymyksissä. Jos kysymys sallii useita valintoja, niitä ei opita yhtenä vastauksena.</p>"
     },
     {
       "kind": "default",
@@ -77,7 +77,7 @@
     {
       "kind": "faq",
       "heading": "Kysymyksiä ja vastauksia",
-      "html": "<h3>Oppiiko Quickler muokkauksistani?</h3><p>Kyllä, yhdellä tietyllä tavalla: kirjoitettu vastaus, joka esiintyy sanasta sanaan puolessa tai useammassa Checkin arkistoiduista pöytäkirjoista sellaisina kuin ne ovat nyt muokkaustesi jälkeen, muuttuu kyseisen kysymyksen tavalliseksi vastaukseksi.</p><h3>Voinko pysäyttää sen?</h3><p>Kyllä. Oma Tavallinen vastauksesi voittaa aina, ja opitun vastauksen sanojen tyhjentäminen pysäyttää sen.</p><h3>Oppiiko se paikan tai nimen?</h3><p>Ei. Se ei opi täsmällistä sisältöä, kuten paikkaa, nimeä tai tuotetta.</p><h3>Aiheeseen liittyvät sivut</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Tavalliset vastaukset</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Useita Checkejä ja useita ihmisiä</a></li><li><a href=\"/pages/pricing.html\">Hinnat</a></li><li><a href=\"/pages/help/faq.html\">Ohje: UKK</a></li></ul>"
+      "html": "<h3>Oppiiko Quickler muokkauksistani?</h3><p>Kyllä, yhdellä tietyllä tavalla: kysymyksen omalta listalta tehty valinta, joka esiintyy puolessa tai useammassa Checkin arkistoiduista pöytäkirjoista ja vähintään kahdessa niistä sellaisina kuin ne ovat nyt muokkaustesi jälkeen, muuttuu kyseisen kysymyksen tavalliseksi vastaukseksi. Kirjoitettuja vastauksia ei opita koskaan.</p><h3>Voinko pysäyttää sen?</h3><p>Kyllä. Oma Tavallinen vastauksesi voittaa aina, ja opitun vastauksen sanojen tyhjentäminen pysäyttää sen.</p><h3>Oppiiko se paikan tai nimen?</h3><p>Ei. Se ei opi täsmällistä sisältöä, kuten paikkaa, nimeä tai tuotetta.</p><h3>Aiheeseen liittyvät sivut</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Tavalliset vastaukset</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Useita Checkejä ja useita ihmisiä</a></li><li><a href=\"/pages/pricing.html\">Hinnat</a></li><li><a href=\"/pages/help/faq.html\">Ohje: UKK</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -96,7 +96,7 @@
   ],
   "seo": {
     "title": "Miten Quickler oppii tavalliset vastaukset pöytäkirjoistasi",
-    "description": "Kun sama kirjoitettu vastaus esiintyy puolessa tai useammassa Checkin pöytäkirjoista, Quickler oppii sen tavalliseksi vastaukseksi. Oma valintasi voittaa aina, ja voit tyhjentää sen.",
+    "description": "Kun sama valinta esiintyy puolessa tai useammassa Checkin pöytäkirjoista, Quickler oppii sen tavalliseksi vastaukseksi. Oma valintasi voittaa aina, ja voit tyhjentää sen.",
     "canonical": "https://quickler.co/fi/miten-quickler-oppii-tavalliset-vastaukset/",
     "keywords": "",
     "hasAuthor": true,
