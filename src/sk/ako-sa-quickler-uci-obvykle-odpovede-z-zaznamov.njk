@@ -52,7 +52,7 @@
     {
       "kind": "default",
       "heading": "Čo sa učí",
-      "html": "<p>Keď znova a znova vyberiete tú istú odpoveď zo zoznamu, ktorý má otázka, Quickler sa ju naučí ako obvyklú. Číta vaše uložené Záznamy tak, ako vyzerajú po vašich úpravách, takže sa počíta aj oprava, ktorú ste urobili. Odpoveď vyhodnotí zakaždým nanovo, takže nič nezostane, ak sa vaše odpovede zmenia.</p>"
+      "html": "<p>Keď znova a znova vyberiete tú istú odpoveď zo zoznamu, ktorý má otázka, Quickler sa ju naučí ako obvyklú. Číta vaše uložené Záznamy tak, ako vyzerajú po vašich úpravách, takže sa počíta aj oprava, ktorú ste urobili. Úprava je zároveň najjednoduchší spôsob, ako naučenie usmerniť: dôsledne opravujte Záznamy a Obvyklá odpoveď sa bude riadiť vašimi opravami. Odpoveď vyhodnotí zakaždým nanovo, takže nič nezostane, ak sa vaše odpovede zmenia.</p>"
     },
     {
       "kind": "default",
@@ -77,37 +77,22 @@
     {
       "kind": "default",
       "heading": "Koľko Záznamov stačí: príklady s číslami (vymyslené)",
-      "html": "<p>Príklad, vymyslený: otázka v Checku firmy Príkladná údržba, s.r.o. má zoznam „Plombovaný a platný“, „Po lehote“, „Chýba“. Check označuje „Chýba“ ako Nedostatok. Z piatich uložených Záznamov je v troch „Plombovaný a platný“. Tri z piatich je viac než polovica a aspoň dva, takže Quickler sa túto voľbu naučí ako Obvyklú odpoveď.</p><p>Pri šiestich Záznamoch, z ktorých tri majú „Plombovaný a platný“, je to presne polovica, takže stačí: „polovica alebo viac“ znamená aj presnú polovicu. Pri siedmich Záznamoch, z ktorých tri majú rovnakú voľbu, polovica nie je dosiahnutá (tri zo siedmich), a nenaučí sa nič. Ak sú v šiestich Záznamoch tri „Plombovaný a platný“ a tri „Po lehote“, každá odpoveď má presne polovicu a Quickler sa nenaučí ani jednu.</p><p>Jediný Záznam nestačí, hoci sa celý zhoduje: potrebné sú aspoň dva. Pri dvoch Záznamoch, ktoré majú rovnakú voľbu, sa Quickler voľbu naučí. Voľba „Chýba“ by sa nenaučila nikdy, aj keby sa objavila v každom Zázname, lebo Check ju označuje ako Nedostatok.</p>"
-    },
-    {
-      "kind": "default",
-      "heading": "Viac prevádzok: každé miesto raz (príklad, vymyslený)",
-      "html": "<p>Príklad, vymyslený: Pekáreň Príkladná, s.r.o. robí ten istý Check na troch prevádzkach, A, B a C. Prevádzku A navštevuje každý deň, takže má v zozname desiatky Záznamov a v najnovšom z nich je voľba „Plne vyhovuje“. Prevádzky B a C majú iba po jednom Zázname, v oboch „Čiastočne vyhovuje“.</p><p>Ak by sa počítal každý Záznam, rozhodla by prevádzka A. Pretože sa každé miesto počíta raz, s najnovším Záznamom, sú to tri hlasy: jeden „Plne vyhovuje“ a dva „Čiastočne vyhovuje“. Dva z troch je viac než polovica a aspoň dva, takže Obvyklou odpoveďou sa stane „Čiastočne vyhovuje“. Vďaka tomu nemôže jedna často navštevovaná prevádzka určiť odpoveď za celú firmu.</p>"
-    },
-    {
-      "kind": "default",
-      "heading": "Prečo sa čítajú upravené Záznamy",
-      "html": "<p>Quickler nečíta to, čo človek povedal na obchôdzke, ale Záznam tak, ako vyzerá teraz, po vašich úpravách. Ak človek vybral zlú voľbu a vy ste ju na stránke Záznamu opravili, počíta sa oprava. Naučená odpoveď sa tak opiera o to, čo ste nakoniec uznali za správne, nie o prvé znenie. Úprava je zároveň najjednoduchší spôsob, ako naučenie usmerniť: dôsledne opravujte Záznamy a Obvyklá odpoveď sa bude riadiť vašimi opravami.</p><p>Naučenie sa navyše zakaždým počíta nanovo. Ak sa vaše odpovede zmenia, napríklad po výmene dodávateľa alebo pri sezónnej zmene prevádzky, po čase sa čísla v Záznamoch otočia a naučená odpoveď sa zmení alebo zmizne. Nemusíte ju ručne mazať.</p>"
+      "html": "<p>Príklad, vymyslený: otázka v Checku firmy Príkladná údržba, s.r.o. má zoznam „Plombovaný a platný“, „Po lehote“, „Chýba“. Check označuje „Chýba“ ako Nedostatok. Z piatich uložených Záznamov je v troch „Plombovaný a platný“. Tri z piatich je viac než polovica a aspoň dva, takže Quickler sa túto voľbu naučí ako Obvyklú odpoveď.</p><p>Pri šiestich Záznamoch, z ktorých tri majú „Plombovaný a platný“, je to presne polovica, takže stačí: „polovica alebo viac“ znamená aj presnú polovicu. Pri siedmich Záznamoch, z ktorých tri majú rovnakú voľbu, polovica nie je dosiahnutá (tri zo siedmich), a nenaučí sa nič. Ak sú v šiestich Záznamoch tri „Plombovaný a platný“ a tri „Po lehote“, každá odpoveď má presne polovicu a Quickler sa nenaučí ani jednu.</p><p>Jediný Záznam nestačí, hoci sa celý zhoduje: potrebné sú aspoň dva. Pri dvoch Záznamoch, ktoré majú rovnakú voľbu, sa Quickler voľbu naučí.</p>"
     },
     {
       "kind": "default",
       "heading": "Zoznam alebo písomná odpoveď: čo si vybrať",
-      "html": "<p>Otázka s výberom zo zoznamu má pevné voľby, ktoré firma určí pri vytváraní Checku, napríklad „čistá“, „mierne znečistená“, „znečistená“. Písomná otázka dovoľuje voľný text. Učenie sa týka iba prvého druhu.</p><p>Náš výklad, nie oficiálne pravidlo: ak chcete, aby sa Quickler mohol Obvyklú odpoveď naučiť, dávajte opakujúcim sa otázkam rozumný, krátky zoznam volieb. Rovnako ako pri iných otázkach však platí, že zoznam má zodpovedať skutočnosti. Ak vo firme existujú len dve voľby, ktoré sa naozaj používajú, nemá zmysel pridávať tretiu len preto, aby sa dala naučiť.</p>"
+      "html": "<p>Otázka s výberom zo zoznamu má pevné voľby, ktoré firma určí pri vytváraní Checku, napríklad „čistá“, „mierne znečistená“, „znečistená“. Písomná otázka dovoľuje voľný text.</p><p>Náš výklad, nie oficiálne pravidlo: ak chcete, aby sa Quickler mohol Obvyklú odpoveď naučiť, dávajte opakujúcim sa otázkam rozumný, krátky zoznam volieb. Rovnako ako pri iných otázkach však platí, že zoznam má zodpovedať skutočnosti. Ak vo firme existujú len dve voľby, ktoré sa naozaj používajú, nemá zmysel pridávať tretiu len preto, aby sa dala naučiť.</p>"
     },
     {
       "kind": "default",
       "heading": "Kedy sa učenie neprejaví",
-      "html": "<p>Pri Checku, ktorý sa robí raz za rok, príde druhý Záznam až o rok. Pri Checku, kde sa odpoveď striedavo mení, sa nenaučí nič, lebo žiadna voľba nemá polovicu. To je v poriadku: Obvyklá odpoveď má význam len tam, kde je niečo skutočne obvyklé. Ak chcete mať vetu pripravenú hneď od prvého Záznamu, napíšte si vlastnú Obvyklú odpoveď. Tá vždy vyhrá a nikdy sa neprepíše.</p><p>Pozor na jednu vec pri prepínači Obvyklá odpoveď na stránke otázok Checku. Keď ho pre Check vypnete, otázka, ktorú správy nespomenú, nedostane vašu vlastnú Obvyklú odpoveď. Odpoveď naučená z vašich minulých Záznamov sa však doplní aj vtedy. Ak nechcete, aby sa pri niektorej otázke doplnila, vymažte jej slová pri tejto otázke; tým ju zastavíte.</p>"
-    },
-    {
-      "kind": "default",
-      "heading": "Čo môžete urobiť, ak sa Quickler naučil niečo, čo nechcete",
-      "html": "<p>Naučená odpoveď sa zobrazuje pri otázke, takže ju vidíte. Ak vám nevyhovuje, máte tri cesty: napíšte vlastnú Obvyklú odpoveď, ktorá vždy vyhrá, vymažte slová naučenej a tá prestane platiť, alebo ju nechajte, ak je pravdivá. A keďže sa odpoveď vyhodnocuje nanovo zakaždým, po zmene Záznamov sa môže vrátiť do stavu bez nej sama.</p>"
+      "html": "<p>Pri Checku, ktorý sa robí raz za rok, príde druhý Záznam až o rok. Pri Checku, kde sa odpoveď striedavo mení, sa nenaučí nič, lebo žiadna voľba nemá polovicu. To je v poriadku: Obvyklá odpoveď má význam len tam, kde je niečo skutočne obvyklé. Ak chcete mať vetu pripravenú hneď od prvého Záznamu, napíšte si vlastnú Obvyklú odpoveď.</p>"
     },
     {
       "kind": "default",
       "heading": "Učenie a zákon o BOZP",
-      "html": "<p>Quickler nerozhoduje, čo je pre firmu bezpečné. Zákon o BOZP ukladá zamestnávateľovi odstraňovať nedostatky zistené kontrolnou činnosťou (§ 9 ods. 2 zákona č. 124/2006 Z. z., znenie účinné od 1. 7. 2025) a zabezpečovať, aby pracoviská, komunikácie, pracovné prostriedky, materiály, pracovné postupy, výrobné postupy, usporiadanie pracovných miest a organizácia práce neohrozovali bezpečnosť a zdravie zamestnancov, a na ten účel zabezpečovať potrebnú údržbu a opravy (§ 6 ods. 1 písm. d) zákona č. 124/2006 Z. z., znenie účinné od 1. 7. 2025). Zamestnávateľ je tiež povinný sústavne kontrolovať a vyžadovať dodržiavanie právnych predpisov a ostatných predpisov na zaistenie bezpečnosti a ochrany zdravia pri práci (§ 9 ods. 1 zákona č. 124/2006 Z. z., znenie účinné od 1. 7. 2025). Nezávisle od toho platí pravidlo Quickleru: voľba, ktorú Check označuje ako Nedostatok, sa nikdy nenaučí ako obvyklá ani sa nevyplní.</p><p>Náš výklad, nie oficiálne pravidlo: Obvyklá odpoveď je úspora písania, nie úspora kontroly. Ak sa v Záznamoch opakuje voľba, ktorá vám sedí, naučená odpoveď vám ušetrí klikanie. Ak sa v nich opakuje problém, tá istá voľba je Nedostatok a treba ho riešiť, nie vyplniť.</p><p><em>Zdroje, ktoré sme čítali 12. 12. 2026 na oficiálnom portáli Slov-Lex (statická verzia, text má informatívny charakter, právne záväzný je PDF): zákon č. 124/2006 Z. z. o BOZP (znenie účinné od 1. 7. 2025).</em></p>"
+      "html": "<p>Quickler nerozhoduje, čo je pre firmu bezpečné. Zákon o BOZP ukladá zamestnávateľovi odstraňovať nedostatky zistené kontrolnou činnosťou (§ 9 ods. 2 zákona č. 124/2006 Z. z., znenie účinné od 1. 7. 2025).</p><p>Náš výklad, nie oficiálne pravidlo: Obvyklá odpoveď je úspora písania, nie úspora kontroly. Ak sa v Záznamoch opakuje voľba, ktorá vám sedí, naučená odpoveď vám ušetrí klikanie. Ak sa v nich opakuje problém, tá istá voľba je Nedostatok a treba ho riešiť, nie vyplniť.</p><p><em>Zdroje, ktoré sme čítali 12. 12. 2026 na oficiálnom portáli Slov-Lex (statická verzia, text má informatívny charakter, právne záväzný je PDF): zákon č. 124/2006 Z. z. o BOZP (znenie účinné od 1. 7. 2025).</em></p>"
     },
     {
       "kind": "faq",
