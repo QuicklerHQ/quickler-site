@@ -36,7 +36,7 @@
       "type": "prose",
       "eyebrow": "W skrócie",
       "heading": "Zatwierdzenie przez kierownika: kierownik zatwierdza lub odrzuca e-mailem.",
-      "text": "Zatwierdzenie przez kierownika to przełącznik dla każdego Checka."
+      "text": "Zatwierdzenie przez kierownika dotyczy każdego Checka osobno i tylko tych Checków, które już je miały."
     }
   ],
   "articlePanels": [
@@ -47,12 +47,12 @@
     {
       "kind": "takeaways",
       "heading": "Krótka wersja",
-      "html": "<ul><li>Zatwierdzenie przez kierownika to przełącznik dla każdego Checka.</li><li>Kierownicy ustawieni dla tego Checka dostają e-mailem podsumowanie z linkami Zatwierdź i Odrzuć.</li><li>Osoba dowiaduje się przy zapisywaniu Zapisu, że poszedł on do jej kierownika do przejrzenia.</li><li>Jedno zatwierdzenie to jedna decyzja; drugie kliknięcie niczego nie zmienia.</li><li>Osoba dostaje wiadomość z wynikiem.</li></ul>"
+      "html": "<ul><li>Zatwierdzenie przez kierownika dotyczy każdego Checka osobno i tylko tych Checków, które już je miały.</li><li>Kierownicy ustawieni dla tego Checka dostają e-mailem podsumowanie z linkami Zatwierdź i Odrzuć.</li><li>Osoba dowiaduje się przy zapisywaniu Zapisu, że poszedł on do jej kierownika do przejrzenia.</li><li>Jedno zatwierdzenie to jedna decyzja; drugie kliknięcie niczego nie zmienia.</li><li>Osoba dostaje wiadomość z wynikiem.</li></ul>"
     },
     {
       "kind": "default",
-      "heading": "Włączanie",
-      "html": "<p>Administrator włącza Wymaga zatwierdzenia dla Checka w jego ustawieniach. To działa dla każdego Checka osobno.</p>"
+      "heading": "Które Checki mają zatwierdzanie",
+      "html": "<p>Zatwierdzanie jest ustawiane dla każdego Checka osobno. Strona Checka nie ma już przełącznika Wymaga zatwierdzenia, więc nie można go włączyć dla nowego Checka. Trwa ono w Checkach, które już je miały, dopóki dla danego Checka nie zostanie wyłączony Powiadom kierowników.</p>"
     },
     {
       "kind": "default",
@@ -96,13 +96,13 @@
     },
     {
       "kind": "default",
-      "heading": "Kiedy włączyć zatwierdzanie, a kiedy wystarczy powiadamianie",
-      "html": "<p>Wymaga zatwierdzenia i Powiadom kierowników działają dla każdego Checka osobno, więc możesz je dobrać do tego, co dzieje się z Zapisem po obchodzie. Zatwierdzanie przydaje się tam, gdzie kierownik chce przejrzeć Zapis i podjąć decyzję, na przykład gdy Zapis ma potem trafić do klienta albo gdy obchód robi osoba nowa w zespole. Powiadamianie wystarcza tam, gdzie kierownik ma tylko wiedzieć, co wpłynęło, a pilne sprawy mają do niego dotrzeć od razu.</p><p>Wymyślony przykład: przedszkole ma codzienny Check porannego obchodu sal i comiesięczny Check stanu placu zabaw. Przy codziennym obchodzie dyrektorka włącza tylko Powiadom kierowników, bo nie chce co rano klikać Zatwierdź przy kilku bardzo podobnych Zapisach. Przy Checku placu zabaw włącza Wymaga zatwierdzenia, bo ten Zapis przekazuje dalej i chce go najpierw przeczytać. Nasza interpretacja, nie oficjalna zasada: zatwierdzenie klikane bez czytania daje tylko kliknięcie, więc lepiej zostawić je dla Checków, przy których decyzja kierownika naprawdę coś zmienia.</p><p><em>Źródła przeczytane 12 grudnia 2026: Kodeks pracy (tekst jednolity: Dz.U. 2026 poz. 1245, art. 207, 211, 212 i 237<sup>4</sup>); rozporządzenie w sprawie szkolenia w dziedzinie bhp (tekst jednolity: Dz.U. 2024 poz. 1327, zmiana: Dz.U. 2025 poz. 1640, § 12 i 14). Teksty aktów pobraliśmy z publicznego interfejsu Sejmu (api.sejm.gov.pl).</em></p>"
+      "heading": "Zatwierdzanie czy samo powiadamianie",
+      "html": "<p>Zatwierdzanie i Powiadom kierowników działają dla każdego Checka osobno. Zatwierdzanie przydaje się tam, gdzie kierownik chce przejrzeć Zapis i podjąć decyzję, na przykład gdy Zapis ma potem trafić do klienta albo gdy obchód robi osoba nowa w zespole. Powiadamianie wystarcza tam, gdzie kierownik ma tylko wiedzieć, co wpłynęło, a pilne sprawy mają do niego dotrzeć od razu.</p><p>Wymyślony przykład: przedszkole ma codzienny Check porannego obchodu sal i comiesięczny Check stanu placu zabaw, który już miał zatwierdzanie. Przy codziennym obchodzie dyrektorka używa tylko Powiadom kierowników, bo nie chce co rano klikać Zatwierdź przy kilku bardzo podobnych Zapisach. Przy Checku placu zabaw zatwierdzanie zostało, bo ten Zapis przekazuje dalej i chce go najpierw przeczytać. Nasza interpretacja, nie oficjalna zasada: zatwierdzenie klikane bez czytania daje tylko kliknięcie, więc lepiej zostawić je dla Checków, przy których decyzja kierownika naprawdę coś zmienia.</p><p><em>Źródła przeczytane 12 grudnia 2026: Kodeks pracy (tekst jednolity: Dz.U. 2026 poz. 1245, art. 207, 211, 212 i 237<sup>4</sup>); rozporządzenie w sprawie szkolenia w dziedzinie bhp (tekst jednolity: Dz.U. 2024 poz. 1327, zmiana: Dz.U. 2025 poz. 1640, § 12 i 14). Teksty aktów pobraliśmy z publicznego interfejsu Sejmu (api.sejm.gov.pl).</em></p>"
     },
     {
       "kind": "faq",
       "heading": "Pytania i odpowiedzi",
-      "html": "<h3>Czy kierownik może zatwierdzić Zapis, zanim wyjdzie?</h3><p>Tak. Włącz Wymaga zatwierdzenia dla Checka. Kierownicy dostają e-mailem linki Zatwierdź i Odrzuć.</p><h3>Czy kierownik musi się logować?</h3><p>Linki Zatwierdź i Odrzuć w e-mailu otwierają stronę potwierdzenia. Kierownik potwierdza tam decyzję.</p><h3>Czy osoba jest informowana?</h3><p>Tak. Dowiaduje się przy zapisywaniu Zapisu i dostaje wiadomość z decyzją.</p><h3>Czy można zdecydować dwa razy?</h3><p>Nie. Jedno zatwierdzenie to jedna decyzja.</p><h3>Kto dostaje e-mail?</h3><p>Kierownicy ustawieni dla tego Checka.</p><h3>Czy zatwierdzenie w Quickler zastępuje potwierdzenie instruktażu w karcie szkolenia wstępnego?</h3><p>Nie zakładamy tego. Rozporządzenie w sprawie szkolenia w dziedzinie bhp (tekst jednolity: Dz.U. 2024 poz. 1327, zmiana: Dz.U. 2025 poz. 1640, § 12) opisuje własne potwierdzenia i adnotację w karcie szkolenia wstępnego. Zatwierdzenie w Quickler to decyzja kierownika o Zapisie z obchodu.</p><h3>Kto w firmie powinien być kierownikiem w Checku?</h3><p>Ten, kto odpowiada za dane miejsce lub zespół i może zdecydować, czy Zapis jest do przyjęcia. Przepisy bhp mówią o osobie kierującej pracownikami, a w Quickler wskazujesz konkretne osoby w ustawieniach Checka.</p><h3>Co się dzieje po odrzuceniu Zapisu?</h3><p>Osoba dowiaduje się, że Zapis został przejrzany i wymaga uwagi, i ma skontaktować się bezpośrednio z kierownikiem.</p><h3>Powiązane strony</h3><ul><li><a href=\"/pages/feature-schedules-send-now-chasing.html\">Harmonogramy, Wyślij teraz i przypominanie</a></li><li><a href=\"/pages/feature-shareable-link.html\">Link do udostępnienia</a></li><li><a href=\"/pages/feature-reopen-a-filed-record.html\">Ponowne otwarcie zapisanego Zapisu</a></li><li><a href=\"/pages/feature-downloads.html\">Pliki do pobrania</a></li><li><a href=\"/pages/pricing.html\">Cennik</a></li><li><a href=\"/pages/help/faq.html\">Pomoc: FAQ</a></li></ul>"
+      "html": "<h3>Czy kierownik może zatwierdzić Zapis, zanim wyjdzie?</h3><p>Tak, w Checku, który już ma zatwierdzanie. Kierownicy dostają e-mailem linki Zatwierdź i Odrzuć.</p><h3>Czy kierownik musi się logować?</h3><p>Linki Zatwierdź i Odrzuć w e-mailu otwierają stronę potwierdzenia. Kierownik potwierdza tam decyzję.</p><h3>Czy osoba jest informowana?</h3><p>Tak. Dowiaduje się przy zapisywaniu Zapisu i dostaje wiadomość z decyzją.</p><h3>Czy można zdecydować dwa razy?</h3><p>Nie. Jedno zatwierdzenie to jedna decyzja.</p><h3>Kto dostaje e-mail?</h3><p>Kierownicy ustawieni dla tego Checka.</p><h3>Czy zatwierdzenie w Quickler zastępuje potwierdzenie instruktażu w karcie szkolenia wstępnego?</h3><p>Nie zakładamy tego. Rozporządzenie w sprawie szkolenia w dziedzinie bhp (tekst jednolity: Dz.U. 2024 poz. 1327, zmiana: Dz.U. 2025 poz. 1640, § 12) opisuje własne potwierdzenia i adnotację w karcie szkolenia wstępnego. Zatwierdzenie w Quickler to decyzja kierownika o Zapisie z obchodu.</p><h3>Kto w firmie powinien być kierownikiem w Checku?</h3><p>Ten, kto odpowiada za dane miejsce lub zespół i może zdecydować, czy Zapis jest do przyjęcia. Przepisy bhp mówią o osobie kierującej pracownikami, a w Quickler wskazujesz konkretne osoby w ustawieniach Checka.</p><h3>Co się dzieje po odrzuceniu Zapisu?</h3><p>Osoba dowiaduje się, że Zapis został przejrzany i wymaga uwagi, i ma skontaktować się bezpośrednio z kierownikiem.</p><h3>Powiązane strony</h3><ul><li><a href=\"/pages/feature-schedules-send-now-chasing.html\">Harmonogramy, Wyślij teraz i przypominanie</a></li><li><a href=\"/pages/feature-shareable-link.html\">Link do udostępnienia</a></li><li><a href=\"/pages/feature-reopen-a-filed-record.html\">Ponowne otwarcie zapisanego Zapisu</a></li><li><a href=\"/pages/feature-downloads.html\">Pliki do pobrania</a></li><li><a href=\"/pages/pricing.html\">Cennik</a></li><li><a href=\"/pages/help/faq.html\">Pomoc: FAQ</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -129,7 +129,7 @@
   ],
   "seo": {
     "title": "Zatwierdzenie przez kierownika dla Zapisów inspekcji | Quickler",
-    "description": "Włącz zatwierdzanie przez kierownika dla Checka Quickler: kierownicy dostają e-mailem linki Zatwierdź i Odrzuć, a osoba dostaje wiadomość z decyzją.",
+    "description": "Jak działa zatwierdzanie przez kierownika w Checku Quickler, który już je ma: kierownicy dostają e-mailem linki Zatwierdź i Odrzuć, a osoba dostaje wiadomość z decyzją.",
     "canonical": "https://quickler.co/pl/zatwierdzenie-przez-kierownika-zapisow-inspekcji/",
     "keywords": "",
     "hasAuthor": true,
