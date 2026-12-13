@@ -16,7 +16,7 @@
   "hero": {
     "eyebrow": "Funcionalidade",
     "heading": "Como o Quickler aprende com as suas edições.",
-    "lede": "O Quickler aprende Respostas usuais a partir dos seus Registos arquivados, lidos como ficam depois das suas edições. Quando a mesma resposta escrita aparece em metade ou mais dos Registos de um Check, passa a ser a Resposta usual dessa pergunta. Continua a ter o controlo: as suas próprias palavras valem sempre mais, e pode apagar uma resposta aprendida.",
+    "lede": "O Quickler aprende Respostas usuais para perguntas com lista de opções a partir dos seus Registos arquivados, lidos como ficam depois das suas edições. Quando a mesma opção aparece em metade ou mais dos Registos de um Check, e em pelo menos 2 deles, passa a ser a Resposta usual dessa pergunta. Nunca aprende respostas escritas. Continua a ter o controlo: as suas próprias palavras valem sempre mais, e pode apagar uma resposta aprendida.",
     "actions": [
       {
         "label": "Experimente a demonstração",
@@ -36,33 +36,33 @@
       "type": "prose",
       "eyebrow": "Em resumo",
       "heading": "Como o Quickler aprende com as suas edições.",
-      "text": "Uma pergunta escrita sem uma Resposta usual sua pode aprender uma a partir dos seus Registos."
+      "text": "Uma pergunta com lista de opções sem uma Resposta usual sua pode aprender uma a partir dos seus Registos. As respostas escritas nunca são aprendidas."
     }
   ],
   "articlePanels": [
     {
       "kind": "lede",
-      "html": "<p>O Quickler aprende Respostas usuais a partir dos seus Registos arquivados, lidos como ficam depois das suas edições. Quando a mesma resposta escrita aparece em metade ou mais dos Registos de um Check, passa a ser a Resposta usual dessa pergunta. Continua a ter o controlo: as suas próprias palavras valem sempre mais, e pode apagar uma resposta aprendida.</p>"
+      "html": "<p>O Quickler aprende Respostas usuais para perguntas com lista de opções a partir dos seus Registos arquivados, lidos como ficam depois das suas edições. Quando a mesma opção aparece em metade ou mais dos Registos de um Check, e em pelo menos 2 deles, passa a ser a Resposta usual dessa pergunta. Nunca aprende respostas escritas. Continua a ter o controlo: as suas próprias palavras valem sempre mais, e pode apagar uma resposta aprendida.</p>"
     },
     {
       "kind": "takeaways",
       "heading": "A versão curta",
-      "html": "<ul><li>Uma pergunta escrita sem uma Resposta usual sua pode aprender uma a partir dos seus Registos.</li><li>A resposta tem de ser palavra por palavra igual em metade ou mais dos Registos arquivados do Check, como ficam depois das suas edições.</li><li>Duas respostas diferentes empatadas em metade cada uma não ensinam nada.</li><li>Se as respostas deixarem de concordar, a pergunta volta a não ter nenhuma.</li><li>A sua própria Resposta usual vale sempre mais, e apagar as palavras de uma aprendida faz com que deixe de ser usada.</li></ul>"
+      "html": "<ul><li>Uma pergunta com lista de opções sem uma Resposta usual sua pode aprender uma a partir dos seus Registos. As respostas escritas nunca são aprendidas.</li><li>A opção tem de ser a mesma em metade ou mais dos Registos arquivados do Check, e em pelo menos 2 deles, como ficam depois das suas edições.</li><li>Duas respostas diferentes empatadas em metade cada uma não ensinam nada.</li><li>Se as respostas deixarem de concordar, a pergunta volta a não ter nenhuma.</li><li>A sua própria Resposta usual vale sempre mais, e apagar as palavras de uma aprendida faz com que deixe de ser usada.</li></ul>"
     },
     {
       "kind": "default",
       "heading": "O que aprende",
-      "html": "<p>Quando escolhe ou escreve a mesma resposta vezes sem conta, o Quickler aprende-a como resposta usual. Lê os seus Registos arquivados como ficam agora, depois das suas edições, por isso uma correção que fez conta. Refaz o cálculo da resposta de cada vez, por isso nada fica preso se as suas respostas mudarem.</p>"
+      "html": "<p>Quando escolhe vezes sem conta a mesma resposta da lista própria de uma pergunta, o Quickler aprende-a como resposta usual. Lê os seus Registos arquivados como ficam agora, depois das suas edições, por isso uma correção que fez conta. Refaz o cálculo da resposta de cada vez, por isso nada fica preso se as suas respostas mudarem.</p>"
     },
     {
       "kind": "default",
       "heading": "As regras",
-      "html": "<ul><li>A resposta tem de ser exatamente as mesmas palavras (espaços e maiúsculas ignorados) em metade ou mais dos Registos arquivados do Check.</li><li>Se um Check é feito em muitos locais, cada local conta uma vez, com o seu Registo mais recente, por isso um local visitado com frequência não pode definir a resposta de todos os locais.</li><li>Se definiu a sua própria Resposta usual, ela nunca é substituída.</li><li>Se os Registos discordarem, nada é aprendido.</li></ul>"
+      "html": "<ul><li>A opção tem de ser a mesma etiqueta (espaços e maiúsculas ignorados) em metade ou mais dos Registos arquivados do Check, e em pelo menos 2 deles.</li><li>Se um Check é feito em muitos locais, cada local conta uma vez, com o seu Registo mais recente, por isso um local visitado com frequência não pode definir a resposta de todos os locais.</li><li>Se definiu a sua própria Resposta usual, ela nunca é substituída.</li><li>Uma opção que o Check marca como falha nunca é aprendida nem preenchida.</li><li>Se os Registos discordarem, nada é aprendido.</li></ul>"
     },
     {
       "kind": "default",
       "heading": "O que não aprende",
-      "html": "<p>Não aprende um simples Sim, Não ou N/A como resposta escrita. Não aprende respostas de conteúdo específico, como um local ou um nome. Não aprende em perguntas com nota, assinatura, localização, meteorologia, data, hora ou foto, nem em perguntas com lista de opções.</p>"
+      "html": "<p>Não aprende respostas escritas, por isso nada escrito ou dito livremente, como um local, um nome ou um produto, passa a ser uma Resposta usual. Não aprende em perguntas Sim/Não, assinatura, localização, meteorologia, data, hora ou foto. Se uma pergunta permite várias opções, essas opções não são aprendidas como uma só resposta.</p>"
     },
     {
       "kind": "default",
@@ -87,12 +87,12 @@
     {
       "kind": "default",
       "heading": "Um exemplo inventado: a Creche Exemplo",
-      "html": "<p>Este exemplo é inventado: não é um cliente nem tem medições. A Creche Exemplo, fictícia, tem uma ronda de fim de dia com uma pergunta escrita: «Estado das saídas de emergência». Imagine que, ao fim de várias semanas, a responsável escreveu quase sempre a mesma frase: «Saídas de emergência livres e desimpedidas.» Se essa frase, palavra por palavra, estiver em metade ou mais dos Registos arquivados do Check (espaços e maiúsculas ignorados), passa a ser a Resposta usual dessa pergunta, e aparece na própria pergunta, para a poder ver.</p><p>Numa tarde de obras no corredor, a auxiliar diz na ronda: «O corredor da sala azul tem material de obra encostado à porta de saída.» O que é dito no dia vale sempre mais: o Registo desse dia leva essa frase e não a usual. Se, nas semanas seguintes, a creche passar a escrever coisas diferentes, as respostas deixam de concordar e a pergunta volta a ficar sem nenhuma. A responsável pode, em qualquer altura, apagar as palavras da resposta aprendida e ela deixa de ser usada.</p>"
+      "html": "<p>Este exemplo é inventado: não é um cliente nem tem medições. A Creche Exemplo, fictícia, tem uma ronda de fim de dia com uma pergunta com lista de opções: «Estado das saídas de emergência». Imagine que, ao fim de várias semanas, a responsável escolheu quase sempre a mesma opção: «Livres e desimpedidas.» Se essa opção estiver em metade ou mais dos Registos arquivados do Check (espaços e maiúsculas ignorados), e em pelo menos 2 deles, passa a ser a Resposta usual dessa pergunta, e aparece na própria pergunta, para a poder ver.</p><p>Numa tarde de obras no corredor, a auxiliar diz na ronda: «O corredor da sala azul tem material de obra encostado à porta de saída.» O que é dito no dia vale sempre mais: o Registo desse dia leva essa frase e não a usual. Se, nas semanas seguintes, a creche passar a escolher opções diferentes, as respostas deixam de concordar e a pergunta volta a ficar sem nenhuma. A responsável pode, em qualquer altura, apagar as palavras da resposta aprendida e ela deixa de ser usada.</p>"
     },
     {
       "kind": "default",
       "heading": "O que a aprendizagem não faz",
-      "html": "<p>Não aprende um simples Sim, Não ou N/A como resposta escrita, nem conteúdo específico como um local, um nome ou um produto, nem aprende nas perguntas com nota, assinatura, localização, meteorologia, data, hora ou foto, nem nas perguntas com lista de opções. Não decide por si o que está bem: uma Resposta usual aprendida só existe porque as pessoas a escreveram muitas vezes nos Registos arquivados. E se definiu a sua própria Resposta usual, ela nunca é substituída.</p><p>Se um Check é feito em vários locais, cada local conta uma vez, com o seu Registo mais recente. É a regra que impede um local visitado muitas vezes, digamos uma obra com uma ronda diária, de ditar a resposta de todos os outros. A nossa leitura, não é uma regra oficial: em empresas com um só local e rondas diárias, a mesma frase vai aparecer em quase todos os Registos, e é para esse caso que a aprendizagem mais ajuda.</p>"
+      "html": "<p>Não aprende respostas escritas, e por isso não aprende conteúdo específico como um local, um nome ou um produto. Também não aprende nas perguntas Sim/Não, assinatura, localização, meteorologia, data, hora ou foto. Se uma pergunta permite várias opções, essas opções não são aprendidas como uma só resposta. Não decide por si o que está bem: uma Resposta usual aprendida só existe porque as pessoas escolheram muitas vezes a mesma opção nos Registos arquivados. E se definiu a sua própria Resposta usual, ela nunca é substituída.</p><p>Se um Check é feito em vários locais, cada local conta uma vez, com o seu Registo mais recente. É a regra que impede um local visitado muitas vezes, digamos uma obra com uma ronda diária, de ditar a resposta de todos os outros. A nossa leitura, não é uma regra oficial: em empresas com um só local e rondas diárias, a mesma opção vai aparecer em quase todos os Registos, e é para esse caso que a aprendizagem mais ajuda.</p>"
     },
     {
       "kind": "default",
@@ -102,7 +102,7 @@
     {
       "kind": "faq",
       "heading": "Perguntas respondidas",
-      "html": "<h3>O Quickler aprende com as minhas edições?</h3><p>Sim, de uma forma específica: uma resposta escrita que aparece palavra por palavra em metade ou mais dos Registos arquivados de um Check, como ficam depois das suas edições, passa a ser a Resposta usual dessa pergunta.</p><h3>Posso impedir?</h3><p>Sim. A sua própria Resposta usual vale sempre mais, e apagar as palavras de uma aprendida faz com que deixe de ser usada.</p><h3>Vai aprender um local ou um nome?</h3><p>Não. Não aprende conteúdo específico como um local, um nome ou um produto.</p><h3>Uma Resposta usual aprendida substitui o que a pessoa diz?</h3><p>Não. O que é dito no dia vale sempre mais do que qualquer Resposta usual, aprendida ou escrita por si.</p><h3>Um local visitado muitas vezes decide a resposta de todos?</h3><p>Não. Se o Check é feito em muitos locais, cada local conta uma vez, com o seu Registo mais recente.</p><h3>Isto avalia riscos por mim?</h3><p>Não. A avaliação de riscos continua a ser sua. A Lei n.º 102/2009, artigo 15.º, n.º 1, diz que o empregador deve assegurar ao trabalhador condições de segurança e de saúde em todos os aspetos do seu trabalho, e o artigo 74.º, n.º 6, diz que usar um serviço comum ou externo não isenta o empregador da responsabilidade específica que a lei lhe atribui.</p><h3>Com que frequência devo rever as Respostas usuais?</h3><p>Não há regra oficial. A nossa leitura, não é uma regra oficial: uma vez por mês e sempre que algo importante mude no local.</p><h3>Páginas relacionadas</h3><ul><li><a href=\"/pt/respostas-usuais-para-checks-e-registos/\">Respostas usuais</a></li><li><a href=\"/pt/varias-verificacoes-e-pessoas/\">Vários Checks e várias pessoas</a></li><li><a href=\"/pt/precos-quickler/\">Preços</a></li><li><a href=\"/pt/ajuda-perguntas-frequentes/\">Ajuda: perguntas frequentes</a></li></ul>"
+      "html": "<h3>O Quickler aprende com as minhas edições?</h3><p>Sim, de uma forma específica: uma opção da lista própria de uma pergunta que aparece em metade ou mais dos Registos arquivados de um Check, e em pelo menos 2 deles, como ficam depois das suas edições, passa a ser a Resposta usual dessa pergunta. As respostas escritas nunca são aprendidas.</p><h3>Posso impedir?</h3><p>Sim. A sua própria Resposta usual vale sempre mais, e apagar as palavras de uma aprendida faz com que deixe de ser usada.</p><h3>Vai aprender um local ou um nome?</h3><p>Não. Não aprende respostas escritas, por isso também não um local, um nome ou um produto.</p><h3>Uma Resposta usual aprendida substitui o que a pessoa diz?</h3><p>Não. O que é dito no dia vale sempre mais do que qualquer Resposta usual, aprendida ou escrita por si.</p><h3>Um local visitado muitas vezes decide a resposta de todos?</h3><p>Não. Se o Check é feito em muitos locais, cada local conta uma vez, com o seu Registo mais recente.</p><h3>Isto avalia riscos por mim?</h3><p>Não. A avaliação de riscos continua a ser sua. A Lei n.º 102/2009, artigo 15.º, n.º 1, diz que o empregador deve assegurar ao trabalhador condições de segurança e de saúde em todos os aspetos do seu trabalho, e o artigo 74.º, n.º 6, diz que usar um serviço comum ou externo não isenta o empregador da responsabilidade específica que a lei lhe atribui.</p><h3>Com que frequência devo rever as Respostas usuais?</h3><p>Não há regra oficial. A nossa leitura, não é uma regra oficial: uma vez por mês e sempre que algo importante mude no local.</p><h3>Páginas relacionadas</h3><ul><li><a href=\"/pt/respostas-usuais-para-checks-e-registos/\">Respostas usuais</a></li><li><a href=\"/pt/varias-verificacoes-e-pessoas/\">Vários Checks e várias pessoas</a></li><li><a href=\"/pt/precos-quickler/\">Preços</a></li><li><a href=\"/pt/ajuda-perguntas-frequentes/\">Ajuda: perguntas frequentes</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -121,7 +121,7 @@
   ],
   "seo": {
     "title": "Como o Quickler aprende Respostas usuais a partir dos seus Registos",
-    "description": "Quando a mesma resposta escrita aparece em metade ou mais dos Registos de um Check, o Quickler aprende-a como Resposta usual. A sua própria escolha vale sempre mais, e pode eliminá-la.",
+    "description": "Quando a mesma opção aparece em metade ou mais dos Registos de um Check, e em pelo menos 2 deles, o Quickler aprende-a como Resposta usual. Nunca aprende respostas escritas. A sua própria escolha vale sempre mais, e pode eliminá-la.",
     "canonical": "https://quickler.co/pt/como-o-quickler-aprende-respostas-usuais/",
     "keywords": "",
     "hasAuthor": true,

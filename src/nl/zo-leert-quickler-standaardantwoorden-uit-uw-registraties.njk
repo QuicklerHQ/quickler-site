@@ -16,7 +16,7 @@
   "hero": {
     "eyebrow": "Functie",
     "heading": "Zo leert Quickler van uw aanpassingen.",
-    "lede": "Quickler leert Standaardantwoorden uit uw opgeslagen Registraties, gelezen zoals ze nu zijn na uw aanpassingen. Komt hetzelfde geschreven antwoord voor in de helft of meer van de Registraties van een Check, dan wordt het het Standaardantwoord van die vraag. U houdt de controle: uw eigen formulering wint altijd, en u kunt een geleerd antwoord wissen.",
+    "lede": "Quickler leert Standaardantwoorden voor vragen met een keuzelijst uit uw opgeslagen Registraties, gelezen zoals ze nu zijn na uw aanpassingen. Komt dezelfde keuze voor in de helft of meer van de Registraties van een Check, en in minstens 2 ervan, dan wordt het het Standaardantwoord van die vraag. Geschreven antwoorden leert het nooit. U houdt de controle: uw eigen formulering wint altijd, en u kunt een geleerd antwoord wissen.",
     "actions": [
       {
         "label": "Probeer de demo",
@@ -36,33 +36,33 @@
       "type": "prose",
       "eyebrow": "Kort gezegd",
       "heading": "Zo leert Quickler van uw aanpassingen.",
-      "text": "Een geschreven vraag zonder eigen Standaardantwoord kan er een leren uit uw Registraties."
+      "text": "Een vraag met een keuzelijst zonder eigen Standaardantwoord kan er een leren uit uw Registraties. Geschreven antwoorden worden nooit geleerd."
     }
   ],
   "articlePanels": [
     {
       "kind": "lede",
-      "html": "<p>Quickler leert Standaardantwoorden uit uw opgeslagen Registraties, gelezen zoals ze nu zijn na uw aanpassingen. Komt hetzelfde geschreven antwoord voor in de helft of meer van de Registraties van een Check, dan wordt het het Standaardantwoord van die vraag. U houdt de controle: uw eigen formulering wint altijd, en u kunt een geleerd antwoord wissen.</p>"
+      "html": "<p>Quickler leert Standaardantwoorden voor vragen met een keuzelijst uit uw opgeslagen Registraties, gelezen zoals ze nu zijn na uw aanpassingen. Komt dezelfde keuze voor in de helft of meer van de Registraties van een Check, en in minstens 2 ervan, dan wordt het het Standaardantwoord van die vraag. Geschreven antwoorden leert het nooit. U houdt de controle: uw eigen formulering wint altijd, en u kunt een geleerd antwoord wissen.</p>"
     },
     {
       "kind": "takeaways",
       "heading": "De korte versie",
-      "html": "<ul><li>Een geschreven vraag zonder eigen Standaardantwoord kan er een leren uit uw Registraties.</li><li>Het antwoord moet woord voor woord hetzelfde zijn in de helft of meer van de opgeslagen Registraties van de Check, zoals ze nu zijn na uw aanpassingen.</li><li>Twee verschillende antwoorden die elk de helft halen, leren niets.</li><li>Als de antwoorden niet meer overeenkomen, heeft de vraag weer geen Standaardantwoord.</li><li>Uw eigen Standaardantwoord wint altijd, en de woorden van een geleerd antwoord wissen stopt het.</li></ul>"
+      "html": "<ul><li>Een vraag met een keuzelijst zonder eigen Standaardantwoord kan er een leren uit uw Registraties. Geschreven antwoorden worden nooit geleerd.</li><li>De keuze moet hetzelfde zijn in de helft of meer van de opgeslagen Registraties van de Check, en in minstens 2 ervan, zoals ze nu zijn na uw aanpassingen.</li><li>Twee verschillende antwoorden die elk de helft halen, leren niets.</li><li>Als de antwoorden niet meer overeenkomen, heeft de vraag weer geen Standaardantwoord.</li><li>Uw eigen Standaardantwoord wint altijd, en de woorden van een geleerd antwoord wissen stopt het.</li></ul>"
     },
     {
       "kind": "default",
       "heading": "Wat het leert",
-      "html": "<p>Kiest of schrijft u steeds hetzelfde antwoord, dan leert Quickler het als standaardantwoord. Het leest uw opgeslagen Registraties zoals ze nu zijn, na uw aanpassingen, dus een correctie van u telt mee. Het berekent het antwoord telkens opnieuw, dus er blijft niets hangen als uw antwoorden veranderen.</p>"
+      "html": "<p>Kiest u steeds hetzelfde antwoord uit de eigen lijst van een vraag, dan leert Quickler het als standaardantwoord. Het leest uw opgeslagen Registraties zoals ze nu zijn, na uw aanpassingen, dus een correctie van u telt mee. Het berekent het antwoord telkens opnieuw, dus er blijft niets hangen als uw antwoorden veranderen.</p>"
     },
     {
       "kind": "default",
       "heading": "De regels",
-      "html": "<ul><li>Het antwoord moet precies dezelfde woorden zijn (spaties en hoofdletters genegeerd) in de helft of meer van de opgeslagen Registraties van de Check.</li><li>Wordt een Check op veel locaties gedaan, dan telt elke locatie één keer, met zijn nieuwste Registratie, zodat één vaak bezochte locatie niet het antwoord voor alle locaties kan bepalen.</li><li>Hebt u een eigen Standaardantwoord ingesteld, dan wordt dat nooit vervangen.</li><li>Als de Registraties elkaar tegenspreken, wordt er niets geleerd.</li></ul>"
+      "html": "<ul><li>De keuze moet hetzelfde label zijn (spaties en hoofdletters genegeerd) in de helft of meer van de opgeslagen Registraties van de Check, en in minstens 2 ervan.</li><li>Wordt een Check op veel locaties gedaan, dan telt elke locatie één keer, met zijn nieuwste Registratie, zodat één vaak bezochte locatie niet het antwoord voor alle locaties kan bepalen.</li><li>Hebt u een eigen Standaardantwoord ingesteld, dan wordt dat nooit vervangen.</li><li>Een keuze die de Check als fout markeert, wordt nooit geleerd of ingevuld.</li><li>Als de Registraties elkaar tegenspreken, wordt er niets geleerd.</li></ul>"
     },
     {
       "kind": "default",
       "heading": "Wat het niet leert",
-      "html": "<p>Het leert een kaal Ja, Nee of N.v.t. niet als geschreven antwoord. Het leert geen antwoorden met specifieke inhoud zoals een plaats of een naam. Het leert niet bij gescoorde vragen, vragen met een handtekening, locatie, weer, datum, tijd of foto, of bij vragen met een keuzelijst.</p>"
+      "html": "<p>Het leert geen geschreven antwoorden, dus niets wat vrij is getypt of gezegd, zoals een plaats, een naam of een product, wordt een Standaardantwoord. Het leert niet bij Ja/Nee-vragen en vragen met een handtekening, locatie, weer, datum, tijd of foto. Staat een vraag meerdere keuzes toe, dan worden die keuzes niet als één antwoord geleerd.</p>"
     },
     {
       "kind": "default",
@@ -77,12 +77,12 @@
     {
       "kind": "default",
       "heading": "Een verzonnen voorbeeld met getallen",
-      "html": "<p>Een verzonnen voorbeeld, geen echt bedrijf: Kinderdagverblijf Voorbeeld heeft tien opgeslagen Registraties van de Check “Dagsluiting”. De vraag “Hoe is de ruimte achtergelaten?” is een geschreven vraag zonder eigen Standaardantwoord. In zes van de tien Registraties staat letterlijk dezelfde zin: “Opgeruimd en schoongemaakt.” In de andere vier staan vier verschillende zinnen. Zes van de tien is meer dan de helft, dus die zin wordt het Standaardantwoord van de vraag.</p><p>Een tweede vraag, “Zijn er bijzonderheden?”, heeft vijf keer “Nee” en vijf keer een eigen verhaal. Een kaal “Nee” leert Quickler niet als geschreven antwoord, dus hier gebeurt niets. En stel dat bij een derde vraag vijf Registraties de ene zin hebben en vijf een andere: dan halen beide precies de helft, en twee verschillende antwoorden die elk de helft halen leren niets.</p>"
+      "html": "<p>Een verzonnen voorbeeld, geen echt bedrijf: Kinderdagverblijf Voorbeeld heeft tien opgeslagen Registraties van de Check “Dagsluiting”. De vraag “Hoe is de ruimte achtergelaten?” heeft een keuzelijst en geen eigen Standaardantwoord. In zes van de tien Registraties is dezelfde keuze gekozen: “Opgeruimd.” In de andere vier staan andere keuzes. Zes van de tien is meer dan de helft, dus die keuze wordt het Standaardantwoord van de vraag.</p><p>Een tweede vraag, “Zijn er bijzonderheden?”, is een Ja/Nee-vraag. Op Ja/Nee-vragen leert Quickler niet, dus hier gebeurt niets. En stel dat bij een derde vraag met een keuzelijst vijf Registraties de ene keuze hebben en vijf een andere: dan halen beide precies de helft, en twee verschillende keuzes die elk de helft halen leren niets.</p>"
     },
     {
       "kind": "default",
       "heading": "Wat dit voor u betekent, in gewone woorden",
-      "html": "<p>Het geleerde Standaardantwoord komt uit uw eigen werk. Het staat bij de vraag, zodat u het ziet. Wat iemand op de dag zelf zegt, wint altijd. Zegt de persoon dus iets anders, dan staat in de Registratie wat die persoon zei en niet het Standaardantwoord.</p><p>Het leren gebeurt op de Registraties zoals ze nu staan, na uw aanpassingen. Hebt u een Registratie gecorrigeerd, dan telt de gecorrigeerde tekst. Dat is handig als een medewerker steeds een eigen formulering gebruikt en u die in al uw Registraties naar dezelfde zin hebt rechtgezet.</p>"
+      "html": "<p>Het geleerde Standaardantwoord komt uit uw eigen werk. Het staat bij de vraag, zodat u het ziet. Wat iemand op de dag zelf zegt, wint altijd. Zegt de persoon dus iets anders, dan staat in de Registratie wat die persoon zei en niet het Standaardantwoord.</p><p>Het leren gebeurt op de Registraties zoals ze nu staan, na uw aanpassingen. Hebt u een Registratie gecorrigeerd, dan telt de gecorrigeerde keuze.</p>"
     },
     {
       "kind": "default",
@@ -92,7 +92,7 @@
     {
       "kind": "default",
       "heading": "Welke vragen zich goed lenen",
-      "html": "<p>Het leren werkt voor geschreven vragen waarop in uw bedrijf steeds hetzelfde antwoord past, zonder dat het over een naam of plaats gaat. Denk aan “Hoe is de keuken achtergelaten?” of “Is de werkplek opgeruimd?” Het werkt niet bij gescoorde vragen, vragen met een handtekening, locatie, weer, datum, tijd of foto, en niet bij vragen met een keuzelijst.</p><p>Wilt u zelf bepalen wat het antwoord is, dan vult u het Standaardantwoord zelf in. Dat blijft altijd staan en wordt nooit vervangen. Wilt u dat een geleerd antwoord verdwijnt, dan wist u de woorden. Een Check die al vragen heeft en opnieuw wordt gelezen vanuit “Wat valt er onder deze check?”, houdt al zijn vragen en krijgt alleen nieuwe erbij.</p>"
+      "html": "<p>Het leren werkt voor vragen met een keuzelijst waarop in uw bedrijf steeds dezelfde keuze past. Denk aan “Hoe is de keuken achtergelaten?” met een eigen keuzelijst. Het werkt niet bij geschreven antwoorden, en niet bij Ja/Nee-vragen en vragen met een handtekening, locatie, weer, datum, tijd of foto.</p><p>Wilt u zelf bepalen wat het antwoord is, dan vult u het Standaardantwoord zelf in. Dat blijft altijd staan en wordt nooit vervangen. Wilt u dat een geleerd antwoord verdwijnt, dan wist u de woorden. Een Check die al vragen heeft en opnieuw wordt gelezen vanuit “Wat valt er onder deze check?”, houdt al zijn vragen en krijgt alleen nieuwe erbij.</p>"
     },
     {
       "kind": "default",
@@ -102,7 +102,7 @@
     {
       "kind": "faq",
       "heading": "Vragen, beantwoord",
-      "html": "<h3>Leert Quickler van mijn aanpassingen?</h3><p>Ja, op één specifieke manier: een geschreven antwoord dat woord voor woord voorkomt in de helft of meer van de opgeslagen Registraties van een Check, zoals ze nu zijn na uw aanpassingen, wordt het Standaardantwoord van die vraag.</p><h3>Kan ik het stoppen?</h3><p>Ja. Uw eigen Standaardantwoord wint altijd, en de woorden van een geleerd antwoord wissen stopt het.</p><h3>Leert het een plaats of een naam?</h3><p>Nee. Het leert geen specifieke inhoud zoals een plaats, een naam of een product.</p><h3>Wat gebeurt er bij tien Registraties waarvan zes dezelfde zin hebben?</h3><p>Dan haalt die zin meer dan de helft en wordt het Standaardantwoord van de vraag. Staat de ene zin er vijf keer en een andere zin ook vijf keer, dan leert Quickler niets.</p><h3>Telt een correctie van mij mee?</h3><p>Ja. Quickler leest de Registraties zoals ze nu zijn, na uw aanpassingen.</p><h3>Bewijst een Standaardantwoord dat de situatie klopte?</h3><p>Nee, dat is onze lezing, geen officiële regel. Het laat zien wat er meestal wordt gezegd. Wat de persoon op de dag zegt, wint altijd.</p><h3>Gerelateerde pagina's</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Standaardantwoorden</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Meerdere Checks en meerdere mensen</a></li><li><a href=\"/pages/pricing.html\">Prijzen</a></li><li><a href=\"/pages/help/faq.html\">Hulp: veelgestelde vragen</a></li></ul>"
+      "html": "<h3>Leert Quickler van mijn aanpassingen?</h3><p>Ja, op één specifieke manier: een keuze uit de eigen lijst van een vraag die voorkomt in de helft of meer van de opgeslagen Registraties van een Check, en in minstens 2 ervan, zoals ze nu zijn na uw aanpassingen, wordt het Standaardantwoord van die vraag. Geschreven antwoorden worden nooit geleerd.</p><h3>Kan ik het stoppen?</h3><p>Ja. Uw eigen Standaardantwoord wint altijd, en de woorden van een geleerd antwoord wissen stopt het.</p><h3>Leert het een plaats of een naam?</h3><p>Nee. Het leert geen geschreven antwoorden, dus ook geen plaats, naam of product.</p><h3>Wat gebeurt er bij tien Registraties waarvan zes dezelfde keuze hebben?</h3><p>Dan haalt die keuze meer dan de helft en wordt het Standaardantwoord van de vraag. Staat de ene keuze er vijf keer en een andere keuze ook vijf keer, dan leert Quickler niets.</p><h3>Telt een correctie van mij mee?</h3><p>Ja. Quickler leest de Registraties zoals ze nu zijn, na uw aanpassingen.</p><h3>Bewijst een Standaardantwoord dat de situatie klopte?</h3><p>Nee, dat is onze lezing, geen officiële regel. Het laat zien wat er meestal wordt gezegd. Wat de persoon op de dag zegt, wint altijd.</p><h3>Gerelateerde pagina's</h3><ul><li><a href=\"/pages/feature-usual-answers.html\">Standaardantwoorden</a></li><li><a href=\"/pages/feature-several-checks-and-people.html\">Meerdere Checks en meerdere mensen</a></li><li><a href=\"/pages/pricing.html\">Prijzen</a></li><li><a href=\"/pages/help/faq.html\">Hulp: veelgestelde vragen</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -121,7 +121,7 @@
   ],
   "seo": {
     "title": "Zo leert Quickler Standaardantwoorden uit uw Registraties",
-    "description": "Komt hetzelfde geschreven antwoord voor in de helft of meer van de Registraties van een Check, dan leert Quickler het als Standaardantwoord. Uw eigen keuze wint altijd, en u kunt het wissen.",
+    "description": "Komt dezelfde keuze voor in de helft of meer van de Registraties van een Check, en in minstens 2 ervan, dan leert Quickler het als Standaardantwoord. Geschreven antwoorden leert het nooit. Uw eigen keuze wint altijd, en u kunt het wissen.",
     "canonical": "https://quickler.co/nl/zo-leert-quickler-standaardantwoorden-uit-uw-registraties/",
     "keywords": "",
     "hasAuthor": true,
