@@ -25,7 +25,7 @@
       },
       {
         "label": "Se priser",
-        "href": "/pages/pricing.html",
+        "href": "/sv/priser/",
         "style": "btn-secondary"
       }
     ],
@@ -57,7 +57,7 @@
     {
       "kind": "default",
       "heading": "Hantera passkeys",
-      "html": "<p>Inställningar har en lista Passkeys under Lösenord och nyckel. Lägg till en passkey för enheten du använder, eller ta bort de du inte längre vill ha. En person kan ha upp till 10.</p>"
+      "html": "<p>Inställningar har en lista Nycklar under Lösenord och nyckel. Lägg till en passkey för enheten du använder, eller ta bort de du inte längre vill ha. En person kan ha upp till 10.</p>"
     },
     {
       "kind": "default",
@@ -80,6 +80,36 @@
       "html": "<p>Panelen äger varje företags personer och Checks. Vid varje meddelande frågar motorn den igen, och avvisar meddelandet om företaget inte längre stämmer. Se <a href=\"/pages/data-privacy-ireland.html\">data och integritet</a>.</p>"
     },
     {
+      "kind": "default",
+      "heading": "Vad IMY skriver om inloggning",
+      "html": "<p>Integritetsskyddsmyndigheten (IMY), som är tillsynsmyndighet för dataskyddsförordningen (GDPR) i Sverige, skriver på sin sida om autentisering (senast uppdaterad 10 februari 2023) att användarnamn och lösenord ofta inte är en tillräckligt säker metod, och att man ibland behöver lägga till en eller flera faktorer, till exempel ett smart kort eller ett fingeravtryck tillsammans med ett lösenord. Styrkan på autentiseringen bör enligt IMY motsvara klassningsnivån för de personuppgifter användaren ska komma åt. IMY nämner också att alla användare bör ha egna konton i stället för att dela ett, och att både misslyckade och lyckade inloggningsförsök bör loggas. Användarna behöver dessutom få instruktioner och utbildning om hur och när olika autentiseringsmetoder ska användas.</p><p>Vår tolkning, inte en officiell regel: en nyckel som du låser upp med fingeravtryck, ansikte eller telefonens kod är en sådan extra faktor, eftersom den kräver både enheten och dig. Vilken nivå som är lagom för er avgör ni själva; den här sidan påstår inte att någon inloggningsmetod ensam uppfyller något krav.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Länken och sexsiffriga koden",
+      "html": "<p>En inloggningslänk som kommer med e-post fungerar i 24 timmar och kan användas mer än en gång under den tiden. Fungerar länken inte erbjuds en sexsiffrig kod från sidan du kommer till, och koden gäller i 15 minuter. Har länken gått ut ber du om en ny.</p><p>Vår tolkning, inte en officiell regel: eftersom en länk går att använda flera gånger under ett dygn är det e-postkontot som är nyckeln: den som kommer åt din inkorg under de 24 timmarna kan öppna länken. Använd därför ett e-postkonto som bara du har tillgång till, och låt aldrig två personer dela ett.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Egna konton och vad en admin kan göra",
+      "html": "<p>IMY skriver om behörighetsstyrning (senast uppdaterad 10 maj 2023) att ingen ska ha tillgång till fler personuppgifter än nödvändigt, att varje användare ska tilldelas en individuell behörighet och att tilldelning av administratörsrättigheter ska begränsas och kontrolleras. Myndigheten beskriver också att behörigheter bör granskas regelbundet.</p><p>I Quickler bjuder du in varje person med namn och e-postadress, och personen får en egen inloggning. Alla du bjuder in går med som admins, och en admin kan lägga till och ta bort personer och bygga och skicka Checks. Med tre eller fler personer måste minst två vara admins, och ingen kan ändra sin egen roll. Du tar bort någons åtkomst med Redigera och Ta bort, och den upphör direkt.</p><p>Vår tolkning, inte en officiell regel: eftersom det i dag inte finns någon smalare roll är det du som bestämmer vem som bjuds in som begränsar åtkomsten. Gå igenom listan under Inställningar då och då, och ta bort den som slutat.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Så ber du om att uppgifter raderas",
+      "html": "<p>IMY skriver om rätten till radering (senast uppdaterad 3 november 2026) att den som vill få uppgifter raderade ska vända sig till den som behandlar dem, den personuppgiftsansvariga, och att IMY inte kan radera uppgifter åt någon. Rätten är inte absolut: bland fallen där verksamheten ska radera nämner IMY att uppgifterna inte längre behövs för de ändamål de samlades in för, och att personen återkallar ett samtycke som behandlingen grundar sig på.</p><p>På en annan sida om de registrerades rättigheter (senast uppdaterad 11 juni 2025) skriver IMY att den registrerade har rätt att få information om behandlingen, bland annat för vilka ändamål uppgifterna används och hur länge de lagras, och rätt att få en kopia av uppgifterna.</p><p>Vår tolkning, inte en officiell regel: för uppgifter som ligger i ett Protokoll är din första väg att själv radera dem, eftersom Protokoll raderas när du raderar dem. Vill du ha ut allt först finns nedladdning av dina data under Inställningar, Ladda ner data. Vem som är personuppgiftsansvarig för vad i ditt företags Protokoll avgör ni, inte vi; skriv till hello@quickler.co om du är osäker på hur din begäran ska ställas.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Förlorad telefon eller dator",
+      "html": "<p>Du kan lägga till en nyckel för varje enhet du använder, upp till 10 per person, och ta bort varje nyckel för sig under Inställningar, Lösenord och nyckel, i listan Nycklar. Lägg till en ny med Lägg till en nyckel.</p><p>Vår tolkning, inte en officiell regel: tappar du en telefon eller lämnar tillbaka en jobbdator är det de nycklar som hör till den enheten du tar bort, medan nycklarna på dina andra enheter fortsätter fungera. Gör det samma dag, och be om en ny inloggningslänk om du behöver logga in på nytt.</p>"
+    },
+    {
+      "kind": "default",
+      "heading": "Kontot följer företaget, inte telefonen",
+      "html": "<p>Motorn frågar panelen om företaget vid varje inkommande meddelande och avvisar meddelandet om företaget inte längre stämmer. Det betyder att en telefon som byter företag aldrig ser det gamla företagets Checks.</p><p>Vår tolkning, inte en officiell regel: när en anställd slutar och telefonen lämnas tillbaka eller säljs är det viktigt att numret tas bort ur panelen, så att inget i företagets Checks längre pekar på en person som inte arbetar där. Det du tar bort försvinner som åtkomst direkt, men det personen gjorde tidigare finns kvar i Protokollen.</p><p><em>Källor, lästa 13 dec 2026: Integritetsskyddsmyndighetens (imy.se) sidor om autentisering, behörighetsstyrning, rätt till radering och de registrerades rättigheter. Vägledning, inte lagtext. Appens ord (Nycklar, Lösenord och nyckel, Ladda ner data) följer appens svenska ordlista.</em></p>"
+    },
+    {
       "kind": "faq",
       "heading": "Frågor och svar",
       "html": "<h3>Kan jag logga in utan lösenord?</h3><p>Ja. Använd en passkey med Touch ID, Windows Hello eller din telefon, eller länken via e-post.</p><h3>Var lägger jag till en passkey?</h3><p>I Inställningar, under Lösenord och nyckel. Efter en inloggning via e-post på en ny enhet erbjuder nästa sida också att spara en.</p><h3>Hur länge sparar Quickler mina Protokoll?</h3><p>Så länge ditt konto finns kvar. De raderas när du raderar dem eller ber oss göra det.</p><h3>Kan jag begära att mina data raderas?</h3><p>Ja. Integritetspolicyn förklarar dina rättigheter att se, rätta eller radera dina uppgifter.</p><h3>Kan ett företag se ett annat företags Protokoll?</h3><p>Nej. Företaget kontrolleras vid varje meddelande.</p><h3>Relaterade sidor</h3><ul><li><a href=\"/pages/feature-manager-approval.html\">Chefsgodkännande</a></li><li><a href=\"/pages/feature-reopen-a-filed-record.html\">Öppna ett arkiverat Protokoll igen</a></li><li><a href=\"/pages/feature-shareable-link.html\">Den delbara Länken</a></li><li><a href=\"/pages/feature-downloads.html\">Nedladdningar</a></li><li><a href=\"/pages/pricing.html\">Priser</a></li><li><a href=\"/pages/help/faq.html\">Hjälp: Vanliga frågor</a></li></ul>"
@@ -88,23 +118,23 @@
   "relatedLinks": [
     {
       "label": "Chefsgodkännande",
-      "href": "/pages/feature-manager-approval.html"
+      "href": "/sv/chefsgodkannande-for-inspektionsprotokoll/"
     },
     {
       "label": "Öppna ett arkiverat Protokoll igen",
-      "href": "/pages/feature-reopen-a-filed-record.html"
+      "href": "/sv/oppna-ett-arkiverat-inspektionsprotokoll-igen/"
     },
     {
       "label": "Den delbara Länken",
-      "href": "/pages/feature-shareable-link.html"
+      "href": "/sv/delbar-rapportlank-ingen-inloggning/"
     },
     {
       "label": "Nedladdningar",
-      "href": "/pages/feature-downloads.html"
+      "href": "/sv/ladda-ner-protokoll-som-pdf-word-excel-och-csv/"
     },
     {
       "label": "Priser",
-      "href": "/pages/pricing.html"
+      "href": "/sv/priser/"
     }
   ],
   "seo": {
