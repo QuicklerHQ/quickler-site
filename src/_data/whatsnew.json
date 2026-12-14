@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Tables on any answer, and tidier Records",
+    "items": [
+      "Any answer box can now hold a table. Press Table and you get a blank grid to fill in, and press Text to turn it back into words. Your Check remembers the columns you chose.",
+      "Tables print exactly as the Record shows them, in Word, PDF and the Link, blank cells and headings included.",
+      "With Justify on, law references and source links now sit in the Justification box, not in the answer itself.",
+      "Scored risk tables now work out Risk and band from Likelihood and Severity, and a risk or band you type yourself is left alone.",
+      "Filing a Record again no longer makes its photos show as Deleted, and photos in a folded Record are sharp as soon as it opens.",
+      "The tool buttons on each answer sit in a neat 2 by 2 grid, and the spreadsheet is gone from the single Record page's download menu."
+    ],
+    "dateText": "14 December 2026"
+  },
+  {
     "date": "2026-11-27",
     "title": "Smoother questions and cleaner late additions",
     "items": [
