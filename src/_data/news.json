@@ -1,15 +1,15 @@
 [
  {
-  "id": "2026-12-eicr-rules-change-30-november",
-  "date": "2026-12-03",
-  "kind": "law",
-  "title": "EICR rules for rented homes in England changed on 30 November",
-  "summary": "New regulations came into force on 30 November 2026. For tests completed from that date, an FI code on an EICR is advisory in a rented home in England.",
+  "id": "2026-12-new-guides-09",
+  "date": "2026-12-09",
+  "kind": "guides",
+  "title": "New guides on 9 December 2026",
+  "summary": "On 9 December 2026 we added 15 new guides to quickler.co, including What and where.",
   "body": [
-   "If you test electrics in rented homes in England, one rule moved on 30 November 2026. Amending regulations, S.I. 2026/1196, were made on 13 November and took effect on 30 November.",
-   "The part electricians will feel is the FI code. Before the change, a landlord had to arrange further investigation within 28 days of a test. For any test completed from 30 November, FI is advisory in this setting: GOV.UK recommends the landlord carries it out, but it no longer makes the report fail.",
-   "Two things have not moved. C1 and C2 faults still make a report unsatisfactory, with the work due within 28 days, or sooner if the report says so. And the standard to test against is now written as BS 7671:2018+A4:2026.",
-   "We updated <a href=\"/pages/eicr-codes-explained-uk.html\">EICR codes explained</a> and <a href=\"/pages/eicr-rental-property-uk.html\">EICR for rental property</a> the same week, with the official GOV.UK guidance linked. Read that guidance as well, and ask a qualified person if a particular report is unclear."
+   "On 9 December 2026 we added new guides to quickler.co. Among them: <a href=\"/pages/construction-phase-plan-template-uk.html\">What and where</a>, <a href=\"/pages/rams-template-uk.html\">Task and place</a>, <a href=\"/pages/risk-assessment-matrix-template-uk.html\">5x5 and 3x3 matrix</a>, <a href=\"/pages/health-and-safety-audit-software-uk.html\">What was audited</a>, <a href=\"/pages/inspection-report-software-uk.html\">What and where</a>, <a href=\"/pages/layered-process-audit-checklist-uk.html\">The step</a>.",
+   "Each one is written to be used with a phone in your hand, step by step, with the rule or standard named where there is one. When a guide quotes a law, we check it against the official source and put the date of that check on the page.",
+   "If a guide is missing from your trade, tell us. The ones that exist today started as questions from the people who write inspection reports.",
+   "Every guide is listed A to Z on <a href=\"/guides/\">the Guides page</a>."
   ]
  },
  {
@@ -24,6 +24,19 @@
    "For early years, care and schools there are guides on an <a href=\"/pages/ofsted-childminder-inspection-checklist-uk.html\">Ofsted childminder inspection</a>, a <a href=\"/pages/care-inspectorate-elc-inspection-checklist-scotland.html\">Care Inspectorate early learning and childcare inspection</a>, a <a href=\"/pages/cqc-mock-inspection-small-care-home-uk.html\">CQC mock inspection for a small care home</a> and <a href=\"/pages/school-caretaker-daily-checks-uk.html\">school caretaker daily checks</a>.",
    "And for the law itself, we added checklists for the <a href=\"/pages/workplace-health-safety-checklist-uk.html\">Workplace Regulations 1992</a>, the <a href=\"/pages/fire-safety-checklist-business-uk.html\">Fire Safety Order</a> and a <a href=\"/pages/weekly-fire-alarm-test-log-uk.html\">weekly fire alarm test log</a>.",
    "All of them are listed on <a href=\"/guides/\">the Guides page</a>."
+  ]
+ },
+ {
+  "id": "2026-12-eicr-rules-change-30-november",
+  "date": "2026-12-03",
+  "kind": "law",
+  "title": "EICR rules for rented homes in England changed on 30 November",
+  "summary": "New regulations came into force on 30 November 2026. For tests completed from that date, an FI code on an EICR is advisory in a rented home in England.",
+  "body": [
+   "If you test electrics in rented homes in England, one rule moved on 30 November 2026. Amending regulations, S.I. 2026/1196, were made on 13 November and took effect on 30 November.",
+   "The part electricians will feel is the FI code. Before the change, a landlord had to arrange further investigation within 28 days of a test. For any test completed from 30 November, FI is advisory in this setting: GOV.UK recommends the landlord carries it out, but it no longer makes the report fail.",
+   "Two things have not moved. C1 and C2 faults still make a report unsatisfactory, with the work due within 28 days, or sooner if the report says so. And the standard to test against is now written as BS 7671:2018+A4:2026.",
+   "We updated <a href=\"/pages/eicr-codes-explained-uk.html\">EICR codes explained</a> and <a href=\"/pages/eicr-rental-property-uk.html\">EICR for rental property</a> the same week, with the official GOV.UK guidance linked. Read that guidance as well, and ask a qualified person if a particular report is unclear."
   ]
  },
  {
@@ -131,19 +144,6 @@
   ]
  },
  {
-  "id": "2026-11-the-full-demo-film",
-  "date": "2026-11-17",
-  "kind": "film",
-  "title": "The full demo, in one film",
-  "summary": "On 17 November 2026 we published the full Quickler demo: every feature, in just under 28 minutes.",
-  "body": [
-   "On 17 November 2026 we published the long one: the full demo, every feature, in 27 minutes and 43 seconds.",
-   "It is not for everyone. Most people want twenty seconds on one thing, and the short films do that. But some people want to sit down once and see all of it, and for them there should be a proper answer.",
-   "It has captions, checked against what is on the screen, and it plays at full quality. If you would rather ask a person, the weekly <a href=\"/live-demo/\">live demo</a> is the same walk with questions at the end.",
-   "Watch it on <a href=\"/videos/quickler-full-demo/\">its own page</a>."
-  ]
- },
- {
   "id": "2026-11-we-talk-about-time-not-price",
   "date": "2026-11-17",
   "kind": "lesson",
@@ -154,6 +154,19 @@
    "Philip put it plainly on 17 November 2026: Quickler is not another tool in the toolbox. It is closer to the labour budget, the person who would otherwise be typing up the visit. The comparison that matters is the evening at the desk, not the price of another app.",
    "That changes what we say. We talk about the typing, the photo sorting and the write-up at the desk, and what you could be doing instead. Our own word for it is time saved.",
    "It is not a line we invented for a pitch. It is the only honest way to describe what a firm that uses Quickler actually notices. You can hear it in <a href=\"/graeme/\">Graeme Clark's own words</a>, and the plain price is on <a href=\"/pages/pricing.html\">the pricing page</a>."
+  ]
+ },
+ {
+  "id": "2026-11-the-full-demo-film",
+  "date": "2026-11-17",
+  "kind": "film",
+  "title": "The full demo, in one film",
+  "summary": "On 17 November 2026 we published the full Quickler demo: every feature, in just under 28 minutes.",
+  "body": [
+   "On 17 November 2026 we published the long one: the full demo, every feature, in 27 minutes and 43 seconds.",
+   "It is not for everyone. Most people want twenty seconds on one thing, and the short films do that. But some people want to sit down once and see all of it, and for them there should be a proper answer.",
+   "It has captions, checked against what is on the screen, and it plays at full quality. If you would rather ask a person, the weekly <a href=\"/live-demo/\">live demo</a> is the same walk with questions at the end.",
+   "Watch it on <a href=\"/videos/quickler-full-demo/\">its own page</a>."
   ]
  },
  {
