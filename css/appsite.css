@@ -996,3 +996,12 @@ nav:is([aria-label="Primary"],.nav-primary) .nav-toggle { flex: 0 0 auto; white-
 .lc-send { font: inherit; font-weight: 700; padding: 0 16px; border: 0; border-radius: 10px; background: #2A2540; color: #fff; cursor: pointer; }
 .lc-send:disabled { opacity: .5; cursor: default; }
 @media (max-width: 600px) { .lc-panel { right: 16px; bottom: 124px; } }
+
+/* Guide pages: tables inside a Record answer sit in a narrow column, so 4+
+   columns squashed to under 50px per cell on phones. Give cells a readable
+   minimum width; the answer box (.sm-longval, overflow-x:auto, set in the
+   story layout) then scrolls the table inside itself, never the page. */
+@media (max-width: 640px) {
+  .sm-prose-answer table th, .sm-prose-answer table td { min-width: 5.5em; }
+  .sm-prose-answer table th:first-child, .sm-prose-answer table td:first-child { min-width: 7.5em; }
+}
