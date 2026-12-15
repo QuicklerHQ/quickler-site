@@ -1054,6 +1054,18 @@ nav:hover { border-color: rgba(0,0,0,0.22) !important; }
 .sm-lm-line { color: var(--ink-soft, #6b7280); overflow-wrap: anywhere; }
 .sm-linked-parent { margin: 0 0 12px; font-size: .88rem; }
 .sm-linked-parent a { color: var(--accent, #2f6bff); }
+/* Linked-report chips above the back arrow (Philip 7 Dec 2026): the Record's own pill look (.sm-qa-b,
+   the Fault / N/A pill), black at rest, blue on hover; long titles wrap rather than run off a phone. */
+.sm-linked-chips { display: flex; flex-direction: column; align-items: stretch; gap: 6px; margin: 0 0 10px; }
+/* Philip 7 Dec 2026 13:43 (aye DR90): the chip is exactly as wide as the main content boxes, one line, a long
+   name is cut with an ellipsis (full name in the title), never taller; a click opens that Record in a new tab. */
+a.sm-linked-chip { display: flex; align-items: baseline; gap: 12px; width: 100%; max-width: 100%; box-sizing: border-box; overflow: hidden;
+  text-decoration: none; text-align: left; color: var(--ink, #0d1a3a); padding: 3px 12px; font-weight: 400 !important; }
+/* Philip 7 Dec 2026 14:56 (DR112): name on the left, cut with an ellipsis; the time at the far right, never wrapped or cut; normal weight */
+a.sm-linked-chip .sm-lc-name { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 400 !important; }
+a.sm-linked-chip .sm-lc-when { flex: 0 0 auto; white-space: nowrap; margin-left: auto; font-weight: 400 !important; }
+a.sm-linked-chip:hover, a.sm-linked-chip:focus-visible { color: var(--accent, #2f6bff); border-color: rgba(47, 107, 255, 0.35);
+  background: var(--accent-soft, #eef3ff); }
 @media print { .sm-linked-mini { cursor: default; } }
 /* A linked Record whose table has a summary (lib/table_view, 14 Nov 2026):
    the day's figures first and large, the status in its colour, a line a row. */
@@ -1071,48 +1083,138 @@ nav:hover { border-color: rgba(0,0,0,0.22) !important; }
 .sm-lm-row.sm-lm-warn::before { background: #e39b25; }
 .sm-lm-row.sm-lm-stop::before { background: #d33b3b; }
 
-/* THE LINKED RECORD IN MINIATURE (Philip 18 Nov 2026, 15:11 and 15:16): the whole
-   Record, in the format chosen when linking, drawn small in the right margin
-   where a question's photos sit (about two photo tiles wide, a page tall at
-   most); a click anywhere on it grows it in place to the whole answer width at
-   full size, a click or its X shrinks it again. A very long one is cut with a
-   soft fade while small. */
+/* THE LINKED RECORD AT ITS QUESTION (Philip 27 Nov 2026, 17:27; static/linked_mini.js):
+   a mini version of the whole thing in the chosen format, scaled down to the
+   answer box, borderless so it reads as one with the page ("I want the border
+   of a linked report not be round and grey"), never cut. Grown (the Link, or
+   anyone who may not edit it), it takes the width of the question's card in
+   place; nothing else on the page is hidden or dimmed. In edit mode a click
+   opens the pop-up (.lm-box) instead. */
 .sm-linked-mini.sm-lm-thumb { display: block; position: relative; box-sizing: border-box; padding: 0; overflow: hidden;
-  width: 100%; max-width: 100%; margin: 6px 0 4px 0; background: #fff; }
-/* Same width and margins as a written answer (Philip 18 Nov 2026 15:36: "the
-   mini version should be the same width and the margins for a written answer"). */
-.sm-linked-mini.sm-lm-thumb.sm-lm-grown { width: 100%; cursor: zoom-out; }
-/* GROWN = TAKES OVER (Philip 18 Nov 2026 16:45, 16:55): the page behind is dimmed
-   like the photo viewer's, and the linked Record takes the box the main Record
-   normally sits in (--lm-left / --lm-w, set by static/linked_mini.js from that
-   box), so it looks like an ordinary Record we are editing. The existing X sits
-   in the strip above it at its right corner, clear of the child's own icons.
-   Click on the dim, the X or Escape shrinks it. */
-.sm-linked-mini.sm-lm-thumb.sm-lm-grown { position: fixed; inset: 0; z-index: 2000; width: auto !important; max-width: none;
-  margin: 0 !important; border: 0; padding: 52px 0 24px; overflow: auto; overscroll-behavior: contain; background: rgba(6,11,26,0.78); cursor: default; }
-.sm-lm-thumb.sm-lm-grown .sm-lm-live, .sm-lm-thumb.sm-lm-grown .sm-lm-clip { background: #fff; overflow: hidden;
-  margin-left: var(--lm-left, 0); width: var(--lm-w, 100%); max-width: 100%; }
-.sm-lm-thumb.sm-lm-grown .sm-lm-close { position: fixed; top: 8px; left: calc(var(--lm-left, 0px) + var(--lm-w, 100%) - 36px); width: 36px; height: 36px;
-  padding: 0; border-radius: 50%; border: 2px solid #0d1a3a; background: #fff; font-weight: 700; box-shadow: 0 2px 10px rgba(0,0,0,0.45); }
+  width: 100%; max-width: none; margin: 6px 0 4px 0; background: transparent; border: 0; cursor: zoom-in; overflow-anchor: none; }
+/* CLICK CUES (Philip 27 Nov 2026, 19:40: "make it more obvious you can click on a
+   linked report in editing and sharing"): a pointer, a gentle lift and faint
+   outline on hover or focus, and a small grey hint under it; borderless at rest.
+   The hint shows on hover where there is one, always on a touch screen. */
+.sm-linked-mini.sm-lm-thumb { cursor: pointer; border-radius: 8px; transition: box-shadow .15s ease, transform .15s ease, outline-color .15s ease;
+  outline: 1px solid transparent; outline-offset: 4px; }
+.sm-linked-mini.sm-lm-thumb.sm-lm-grown { cursor: default; }
+.sm-linked-mini.sm-lm-thumb::after { content: attr(data-hint); display: block; padding: 4px 0 0; font-size: .74rem; line-height: 1.3;
+  color: var(--ink-faint, #8a94ab); text-align: left; opacity: 0; transition: opacity .15s ease; }
+.sm-linked-mini.sm-lm-thumb.sm-lm-loading { opacity: .55; cursor: progress; transition: opacity .2s ease; }
+@media (hover: hover) {
+  .sm-linked-mini.sm-lm-thumb:hover { box-shadow: 0 6px 18px rgba(13,26,58,.10) !important; transform: translateY(-1px); outline-color: rgba(47,107,255,.25); }
+  .sm-linked-mini.sm-lm-thumb.sm-lm-grown:hover { transform: none; }
+  .sm-linked-mini.sm-lm-thumb:hover::after { opacity: 1; }
+}
+.sm-linked-mini.sm-lm-thumb:focus-visible { outline-color: rgba(47,107,255,.45); }
+.sm-linked-mini.sm-lm-thumb:focus-visible::after { opacity: 1; }
+@media (hover: none), (max-width: 640px) { .sm-linked-mini.sm-lm-thumb::after { opacity: 1; } }
+.sm-linked-mini.sm-lm-thumb:not(:hover), .sm-linked-mini.sm-lm-thumb:focus:not(:hover) { box-shadow: none !important; }   /* no ring round it at rest: one with the page */
+.sm-linked-mini.sm-lm-thumb:focus:not(:focus-visible) { outline: none; }
+/* PHONE FIT (DR94, Philip 7 Dec 2026): a row's answer cell is a grid item whose min-width is auto, so after the window narrowed (phone turned, resized) it kept the width the photos and the box had at desktop (654 px in a 370 px card) and the right side was cut off. It may now shrink to the card; the box is then fitted to it by static/linked_mini.js. */
+.sm-answer-row > td:has(> .sm-linked-mini), .sm-answer-row > td:has(> .sm-linked-mini) > * { min-width: 0; max-width: 100%; }
+.sm-answer-row > .sm-d0 { min-width: 0; }
+.sm-linked-mini.sm-lm-thumb { max-width: 100%; }
 .sm-lm-thumb .sm-lm-clip { display: none; position: relative; overflow: hidden; width: 100%; }
 .sm-lm-thumb.sm-lm-drawn .sm-lm-clip { display: block; }
 .sm-lm-thumb .sm-lm-scale { position: absolute; top: 0; left: 0; transform-origin: 0 0; pointer-events: none; user-select: none; text-align: left;
-  max-width: none !important; }  /* drawn at its own page width, then scaled: a phone rule capping it at 100% drew a linked PDF at half width (18 Nov 2026) */
-.sm-lm-thumb .sm-lm-scale > * { margin: 0 !important; max-width: none !important; }
-.sm-lm-thumb.sm-lm-cut::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 40px; pointer-events: none;
-  background: linear-gradient(to bottom, rgba(255,255,255,0), #fff); }
-.sm-lm-thumb .sm-lm-fallback { padding: 8px 10px; font-size: .78rem; line-height: 1.4; color: var(--ink, #0d1a3a); }
+  max-width: none !important; }
+.sm-lm-thumb.sm-lm-grown .sm-lm-scale { pointer-events: auto; user-select: text; }
+.sm-lm-thumb .sm-lm-scale > * { margin: 0 !important; max-width: none !important; border: 0 !important; border-radius: 0 !important;
+  box-shadow: none !important; background: transparent !important; }
+.sm-lm-thumb .sm-lm-scale img { max-width: 100%; height: auto; }
+.sm-lm-thumb .sm-lm-scale img[data-lm-photo] { pointer-events: auto; }   /* a photo in a linked report can be pressed (opens the photo viewer) even before the box is grown (DR94) */
+.sm-lm-thumb .sm-lm-picks { display: inline-flex; flex-wrap: wrap; gap: 6px; justify-content: flex-end; }
+.sm-lm-thumb .sm-lm-scale .card { border: 0 !important; box-shadow: none !important; border-radius: 0 !important; background: transparent !important;
+  padding-left: 0 !important; padding-right: 0 !important; }
+.sm-lm-thumb .sm-lm-scale .card:has(> .sm-answers-scroll) { padding-top: 0 !important; }   /* the gap under the reference line was this card's own 28px top padding plus the first section's 10px margin, where the Location box and the To dos bar sit on the real page (both left out of a picture) (DR93) */
+.sm-lm-thumb .sm-lm-scale .sm-answers-scroll details.sm-section-group:first-of-type { margin-top: 0 !important; }
+.sm-lm-thumb .sm-lm-scale details.sm-section-group[open] { box-shadow: inset 0 0 0 1.5px rgba(0,0,0,0.10) !important; border-radius: 8px !important; }   /* Philip 7 Dec 2026 13:43 (DR93): the inner box keeps its full outline and round corners; drawn inside so the clip never cuts its sides */
+.sm-lm-thumb .sm-lm-fallback { padding: 4px 0; font-size: .78rem; line-height: 1.4; color: var(--ink, #0d1a3a); }
 .sm-lm-thumb.sm-lm-drawn .sm-lm-fallback { display: none; }
-.sm-lm-thumb .sm-lm-close { position: absolute; top: 6px; right: 6px; z-index: 2; font: inherit; font-size: 1.1rem; line-height: 1;
-  padding: 2px 10px; border: 1px solid var(--line, #dde3f0); border-radius: 8px; background: var(--surface, #fff);
-  color: var(--ink, #0d1a3a); cursor: pointer; }
-/* GROWN ON THE EDITOR = the linked Record's own page in a frame (static/linked_mini.js) */
-.sm-lm-thumb.sm-lm-live-on { cursor: default; }
-.sm-lm-thumb .sm-lm-live[hidden] { display: none; }
-/* THE PRELOADED FRAME waits out of sight at the width it will have grown (--lm-fw), so
-   showing it moves nothing; shown, it is in the box in place of the picture */
-.sm-lm-thumb .sm-lm-live { position: absolute; top: 0; left: -99999px; width: var(--lm-fw, 100%); visibility: hidden; pointer-events: none; }
-.sm-lm-thumb.sm-lm-live-on .sm-lm-live { position: static; visibility: visible; pointer-events: auto; }
-.sm-lm-thumb.sm-lm-live-on .sm-lm-clip, .sm-lm-thumb.sm-lm-live-on .sm-lm-fallback { display: none; }
-.sm-lm-thumb .sm-lm-live iframe { display: block; width: 100%; border: 0; min-height: 160px; background: transparent; }
-@media print { .sm-lm-thumb .sm-lm-clip, .sm-lm-thumb .sm-lm-close { display: none; } .sm-lm-thumb .sm-lm-fallback { display: block !important; } .sm-linked-mini.sm-lm-thumb { width: 100%; } }
+/* the pop-up in edit mode: the format bubbles, Edit linked workflow, Done */
+#lm-modal { width: min(440px, calc(100 * var(--vw, 1vw) - 32px)); max-width: none; padding: 0; }
+.lm-box { box-sizing: border-box; width: 100%; padding: 22px 20px 20px; }
+.lm-bubbles { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
+.lm-bub { font: inherit; font-size: .86rem; font-weight: 600; padding: 4px 14px; border-radius: 999px; cursor: pointer;
+  border: 1.5px solid var(--line, #c7cede); background: #fff; color: var(--ink-soft, #5c6b90); }
+.lm-bub:hover { border-color: var(--accent, #2f6bff); }
+.lm-bub[aria-checked="true"] { border-color: var(--accent, #2f6bff); color: var(--accent, #2f6bff); background: color-mix(in srgb, #2f6bff 7%, #fff); }
+@media print { .sm-linked-mini.sm-lm-thumb::after { display: none; } .sm-lm-thumb .sm-lm-clip { display: none; } .sm-lm-thumb .sm-lm-fallback { display: block !important; } .sm-linked-mini.sm-lm-thumb { width: 100%; } }
+
+/* Sign-in pages (Philip 8 Dec 2026): the card starts a normal distance under the top bar,
+   and Continue and the passkey button are the app's ordinary button size. */
+.app-section.auth-top { padding-top: 28px; }
+.auth-card .btn.btn-primary,
+.auth-card .btn.pk-btn {
+  padding: 6px 16px !important;
+  font-size: 0.85rem !important;
+  border-radius: 8px !important;
+  border-width: 1.5px !important;
+  width: auto;
+}
+
+/* A TABLE IS A MINIATURE, LIKE A LINKED REPORT (Philip 8 Dec 2026, 14:07; static/table_mini.js):
+   the table keeps its natural column widths and font; the whole table is scaled
+   down to the answer's width (never a word broken mid-word). A click grows it to
+   the width of the question's card at normal size, and it scrolls sideways; a click
+   off it, or Escape, shrinks it. The one small download icon sits at its bottom right,
+   the pencil's size and colour. */
+.tm { position: relative; width: 100%; max-width: 100%; box-sizing: border-box; text-align: left; overflow-anchor: none; }
+.sm-sheet .tm, .rt-inline > .tm, .rt-inline .rt-tile > .tm { width: 100%; }
+.rt-inline .tm { width: var(--ans-w, 89.75%); margin-left: auto; }
+.rt-inline .rt-tile .tm, .rt-card:not(.rt-inline) .tm { width: 100%; margin-left: 0; }
+.tm .tm-clip { position: relative; overflow: hidden; max-width: 100%; cursor: pointer; border-radius: 4px; outline: 1px solid transparent; outline-offset: 3px; transition: outline-color .15s ease; }
+/* A CLOSED TABLE LOOKS CLICKABLE (Philip 8 Dec 2026, 16:47: "needs to be more obvious you can hover and click on these"), styling only: a pointer
+   over the whole table, and on hover the blue the other clickable boxes use (the linked report's), a soft shadow and a slight lift; on a phone
+   (no hover) a faint resting outline in the same blue. No new words, icon or button. */
+.tm:not(.tm-grown) .tm-clip, .tm:not(.tm-grown) .tm-clip * { cursor: pointer; }
+.tm:not(.tm-grown) .tm-clip { transition: outline-color .15s ease, box-shadow .15s ease, transform .15s ease; }
+.tm:not(.tm-grown) .tm-clip:hover, .tm:not(.tm-grown) .tm-clip:focus-visible { outline: 2px solid rgba(47,107,255,.7); outline-offset: 3px; box-shadow: 0 8px 22px rgba(47,107,255,.20); transform: translateY(-1px); }
+@media (hover: none), (max-width: 640px) { .tm:not(.tm-grown) .tm-clip { outline: 1.5px solid rgba(47,107,255,.32); outline-offset: 3px; } }
+.tm.tm-grown .tm-clip { cursor: default; }
+.tm .tm-tab { width: max-content !important; max-width: none !important; min-width: 0 !important; table-layout: auto !important; transform-origin: 0 0; }
+.tm .tm-tab th, .tm .tm-tab td { white-space: normal; overflow-wrap: normal !important; word-break: normal !important; hyphens: manual; min-width: 4.5em; max-width: 26em; }
+.tm .tm-tab th { max-width: 16em; }
+/* A REAL TABLE WITH ACTUAL LINES, EVEN WHEN SMALL (Philip 8 Dec 2026, 15:28): the editor's own grid (Jspreadsheet: #ccc lines, #f3f3f3 header)
+   in the closed view too: an outer border, a line between every column and every row, a header row with a light fill. A cell's own saved
+   borders and fills are inline styles and show on top. */
+.tm .tm-tab { border: 1px solid #ccc; border-collapse: collapse; }
+.tm .tm-tab th, .tm .tm-tab td { border: 1px solid #ccc; }
+.tm .tm-tab th { background: #fff; color: var(--ink, #213055); font-weight: 700; }
+/* the closed table sits 1px inside its clip so the outer line (a collapsed border is half outside the table) is never cut, top, left, right or bottom (Firefox) */
+.tm:not(.tm-grown) .tm-clip { padding: 1px; box-sizing: border-box; }
+/* while the editor is open the page's own table behind it is hidden (the panel is the table then) */
+.tm.tm-editing > .tm-clip { visibility: hidden; }
+.tm .tm-tab tbody tr:last-child td { border-bottom: 1px solid #ccc; }
+.tm .tm-tab td.rt-name { min-width: 7em; }
+.tm.tm-grown .tm-clip { overflow-x: auto; overflow-y: visible; cursor: default; -webkit-overflow-scrolling: touch; height: auto !important; }
+.tm.tm-grown .tm-tab { transform: none !important; zoom: 1 !important; }
+.tm.tm-grown .tm-clip { box-shadow: 0 6px 18px rgba(13,26,58,.10); background: var(--card-bg, #fff); }
+/* the view-only window a table grows into on the Link (static/table_mini.js float()): fixed, from the table's own middle */
+.tm .tm-clip.tm-float { position: fixed; z-index: 60; margin: 0 !important; box-sizing: border-box; overflow: auto !important; height: auto; background: #fff; border-radius: 6px;
+  box-shadow: 0 14px 44px rgba(13,26,58,.28); outline: 1px solid #b9c1d3; cursor: default; animation: tm-grow .16s ease-out; }
+/* the close cross of that window: the photo viewer's (templates/workflow/_submission_module_assets.html, #sm-photo-modal) */
+.tm .tm-close { position: fixed; z-index: 61; width: 36px; height: 36px; box-sizing: border-box; border-radius: 50%; background: #fff; border: 2px solid #0d1a3a; box-shadow: 0 2px 10px rgba(0,0,0,0.45); color: #0d1a3a; font-size: 1rem; font-weight: 700; line-height: 1; padding: 0; cursor: pointer; }
+@keyframes tm-grow { from { transform: scale(.55); opacity: .4; } to { transform: scale(1); opacity: 1; } }
+.tm-foot { text-align: right; line-height: 0; margin-top: 4px; }
+.tm-dl { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 24px; height: 24px; background: none; border: none; cursor: pointer; color: var(--accent, #2f6bff); padding: 0; margin: 0; line-height: 0; flex: 0 0 auto; }
+.tm-dl svg { width: 14px; height: 14px; display: block; }
+.tm-dl:hover { color: var(--accent-strong, #1d4fd8); }
+.sm-lm-thumb .tm-foot { display: none; }
+@media print { .tm .tm-clip { overflow: visible !important; height: auto !important; } .tm .tm-tab { transform: none !important; width: 100% !important; } .tm-foot { display: none; } }
+
+/* THE TABLE'S ZONE MAY SHRINK TO ITS CARD (phone fit, as the linked report's cell does): the zone round a table (80% of the row, the answer's column) is
+   a grid item whose min-width is auto, so a wide table pushed its cell past the card at 390 px (lab Record 9400265, 8 Dec 2026, 16:20) */
+.sm-table-zone { min-width: 0; box-sizing: border-box; }
+.sm-answers td:has(> .sm-table-zone), .sm-answer-row > td:has(> .sm-table-zone) { min-width: 0; max-width: 100%; }
+.sm-table-zone .tm, .sm-table-zone .rt-inline, .sm-table-zone .sm-sheet { min-width: 0; max-width: 100%; }
+
+/* A TABLE OBEYS ITS QUESTION'S MARGINS LIKE A NORMAL ANSWER (Philip 8 Dec 2026, 15:24): on a phone (600px and under) the answer column
+   is 90% of the row (.sm-answer-v), not the zone's inline 80%, and the table is the same --ans-w share of it, so its left and right edges
+   equal the answer text box's on the Record page and the Link. A wider table scrolls inside .tm-clip; the page never scrolls sideways. */
+@media (max-width: 600px) {
+  .sm-table-zone { max-width: 90% !important; }
+  .sm-table-zone .tm .tm-clip { max-width: 100%; overflow-x: auto; }
+}

@@ -1050,6 +1050,8 @@
     .dash-header-left .meta .mgr-identity-badge { min-width: 0; overflow: hidden;
       text-overflow: ellipsis; white-space: nowrap; }
     .dash-header-left .meta .badge { flex: 0 0 auto; white-space: nowrap; }
+    /* A longer language (Greek, Finnish, Dutch): the Records-left pill shrinks with an ellipsis, never clipped mid-letter. */
+    .dash-header-left .meta .badge-runs { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
     /* Push the wrapped video/help action group to the right (was defaulting to
        the left when it wrapped to row 2). */
     .dash-actions { margin-left: auto; }
@@ -1432,6 +1434,8 @@
 
     /* Field-edit pencil triggers (icon buttons, sized by transform). */
     .sm-edit-btn { transform: scale(1.25); transform-origin: center; }
+    /* the scaled button grows 4px each side: the last one in a To do row keeps that inside the row (lab walk 30 Nov 2026, 390px) */
+    .sm-issue-row > .sm-edit-btn:last-child { margin-right: 5px; }
 
     /* ── Field-edit popup: dock to the UPPER part of the screen so the on-screen
           keyboard (which rises from the bottom) does not cover it. The base
@@ -1604,3 +1608,8 @@
 @media (max-width: 360px) {
   .wf-list, .wf-client-list { grid-template-columns: fit-content(70px) minmax(0, 1fr); }
 }
+
+/* Search open (Philip 7 Dec 2026): New folder and Add hide until it closes;
+   the box keeps Search's left edge (wf_search.js sets its width). */
+.wf-action-thirds.wf-search-open > .btn-round-add,
+.wf-action-thirds.wf-search-open #wf-groups-btn { display: none !important; }
