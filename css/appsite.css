@@ -997,6 +997,13 @@ nav:is([aria-label="Primary"],.nav-primary) .nav-toggle { flex: 0 0 auto; white-
 .lc-send:disabled { opacity: .5; cursor: default; }
 @media (max-width: 600px) { .lc-panel { right: 16px; bottom: 124px; } }
 
+/* Guide pages: a table in a Record answer (inline min-width:36em, "Point | What X says | Source")
+   was wider than its answer box and spilled past the card edge on desktop and phone. The box now
+   holds it and scrolls the table sideways inside itself. */
+.sm-prose-answer { box-sizing: border-box; max-width: 100%; min-width: 0; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.sm-answer-v:has(.sm-prose-answer table) { max-width: 100% !important; }
+.sm-prose-answer:has(table) { width: 100% !important; margin-left: 0 !important; }
+
 /* Guide pages: tables inside a Record answer sit in a narrow column, so 4+
    columns squashed to under 50px per cell on phones. Give cells a readable
    minimum width; the answer box (.sm-longval, overflow-x:auto, set in the
