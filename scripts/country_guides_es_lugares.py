@@ -186,7 +186,7 @@ GUIDE.update(es_panels(
  s1='Cree el Check de la ronda con la lista de esta guía: por zona, pasos y salidas libres, puertas de emergencia sin llave, extintores accesibles, orden y limpieza, iluminación, temperatura y ventilación; y el botiquín con su contenido y caducidades.',
  s2='Envíelo a quien hace la ronda, repetido en los días que usted elija; esa frecuencia la fija usted, no el real decreto.',
  s3='La persona recorre las zonas, manda una foto de cada defecto y dice dónde está.',
- s4='Cada punto queda con su estado, la foto del defecto si lo hubo y quién lo envió y cuándo. Si su empresa lo decide, un defecto pasa como Fallo a la Lista por hacer, con la fecha de arreglo cuando se anote.',
+ s4='Cada punto queda con su estado, la foto del defecto si lo hubo y quién lo envió y cuándo. Si su empresa lo decide, un «no» en uno de esos puntos pasa como Fallo a la Lista por hacer, con la fecha de arreglo cuando se anote.',
  s5='Comparta el Enlace con quien lo pida o descargue el PDF o el Word en su propio formato.',
  no='No inspecciona el local, no decide si la temperatura o la iluminación están dentro de las cifras de los anexos y no habla en nombre de la autoridad laboral.',
 ))

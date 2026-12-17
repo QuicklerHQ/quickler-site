@@ -126,7 +126,7 @@ GUIDE = base('epi-equipos-de-proteccion-individual-rd-773-1997', **B2,
 # "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
 from country_guides_es_common import es_panels
 GUIDE.update(es_panels(
- ph='Entregar el EPI es fácil; demostrar a quién, cuándo y con qué instrucciones, no tanto',
+ ph='Entregar el EPI es fácil; poder mostrar a quién, cuándo y con qué instrucciones, no tanto',
  pt='El empresario debe proporcionar los EPI "gratuitamente" y reponerlos cuando resulte necesario (artículo 3.c), informar a los trabajadores antes del uso, "preferentemente por escrito", y formar a quien lo necesite (artículo 8). Con varios puestos y plantillas que cambian, el problema es saber qué se entregó a cada persona, qué modelo y talla, y si recibió las instrucciones del fabricante.',
  sh='Anote cada entrega de EPI por persona en el momento de entregarla',
  s1='Cree el Check de entrega con la lista de esta guía: puesto, riesgo y parte del cuerpo, tipo y modelo de EPI, talla o ajuste, fecha de entrega, si se dio la información y las instrucciones, y si el manual del fabricante está disponible.',

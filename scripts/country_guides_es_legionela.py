@@ -268,7 +268,7 @@ GUIDE.update(es_panels(
  s1='Cree el Check de la ronda con la lista de esta guía: temperatura del acumulador final, del retorno y de grifos y duchas, nivel y pH del desinfectante, purga semanal, drenaje mensual, revisión de acumuladores y la fecha del último análisis de Legionella con su resultado.',
  s2='Envíelo al encargado de mantenimiento, repetido a diario o en los días que elija, según la tarea que toque.',
  s3='En cada punto, la persona manda una foto de la lectura del termómetro o del medidor y dice el valor, y si hizo la purga o el drenaje de esa semana.',
- s4='El Registro guarda cada lectura con su punto, su fecha, quién la tomó y su foto, los resultados de los análisis en UFC/L con la entidad que tomó la muestra y la acción tomada si un valor quedó fuera de lo previsto, de modo que los registros se puedan consultar después.',
+ s4='El Registro guarda cada lectura con su punto, su fecha, quién la tomó y su foto, los resultados de los análisis en UFC/L con la entidad que tomó la muestra y la acción tomada que la persona cuente, de modo que los registros se puedan consultar después.',
  s5='Comparta el Enlace con la autoridad sanitaria o con su responsable técnico, o descargue el PDF o una hoja de cálculo.',
  no='No mide el agua, no elabora el plan, no decide qué hacer según el resultado del análisis y no habla en nombre de la autoridad sanitaria.',
 ))

@@ -149,7 +149,7 @@ GUIDE.update(es_panels(
  s1='Cree el Check por puesto con la lista de esta guía: nivel LAeq,d y Lpico medidos, fecha, método e instrumento, quién midió, calibración antes y después, programa de medidas si se superan 85 dB(A), protectores entregados y fecha de la última audiometría.',
  s2='Envíelo a quien mide o coordina los puestos, repetido en los días que elija, por ejemplo cada año.',
  s3='La persona manda una foto del sonómetro y de su calibración y dice los valores con una nota de voz; para los protectores, dice quién los recibió.',
- s4='El Registro guarda, por puesto, las mediciones con su fecha, el instrumento y la foto, la fecha de la próxima evaluación según el tramo, y por persona, la entrega de protectores, la información dada y la fecha de la última audiometría.',
+ s4='El Registro guarda, por puesto, las mediciones con su fecha, el instrumento y la foto, la fecha de la próxima evaluación que la persona indique, y por persona, la entrega de protectores, la información dada y la fecha de la última audiometría.',
  s5='Comparta el Enlace con quien lo pida o descargue el PDF o una hoja de cálculo con todos los puestos.',
  no='No mide el ruido, no sustituye a la evaluación de riesgos ni a la vigilancia de la salud y no habla en nombre de la autoridad laboral.',
 ))

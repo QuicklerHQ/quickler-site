@@ -136,7 +136,7 @@ GUIDE.update(es_panels(
  ph='Saber quién usa pantalla "habitualmente" y tener su evaluación por puesto',
  pt='El real decreto se aplica a quien usa una pantalla "habitualmente y durante una parte relevante" de su trabajo. Para cada puesto hay que evaluar los riesgos para la vista, los físicos y la carga mental, con el tiempo medio diario, el tiempo máximo de atención continua y el grado de atención de la tarea (artículo 3.2). Un registro es "recomendable, no obligatorio", así que depende de usted dejar constancia de cada evaluación.',
  sh='Deje la evaluación de cada puesto con pantalla en un Registro por persona',
- s1='Cree el Check del puesto con la lista de esta guía: persona y puesto, tiempo medio diario, tiempo máximo de atención continua, grado de atención, riesgos para la vista, físicos y de carga mental, alternancia de tareas o pausas acordadas, y si el puesto cumple el anexo.',
+ s1='Cree el Check del puesto con la lista de esta guía: persona y puesto, tiempo medio diario, tiempo máximo de atención continua, grado de atención, riesgos para la vista, físicos y de carga mental, alternancia de tareas o pausas acordadas, y si el puesto cumple el anexo (sí o no).',
  s2='Envíelo a cada persona con pantalla, o a su responsable, repetido en los días que elija, por ejemplo cuando cambie el puesto.',
  s3='La persona manda una foto de su mesa, pantalla y silla y dice en una nota de voz cuántas horas pasa delante de la pantalla y si tiene molestias.',
  s4='El Registro guarda, por puesto, las respuestas sobre tiempos y riesgos, la foto del puesto, las pausas o la alternancia acordadas, si se ofreció la vigilancia de la salud y la formación dada, con fecha, quién lo envió y cuándo.',

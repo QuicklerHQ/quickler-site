@@ -198,8 +198,8 @@ GUIDE = base('formacion-e-informacion-prl-trabajadores',
 # "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
 from country_guides_es_common import es_panels
 GUIDE.update(es_panels(
- ph='Si la Inspección pregunta, la prueba es lo que usted pueda enseñar',
- pt='La ley no dice cómo acreditar la formación ni cuánto conservar esa constancia: "si la Inspección pregunta por la formación, la prueba es lo que usted pueda enseñar". La formación se da al contratar, se repite cuando cambian las funciones, la tecnología o los equipos, y no puede costar nada al trabajador (artículo 19.2). El problema es reunir, sesión a sesión, quién asistió, qué se explicó y qué papeles se entregaron.',
+ ph='Si la Inspección pregunta, cuenta lo que usted pueda enseñar',
+ pt='La ley no dice cómo acreditar la formación ni cuánto conservar esa constancia: si la Inspección pregunta por la formación, cuenta lo que usted pueda enseñar. La formación se da al contratar, se repite cuando cambian las funciones, la tecnología o los equipos, y no puede costar nada al trabajador (artículo 19.2). El problema es reunir, sesión a sesión, quién asistió, qué se explicó y qué papeles se entregaron.',
  sh='Deje cada sesión de formación y cada entrega de información anotada',
  s1='Cree el Check de la sesión con la lista de esta guía: fecha, tema, duración, quién la impartió, si fue en jornada, asistentes, documentos entregados y, por persona, si recibió la información de riesgos antes de empezar.',
  s2='Envíelo ahora a quien imparte o coordina la sesión, o repítalo en los días que elija para las altas y los cambios de puesto.',
