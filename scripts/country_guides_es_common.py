@@ -27,6 +27,11 @@ GUIDES = {
  'equipos-a-presion-inspecciones-rd-809-2021': 'Equipos a presión: inspecciones periódicas, niveles A, B y C, y registros (Real Decreto 809/2021)',
  'senalizacion-de-seguridad-rd-485-1997': 'Señalización de seguridad y salud: colores, paneles y vías de evacuación (Real Decreto 485/1997)',
  'epi-equipos-de-proteccion-individual-rd-773-1997': 'Equipos de protección individual (EPI): elegir, entregar, formar y mantener (Real Decreto 773/1997)',
+ 'ruido-en-el-trabajo-rd-286-2006': 'Ruido en el trabajo: evaluación con medición, protectores auditivos y audiometrías (Real Decreto 286/2006)',
+ 'agentes-quimicos-peligrosos-rd-374-2001': 'Agentes químicos peligrosos: evaluar, medir, vigilar la salud y preparar emergencias (Real Decreto 374/2001)',
+ 'manipulacion-manual-de-cargas-rd-487-1997': 'Manipulación manual de cargas: evitar, evaluar, formar y vigilar la salud (Real Decreto 487/1997)',
+ 'pantallas-de-visualizacion-rd-488-1997': 'Pantallas de visualización: evaluar el puesto, pausas, vigilancia de la salud y formación (Real Decreto 488/1997)',
+ 'riesgo-electrico-trabajos-rd-614-2001': 'Riesgo eléctrico en el trabajo: trabajo sin tensión, autorizados y cualificados (Real Decreto 614/2001)',
 }
 def gl(slug, label=None): return il(f'/es/{slug}/', label or GUIDES[slug])
 PRL = gl('evaluacion-de-riesgos-laborales-prl', 'nuestra guía de evaluación de riesgos laborales')
@@ -66,4 +71,11 @@ SANC = table(['Grado', 'Leves', 'Graves'], [  # LISOS art. 40.2 with art. 39.3 g
  ['Mínimo', '45 a 485 euros', '2.451 a 9.830 euros'],
  ['Medio', '486 a 975 euros', '9.831 a 24.585 euros'],
  ['Máximo', '976 a 2.450 euros', '24.586 a 49.180 euros'],
+])
+
+# Batch 4 (17 Dec 2026): notes es-ruido-*, es-agentes-quimicos-*, es-manipulacion-manual-cargas-*, es-pantallas-*, es-riesgo-electrico-*; review es-l1-review-batch4.md.
+SANC_MG = table(['Grado', 'Muy graves'], [  # LISOS art. 40.2, muy graves
+ ['Mínimo', '49.181 a 196.745 euros'],
+ ['Medio', '196.746 a 491.865 euros'],
+ ['Máximo', '491.866 a 983.736 euros'],
 ])
