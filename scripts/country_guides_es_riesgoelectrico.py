@@ -18,7 +18,7 @@ GBT = gl('inspeccion-instalacion-electrica-baja-tension', 'nuestra guía de la i
 GCAE = gl('coordinacion-de-actividades-empresariales', 'nuestra guía de coordinación de actividades empresariales')
 
 BT = table(['Tensión nominal (Un)', 'DPEL-1', 'DPEL-2', 'DPROX-1', 'DPROX-2'],
- [['Menor o igual a 1 kV (baja tensión)', '50 cm', '50 cm', '70 cm', '300 cm']])
+ [['Menor o igual a 1 kV', '50 cm', '50 cm', '70 cm', '300 cm']])
 
 GUIDE = base('riesgo-electrico-trabajos-rd-614-2001', **B2,
  eyebrow='Guía · Riesgo eléctrico',
@@ -46,7 +46,7 @@ GUIDE = base('riesgo-electrico-trabajos-rd-614-2001', **B2,
     'Fuentes: ' + RD + ' (artículo 3).')),
   ('Trabajo sin tensión: la regla general y las cinco etapas', ul([
     '<strong>Regla general (artículo 4.2):</strong> todo trabajo con riesgo eléctrico "deberá efectuarse sin tensión", salvo los casos de los apartados 3 y 4 del artículo 4.',
-    '<strong>Las cinco etapas para dejar sin tensión, en este orden (anexo II.A.1):</strong> 1.ª desconectar; 2.ª prevenir cualquier posible realimentación; 3.ª verificar la ausencia de tensión; 4.ª poner a tierra y en cortocircuito (en alta tensión y en baja tensión que pueda ponerse en tensión por inducción u otras razones); 5.ª proteger frente a elementos próximos en tensión y señalizar la zona de trabajo.',
+    '<strong>Las cinco etapas para dejar sin tensión, en este orden salvo que existan razones esenciales para hacerlo de otra forma (anexo II.A.1):</strong> 1.ª desconectar; 2.ª prevenir cualquier posible realimentación; 3.ª verificar la ausencia de tensión; 4.ª poner a tierra y en cortocircuito (en alta tensión y en baja tensión que pueda ponerse en tensión por inducción u otras razones); 5.ª proteger frente a elementos próximos en tensión y señalizar la zona de trabajo.',
     '"Hasta que no se hayan completado las cinco etapas no podrá autorizarse el inicio del trabajo sin tensión y se considerará en tensión la parte de la instalación afectada" (anexo II.A).',
     '<strong>Quién:</strong> las operaciones para dejar sin tensión y para reponerla las realizan trabajadores autorizados; en alta tensión, cualificados (anexo II.A).',
     '<strong>Reponer la tensión (anexo II.A.2):</strong> empieza cuando se han retirado los trabajadores no indispensables y recogido las herramientas; se retiran las protecciones y la señalización, se retira la puesta a tierra, se desbloquea y se cierran los circuitos. Mientras se quita una medida, se considera en tensión la parte afectada.']),
@@ -76,8 +76,8 @@ GUIDE = base('riesgo-electrico-trabajos-rd-614-2001', **B2,
     'Obras y trabajos agrícolas o forestales cerca de líneas aéreas o subterráneas: identificar las líneas antes de empezar y, si no pueden desviarse ni dejarse sin tensión, aplicar la parte A del anexo (anexo V.B.2).']),
     p('Empresas externas que trabajan en la instalación: ' + GCAE + '.',
     'Fuentes: ' + RD + ' (artículo 4.7 y anexo V).')),
-  ('Distancias: la fila de baja tensión de la tabla 1', p(
-    'El anexo I, tabla 1, da las distancias de las zonas de peligro y de proximidad por tensión nominal, en centímetros. La fila de baja tensión (tensión nominal menor o igual a 1 kV) es:'),
+  ('Distancias: la fila de hasta 1 kV de la tabla 1', p(
+    'El anexo I, tabla 1, da las distancias de las zonas de peligro y de proximidad por tensión nominal, en centímetros. La fila de tensión nominal menor o igual a 1 kV es:'),
     BT,
     ul(['<strong>DPEL-1</strong> se aplica cuando hay riesgo de sobretensión por rayo; <strong>DPEL-2</strong> cuando no lo hay.',
       '<strong>DPROX-1</strong> se aplica cuando es posible delimitar con precisión la zona de trabajo y controlar que no se sobrepasa; <strong>DPROX-2</strong> cuando no.',
@@ -149,7 +149,7 @@ GUIDE = base('riesgo-electrico-trabajos-rd-614-2001', **B2,
   ('¿Qué es un trabajador autorizado y uno cualificado?', 'Autorizado es el que el empresario autoriza a hacer determinados trabajos con riesgo eléctrico por su capacidad para hacerlos de forma correcta. Cualificado es un autorizado con conocimientos especializados por su formación acreditada o su experiencia certificada de dos o más años. Fuente: anexo I.13 y I.14.'),
   ('¿La autorización tiene que ser por escrito?', 'El real decreto la exige expresamente en alta tensión (anexo III.B.2). En baja tensión el texto pide que el trabajador sea autorizado pero no dice que sea por escrito; hacerlo por escrito es recomendable.'),
   ('¿Quién puede hacer maniobras y mediciones?', 'Las maniobras locales y las mediciones, ensayos y verificaciones, trabajadores autorizados; en alta tensión, las mediciones, ensayos y verificaciones, trabajadores cualificados, mientras que las maniobras locales siguen requiriendo un autorizado. Fuente: anexo IV.A.1.'),
-  ('¿Qué distancias de seguridad hay en baja tensión?', 'Para tensión nominal menor o igual a 1 kV: DPEL-1 50 cm, DPEL-2 50 cm, DPROX-1 70 cm y DPROX-2 300 cm, donde no se interponga una barrera física. DPEL-1 se aplica con riesgo de sobretensión por rayo y DPEL-2 sin él; DPROX-1 si se puede delimitar con precisión la zona de trabajo y controlar que no se sobrepasa, y DPROX-2 si no. Fuente: anexo I, tabla 1. Las demás filas están en el texto del real decreto.'),
+  ('¿Qué distancias de seguridad hay hasta 1 kV?', 'Para tensión nominal menor o igual a 1 kV: DPEL-1 50 cm, DPEL-2 50 cm, DPROX-1 70 cm y DPROX-2 300 cm, donde no se interponga una barrera física. DPEL-1 se aplica con riesgo de sobretensión por rayo y DPEL-2 sin él; DPROX-1 si se puede delimitar con precisión la zona de trabajo y controlar que no se sobrepasa, y DPROX-2 si no. Fuente: anexo I, tabla 1. Las demás filas están en el texto del real decreto.'),
   ('¿Cada cuánto hay que controlar los sistemas de protección?', 'El real decreto no fija un plazo en meses o años: se controlan periódicamente según las instrucciones de fabricantes e instaladores, si existen, y la propia experiencia del explotador. Fuente: artículo 3.3.'),
   ('¿Es esta norma la inspección de la instalación de baja tensión?', 'No. La inspección periódica de la instalación de baja tensión es otra norma, con su propia guía en esta web.'),
   ('¿Qué multas hay?', 'Las leves van de 45 a 2.450 euros, las graves de 2.451 a 49.180 euros y las muy graves de 49.181 a 983.736 euros (artículo 40.2 de la LISOS); la calificación de cada caso la decide la Inspección.'),

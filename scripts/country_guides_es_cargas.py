@@ -34,7 +34,7 @@ GUIDE = base('manipulacion-manual-de-cargas-rd-487-1997', **B2,
   ('Qué dice el texto sobre el peso', ul([
     'El real decreto no contiene un peso máximo en kilos. Esta guía tampoco da una cifra de kilos como obligación legal.',
     'La disposición final primera encarga al INSST una guía técnica que considerará "los valores máximos de carga como referencia". Esa guía no es el real decreto y esta página no la describe.',
-    'La disposición derogatoria única derogó el Decreto de 15 de noviembre de 1935 y la Orden de 2 de junio de 1961, que prohibían las cargas a brazo de más de 80 kilogramos. Esa derogación es lo único que el texto dice sobre un tope de kilos.']),
+    'La disposición derogatoria única derogó el Decreto de 15 de noviembre de 1935 y la Orden de 2 de junio de 1961, que prohibían, respectivamente, utilizar a brazo sacos o fardos de más de 80 kilogramos y las cargas a brazo que excedieran de 80 kilogramos. Esas derogaciones son lo único que el texto dispone sobre un tope de kilos, y es para quitarlo.']),
     p('Fuentes: ' + RD + ' (disposición derogatoria única y disposición final primera).')),
   ('Qué debe hacer el empresario (artículos 3 y 4)', ol([
     '<strong>Evitar:</strong> "adoptar las medidas técnicas u organizativas necesarias para evitar la manipulación manual de las cargas, en especial mediante la utilización de equipos para el manejo mecánico de las mismas" (artículo 3.1).',
