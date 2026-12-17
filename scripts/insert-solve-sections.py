@@ -116,7 +116,11 @@ def main():
     ap.add_argument('texts')
     ap.add_argument('--dry-run', action='store_true')
     ap.add_argument('--pages-dir', default='src/pages')
+    ap.add_argument('--eyebrows', help='"problem|solve" eyebrows for another language, e.g. "Het probleem|Hoe Quickler het oplost"')
     args = ap.parse_args()
+    if args.eyebrows:
+        global EYE_PROBLEM, EYE_SOLVE
+        EYE_PROBLEM, EYE_SOLVE = args.eyebrows.split('|')
     data = json.load(open(args.texts, encoding='utf-8'))
     bad = changed = same = 0
     for slug, t in data.items():
