@@ -4,7 +4,7 @@
 # ArbSchG (Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369), ArbMedVV (Zuletzt geändert durch Art. 1 V v. 11.5.2026 I Nr. 136),
 # SGB VII (Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 140); OWiG § 17 and BetrVG § 87 without Änderungsvermerk in the note;
 # DGUV Vorschrift 1 (Muster, Ausgabe November 2013), DGUV Regel 112-194 (Ausgabe September 2024); EUR-Lex Originaltext Verordnung (EU) 2016/425.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 P1 = gii('psa-bv/__1.html', 'PSA-BV § 1')
 P2 = gii('psa-bv/__2.html', 'PSA-BV § 2')
@@ -248,3 +248,16 @@ GUIDE = base('psa-persoenliche-schutzausruestung-bereitstellen',
   ('Muss der Betriebsrat bei der PSA mitbestimmen?', 'Der Wortlaut von § 87 Absatz 1 Nummer 7 BetrVG nennt „Regelungen über die Verhütung von Arbeitsunfällen und Berufskrankheiten sowie über den Gesundheitsschutz im Rahmen der gesetzlichen Vorschriften oder der Unfallverhütungsvorschriften“. Wie weit das die Auswahl von PSA erfasst, haben wir nicht geprüft.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Ein Blatt je Person: Ausgabe, Passform und jährliche Unterweisung',
+ ptext='PSA muss den Beschäftigten „individuell passen“ (§ 2 Absatz 2 PSA-BV), und die Unterweisung „muss erforderlichenfalls wiederholt werden, mindestens aber einmal jährlich erfolgen; sie muss dokumentiert werden“ (§ 4 Absatz 1 DGUV Vorschrift 1, Muster). Vorgeschrieben ist davon nur die Dokumentation der Unterweisung; ein Blatt je Person mit Modell, Größe, Ausgabedatum und Zustand ist eine Empfehlung der Seite, kein Gesetzestext. Mit vielen Personen und Modellen wird dieses Blatt schnell unübersichtlich.',
+ stitle='Ausgegebene PSA und Unterweisung je Person festhalten',
+ s1='Bauen Sie den Check aus Ihrer Ausgabeliste. Die Fragen je Person: PSA-Modell, Größe, Ausgabedatum, Datum der Unterweisung in der Benutzung, Zustand, Ersatz nötig.',
+ s2='Senden Sie den Check an die Person, die die PSA ausgibt, oder an jede Person selbst, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel einmal im Jahr zur Unterweisung.',
+ s3='Die Person fotografiert die PSA, auch das Etikett mit dem Modell, und sagt per Sprachnachricht, ob sie passt und in welchem Zustand sie ist.',
+ s4='Je Person stehen Modell, Größe, Ausgabedatum und Datum der Unterweisung nebeneinander, mit Foto, Absender und Zeit. Ein Ersatzbedarf kommt nach Ihrer Regel auf die Liste zu erledigen. Die Unterweisung selbst bleibt Ihre Aufgabe; das Protokoll hält fest, dass sie stattfand.',
+ s5='Laden Sie die Ausgabeliste als Tabelle herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
+ closing='Es wählt keine PSA aus, beurteilt nicht, ob sie den Anforderungen entspricht, und spricht nicht für die Berufsgenossenschaft.',
+)

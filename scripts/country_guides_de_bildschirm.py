@@ -4,7 +4,7 @@
 # ArbMedVV (Zuletzt geändert durch Art. 1 V v. 11.5.2026 I Nr. 136), ArbSchG (Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369),
 # BetrVG (Zuletzt geändert durch Art. 1 G v. 19.7.2024 I Nr. 248), OWiG § 17 Abs. 2;
 # DGUV Information 215-410 (Ausgabe Juli 2019), DGUV Vorschrift 1 (Musterfassung November 2013). baua.de (ASR A6, AMR 2.1, AMR 14.1): HTTP 403, nicht gelesen.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve, solve
 
 AS = 'arbst_ttv_2004/'
 AS1 = gii(AS + '__1.html', 'ArbStättV § 1')
@@ -276,3 +276,16 @@ GUIDE = base('bildschirmarbeit-arbstaettv-anhang-6',
   ('Ist die jährliche Unterweisung bußgeldbewehrt?', 'Der Katalog in § 9 Absatz 1 ArbStättV nennt in Nummer 9 nur die Unterweisung „vor Aufnahme der Tätigkeit“; die jährliche Wiederholung (§ 6 Absatz 4 Satz 2) ist dort nicht genannt. Auch § 4 der DGUV Vorschrift 1 steht nicht in der Liste des § 32 der Musterfassung. Die Pflicht besteht trotzdem.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Augen, Blendung und Unterweisung an jedem Bildschirmarbeitsplatz',
+ ptext='Die Gefährdungsbeurteilung muss bei Bildschirmarbeit „insbesondere die Belastungen der Augen oder die Gefährdung des Sehvermögens“ berücksichtigen und „vor Aufnahme der Tätigkeiten“ dokumentiert sein (ArbStättV § 3). Dazu kommt die Unterweisung mindestens jährlich und das Angebot der Augenvorsorge. Bei mehreren Büros heißt das einen Rundgang je Arbeitsplatz, dessen Notizen jemand zusammenführen muss.',
+ stitle='Jeden Bildschirmarbeitsplatz anhand derselben Fragen durchgehen',
+ s1='Bauen Sie den Check aus Ihrer Checkliste für den Büroarbeitsplatz. Die Fragen: Blendung und Reflexionen, Bildschirm, getrennte Tastatur, Software, Notebook, Platz für wechselnde Arbeitshaltungen, Datum der letzten Unterweisung, Angebot der Augenvorsorge gemacht.',
+ s2='Senden Sie den Check an die Person am Arbeitsplatz oder an die, die die Büros betreut, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel einmal im Jahr.',
+ s3='Die Person fotografiert den Arbeitsplatz, auch den Bildschirm im Verhältnis zum Fenster, und sagt per Sprachnachricht, was ihr auffällt.',
+ s4='Je Arbeitsplatz stehen die Antworten mit Foto, Datum und Absender da. Ein Mangel, etwa eine Blendung, kann nach Ihrer Regel mit einem Satz zur Abhilfe auf die Liste zu erledigen kommen. Für Homeoffice halten Sie die Vereinbarung als Dokument fest.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie die Antworten aller Arbeitsplätze als Tabelle herunter.',
+ closing='Es beurteilt nicht, ob ein Arbeitsplatz geeignet ist, ersetzt weder die Gefährdungsbeurteilung noch die Augenvorsorge und spricht nicht für die Behörde.',
+)

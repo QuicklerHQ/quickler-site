@@ -1,7 +1,7 @@
 # German guide: Gefährdungsbeurteilung für Gefahrstoffe mit dem Sicherheitsdatenblatt (5 Dec 2026).
 # Source notes: areas/website/country-notes/de-gefahrstoffe-sicherheitsdatenblatt.md, reviewed in de-l1-review-gefahrstoffe.md.
 # Checked against GefStoffV (current text incl. Dec 2024 amendment), ChemG §§ 21, 26, 27, SGB VII § 17, REACH consolidated 23 June 2025.
-from country_guides_de_common import base, PRICE, gl, il, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, il, gii, ol, ul, p, a, solve, solve
 
 def gs(n, label): return gii(f'gefstoffv_2010/__{n}.html', label)
 G2 = gs('2', 'GefStoffV § 2')
@@ -281,3 +281,16 @@ GUIDE = base('gefaehrdungsbeurteilung-gefahrstoffe-sicherheitsdatenblatt',
   ('Kann ich den Rundgang mit WhatsApp oder Telegram machen?', 'Mit Quickler ja: Sie beantworten die Fragen des Checks per Sprachnachricht, Text und Foto und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Die Beurteilung selbst bleibt bei Ihnen und Ihrer Fachkraft.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Ein Sicherheitsdatenblatt, eine Betriebsanweisung, eine Unterweisung: je Produkt',
+ ptext='Die Beurteilung muss vor Beginn der Arbeit vorliegen (GefStoffV § 7 Absatz 1), mit den Informationen des Lieferanten, „insbesondere im Sicherheitsdatenblatt“ (§ 6 Absatz 1). Einatmen, Hautkontakt und physikalisch-chemische Gefährdungen sind „unabhängig voneinander“ zu beurteilen (§ 6 Absatz 6). Wer mit vielen Reinigern, Klebern und Lacken arbeitet, braucht je Produkt Sicherheitsdatenblatt, Betriebsanweisung, Unterweisung und einen Eintrag im Verzeichnis.',
+ stitle='Das Datenblatt und die Beurteilung je Produkt festhalten',
+ s1='Bauen Sie den Check aus Ihrer Produktliste und dem Sicherheitsdatenblatt. Die Fragen je Produkt: Name und Stand des Datenblatts, Tätigkeit, Menge und Dauer, Einatmen, Haut und Augen, weniger gefährliches Produkt geprüft, Betriebsanweisung vorhanden.',
+ s2='Senden Sie den Check jetzt an die Person, die mit dem Produkt arbeitet, oder lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen. Mehrere Produkte können mehrere Checks sein.',
+ s3='Die Person fotografiert das Etikett und das Datenblatt und sagt per Sprachnachricht, wie lange und wie viel sie damit arbeitet.',
+ s4='Je Produkt stehen Etikett, Datenblatt und die Antworten zu Menge, Dauer und Wegen zusammen, dazu wer sie wann geschickt hat. Eine fehlende Betriebsanweisung kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s5='Laden Sie die Antworten aller Produkte als Tabelle herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
+ closing='Es stuft keinen Stoff ein, entscheidet nicht über Ersatzstoffe und spricht nicht für die Arbeitsschutzbehörde oder die Berufsgenossenschaft.',
+)

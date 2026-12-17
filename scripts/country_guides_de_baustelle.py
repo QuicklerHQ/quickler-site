@@ -4,7 +4,7 @@
 # ArbSchG (Stand Art. 7 G v. 22.12.2025 I Nr. 369), SGB VII (Stand Art. 3 G v. 12.5.2026 I Nr. 140), OWiG § 17
 # (Stand Art. 7 G v. 22.10.2026 I Nr. 321) on gesetze-im-internet.de; BGBl. 2023 I Nr. 1, BGBl. 2025 I Nr. 337,
 # BR-Drs. 566/25; DGUV Vorschrift 38 (November 2019) and DGUV Regel 101-038 (Ausgabe Oktober 2020) on publikationen.dguv.de.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve, solve
 
 BV = gii('baustellv/BJNR128300998.html', 'Baustellenverordnung (BaustellV)')
 BV2 = gii('baustellv/__2.html', 'BaustellV § 2')
@@ -363,3 +363,16 @@ GUIDE = base('baustellenverordnung-sige-plan-vorankuendigung',
   ('Müssen Bauhelfer bei Eigenleistung angemeldet werden?', 'Eine Anmeldung kennt die BaustellV nicht. Die UVV „Bauarbeiten“ gilt nach § 1 Abs. 2 aber auch für Bauherren in Eigenarbeit gegenüber ihren Bauhelfern; was daraus folgt, sagt Ihnen Ihr Unfallversicherungsträger.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Vorankündigung, SiGe-Plan und Koordinator hängen an Schwellen, und mehrere Firmen müssen sie kennen',
+ ptext='Die Vorankündigung ist nötig bei mehr als 30 Arbeitstagen und mehr als 20 gleichzeitig tätigen Beschäftigten oder bei mehr als 500 Personentagen. Sie geht spätestens zwei Wochen vor Einrichtung der Baustelle an die zuständige Behörde und wird sichtbar ausgehängt. Sind Beschäftigte mehrerer Arbeitgeber tätig, kommen Koordinator und, je nach Fall, SiGe-Plan hinzu. Dass jede Firma Plan und Hinweise des Koordinators kennt, ist schwer zu zeigen, wenn die Bestätigungen auf Mails und Zettel verteilt sind.',
+ stitle='Aushang, Plan und Koordinator je Baustelle festhalten',
+ s1='Bauen Sie den Check aus Ihren Unterlagen zur Baustelle. Die Fragen: Vorankündigung übermittelt (Datum) und ausgehängt, SiGe-Plan vor Einrichtung erstellt, Koordinator bestellt (Name), welche Arbeitgeber heute auf der Baustelle sind.',
+ s2='Senden Sie den Check jetzt an die Bauleitung oder lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, etwa wöchentlich. Mehrere Personen können denselben Check gleichzeitig beantworten.',
+ s3='Die Person fotografiert den Aushang und den Plan an der Baustelle und sagt per Sprachnachricht, wer heute da ist.',
+ s4='Jede Antwort steht mit ihrem Foto da, dazu wer sie wann geschickt hat. Die Namen der tätigen Firmen stehen je Datum nebeneinander. Fehlt der Aushang, kann das nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, mit dem Koordinator oder dem Bauherrn, oder laden Sie das Protokoll als PDF herunter.',
+ closing='Es entscheidet nicht, ob eine Vorankündigung oder ein SiGe-Plan nötig ist, bestellt keinen Koordinator und spricht nicht für die zuständige Behörde oder die Berufsgenossenschaft.',
+)

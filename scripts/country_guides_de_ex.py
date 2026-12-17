@@ -4,7 +4,7 @@
 # BetrSichV (Zuletzt geändert durch Art. 27 G v. 18.12.2025 I Nr. 347), ChemG (zuletzt geändert durch Art. 1 G v. 29.3.2026 I Nr. 86),
 # ÜAnlG (ohne Änderungsvermerk), ArbSchG (Art. 7 G v. 22.12.2025 I Nr. 369), OWiG § 17; DGUV Regel 113-001 nur Katalogeintrag.
 # baua.de (TRGS 720 ff., TRBS 1201 Teil 1) HTTP 403, nicht gelesen.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 G_ = 'gefstoffv_2010/'
 GV = gii(G_ + 'BJNR164400010.html', 'GefStoffV im Volltext')
@@ -211,3 +211,16 @@ GUIDE = base('explosionsschutzdokument-gefstoffv',
   ('Gilt das für Mehl, Holz, Zucker, Metallstaub?', 'Es gilt für alle Stoffe, die explosionsfähige Gemische bilden können (§ 6 Absatz 4 Satz 3). Welche Stoffe das konkret sind, ist keine Liste im Gesetz; das ist Sache der Gefährdungsbeurteilung.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Sechs, drei, ein und drei Jahre: vier Fristen für ein Dokument',
+ ptext='Explosionsgefährdungen sind „besonders auszuweisen (Explosionsschutzdokument)“ (GefStoffV § 6 Absatz 9), und das Dokument muss auch zeigen, welche Überprüfungen und Prüfungen durchzuführen sind. Die Fristen laufen nebeneinander: Prüfung auf Explosionssicherheit mindestens alle sechs Jahre, Geräte und Schutzsysteme mindestens alle drei Jahre, Lüftungs-, Gaswarn- und Inertisierungseinrichtungen jährlich, die Überprüfung der Schutzmaßnahmen mindestens jedes dritte Jahr. Statt der Drei- und Einjahresprüfungen kann ein gleichwertiges Instandhaltungskonzept treten.',
+ stitle='Zonen, Prüfungen und Überprüfungen je Bereich festhalten',
+ s1='Bauen Sie den Check aus Ihrem Explosionsschutzdokument. Die Fragen je Bereich: in Zonen eingeteilt und in welche, Geräte mit Kategorie, Datum der letzten Prüfung auf Explosionssicherheit, Monat und Jahr der nächsten, Datum der Überprüfung der Schutzmaßnahmen.',
+ s2='Senden Sie den Check an die Person, die den Bereich betreut, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel jährlich.',
+ s3='Die Person fotografiert die Kennzeichnung der Zugänge und die Typenschilder der Geräte und sagt per Sprachnachricht, ob sich im Bereich etwas verändert hat.',
+ s4='Je Bereich stehen Zone, Gerätekategorie und die Daten der Prüfungen nebeneinander, jede Antwort mit Foto, Absender und Zeit. Eine Veränderung im Bereich steht im Protokoll, damit Sie daran sehen, ob das Dokument zu aktualisieren ist.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, mit der Fremdfirma oder dem Prüfer, oder laden Sie das Protokoll als PDF oder Word herunter.',
+ closing='Es teilt keine Zonen ein, wählt keine Geräte, prüft nicht auf Explosionssicherheit und spricht nicht für die Behörde oder die Berufsgenossenschaft.',
+)

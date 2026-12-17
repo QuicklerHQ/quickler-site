@@ -4,7 +4,7 @@
 # ArbMedVV (Zuletzt geändert durch Art. 1 V v. 11.5.2026 I Nr. 136), ArbSchG (Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369),
 # OWiG § 17 Abs. 2, ArbStättV § 6 Abs. 4; DGUV Vorschrift 1 § 4 Abs. 1 (PDF gelesen); DGUV Regel 112-194 (Ausgabe September 2024, Empfehlung);
 # EUR-Lex Original VO (EU) 2016/425 Anhang I und Art. 8. baua.de (TRLV, AMR 2.1) HTTP 403, nicht gelesen.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 L = 'l_rmvibrationsarbschv/'
 L1 = gii(L + '__1.html', 'LärmVibrationsArbSchV § 1')
@@ -301,3 +301,16 @@ GUIDE = base('laerm-und-vibrationen-laermvibrationsarbschv',
   ('Kann die Behörde mich befreien?', 'Ausnahmen von den §§ 7 und 10 sind auf schriftlichen oder elektronischen Antrag möglich, wenn die Vorschrift im Einzelfall zu einer unverhältnismäßigen Härte führen würde und die Abweichung mit dem Schutz der Beschäftigten vereinbar ist; sie sind spätestens nach vier Jahren zu überprüfen (§ 15 Absatz 1).'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Fünf Werte, eine Einordnung je Arbeitsplatz',
+ ptext='Die Gefährdungsbeurteilung wird „unabhängig von der Zahl der Beschäftigten“ dokumentiert (§ 3 Absatz 4). Die Pflichten hängen an festen Werten: bei Lärm 80 und 85 dB(A) sowie 135 und 137 dB(C), und die dämmende Wirkung des Gehörschutzes zählt dabei nicht mit. Je nach Wert kommen Gehörschutz, Lärmbereich, Unterweisung und Vorsorge hinzu, und Messergebnisse sind mindestens 30 Jahre aufzubewahren. Diese Einordnung muss je Arbeitsplatz nachvollziehbar bleiben.',
+ stitle='Einordnung, Gehörschutz und Lärmbereich je Arbeitsplatz festhalten',
+ s1='Bauen Sie den Check aus Ihrer Gefährdungsbeurteilung. Die Fragen je Arbeitsplatz: Maschine und Herstellerangabe zum Lärm, Einordnung (unter den unteren Werten, bei oder über den unteren, bei oder über den oberen), Gehörschutz zur Verfügung gestellt und benutzt, Lärmbereich gekennzeichnet, Datum der Unterweisung.',
+ s2='Senden Sie den Check an die Person der Abteilung und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel einmal im Jahr.',
+ s3='Die Person fotografiert das Typenschild der Maschine, das Schild am Lärmbereich und den Gehörschutz und sagt per Sprachnachricht, wie lange die Maschine läuft.',
+ s4='Je Arbeitsplatz stehen die Einordnung und die Antworten zu Gehörschutz und Kennzeichnung mit Foto und Datum da. Messwerte, die eine fachkundige Person nennt, erscheinen so, wie sie genannt wurden. Eine fehlende Kennzeichnung kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie die Protokolle als Tabelle und PDF herunter.',
+ closing='Es misst keinen Lärm, rechnet keinen Expositionswert aus und spricht nicht für die Behörde oder die Berufsgenossenschaft.',
+)

@@ -2,7 +2,7 @@
 # areas/website/country-notes/de-mutterschutz-gefaehrdungsbeurteilung.md, review log de-l4-review-mutterschutz.md.
 # Sources: MuSchG, full text as on gesetze-im-internet.de on 5 Dec 2026 ("Zuletzt geaendert durch Art. 13 G v. 22.12.2025 I Nr. 371");
 # ArbSchG §§ 5, 22; OWiG § 17; SGB IV § 7; ArbZG § 10; AAG § 1, same day. SGB VII § 17 and BBiG § 26 are named in text only.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 def M(n, label=None): return gii(f'muschg_2018/__{n}.html', label or f'§ {n}')
 M1, M2, M3, M4, M5, M6, M7 = M(1), M(2), M(3), M(4), M(5), M(6), M(7)
@@ -313,3 +313,16 @@ GUIDE = base('mutterschutz-gefaehrdungsbeurteilung',
   ('Kann ich die Aufgaben abgeben?', 'Ja, schriftlich an zuverlässige und fachkundige Personen, die sie „in eigener Verantwortung“ wahrnehmen (§ 9 Abs. 5). Wie weit das Ihre eigene Verantwortung im Bußgeldverfahren mindert, sagt das MuSchG nicht.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Eine Beurteilung ohne Anlass und ein Ablauf, wenn eine Frau es mitteilt',
+ ptext='Die Gefährdungsbeurteilung nach dem MuSchG ist „für jede Tätigkeit“ zu machen (§ 10 Absatz 1), nicht erst, wenn eine Mitarbeiterin schwanger ist. Teilt eine Frau mit, dass sie schwanger ist oder stillt, muss der Arbeitgeber unverzüglich Schutzmaßnahmen festlegen und die Aufsichtsbehörde benachrichtigen; welche Behörde zuständig ist, bestimmt das Landesrecht. Die Unterlagen sind „mindestens bis zum Ablauf von zwei Jahren nach der letzten Eintragung“ aufzubewahren (§ 27 Absatz 5).',
+ stitle='Beurteilung je Tätigkeit und die Schritte nach einer Mitteilung festhalten',
+ s1='Bauen Sie den Check aus Ihrer Beurteilung je Tätigkeit, mit den Fragen nach Art, Ausmaß und Dauer der Gefährdung. Für den Fall einer Mitteilung kann ein zweiter Check die Schritte festhalten: Datum der Mitteilung, Schutzmaßnahmen festgelegt, Gespräch angeboten, Aufsichtsbehörde benachrichtigt.',
+ s2='Senden Sie den ersten Check an die Person, die die Tätigkeit kennt, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen. Den zweiten Check senden Sie jetzt an die Person, die den Fall begleitet.',
+ s3='Die Person beschreibt per Sprachnachricht die Tätigkeit und die Maßnahmen, die getroffen sind, und fotografiert bei Bedarf den Arbeitsplatz.',
+ s4='Je Tätigkeit stehen Beurteilung, Maßnahmen und Datum der Überprüfung nebeneinander, jede Antwort mit Absender und Zeit. Im zweiten Check stehen die Daten der Schritte nach der Mitteilung. Der Änderungsverlauf zeigt jede Korrektur.',
+ s5='Der Link ist für jeden ohne Login zu öffnen; geben Sie ihn nur dort weiter, wo es nötig ist. Oder laden Sie das Protokoll als PDF oder Word herunter.',
+ closing='Es beurteilt keine Gefährdung für schwangere oder stillende Frauen, benachrichtigt die Aufsichtsbehörde nicht und spricht nicht für sie.',
+)

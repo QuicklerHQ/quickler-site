@@ -4,7 +4,7 @@
 # SGB VII (Zuletzt geändert durch Art. 3 G v. 12.5.2026 I Nr. 140), OWiG § 17, ArbSchG §§ 5, 6;
 # DGUV Vorschrift 2 Muster (Titelblatt "November 2024", "Dezember 2025: formale Korrektur in § 3", Ausgabedatum 2024.11),
 # DGUV Vorschrift 2 Fassung BG BAU vom 1. Januar 2011, WZ-Liste der DGUV (Ausgabedatum 2025.11).
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve, solve
 
 AS = 'asig/'
 AS2 = gii(AS + '__2.html', 'ASiG § 2')
@@ -282,3 +282,16 @@ GUIDE = base('betriebsarzt-fachkraft-arbeitssicherheit-asig-dguv-v2',
   ('Was gilt, wenn mein UVT noch die alte Fassung hat?', 'Dann gilt dessen Text. Beispiel BG BAU 2011: Regelbetreuung ohne feste Einsatzzeiten bis 10 Beschäftigte, die Grundbetreuung in Anlage 1 spätestens nach 2 Jahren wiederholen, keine digitale Betreuung geregelt. Fragen Sie Ihren UVT, welche Fassung für Sie gilt.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Bestellung, Einsatzzeiten und Berichte an drei Orten',
+ ptext='Der Arbeitgeber muss Betriebsärzte und Fachkräfte für Arbeitssicherheit „schriftlich“ bestellen, „soweit dies erforderlich ist“ (ASiG § 2 Absatz 1, § 5 Absatz 1). Wie viel Betreuung das ist, regelt die DGUV Vorschrift 2 Ihres Unfallversicherungsträgers, mit einer Schwelle bei 20 oder bei 10 Beschäftigten je nach Fassung. Bestellung, vereinbarte Einsatzzeiten und Berichte der Betreuenden liegen schnell an verschiedenen Orten, und die Aufsicht kann die Nachweise verlangen.',
+ stitle='Bestellung, Einsatzzeiten und Berichte der Betreuenden an einer Stelle',
+ s1='Bauen Sie den Check aus Ihrer Akte zur Betreuung. Die Fragen: Datum der schriftlichen Bestellung von Betriebsarzt und Fachkraft, welche Fassung der DGUV Vorschrift 2 Ihr Unfallversicherungsträger nennt, Zahl der Beschäftigten, vereinbarte Einsatzzeiten, Datum des letzten Berichts, letzte Sitzung des Arbeitsschutzausschusses.',
+ s2='Senden Sie den Check an die Person, die die Akte führt, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel alle drei Monate.',
+ s3='Die Person schickt ein Foto oder Dokument der Bestellung und des letzten Berichts und sagt per Sprachnachricht, was sich geändert hat.',
+ s4='Jede Antwort steht mit ihrem Foto oder Dokument da, dazu wer sie wann geschickt hat. Eine Bestellung, die fehlt, kann nach Ihrer Regel als Mangel auf die Liste zu erledigen kommen.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie das Protokoll als PDF oder Word herunter, wenn die Aufsicht die Nachweise verlangt.',
+ closing='Es bestellt niemanden, sagt nicht, welche Fassung der DGUV Vorschrift 2 für Sie gilt, und spricht nicht für Ihren Unfallversicherungsträger.',
+)

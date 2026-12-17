@@ -3,7 +3,7 @@
 # Sources: DGUV Vorschrift 70 (Muster, 1. Oktober 1990, Fassung 1. Januar 1997, aktualisiert 2000) with Durchführungsanweisungen,
 # DGUV Grundsatz 314-002 (Mai 2018), DGUV Grundsatz 314-003 (Januar 2023), BetrSichV, ArbSchG, SGB VII, OWiG, StVZO
 # as on gesetze-im-internet.de on 5 Dec 2026. TRBS text is not quoted (baua.de not readable).
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 V70 = a('https://publikationen.dguv.de/Regelwerk/DGUV-Vorschriften/1125/Fahrzeuge', 'DGUV Vorschrift 70')
 DA70 = a('https://publikationen.dguv.de/Regelwerk/DGUV-Vorschriften/5293/Fahrzeuge-Durchfuehrungsanweisung', 'Durchführungsanweisungen zur DGUV Vorschrift 70')
@@ -263,3 +263,16 @@ GUIDE = base('fahrzeugpruefung-dguv-vorschrift-70',
   ('Kann ich den Rundgang mit WhatsApp oder Telegram machen?', 'Mit Quickler beantworten Sie die Fragen der Checkliste per WhatsApp oder Telegram, als Sprachnachricht, Text oder Foto, und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Die Prüfung durch den Sachkundigen ersetzt das nicht.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Vor jeder Schicht, einmal im Jahr und nicht nur die HU',
+ ptext='Nach V 70 § 57 lässt der Unternehmer Fahrzeuge „bei Bedarf, mindestens jedoch einmal jährlich, durch einen Sachkundigen auf ihren betriebssicheren Zustand prüfen zu lassen“, und die Person am Steuer prüft vor jeder Arbeitsschicht die Betätigungs- und Sicherheitseinrichtungen (§ 36). Die HU ersetzt das nicht. Bei mehreren Fahrzeugen und Fahrenden müssen Abfahrtskontrolle, Mängelmeldung und das Datum der letzten Prüfung je Fahrzeug zusammenfinden.',
+ stitle='Abfahrtskontrolle und Datum der Jahresprüfung je Fahrzeug festhalten',
+ s1='Bauen Sie den Check aus Ihrer Prüfliste für das Fahrzeug. Die Fragen: Kennzeichen, Betätigungs- und Sicherheitseinrichtungen wirksam, augenfällige Mängel, Datum der letzten Prüfung durch den Sachkundigen.',
+ s2='Senden Sie den Check zu Schichtbeginn an die Person am Steuer und lassen Sie ihn sich an den Arbeitstagen wiederholen, die Sie wählen.',
+ s3='Die Person schickt ein Foto des Fahrzeugs oder des Mangels und sagt per Sprachnachricht, was beim Rundgang auffiel.',
+ s4='Je Fahrzeug und Schicht steht die Antwort mit Foto, Fahrer und Zeit da. Ein Mangel kommt nach Ihrer Regel mit einem Satz aus der Sprachnachricht auf die Liste zu erledigen, sodass die Aufsichtführenden ihn sehen.',
+ s5='Laden Sie die Kontrollen als Tabelle herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
+ closing='Es besichtigt kein Fahrzeug, entscheidet nicht, ob ein Mangel die Betriebssicherheit gefährdet, und spricht nicht für die Berufsgenossenschaft.',
+)

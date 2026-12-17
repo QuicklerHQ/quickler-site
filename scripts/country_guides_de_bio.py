@@ -3,7 +3,7 @@
 # Sources as on gesetze-im-internet.de on 5 Dec 2026: BioStoffV (Zuletzt geändert durch Art. 2 V v. 11.5.2026 I Nr. 136),
 # ArbMedVV (Zuletzt geändert durch Art. 1 V v. 11.5.2026 I Nr. 136), ArbSchG (Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369),
 # OWiG § 17 Abs. 2, JArbSchG (Zuletzt geändert durch Art. 53 G v. 23.10.2024 I Nr. 323). baua.de (TRBA) HTTP 403, nicht gelesen.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve, solve
 
 B = 'biostoffv_2013/'
 def bs(n): return gii(B + f'__{n}.html', f'BioStoffV § {n}')
@@ -173,3 +173,16 @@ GUIDE = base('biostoffe-biostoffverordnung-betriebsanweisung',
   ('Muss ich Unfälle der Behörde melden?', 'Unverzüglich bei Unfällen und Betriebsstörungen mit Risikogruppe 3 oder 4 und bei Krankheits- und Todesfällen, die auf Tätigkeiten mit Biostoffen zurückzuführen sind (§ 17 Absatz 1).'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Beurteilung, Betriebsanweisung und Unterweisung: drei Daten pro Bereich',
+ ptext='Die Biostoffverordnung verlangt die Beurteilung „vor Aufnahme der Tätigkeit“, die Überprüfung „mindestens jedes zweite Jahr“ und die Unterweisung „danach mindestens jährlich“, mit schriftlich festgehaltenem Inhalt und Zeitpunkt (BioStoffV § 4, § 14). In Pflege, Kita oder Reinigung hat jeder Bereich eigene Biostoffe, eine eigene Betriebsanweisung und eigene Daten, die jemand im Blick behalten muss.',
+ stitle='Datum der Überprüfung, Betriebsanweisung und Unterweisung je Bereich festhalten',
+ s1='Bauen Sie den Check aus Ihrer Gefährdungsbeurteilung Biostoffe. Die Fragen je Bereich: Biostoffe und Risikogruppe, Datum der Beurteilung und der letzten Überprüfung, Betriebsanweisung vorhanden, Datum und Inhalt der Unterweisung, Ergebnis der Funktionsprüfung der Schutzmaßnahmen.',
+ s2='Senden Sie den Check an die Bereichsleitung und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel jährlich zur Unterweisung.',
+ s3='Die Person fotografiert die Betriebsanweisung am Aushangort und sagt per Sprachnachricht, wer unterwiesen wurde und worüber.',
+ s4='Je Bereich stehen Daten und Inhalt der Unterweisung, die Betriebsanweisung als Foto und das Datum der Überprüfung nebeneinander, dazu wer es wann geschickt hat. Ein Nein bei der Betriebsanweisung kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnet, oder laden Sie das Protokoll als PDF oder Word in Ihrem Layout herunter.',
+ closing='Es stuft keine Biostoffe ein, entscheidet nicht, welche Schutzstufe gilt, und ersetzt nicht die Unterschrift der Unterwiesenen, die § 14 nennt.',
+)

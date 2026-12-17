@@ -4,7 +4,7 @@
 # DGUV Vorschrift 69, DGUV Grundsatz 308-001 (Dezember 2022), DGUV Information 208-004 (Ausgabe September 2012/Dezember 2018),
 # DGUV Grundsatz 314-003 (Januar 2023, only for the Fahrzeuge comparison), BetrSichV, ArbSchG, SGB VII, OWiG as on
 # gesetze-im-internet.de on 5 Dec 2026. TRBS text not read (baua.de 403).
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve, solve
 
 DG = 'https://publikationen.dguv.de/Regelwerk/'
 V68 = a(DG + 'DGUV-Vorschriften/1123/Flurfoerderzeuge', 'DGUV Vorschrift 68')
@@ -241,3 +241,16 @@ GUIDE = base('gabelstapler-pruefung-flurfoerderzeuge',
   ('Kann ich den Rundgang mit WhatsApp oder Telegram machen?', 'Mit Quickler beantworten Sie die Fragen der Checkliste per WhatsApp oder Telegram, als Sprachnachricht, Text oder Foto, und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Die Jahresprüfung durch den Sachkundigen ersetzt das nicht.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Drei Pflichten je Stapler: Tageskontrolle, Jahresprüfung, Fahrauftrag',
+ ptext='Flurförderzeuge müssen „in Abständen von längstens einem Jahr durch einen Sachkundigen geprüft werden“ (V68 § 37 Absatz 1), der Fahrer prüft sie „täglich vor Einsatzbeginn auf erkennbare Mängel“ (§ 9), und wer einen Stapler mit Fahrersitz oder Fahrerstand steuert, braucht einen schriftlichen Auftrag (§ 7). Bei mehreren Staplern, Hubwagen und Anbaugeräten laufen drei Termine je Gerät und ein Auftrag je Fahrer, und der Prüfnachweis soll möglichst nah am Einsatzort bereitliegen.',
+ stitle='Tageskontrolle und Datum der Jahresprüfung je Stapler festhalten',
+ s1='Bauen Sie den Check aus Ihrer Geräteliste und der Prüfliste für den Stapler. Die Fragen: Gerät oder Inventarnummer, Mängel vor Einsatzbeginn, Datum der letzten Prüfung durch den Sachkundigen, schriftlicher Auftrag der fahrenden Person vorhanden.',
+ s2='Senden Sie den Check an jede fahrende Person und lassen Sie ihn sich an den Arbeitstagen wiederholen, die Sie wählen, zum Beispiel zu Schichtbeginn.',
+ s3='Die Person schickt ein Foto von Gabel, Reifen oder Mangel und sagt per Sprachnachricht, was ihr aufgefallen ist.',
+ s4='Je Gerät und Tag steht die Antwort mit Foto, Fahrer und Zeit da. Ein Mangel kommt nach Ihrer Regel mit einem Satz aus der Sprachnachricht auf die Liste zu erledigen. Den Prüfnachweis des Sachkundigen halten Sie als Foto beim Gerät.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie die Kontrollen je Gerät als Tabelle herunter.',
+ closing='Es prüft keinen Stapler, erteilt keinen Fahrauftrag und spricht nicht für die Berufsgenossenschaft.',
+)

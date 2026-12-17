@@ -4,7 +4,7 @@
 # MiLoG (Zuletzt geändert durch Art. 8 Abs. 3 G v. 12.5.2026 I Nr. 137), MiLoDokV (Zuletzt geändert durch Art. 2 V v. 15.12.2023 I Nr. 372),
 # MiLoAufzV (Ausfertigung 26.11.2014), ArbSchG (Zuletzt geändert durch Art. 7 G v. 22.12.2025 I Nr. 369), SGB IV § 8, SchwarzArbG § 2a, OWiG § 17;
 # BAG Beschluss vom 13.9.2022, 1 ABR 22/21 (Volltext und Pressemitteilung 35/22); EuGH C-55/18 (EUR-Lex).
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve, solve
 
 AZ = 'arbzg/'
 Z2 = gii(AZ + '__2.html', 'ArbZG § 2')
@@ -262,3 +262,16 @@ GUIDE = base('arbeitszeit-aufzeichnen-arbzg-milog',
   ('Ändert sich das Gesetz bald?', 'Das konnten wir nicht bestätigen. Der Text auf gesetze-im-internet.de trägt am 5. Dezember 2026 den Stand vom 23. Oktober 2024. Prüfen Sie den aktuellen Text von § 16 ArbZG selbst.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Drei Ebenen, und die Zeiten stehen auf dem Zettel in der Werkstatt',
+ ptext='Welche Aufzeichnung gilt, hängt von der Ebene ab: nach ArbZG § 16 Absatz 2 die Zeit über acht Stunden, nach dem Beschluss des Bundesarbeitsgerichts vom 13. September 2022 Beginn und Ende der täglichen Arbeitszeit, bei Minijobs und den Branchen nach § 2a SchwarzArbG nach § 17 MiLoG spätestens bis zum Ablauf des siebten Folgetages. Wer die Stunden erst am Monatsende aus Zetteln zusammensucht, kommt bei der letzten Ebene mit der Frist in Konflikt.',
+ stitle='Beginn, Ende und Pause jeden Tag festhalten, statt am Monatsende zu sammeln',
+ s1='Bauen Sie den Check aus Ihrem Arbeitszeitblatt oder einer Tabelle. Die Fragen: Name, Datum, Beginn, Ende, Pause. Das Gesetz schreibt keine Form vor.',
+ s2='Senden Sie den Check an jede Person, die erfasst werden muss, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, etwa jeden Arbeitstag.',
+ s3='Die Person sagt oder schreibt, wann sie angefangen und aufgehört hat und wie lang die Pause war. Eine Sprachnachricht wird in Text umgeschrieben.',
+ s4='Jede Antwort steht mit Name, Datum und der Zeit, zu der sie geschickt wurde, im Protokoll, ein Protokoll je Person und Tag. Auf der Protokollseite können Sie ein Wort ändern, der Änderungsverlauf zeigt wer, was und wann.',
+ s5='Laden Sie die Zeiten als Tabelle oder CSV herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
+ closing='Es entscheidet nicht, welche Ebene für wen gilt, rechnet die Grenzen des Arbeitszeitgesetzes nicht nach und spricht nicht für die Behörde oder den Zoll.',
+)

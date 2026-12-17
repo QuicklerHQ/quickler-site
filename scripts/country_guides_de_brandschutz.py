@@ -3,7 +3,7 @@
 # Sources: ArbStättV, ArbSchG, SGB VII, OWiG on gesetze-im-internet.de (5 Dec 2026); DGUV Vorschrift 1 (Muster, November 2013);
 # DGUV Information 205-001 (Dezember 2020, Tabelle 13 checked as an image), 205-023 (Fassung November 2019),
 # FBFHB-030 (Dezember 2020), 205-040 (März 2026). ASR text (baua.de) was not read; ASR content appears only as 205-001 prints it.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve, solve
 
 AS2 = gii('arbst_ttv_2004/__2.html', '§ 2 ArbStättV')
 AS3 = gii('arbst_ttv_2004/__3.html', '§ 3 ArbStättV')
@@ -274,3 +274,16 @@ GUIDE = base('brandschutz-checkliste',
   ('Kann ich den Brandschutz-Rundgang per WhatsApp oder Telegram machen?', 'Ja. Mit Quickler beantworten Sie die Fragen der Checkliste per Sprachnachricht, Text und Foto und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Wartung, Ausbildung und Entscheidungen bleiben bei Ihnen und Ihren Fachleuten.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Löscher, Fluchtwege und Helfer: Nachweise an vielen Stellen',
+ ptext='Sicherheitseinrichtungen sind instand zu halten und „in regelmäßigen Abständen auf ihre Funktionsfähigkeit prüfen zu lassen“, Fluchtwege müssen „ständig freigehalten werden“ (ArbStättV § 4). Feuerlöscher lassen Sie alle zwei Jahre von einem Fachkundigen instand halten und heben die Nachweise auf, dazu kommen Brandschutzhelfer und die jährliche Unterweisung. Bei mehreren Gebäuden verteilen sich Vermerke, Rechnungen und Namen leicht.',
+ stitle='Rundgang durch Löscher, Fluchtwege und Helfer mit dem Telefon festhalten',
+ s1='Bauen Sie den Check aus Ihrer Brandschutz-Checkliste. Die Fragen je Bereich: Feuerlöscher am Platz und mit Vermerk der letzten Instandhaltung, Fluchtwege und Notausgänge frei, Brandschutzhelfer benannt, Datum der letzten Unterweisung und Räumungsübung.',
+ s2='Senden Sie den Check an die Person, die die Gebäude begeht, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel monatlich.',
+ s3='Die Person fotografiert jeden Löscher mit seinem Vermerk und die Fluchtwege und sagt per Sprachnachricht, was blockiert ist.',
+ s4='Je Löscher und Weg steht die Antwort mit ihrem Foto da, dazu wer sie wann geschickt hat. Ein zugestellter Fluchtweg kann nach Ihrer Regel mit einem Satz aus der Sprachnachricht auf die Liste zu erledigen kommen.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie das Protokoll als PDF oder Word in Ihrem eigenen Format herunter.',
+ closing='Es wartet keine Feuerlöscher, ermittelt nicht, wie viele Sie brauchen, und spricht nicht für die Berufsgenossenschaft.',
+)

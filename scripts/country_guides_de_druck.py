@@ -3,7 +3,7 @@
 # Sources as on gesetze-im-internet.de on 5 Dec 2026: BetrSichV (Zuletzt geändert durch Art. 27 G v. 18.12.2025 I Nr. 347),
 # ÜAnlG (27.7.2021, in Kraft 16.7.2021, kein Änderungsvermerk), ArbSchG §§ 25, 26, OWiG § 17; EUR-Lex Originaltexte RL 2014/68/EU und 2014/29/EU.
 # baua.de (TRBS) HTTP 403, nicht gelesen. Keine DGUV-Schrift.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 B = 'betrsichv_2015/'
 BV = gii(B + 'BJNR004910015.html', 'BetrSichV im Volltext')
@@ -197,3 +197,16 @@ GUIDE = base('druckbehaelter-druckluft-pruefung-betrsichv',
   ('Gilt die Verordnung auch für Mieter?', 'Dem Arbeitgeber steht gleich, wer, ohne Arbeitgeber zu sein, zu gewerblichen oder wirtschaftlichen Zwecken eine überwachungsbedürftige Anlage verwendet (§ 2 Absatz 3 Nummer 1). Das Verhältnis zum Vermieter ergibt sich aus dem Vertrag (nicht geprüft).'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Typenschild, Tabelle, Frist und Bescheinigung müssen je Behälter zusammenpassen',
+ ptext='Ob ein Druckluftbehälter prüfpflichtig ist und wer prüft, hängt von Bauart, Druck, Volumen und Fluid ab. Der Arbeitgeber muss die Prüffrist „spätestens innerhalb von sechs Monaten nach der Inbetriebnahme“ ermitteln, sie darf zehn Jahre nicht überschreiten, und Prüfaufzeichnung oder Prüfbescheinigung bleiben „während der gesamten Verwendungsdauer am Betriebsort“ (BetrSichV § 17 Absatz 1). Bei mehreren Kompressoren verteilen sich Typenschilder, Fristen und Bescheinigungen leicht.',
+ stitle='Typenschild, Frist und Prüfbescheinigung je Druckbehälter festhalten',
+ s1='Bauen Sie den Check aus den Typenschildern und der letzten Prüfbescheinigung. Die Fragen je Behälter: höchstzulässiger Druck PS und Volumen V wie auf dem Typenschild, Baujahr, Fluid, wer prüft (ZÜS oder befähigte Person), Monat und Jahr der nächsten Prüfung, Prüfbescheinigung vorhanden.',
+ s2='Senden Sie den Check jetzt an die Person, die den Kompressorraum betreut, oder lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen.',
+ s3='Die Person fotografiert das Typenschild und die Prüfbescheinigung und sagt per Sprachnachricht, ob der Behälter Mängel zeigt.',
+ s4='Das Typenschild steht mit seinem Foto bei den Angaben des Behälters. Die Frist aus der Gefährdungsbeurteilung und die Monat-und-Jahr-Angabe stehen als eigene Antworten daneben. Ein Mangel kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie das Protokoll als PDF herunter, damit die Bescheinigung am Betriebsort nachzulesen ist.',
+ closing='Es entscheidet nicht, ob ein Behälter prüfpflichtig ist, ordnet keine Tabelle zu, prüft nichts selbst und spricht nicht für die zugelassene Überwachungsstelle.',
+)

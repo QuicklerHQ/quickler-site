@@ -2,7 +2,7 @@
 # areas/website/country-notes/de-ortsveraenderliche-geraete-pruefen.md, change log de-l1-review-geraete.md.
 # Sources: DGUV Vorschrift 3 (Fassung 1. Januar 1997) and its Durchführungsanweisung (Tabelle 1B), DGUV Information 203-070
 # (April 2026) and 203-071 (Januar 2020), BetrSichV, ArbSchG, SGB VII as on gesetze-im-internet.de on 5 Dec 2026.
-from country_guides_de_common import base, PRICE, gl, il, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, il, gii, ol, ul, p, a, solve, solve
 
 V3 = a('https://publikationen.dguv.de/regelwerk/dguv-vorschriften/1052/elektrische-anlagen-und-betriebsmittel', 'DGUV Vorschrift 3')
 DA = a('https://publikationen.dguv.de/regelwerk/dguv-vorschriften/5278/elektrische-anlagen-und-betriebsmittel-durchfuehrungsanweisung', 'Durchführungsanweisung zur DGUV Vorschrift 3')
@@ -253,3 +253,16 @@ GUIDE = base('ortsveraenderliche-elektrische-geraete-pruefen',
   ('Kann ich den Rundgang mit WhatsApp oder Telegram machen?', 'Mit Quickler beantworten Sie die Fragen der Checkliste per WhatsApp oder Telegram, als Sprachnachricht, Text oder Foto, und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Die Messung durch die Elektrofachkraft ersetzt das nicht.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Jedes Gerät mit Stecker, mit Inventarnummer und eigenem Prüfdatum',
+ ptext='Alles mit Stecker muss geprüft werden, von der Bohrmaschine bis zum Wasserkocher in der Teeküche. Als Richtwert nennt Tabelle 1B sechs Monate, auf Baustellen drei, und verlängern dürfen Sie nur bei einer Fehlerquote unter 2 Prozent. Dazu werden Arbeitsmittel vor jeder Verwendung „auf offensichtliche Mängel, die die sichere Verwendung beeinträchtigen können, kontrolliert“ (BetrSichV § 4 Absatz 5). Mit vielen Geräten und Standorten steht die Geräteliste schnell nicht mehr auf dem Stand der Prüfungen.',
+ stitle='Geräteliste, Sichtkontrolle und Prüfaufkleber zusammenhalten',
+ s1='Bauen Sie den Check aus Ihrer Geräteliste. Die Fragen je Gerät: Inventarnummer, Standort, Sichtkontrolle ohne Mangel, Datum auf dem Prüfaufkleber, Ergebnis der letzten Prüfung.',
+ s2='Senden Sie den Check an die Person je Standort und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel monatlich. Der Prüfabstand je Gerätegruppe steht in Ihrer Gefährdungsbeurteilung.',
+ s3='Die Person fotografiert den Prüfaufkleber und das Gerät und sagt per Sprachnachricht, welche Geräte beschädigt aussehen.',
+ s4='Je Gerät stehen Inventarnummer, Aufkleberdatum und Foto beisammen, dazu wer es wann geschickt hat. Ein beschädigtes Gerät kommt nach Ihrer Regel auf die Liste zu erledigen, bis es geprüft ist.',
+ s5='Laden Sie die Geräteliste als Tabelle oder CSV herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
+ closing='Es misst nichts, bewertet keine Messwerte, rechnet keine Fehlerquote und spricht nicht für die Berufsgenossenschaft.',
+)

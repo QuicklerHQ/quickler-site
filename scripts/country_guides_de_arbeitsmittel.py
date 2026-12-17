@@ -3,7 +3,7 @@
 # Sources: BetrSichV §§ 1 to 23, Anhang 2 and 3, ArbSchG, ÜAnlG §§ 32, 33, SGB VII § 209, OWiG § 17 as on
 # gesetze-im-internet.de on 5 Dec 2026; DGUV Vorschriften 38, 52, 68, 70 (Mustertexte) and DGUV Information 205-001,
 # 205-040, 208-016 from publikationen.dguv.de.
-from country_guides_de_common import base, PRICE, gl, il, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, il, gii, ol, ul, p, a, solve, solve
 
 B2 = gii('betrsichv_2015/__2.html', 'BetrSichV § 2')
 B3 = gii('betrsichv_2015/__3.html', 'BetrSichV § 3')
@@ -266,3 +266,16 @@ GUIDE = base('pruefung-von-arbeitsmitteln-betrsichv',
   ('Kann ich den Rundgang mit WhatsApp oder Telegram machen?', 'Mit Quickler beantworten Sie die Fragen der Checkliste per WhatsApp oder Telegram, als Sprachnachricht, Text oder Foto, und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Die Prüfung durch die befähigte Person ersetzt das nicht.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Fristen, die Sie selbst festlegen, und Prüfungen, die niemand zusammenführt',
+ ptext='Für die meisten Arbeitsmittel nennt die Verordnung keine feste Frist. Der Arbeitgeber hat „Art und Umfang erforderlicher Prüfungen“ sowie die Fristen „zu ermitteln und festzulegen“ (BetrSichV § 3 Absatz 6), und ein Arbeitsmittel darf „nur verwendet werden, wenn diese Prüfungen durchgeführt und dokumentiert wurden“ (§ 4 Absatz 4). Bei Leiter, Rollgerüst, Kompressor und Hebebühne mit je eigener Frist liegen Ergebnisse leicht verteilt auf Zetteln, in Mails und bei der Prüfperson.',
+ stitle='Prüfergebnisse je Arbeitsmittel in einem Protokoll festhalten',
+ s1='Bauen Sie den Check aus Ihrer Liste der Arbeitsmittel oder dem letzten Prüfbericht. Die Fragen folgen dem, was Sie in der Gefährdungsbeurteilung festgelegt haben: Arbeitsmittel, Art und Umfang der Prüfung, Prüfdatum, Ergebnis und Name der Prüfperson.',
+ s2='Senden Sie den Check jetzt an die Prüfperson oder lassen Sie ihn sich in dem Abstand wiederholen, den Sie für das Arbeitsmittel festgelegt haben.',
+ s3='Die Person schickt Fotos des Arbeitsmittels und eine Sprachnachricht zum Befund, in beliebiger Reihenfolge.',
+ s4='Je Arbeitsmittel stehen Art und Umfang der Prüfung, Ergebnis, Datum und Prüfperson mit dem Foto zusammen, dazu wer es wann geschickt hat. Ein Mangel kommt nach Ihrer Regel auf die Liste zu erledigen. Jede Änderung auf der Protokollseite zeigt, wer sie wann gemacht hat.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie das Protokoll als PDF, Word oder Tabelle herunter.',
+ closing='Es legt keine Fristen für Sie fest, prüft kein Arbeitsmittel selbst und spricht nicht für die Berufsgenossenschaft.',
+)

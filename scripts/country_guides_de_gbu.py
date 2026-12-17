@@ -1,6 +1,6 @@
 # German guide: Gefährdungsbeurteilung nach Arbeitsschutzgesetz (5 Dec 2026). Source: country-notes/de-gefaehrdungsbeurteilung.md,
 # reviewed in de-l1-review-gbu.md (ArbSchG Stand Art. 7 G v. 22.12.2025; DGUV V1 Nov 2013; DGUV V2 Muster Nov 2024; DGUV I 206-026 Juli 2026).
-from country_guides_de_common import base, gii, gl, il, ol, ul, p, a, PRICE
+from country_guides_de_common import base, gii, gl, il, ol, ul, p, a, PRICE, solve, solve
 
 AS = lambda n, label=None: gii(f'arbschg/__{n}.html', label or f'§ {n} ArbSchG')
 BS = lambda n, label: gii(f'betrsichv_2015/__{n}.html', label)
@@ -242,3 +242,16 @@ GUIDE = base('gefaehrdungsbeurteilung',
   ('Kann ich den Rundgang per WhatsApp oder Telegram machen?', 'Mit Quickler beantworten Sie die Fragen der Checkliste per WhatsApp oder Telegram, mit Sprachnachricht, Text und Foto, und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Die Beurteilung selbst bleibt bei Ihnen und Ihren Fachleuten.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Ergebnis, Maßnahme und Überprüfung in einer Unterlage zeigen',
+ ptext='§ 6 ArbSchG verlangt Unterlagen, „aus denen das Ergebnis der Gefährdungsbeurteilung, die von ihm festgelegten Maßnahmen des Arbeitsschutzes und das Ergebnis ihrer Überprüfung ersichtlich sind“. Beurteilt wird je Tätigkeit, überprüft bei jeder Änderung und zu einem festen Termin. Stehen Rundgang, Maßnahmenliste und Überprüfung in getrennten Dateien, ist schwer zu zeigen, dass sie zusammengehören.',
+ stitle='Rundgang, Maßnahmen und Überprüfung je Tätigkeit zusammenhalten',
+ s1='Bauen Sie den Check aus Ihrer bisherigen Gefährdungsbeurteilung. Die Fragen folgen § 5 Absatz 3 ArbSchG: Arbeitsstätte, Einwirkungen, Arbeitsmittel, Abläufe und Arbeitszeit, Qualifikation und Unterweisung, psychische Belastung, dazu Maßnahme und Termin der Überprüfung.',
+ s2='Senden Sie den Check an die Person, die die Tätigkeit kennt, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel einmal im Jahr.',
+ s3='Die Person fotografiert den Arbeitsplatz und beschreibt per Sprachnachricht, was bei der Tätigkeit gefährlich werden kann und was schon getroffen ist.',
+ s4='Je Tätigkeit stehen Ergebnis, Maßnahme und Datum der Überprüfung nebeneinander, jede Antwort mit Foto, Absender und Zeit. Auf der Protokollseite kann jedes Wort geändert werden, der Verlauf zeigt wer, was und wann.',
+ s5='Laden Sie das Protokoll als PDF oder Word in Ihrem eigenen Format herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
+ closing='Es beurteilt keine Gefährdung, legt keine Maßnahmen fest und spricht nicht für die Aufsicht oder die Berufsgenossenschaft.',
+)

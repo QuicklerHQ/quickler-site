@@ -3,7 +3,7 @@
 # Sources as on gesetze-im-internet.de on 5 Dec 2026: JArbSchG (Zuletzt geändert durch Art. 53 G v. 23.10.2024 I Nr. 323), ArbSchG (Zuletzt geändert
 # durch Art. 7 G v. 22.12.2025 I Nr. 369) §§ 5, 6, 12, 22, 25, OWiG § 17, BGB §§ 186 bis 188, DGUV Vorschrift 1 (Muster, November 2013) § 4 und § 32.
 # baua.de not used.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 def J(n, label=None):
     return gii(f'jarbschg/__{n}.html', label or f'JArbSchG § {n}')
@@ -203,3 +203,16 @@ GUIDE = base('jugendarbeitsschutz-jarbschg-nachweise',
   ('Darf ein Schüler ein Praktikum bei mir machen?', 'Das Verbot der Kinderarbeit gilt nicht für das Betriebspraktikum während der Vollzeitschulpflicht (§ 5 Absatz 2 Nummer 2); es gelten dann § 7 Satz 1 Nummer 2 und die §§ 9 bis 46 entsprechend (§ 5 Absatz 2 Satz 2). Die Personensorgeberechtigten sind über Gefahren und Schutzmaßnahmen zu unterrichten (§ 5 Absatz 4b). Weitere Einzelheiten, zum Beispiel eine Schulvereinbarung, wurden nicht gelesen.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Bescheinigungen vor dem ersten Tag, nach einem Jahr und halbjährlich die Unterweisung',
+ ptext='Vor dem ersten Arbeitstag braucht der Betrieb die ärztliche Bescheinigung über die Erstuntersuchung (§ 32), ein Jahr später die über die erste Nachuntersuchung (§ 33), und die Unterweisung ist „in angemessenen Zeitabständen, mindestens aber halbjährlich, zu wiederholen“ (§ 29). Fehlt die Nachuntersuchung, darf nach Ablauf von 14 Monaten nicht weiterbeschäftigt werden. Jede jugendliche Person hat damit eigene Termine, die nicht im Gleichschritt laufen.',
+ stitle='Bescheinigungen und Unterweisungen je jugendlicher Person festhalten',
+ s1='Bauen Sie den Check aus Ihrer Liste der Jugendlichen und Auszubildenden. Die Fragen je Person: Beschäftigungsbeginn, Datum der Erstuntersuchung, Datum der Nachuntersuchung, Datum der letzten Unterweisung, Beurteilung der Arbeitsbedingungen vorhanden.',
+ s2='Senden Sie den Check an die Ausbildungsleitung und lassen Sie ihn sich alle sechs Monate wiederholen, passend zur Unterweisung. Die Termine der Nachuntersuchung legen Sie selbst fest.',
+ s3='Die Person fotografiert die ärztliche Bescheinigung und sagt per Sprachnachricht, worüber zuletzt unterwiesen wurde.',
+ s4='Je Person stehen die Bescheinigungen als Foto mit Datum nebeneinander, dazu wer es wann geschickt hat. Eine fehlende Bescheinigung kann nach Ihrer Regel auf die Liste zu erledigen kommen. Das Verzeichnis nach § 49 führen Sie dort weiter, wo Sie es bisher führen.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie das Protokoll als PDF herunter.',
+ closing='Es prüft keinen Dienstplan, entscheidet nicht, ob eine Beschäftigung zulässig ist, und spricht nicht für die Aufsichtsbehörde.',
+)

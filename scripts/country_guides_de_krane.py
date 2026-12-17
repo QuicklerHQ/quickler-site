@@ -3,7 +3,7 @@
 # Sources as read on 5 Dec 2026: BetrSichV (Zuletzt geändert durch Art. 27 G v. 18.12.2025 I Nr. 347), SGB VII §§ 15, 209,
 # ArbSchG §§ 25, 26, OWiG § 17, JArbSchG § 22 (gesetze-im-internet.de); DGUV Vorschrift 52 "Krane" (Fassung 2000.10) and
 # DGUV Regel 109-017 (Ausgabe Dezember 2020, Empfehlung) as PDF from publikationen.dguv.de.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 B = 'betrsichv_2015/'
 B2 = gii(B + '__2.html', 'BetrSichV § 2')
@@ -218,3 +218,16 @@ GUIDE = base('krane-anschlagmittel-pruefung',
   ('Was kostet es, wenn ich nicht prüfen lasse?', 'Beim Kran bis zu 5.000 Euro nach BetrSichV § 22 Absatz 1 Nummer 28 in Verbindung mit ArbSchG § 25 (fahrlässig höchstens die Hälfte, § 17 Absatz 2 OWiG). Bei Anschlagmitteln nennt Nummer 28 die wiederkehrende Prüfung nicht; bußgeldbewehrt ist aber, sie ohne durchgeführte und dokumentierte Prüfung zu verwenden (Nummer 8) oder mit Mängeln verwenden zu lassen (Nummer 9). Für Verstöße gegen DGUV Vorschrift 52 § 26 Absatz 1 bis 3 und § 27 bis zu 10.000 Euro nach SGB VII § 209 (prüfen Sie, welche Fassung der Vorschrift für Sie gilt).'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Kranprüfung mit fester Frist, Anschlagmittel mit einer Frist, die Sie selbst festlegen',
+ ptext='Krane werden wiederkehrend „mindestens jährlich durch eine zur Prüfung befähigte Person“ geprüft, und Aufzeichnungen sind „über die gesamte Verwendungsdauer des Arbeitsmittels aufzubewahren“ (Anhang 3 Abschnitt 1). Für Anschlagmittel nennt die Verordnung keine feste Jahresfrist; der Arbeitgeber legt sie fest, und die DGUV Regel 109-017 empfiehlt längstens ein Jahr, ohne Gesetz zu sein. Kranart, Prüfperson und Frist sind je Gerät verschieden.',
+ stitle='Sichtkontrolle und Prüfdaten je Kran und Anschlagmittel festhalten',
+ s1='Bauen Sie den Check aus Ihrer Liste der Krane und Anschlagmittel. Die Fragen: Kranart aus Tabelle 1 oder 2, Datum der letzten wiederkehrenden Prüfung, wer geprüft hat, Anschlagmittel mit Kennung, offensichtliche Mängel vor der Verwendung.',
+ s2='Senden Sie den Check an die Person, die den Kran bedient oder die Anschlagmittel ausgibt, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel vor Schichtbeginn.',
+ s3='Die Person fotografiert Haken, Kette oder Hebeband und sagt per Sprachnachricht, was beschädigt aussieht.',
+ s4='Je Kran und je Anschlagmittel stehen Prüfdatum und Prüfperson mit dem Foto da, dazu wer es wann geschickt hat. Ein Mangel kommt nach Ihrer Regel auf die Liste zu erledigen. Die Aufzeichnungen zum Kran halten Sie im Protokoll beisammen.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie die Kontrollen als Tabelle herunter.',
+ closing='Es prüft keinen Kran und kein Anschlagmittel, ordnet keine Kranart zu und spricht nicht für die Behörde.',
+)

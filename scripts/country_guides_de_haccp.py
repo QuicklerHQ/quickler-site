@@ -3,7 +3,7 @@
 # Sources: VO (EG) Nr. 852/2004 (EUR-Lex, consolidated 24.03.2021, the newest listed), VO (EG) Nr. 178/2002 Art. 3 and 14,
 # LMHV, Tier-LMHV, LMRStV, LFGB §§ 58 to 60, OWiG § 17, IfSG § 43, TrinkwV as on gesetze-im-internet.de on 5 Dec 2026.
 # No temperature number is stated as law except the Tier-LMHV numbers, always with their scope.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve, solve
 
 EU852 = a('https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02004R0852-20210324', 'VO (EG) Nr. 852/2004')
 EU178 = a('https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32002R0178', 'VO (EG) Nr. 178/2002')
@@ -237,3 +237,16 @@ GUIDE = base('haccp-temperaturkontrolle-lebensmittelhygiene',
   ('Kann ich den Rundgang mit WhatsApp oder Telegram machen?', 'Mit Quickler beantworten Sie die Fragen der Checkliste per WhatsApp oder Telegram, als Sprachnachricht, Text oder Foto, und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Ihr HACCP-Verfahren ersetzt das nicht.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Keine feste Gradzahl im Gesetz, aber jede Messung gehört ins Protokoll',
+ ptext='Die Verordnung (EG) Nr. 852/2004 verlangt ein ständiges Verfahren nach den HACCP-Grundsätzen, und die Dokumente dazu müssen „jederzeit auf dem neuesten Stand“ sein. Eine feste Gradzahl für den Kühlschrank nennt sie nicht: Die Grenzwerte legen Sie selbst fest und belegen sie. In das Temperaturprotokoll gehören für jedes Kühlgerät Messwert, Grenzwert, Korrekturmaßnahme und Name der messenden Person.',
+ stitle='Messwert, Grenzwert und Korrekturmaßnahme je Kühlgerät festhalten',
+ s1='Bauen Sie den Check aus Ihrem Temperaturprotokoll. Die Fragen je Kühlgerät: Messwert, Grenzwert laut Ihrem Verfahren, Grenzwert eingehalten (Ja oder Nein), Korrekturmaßnahme bei Abweichung.',
+ s2='Senden Sie den Check an die Person der Schicht und lassen Sie ihn sich an den Tagen und zu der Uhrzeit wiederholen, die Sie wählen, zum Beispiel morgens und abends.',
+ s3='Die Person sagt den Messwert an oder schickt ein Foto des Displays und nennt die Korrekturmaßnahme, wenn eine nötig war.',
+ s4='Je Gerät stehen Messwert, Antwort zum Grenzwert und Korrekturmaßnahme mit Datum und Namen der Person da. Ein Nein beim Grenzwert kommt nach Ihrer Regel mit der genannten Korrekturmaßnahme auf die Liste zu erledigen.',
+ s5='Laden Sie die Messungen als Tabelle oder CSV herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann, mit der Kontrolle.',
+ closing='Es misst keine Temperatur, legt keinen Grenzwert fest und spricht nicht für die Behörde.',
+)

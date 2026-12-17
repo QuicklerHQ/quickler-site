@@ -3,7 +3,7 @@
 # Sources: TrinkwV 2023, IfSG, OWiG as on gesetze-im-internet.de on 5 Dec 2026. UBA recommendations, DIN norms,
 # DVGW W 551 and VDI 6023 were not read: they are named only as the TrinkwV names them. "Großanlage" is not a TrinkwV 2023
 # term and is attributed to no source.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 def T(n, label=None): return gii(f'trinkwv_2023/__{n}.html', label or f'TrinkwV § {n}')
 T1, T2, T8, T11, T12, T13, T17 = T(1), T(2), T(8), T(11), T(12), T(13), T(17)
@@ -235,3 +235,16 @@ GUIDE = base('legionellenpruefung-trinkwasserverordnung',
   ('Kann ich den Rundgang mit WhatsApp oder Telegram machen?', 'Mit Quickler beantworten Sie die Fragen der Checkliste per WhatsApp oder Telegram, als Sprachnachricht, Text oder Foto, und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Die Untersuchung durch die zugelassene Stelle ersetzt das nicht.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Drei Bedingungen, eine Frist je Anlage und ein Bericht, der zehn Jahre bleibt',
+ ptext='Wasserversorgungsanlagen sind „mindestens nach den allgemein anerkannten Regeln der Technik zu betreiben“ (TrinkwV § 13 Absatz 1), und ob Sie auf Legionellen untersuchen lassen müssen, hängt an den drei Bedingungen des § 31 Absatz 1. Danach wird alle drei Jahre oder jährlich untersucht, je nachdem ob das Wasser gewerblich oder öffentlich abgegeben wird. Jeder Untersuchungsbericht ist zehn Jahre aufzubewahren. Bei mehreren Gebäuden müssen Berichte, Probennahmestellen und Termine je Anlage zusammenpassen.',
+ stitle='Untersuchungsbericht und Probennahmestellen je Gebäude festhalten',
+ s1='Bauen Sie den Check aus Ihrem letzten Untersuchungsbericht. Die Fragen je Gebäude: die drei Bedingungen aus § 31 Absatz 1 (Ja oder Nein), Abgabe gewerblich oder öffentlich, Datum der letzten Untersuchung, Untersuchungsstelle, Ergebnis, Probennahmestellen.',
+ s2='Senden Sie den Check an die Person, die die Haustechnik betreut, und lassen Sie ihn sich in dem Abstand wiederholen, den Sie wählen, zum Beispiel einmal im Jahr.',
+ s3='Die Person fotografiert den Untersuchungsbericht und die Probennahmestellen und sagt per Sprachnachricht, ob ein Ergebnis auffällig war.',
+ s4='Je Gebäude stehen Bericht, Datum und Ergebnis mit Foto da, dazu wer es wann geschickt hat. Wird der technische Maßnahmenwert erreicht, kann ein zweiter Check die Schritte festhalten, die Sie danach einleiten.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie die Berichte aller Gebäude als Tabelle herunter.',
+ closing='Es nimmt keine Proben, wertet kein Ergebnis aus, entscheidet nicht, ob die Untersuchungspflicht gilt, und spricht nicht für das Gesundheitsamt.',
+)

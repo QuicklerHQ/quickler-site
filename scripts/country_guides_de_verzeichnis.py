@@ -1,7 +1,7 @@
 # German guide: Gefahrstoffverzeichnis nach § 6 Absatz 12 GefStoffV (5 Dec 2026).
 # Reviewed notes: areas/website/country-notes/de-gefahrstoffverzeichnis.md, review log de-l1-review-verzeichnis.md.
 # All paragraph references checked on gesetze-im-internet.de on 5 Dec 2026 (GefStoffV last changed 19.11.2026).
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 G6 = gii('gefstoffv_2010/__6.html', '§ 6 GefStoffV')
 G6_12 = gii('gefstoffv_2010/__6.html', '§ 6 Absatz 12 GefStoffV')
@@ -208,3 +208,16 @@ GUIDE = base('gefahrstoffverzeichnis',
   ('Kann ich den Rundgang für das Verzeichnis per WhatsApp oder Telegram machen?', 'Ja. Mit Quickler beantworten Sie die Fragen der Checkliste per Sprachnachricht, Text und Foto und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Einstufung und Beurteilung bleiben bei Ihnen und Ihrer Fachkraft.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Ein Verzeichnis mit fünf Angaben je Produkt, das mit dem Betrieb Schritt halten muss',
+ ptext='„Der Arbeitgeber hat ein Verzeichnis der im Betrieb verwendeten Gefahrstoffe zu führen“ (§ 6 Absatz 12 GefStoffV), und es muss „mindestens folgende Angaben enthalten“: Bezeichnung, Einstufung, Mengenbereich, Arbeitsbereiche und einen Verweis auf das Sicherheitsdatenblatt. Betroffene Beschäftigte müssen die Angaben einsehen können. Wer die Liste pflegt, braucht die Angaben aus Werkstatt, Lager, Fahrzeugen und Baustellen, auch zu neuen oder umgefüllten Produkten.',
+ stitle='Das Verzeichnis aus dem Rundgang durch Werkstatt, Lager und Fahrzeuge aufbauen',
+ s1='Bauen Sie den Check aus dem Aufbau Ihres Verzeichnisses. Die Fragen je Produkt: Bezeichnung, Einstufung oder Gefahrenpiktogramm, Mengenbereich nach Ihrer Legende, Arbeitsbereich, Sicherheitsdatenblatt vorhanden.',
+ s2='Senden Sie den Check an die Person je Werkstatt, Lager oder Fahrzeug und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel einmal im Jahr. Mehrere Personen können denselben Check gleichzeitig beantworten.',
+ s3='Die Person fotografiert das Etikett jedes Produkts und das Datenblatt und sagt per Sprachnachricht, wo und wie oft es gebraucht wird.',
+ s4='Je Produkt stehen Etikett, Mengenbereich, Arbeitsbereich und Datenblatt-Verweis zusammen, dazu wer es wann geschickt hat. Ein Produkt ohne Datenblatt kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s5='Laden Sie die Antworten aller Produkte als Tabelle oder CSV herunter und bauen Sie daraus Ihr Verzeichnis, oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
+ closing='Es stuft keinen Stoff ein, entscheidet nicht, ob die Ausnahme bei geringer Gefährdung gilt, und spricht nicht für die Behörde.',
+)

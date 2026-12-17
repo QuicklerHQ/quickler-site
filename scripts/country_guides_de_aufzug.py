@@ -4,7 +4,7 @@
 # ÜAnlG v. 27.7.2021 (kein Änderungsvermerk im Kopf), 12. ProdSV (Art. 5 V v. 2.3.2026 I Nr. 54), ArbSchG (Art. 7 G v. 22.12.2025 I Nr. 369),
 # SGB VII (Art. 3 G v. 12.5.2026 I Nr. 140), OWiG (Art. 7 G v. 22.10.2026 I Nr. 321); EUR-Lex Originaltexte 2014/33/EU, 2006/42/EG;
 # DGUV Information 209-053 (Ausgabe Februar 2017), DGUV Grundsatz 309-011 (Ausgabe Januar 2017).
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve, solve
 
 B = 'betrsichv_2015/'
 B1 = gii(B + '__1.html', 'BetrSichV § 1')
@@ -338,3 +338,16 @@ GUIDE = base('aufzugsanlagen-pruefung-betrsichv',
   ('Gibt es Besonderes für Feuerwehraufzüge?', 'Zur Prüfung gehören auch aufzugsexterne Sicherheitseinrichtungen wie „Überdrucklüftungsanlage oder Notstromversorgung von Feuerwehraufzügen“ (Anhang 2 Abschnitt 2 Nummer 1). Mehr steht im gelesenen Text nicht.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Plakette in der Kabine, Bescheinigung am Betriebsort, Hauptprüfung nach höchstens zwei Jahren',
+ ptext='In der Kabine muss eine Kennzeichnung „deutlich sichtbar und dauerhaft“ Monat und Jahr der nächsten wiederkehrenden Prüfung zeigen, und Prüfaufzeichnungen und Prüfbescheinigungen bleiben „während der gesamten Verwendungsdauer am Betriebsort“ (BetrSichV § 17). Die Frist legt der Arbeitgeber fest, höchstens zwei Jahre, mit einer Zwischenprüfung in der Mitte. Bei mehreren Anlagen an mehreren Standorten ist Plakette, Bescheinigung und Notruf je Anlage im Blick zu halten.',
+ stitle='Plakette, Bescheinigung und Notruf je Aufzug festhalten',
+ s1='Bauen Sie den Check aus der letzten Prüfbescheinigung der ZÜS. Die Fragen je Anlage: Standort, Monat und Jahr auf der Plakette, prüfende Stelle, Hauptprüfung oder Zwischenprüfung, Notruf erreichbar, Notfallplan und Notbefreiungsanleitung vorhanden.',
+ s2='Senden Sie den Check an die Person, die den Aufzug im Haus betreut, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel monatlich. Die Termine der Prüfungen legen Sie selbst fest.',
+ s3='Die Person fotografiert die Plakette in der Kabine und die Notbefreiungsanleitung und sagt per Sprachnachricht, ob der Notruf eine Verbindung gab.',
+ s4='Monat und Jahr der Plakette stehen mit ihrem Foto da, dazu die prüfende Stelle, wer es wann geschickt hat und die Antwort zum Notruf. Ein Nein beim Notruf kann nach Ihrer Regel auf die Liste zu erledigen kommen. Die Prüfbescheinigung hängen Sie als Foto oder Dokument an.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, damit die Behörde das Protokoll auf Verlangen einsehen kann, oder laden Sie es als PDF herunter.',
+ closing='Es führt keine Haupt- oder Zwischenprüfung durch, rechnet keine Fälligkeit aus und spricht nicht für die zugelassene Überwachungsstelle oder die Behörde.',
+)

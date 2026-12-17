@@ -5,7 +5,7 @@
 # DGUV Information 208-016 (August 2022, nur Regalgänge); BetrSichV (zuletzt geändert durch Art. 27 G v. 18.12.2025 I Nr. 347),
 # ArbSchG (Art. 7 G v. 22.12.2025 I Nr. 369), ArbStättV (Art. 10 G v. 27.3.2024 I Nr. 109), SGB VII (Art. 3 G v. 12.5.2026 I Nr. 140),
 # OWiG (Art. 7 G v. 22.10.2026 I Nr. 321) as on gesetze-im-internet.de on 5 Dec 2026. DIN EN 15635, TRBS 1201/1203 and ASR not read.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 B1 = gii('betrsichv_2015/__1.html', 'BetrSichV § 1')
 B2 = gii('betrsichv_2015/__2.html', 'BetrSichV § 2')
@@ -317,3 +317,16 @@ GUIDE = base('regalpruefung-lagereinrichtungen',
   ('Ist die DGUV Regel 108-007 noch gültig?', 'Nein. Laut Katalog der DGUV wurde sie zurückgezogen. Die DGUV Information 208-061 ist aus ihr entstanden.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Keine feste gesetzliche Frist, aber eine Bewertung je Regal',
+ ptext='Eine feste gesetzliche Frist für die Regalprüfung steht in der BetrSichV nicht; der Arbeitgeber legt Art, Umfang und Fristen selbst fest (§ 3 Absatz 6). Das eine Jahr, das überall genannt wird, schreibt die DGUV der Norm DIN EN 15635 und der TRBS 1201 zu, die wir nicht selbst lesen konnten. Ein rot bewertetes Regal ist „umgehend zu entlasten und zu sperren“. Bei vielen Regalen und Gängen muss jede Bewertung ihrem Regal zugeordnet bleiben.',
+ stitle='Bewertung grün, orange oder rot je Regal und Gang festhalten',
+ s1='Bauen Sie den Check aus Ihrem Prüfprotokoll für Regale. Die Fragen je Regal oder Gang: Nummer, Belastungsschild vorhanden, Schäden an Stützen und Traversen, Bewertung (grün, orange, rot), Datum der letzten Prüfung durch die befähigte Person.',
+ s2='Senden Sie den Check an die Person im Lager und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel monatlich. Die Frist der Prüfung durch die befähigte Person legen Sie selbst fest.',
+ s3='Die Person fotografiert jeden Schaden mit dem Regal im Bild und sagt per Sprachnachricht, in welchem Gang er ist.',
+ s4='Je Regal stehen Bewertung und Foto mit Datum da, dazu wer es wann geschickt hat. Eine rote Bewertung kommt nach Ihrer Regel sofort auf die Liste zu erledigen, mit dem Satz aus der Sprachnachricht.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie das Protokoll als PDF oder Tabelle herunter.',
+ closing='Es bewertet keinen Schaden, ersetzt nicht die befähigte Person und spricht nicht für die Gewerbeaufsicht oder die Berufsgenossenschaft.',
+)

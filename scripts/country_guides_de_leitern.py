@@ -2,7 +2,7 @@
 # areas/website/country-notes/de-leitern-und-tritte-pruefen.md, change log de-l2-review-leitern.md.
 # Sources: DGUV Information 208-016 (August 2022), DGUV Vorschrift 38 (Muster, November 2019), BetrSichV, ArbSchG,
 # SGB VII, OWiG as on gesetze-im-internet.de on 5 Dec 2026. TRBS text is quoted only as the DGUV Information quotes it.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 I208 = a('https://publikationen.dguv.de/regelwerk/dguv-informationen/450/die-verwendung-von-leitern-und-tritten', 'DGUV Information 208-016')
 V38 = a('https://publikationen.dguv.de/regelwerk/dguv-vorschriften/3794/bauarbeiten', 'DGUV Vorschrift 38')
@@ -271,3 +271,16 @@ GUIDE = base('leitern-und-tritte-pruefen',
   ('Kann ich den Rundgang mit WhatsApp oder Telegram machen?', 'Mit Quickler beantworten Sie die Fragen der Checkliste per WhatsApp oder Telegram, als Sprachnachricht, Text oder Foto, und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Die Prüfung durch die befähigte Person ersetzt das nicht.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Jede Leiter mit eigener Nummer, eigenem Zustand und eigener Prüfung',
+ ptext='Leitern als hoch gelegene Arbeitsplätze sind „nur in solchen Fällen zulässig“, in denen ein sichereres Arbeitsmittel nicht verhältnismäßig ist und die Gefährdungsbeurteilung ergibt, dass sicher gearbeitet werden kann (Anhang 1 Nummer 3.1.4). Für die wiederkehrende Prüfung schreibt das Gesetz keine Zahl vor; die DGUV empfiehlt mindestens einmal im Jahr. Leitern in Fahrzeugen, im Lager und auf Baustellen werden von verschiedenen Personen benutzt, und jede braucht ihr eigenes Prüfergebnis.',
+ stitle='Nummer, Zustand und Prüfdatum je Leiter und Tritt festhalten',
+ s1='Bauen Sie den Check aus Ihrer Liste der Leitern und Tritte. Die Fragen je Leiter: Nummer, Standort oder Fahrzeug, Sichtkontrolle von Holmen, Sprossen und Füßen, Datum der letzten Prüfung durch die befähigte Person, Verwendung in der Gefährdungsbeurteilung begründet.',
+ s2='Senden Sie den Check an die Person je Fahrzeug oder Lager und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel monatlich.',
+ s3='Die Person fotografiert die Leiter mit ihrer Nummer und jeden Schaden und sagt per Sprachnachricht, ob sie benutzt wurde.',
+ s4='Je Leiter stehen Nummer, Zustand und Prüfdatum mit Foto da, dazu wer es wann geschickt hat. Ein Schaden kommt nach Ihrer Regel mit einem Satz aus der Sprachnachricht auf die Liste zu erledigen, bis die Leiter repariert oder ausgesondert ist.',
+ s5='Laden Sie die Leiterliste als Tabelle herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
+ closing='Es prüft keine Leiter, beurteilt nicht, ob eine Leiter verwendet werden darf, und spricht nicht für die Berufsgenossenschaft.',
+)

@@ -2,7 +2,7 @@
 # areas/website/country-notes/de-belehrung-ifsg-43.md, change log de-l3-review-ifsg.md.
 # Sources: IfSG §§ 33, 34, 42, 43, 54, 73, 74, 75, OWiG § 17, BGB § 126b, LMHV § 4, ArbSchG § 12 as on
 # gesetze-im-internet.de on 5 Dec 2026; Reg. (EG) Nr. 852/2004 (consolidated 24.03.2021) on eur-lex.europa.eu.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 I33 = gii('ifsg/__33.html', 'IfSG § 33')
 I34 = gii('ifsg/__34.html', 'IfSG § 34')
@@ -209,3 +209,16 @@ GUIDE = base('belehrung-infektionsschutzgesetz-43',
   ('Kann ich den Rundgang mit WhatsApp oder Telegram machen?', 'Mit Quickler beantworten Sie die Fragen der Checkliste per WhatsApp oder Telegram, als Sprachnachricht, Text oder Foto, und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Die Belehrung selbst ersetzt das nicht.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Bescheinigung, Folgebelehrung alle zwei Jahre und der Nachweis dazu',
+ ptext='Die erste Belehrung macht das Gesundheitsamt, danach ist der Arbeitgeber dran: Er belehrt „nach Aufnahme ihrer Tätigkeit und im Weiteren alle zwei Jahre“, und „Die Teilnahme an der Belehrung ist zu dokumentieren“ (§ 43 Absatz 4). Bescheinigung und letzte Dokumentation müssen an der Betriebsstätte verfügbar sein. Bei Aushilfen, Teilzeit- und Saisonkräften hat jede Person ein eigenes Datum für Eintritt, Bescheinigung und nächste Belehrung.',
+ stitle='Belehrungen und Bescheinigungen je Person an einer Stelle festhalten',
+ s1='Bauen Sie den Check aus Ihrer Liste der Beschäftigten. Die Fragen je Person: Eintritt, Datum der Bescheinigung des Gesundheitsamts, Datum der letzten Belehrung, Inhalt der Belehrung (Tätigkeitsverbote, Pflicht zur Meldung), wer belehrt hat.',
+ s2='Senden Sie den Check an die Person, die belehrt, und lassen Sie ihn sich in dem Abstand wiederholen, den Sie wählen, etwa alle 24 Monate.',
+ s3='Die Person sagt per Sprachnachricht, wer teilgenommen hat und worüber belehrt wurde, und schickt ein Foto der Bescheinigung des Gesundheitsamts.',
+ s4='Je Person stehen Bescheinigung und Datum der Belehrung nebeneinander, dazu wer es wann geschickt hat. Eine fehlende Bescheinigung kann nach Ihrer Regel auf die Liste zu erledigen kommen. Der Änderungsverlauf zeigt jede Korrektur.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie die Liste als Tabelle herunter, um sie an der Betriebsstätte bereitzuhalten.',
+ closing='Es belehrt niemanden, stellt keine Bescheinigung aus und spricht nicht für das Gesundheitsamt.',
+)

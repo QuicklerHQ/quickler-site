@@ -1,7 +1,7 @@
 # German guide: Prüfung elektrischer Anlagen und Betriebsmittel nach DGUV Vorschrift 3 (5 Dec 2026).
 # Sources: country-notes/de-dguv-v3-elektrische-anlagen.md (reviewed, change log de-l1-review-dguv_v3.md).
 # Tables 1A to 1C checked against the Durchführungsanweisungen (April 1997, Nachdruck Januar 2005, p022924).
-from country_guides_de_common import base, PRICE, gl, il, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, il, gii, ol, ul, p, a, solve
 
 V3 = a('https://publikationen.dguv.de/regelwerk/dguv-vorschriften/1052/elektrische-anlagen-und-betriebsmittel', 'DGUV Vorschrift 3')
 V4 = a('https://publikationen.dguv.de/regelwerk/dguv-vorschriften/1457/elektrische-anlagen-und-betriebsmittel', 'DGUV Vorschrift 4')
@@ -242,3 +242,16 @@ GUIDE = base('dguv-v3-pruefung-elektrische-anlagen',
   ('Wie hoch ist das Bußgeld, wenn ich nicht prüfen lasse?', 'Verstöße gegen § 3 und § 5 Abs. 1 bis 3 DGUV Vorschrift 3 können mit bis zu 10.000 Euro geahndet werden (§ 209 SGB VII). Die in § 22 BetrSichV genannten Verstöße, etwa ungeprüfte Arbeitsmittel weiter verwenden zu lassen (Nr. 8), kosten bis zu 5.000 Euro (§ 25 ArbSchG). Wer dabei vorsätzlich Leben oder Gesundheit eines Beschäftigten gefährdet, macht sich strafbar.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Keine feste Frist in der Vorschrift, aber ein Prüfdatum für jedes Betriebsmittel',
+ ptext='Die DGUV Vorschrift 3 verlangt die Prüfung der elektrischen Anlagen und Betriebsmittel „vor der ersten Inbetriebnahme“ und „in bestimmten Zeitabständen“. Eine Zahl steht in § 5 nicht; die Fristen sind so zu bemessen, dass „entstehende Mängel, mit denen gerechnet werden muss, rechtzeitig festgestellt werden“. Maschinen, Installation und Verlängerungsleitungen haben damit jeweils ein eigenes Datum, und auf Verlangen der Berufsgenossenschaft ist ein Prüfbuch zu führen (§ 5 Absatz 3).',
+ stitle='Prüfdatum, Ergebnis und Prüfperson je Anlage und Gerätegruppe festhalten',
+ s1='Bauen Sie den Check aus Ihrem letzten Prüfbericht der Elektrofachkraft. Die Fragen je Anlage oder Gerätegruppe: Standort, Art und Umfang der Prüfung, Prüfdatum, Ergebnis, Name der Prüfperson, Mangel vorhanden, Gerät aus dem Verkehr genommen.',
+ s2='Senden Sie den Check an die Elektrofachkraft oder an die Person, die die Prüfung begleitet, und lassen Sie ihn sich in dem Abstand wiederholen, den Sie in der Gefährdungsbeurteilung für die Gruppe festgelegt haben.',
+ s3='Die Person schickt ein Foto des Prüfaufklebers oder des Typenschilds und sagt per Sprachnachricht, was gemessen oder gesehen wurde.',
+ s4='Je Anlage steht das Prüfdatum mit dem Foto da, dazu Ergebnis, Prüfperson und wer es wann geschickt hat. Ein Mangel kommt nach Ihrer Regel mit einem Satz aus der Sprachnachricht auf die Liste zu erledigen. So haben Sie beisammen, was in ein Prüfbuch gehört; ob Ihre Berufsgenossenschaft es in dieser Form will, klären Sie dort.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie die Ergebnisse als Tabelle oder PDF herunter.',
+ closing='Es prüft keine Anlage, legt keine Fristen fest und spricht nicht für die Berufsgenossenschaft.',
+)

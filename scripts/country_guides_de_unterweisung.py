@@ -3,7 +3,7 @@
 # Sources: ArbSchG, ArbStättV, BetrSichV, GefStoffV, ChemG, BioStoffV, LärmVibrationsArbSchV, LasthandhabV, JArbSchG, ASiG,
 # SGB VII, OWiG as on gesetze-im-internet.de on 5 Dec 2026; DGUV Vorschrift 1 (Muster, November 2013), DGUV Information
 # 205-001, 205-023, 208-016 and the catalogue page of 211-005 on publikationen.dguv.de.
-from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a
+from country_guides_de_common import base, PRICE, gl, gii, ol, ul, p, a, solve
 
 A2 = gii('arbschg/__2.html', '§ 2 ArbSchG')
 A3 = gii('arbschg/__3.html', '§ 3 ArbSchG')
@@ -249,3 +249,16 @@ GUIDE = base('unterweisung-arbeitsschutz',
   ('Kann ich den Rundgang per WhatsApp oder Telegram machen?', 'Ja. Mit Quickler beantworten Sie die Fragen der Checkliste per Sprachnachricht, Text und Foto und bekommen das Protokoll in Ihrem eigenen Format als PDF oder Word. Die Unterweisung selbst halten weiterhin Sie oder Ihre beauftragte Person.'),
   ('Was kostet Quickler?', PRICE),
  ])
+
+# Das Problem / So löst Quickler das (17 Dec 2026)
+solve(GUIDE,
+ ptitle='Wer wurde wann worüber unterwiesen, und wann ist die nächste Unterweisung dran?',
+ ptext='Das Arbeitsschutzgesetz sagt nur, die Unterweisung müsse „erforderlichenfalls regelmäßig wiederholt werden“. Die DGUV Vorschrift 1 wird konkreter: Die Unterweisung „muss erforderlichenfalls wiederholt werden, mindestens aber einmal jährlich erfolgen; sie muss dokumentiert werden“ (§ 4 Absatz 1). Für Jugendliche gilt halbjährlich. Mit neuen Personen, Aushilfen und Leiharbeitskräften hat jeder ein eigenes Datum, und der Inhalt soll aus Ihrer Gefährdungsbeurteilung kommen.',
+ stitle='Datum, Inhalt und Teilnehmende jeder Unterweisung festhalten',
+ s1='Bauen Sie den Check aus Ihrem bisherigen Unterweisungsnachweis. Die Fragen: Datum, Thema und Inhalt (aus der Gefährdungsbeurteilung und den Betriebsanweisungen), wer unterwiesen hat, wer teilgenommen hat, Datum der nächsten Unterweisung.',
+ s2='Senden Sie den Check an die Person, die unterweist, und lassen Sie ihn sich in dem Abstand wiederholen, den Sie wählen, zum Beispiel alle zwölf Monate, für Jugendliche unter 18 alle sechs.',
+ s3='Die Person sagt per Sprachnachricht, worüber sie unterwiesen hat und wer dabei war, und schickt bei Bedarf ein Foto der Unterlage.',
+ s4='Je Unterweisung stehen Datum, Inhalt und Namen der Teilnehmenden mit Absender und Zeit da. Auf der Protokollseite kann jedes Wort geändert werden, der Verlauf zeigt wer, was und wann. Wer fehlte, kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie die Nachweise als Tabelle oder PDF herunter.',
+ closing='Es unterweist niemanden, ersetzt keine Unterschrift, die eine Vorschrift verlangt, und spricht nicht für die Berufsgenossenschaft.',
+)

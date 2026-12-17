@@ -73,3 +73,17 @@ def base(slug, **kw):
         inshort='Kurz gesagt', guide='Der ausführliche Leitfaden', faqlabel='Häufige Fragen', ledeQ='Die Antwort',
         introQ='Über diese Seite', takeQ='Zu erledigen', modified='2026-12-05', published='2026-12-05')
     d['more'] = more(slug); d.update(kw); return d
+
+# "Das Problem" and "So löst Quickler das" panels (17 Dec 2026, Philip 11:52 and 12:10). Rules: areas/website/plans/guide-solution-standard.md.
+# s1 and s4 are written per page; s2, s3, s5 take a page-specific first part and the fixed Quickler sentences after it.
+def solve(G, ptitle, ptext, stitle, s1, s2, s3, s4, s5, closing):
+    G['problem'] = {'eyebrow': 'Das Problem', 'heading': ptitle, 'html': '<p>' + ptext + '</p>'}
+    steps = [
+      '<strong>Den Check einmal einrichten.</strong> ' + s1,
+      '<strong>An die richtige Person senden.</strong> ' + s2 + ' Wer nicht geantwortet hat, wird auf WhatsApp nachgefasst, und Ihre Vorgesetzten bekommen eine E-Mail, wenn das Nachfassen rausgeht.',
+      '<strong>Die Person vor Ort antwortet in WhatsApp oder Telegram.</strong> ' + s3 + ' Nach jeder Nachricht zeigt Quickler, was noch nicht erwähnt wurde. Nichts wird abgelegt, bis die Person „fertig“ sagt.',
+      '<strong>Das Protokoll hält die Antworten fest.</strong> ' + s4,
+      '<strong>Übergeben.</strong> ' + s5]
+    G['solve'] = {'eyebrow': 'So löst Quickler das', 'heading': stitle, 'html': ol(steps) +
+      '<p>Was es spart, ist das Schreiben des Berichts. Ein Kunde hat gemessen, dass sein Aufwand nach einem Betriebsbesuch von 1 bis 2 Stunden am Schreibtisch auf 12 bis 22 Minuten zum Durchsehen und Abschicken gesunken ist. Quickler hält fest, was Ihr Team ihm sagt. ' + closing + '</p>'}
+    return G
