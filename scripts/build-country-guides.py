@@ -53,6 +53,10 @@ strip = lambda s: re.sub('<[^>]+>', '', s)
 for l, t in ([] if ONLY else [(l, t) for l, t in G.items() if l in PUBLISH]) + EXTRA:
     url = f"https://quickler.co/{l}/{t['slug']}/"
     ap = [{'kind': 'lede', 'html': f'<p>{t["lede"]}</p>'}, {'kind': 'takeaways', 'heading': t['takeQ'], 'html': ul(t['take'])}]
+    # Optional "problem" and "solve" fields: dicts {eyebrow, heading, html}, shown after the takeaways (17 Dec 2026).
+    for _k in ('problem', 'solve'):
+        if t.get(_k):
+            ap.append({'kind': 'default', 'eyebrow': t[_k]['eyebrow'], 'heading': t[_k]['heading'], 'html': t[_k]['html']})
     ap += [{'kind': 'default', 'heading': x[0], 'html': ''.join(x[1:])} for x in t['panels']]
     ap.append({'kind': 'default', 'heading': {'fr': 'Aller plus loin', 'de': 'Weiter', 'es': 'Más', 'it': 'Altro', 'pt': 'Mais', 'nl': 'Verder'}[l],
                'html': t.get('more') or f'<p><a href="{t["home"]}">{t["homeLabel"]}</a>.</p>'})
