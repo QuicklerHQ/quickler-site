@@ -22,6 +22,11 @@ GUIDES = {
  'itv-vehiculos-de-empresa-rd-920-2017': 'ITV de vehículos de empresa y furgonetas: frecuencia, defectos y plazos',
  'inspeccion-instalacion-electrica-baja-tension': 'Instalación eléctrica de baja tensión: mantenimiento e inspección',
  'higiene-alimentaria-comercio-minorista-rd-1021-2022': 'Higiene alimentaria en comercio minorista y hostelería: temperaturas, congelación y registros',
+ 'accidentes-de-trabajo-parte-delta-orden-tas-2926-2002': 'Accidentes de trabajo: parte, Delt@, plazos y registro (Orden TAS/2926/2002 y Orden de 1987)',
+ 'ascensores-inspecciones-rd-355-2024': 'Ascensores: mantenimiento, inspecciones periódicas y registros (Real Decreto 355/2024)',
+ 'equipos-a-presion-inspecciones-rd-809-2021': 'Equipos a presión: inspecciones periódicas, niveles A, B y C, y registros (Real Decreto 809/2021)',
+ 'senalizacion-de-seguridad-rd-485-1997': 'Señalización de seguridad y salud: colores, paneles y vías de evacuación (Real Decreto 485/1997)',
+ 'epi-equipos-de-proteccion-individual-rd-773-1997': 'Equipos de protección individual (EPI): elegir, entregar, formar y mantener (Real Decreto 773/1997)',
 }
 def gl(slug, label=None): return il(f'/es/{slug}/', label or GUIDES[slug])
 PRL = gl('evaluacion-de-riesgos-laborales-prl', 'nuestra guía de evaluación de riesgos laborales')
@@ -55,3 +60,10 @@ def fuentes(items):
     return ('Texto legal consultado y fecha de actualización',
         p('Esta guía se basa en los textos consolidados del BOE, leídos el 17 de diciembre de 2026. La fecha de cada uno es la que el BOE muestra como última actualización; compruebe en el BOE si el texto ha cambiado desde entonces.'),
         ul([f'{l}: texto consolidado, última actualización publicada en el BOE el {d}.' for l, d in items]))
+
+# Batch 3 (17 Dec 2026): notes es-accidentes-de-trabajo-*, es-ascensores-*, es-equipos-a-presion-*, es-senalizacion-*, es-epi-*; review es-l1-review-batch3.md.
+SANC = table(['Grado', 'Leves', 'Graves'], [  # LISOS art. 40.2 with art. 39.3 grades, as on the lugares page
+ ['Mínimo', '45 a 485 euros', '2.451 a 9.830 euros'],
+ ['Medio', '486 a 975 euros', '9.831 a 24.585 euros'],
+ ['Máximo', '976 a 2.450 euros', '24.586 a 49.180 euros'],
+])
