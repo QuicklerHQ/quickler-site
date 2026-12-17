@@ -17,6 +17,11 @@ GUIDES = {
  'legionela-plan-de-prevencion-y-control': 'Legionela: plan de prevención y control',
  'equipos-de-trabajo-comprobaciones-rd-1215': 'Equipos de trabajo: comprobaciones, mantenimiento y formación',
  'coordinacion-de-actividades-empresariales': 'Coordinación de actividades empresariales',
+ 'obras-de-construccion-libro-de-incidencias-rd-1627': 'Obras de construcción: plan de seguridad, libro de incidencias y libro de subcontratación',
+ 'lugares-de-trabajo-rd-486-orden-limpieza-botiquin': 'Lugares de trabajo: orden, limpieza, iluminación, temperatura y botiquín',
+ 'itv-vehiculos-de-empresa-rd-920-2017': 'ITV de vehículos de empresa y furgonetas: frecuencia, defectos y plazos',
+ 'inspeccion-instalacion-electrica-baja-tension': 'Instalación eléctrica de baja tensión: mantenimiento e inspección',
+ 'higiene-alimentaria-comercio-minorista-rd-1021-2022': 'Higiene alimentaria en comercio minorista y hostelería: temperaturas, congelación y registros',
 }
 def gl(slug, label=None): return il(f'/es/{slug}/', label or GUIDES[slug])
 PRL = gl('evaluacion-de-riesgos-laborales-prl', 'nuestra guía de evaluación de riesgos laborales')
@@ -35,3 +40,18 @@ def base(slug, **kw):
         inshort='En resumen', guide='La guía completa', faqlabel='Preguntas frecuentes', ledeQ='La respuesta',
         introQ='Sobre esta página', takeQ='Lo que debe hacer', modified='2026-12-05', published='2026-12-05')
     d['more'] = more(slug); d.update(kw); return d
+
+# Batch 2 (17 Dec 2026): notes es-obras-*, es-lugares-de-trabajo-*, es-itv-*, es-inspeccion-instalacion-electrica-*, es-higiene-alimentaria-*;
+# review es-l1-review-batch2.md.
+PRICE_T = '14 días gratis sin tarjeta, después [[price:month]] por número de teléfono al mes, o [[price:year]] al año por adelantado (2 meses gratis). Sin contrato.'  # tokens, filled per language at build
+B2 = dict(day='Actualizado el 17 de diciembre de 2026', modified='2026-12-17', published='2026-12-17')
+
+def table(head, rows):
+    return ('<table><thead><tr>' + ''.join(f'<th>{h}</th>' for h in head) + '</tr></thead><tbody>'
+            + ''.join('<tr>' + ''.join(f'<td>{c}</td>' for c in r) + '</tr>' for r in rows) + '</tbody></table>')
+
+def fuentes(items):
+    """Panel 'Texto legal y fecha': items = [(boe link html, 'dd/mm/aaaa')]. The date is the BOE's own 'última actualización'."""
+    return ('Texto legal consultado y fecha de actualización',
+        p('Esta guía se basa en los textos consolidados del BOE, leídos el 17 de diciembre de 2026. La fecha de cada uno es la que el BOE muestra como última actualización; compruebe en el BOE si el texto ha cambiado desde entonces.'),
+        ul([f'{l}: texto consolidado, última actualización publicada en el BOE el {d}.' for l, d in items]))
