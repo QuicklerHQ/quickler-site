@@ -156,3 +156,17 @@ GUIDE = base('riesgo-electrico-trabajos-rd-614-2001', **B2,
   ('¿Puedo anotar las autorizaciones y los trabajos por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye a la evaluación de riesgos ni a la autorización del empresario.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Cinco etapas en orden antes de autorizar y quién hizo cada una',
+ pt='Para dejar sin tensión, el real decreto pide completar "las cinco etapas en orden antes de autorizar el inicio del trabajo" (anexo II.A), y encargar los trabajos con riesgo eléctrico a trabajadores autorizados y, cuando se pide, cualificados. Lo difícil es acordarse, trabajo a trabajo, de quién hizo cada etapa, a qué hora se repuso la tensión y quién estaba autorizado.',
+ sh='Deje cada trabajo sin tensión anotado etapa por etapa',
+ s1='Cree el Check del trabajo con la lista de esta guía: instalación y tensión (baja o alta), si se desconectó y se previno la realimentación, si se verificó la ausencia de tensión, puesta a tierra y en cortocircuito, protección frente a elementos próximos, quién hizo cada etapa y la hora de reposición.',
+ s2='Envíelo ahora a la persona que va a hacer el trabajo, o al jefe de trabajo, antes de empezar.',
+ s3='Etapa a etapa, la persona dice qué ha hecho, manda una foto de la puesta a tierra o de la señalización y dice la hora de reposición de la tensión.',
+ s4='El Registro guarda, por trabajo, qué dijo la persona de cada etapa, la hora y las fotos, quién lo envió y cuándo, junto con la lista de personas autorizadas y cualificadas que la empresa lleve.',
+ s5='Comparta el Enlace con quien lo pida o descargue el PDF o el Word.',
+ no='No dice si una instalación está sin tensión, no autoriza a nadie a trabajar y no habla en nombre de la Inspección.',
+))

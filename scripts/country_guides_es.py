@@ -170,3 +170,17 @@ ES = dict(
   ('¿Cuánto cuesta Quickler?', '14 días gratis sin tarjeta, después [[price:month]] por número de teléfono al mes, o [[price:year]] al año por adelantado (2 meses gratis). Sin contrato.'),
  ],
  more=more('evaluacion-de-riesgos-laborales-prl'))
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+ES.update(es_panels(
+ ph='Una evaluación que hay que pasar a limpio y mantener al día',
+ pt='La ley no impone un modelo, pero sí que conste, por cada puesto con medidas preventivas, "el puesto, los riesgos y trabajadores afectados, el resultado, las medidas" (artículo 7 del Real Decreto 39/1997). Además hay que actualizarla cuando cambien las condiciones de trabajo y tras los daños para la salud (artículo 16.2.a de la Ley 31/1995). La carga está en pasar a limpio las notas de cada ronda y en tener la evaluación a mano, a disposición de la autoridad laboral.',
+ sh='Recoja la ronda de cada puesto hablando y tenga la evaluación ordenada',
+ s1='Cree el Check a partir de su plantilla o de su última evaluación (Word, PDF, Excel o una foto del papel). Preguntas: puesto, riesgos y personas afectadas, resultado, medidas preventivas, métodos usados si los hubo y fecha.',
+ s2='Envíe el Check ahora a quien hace la ronda del centro, o repítalo en los días que elija, por ejemplo cuando cambie un puesto o una tarea.',
+ s3='Quien recorre el puesto manda notas de voz, texto y fotos de lo que ve, en el orden que quiera.',
+ s4='Cada puesto queda con sus riesgos, las personas afectadas y las medidas, con las fotos, quién lo envió y cuándo. Cada cambio queda en el historial y un Fallo puede pasar a la Lista por hacer según la regla que fije su empresa.',
+ s5='Comparta el Enlace, que se abre sin acceso, o descargue el PDF o el Word en su propio formato.',
+ no='No evalúa los riesgos, no decide qué es un riesgo ni qué medida adoptar y no habla en nombre de la autoridad laboral.',
+))

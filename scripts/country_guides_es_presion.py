@@ -136,3 +136,17 @@ GUIDE = base('equipos-a-presion-inspecciones-rd-809-2021', **B2,
   ('¿Puedo llevar las fechas de los equipos por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye a la empresa instaladora ni al organismo de control.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Plazos máximos por equipo y una notificación de 24 horas si hay un accidente',
+ pt='Los plazos del reglamento son máximos y "deben reducirse si el organismo de control considera que el estado del equipo lo requiere" (artículo 6.5). Además el usuario examina los equipos al menos una vez al año, con los siete puntos del artículo 9.5, y lleva un registro actualizado (artículo 9.7). Con varios equipos, el trabajo es saber la categoría, el nivel, la fecha de la última inspección y el acta de cada uno.',
+ sh='Tenga la ficha, la revisión anual y el acta de cada equipo a mano',
+ s1='Cree un Check por equipo con la lista de esta guía: número de identificación de la comunidad autónoma, presión máxima de servicio, categoría y grupo de la placa, nivel de inspección (A, B o C), fecha y resultado de la última, y los siete puntos de la revisión anual del artículo 9.5.',
+ s2='Envíelo a quien tiene a su cargo el equipo, repetido en los días que elija, por ejemplo cada año para la revisión.',
+ s3='La persona manda una foto de la placa, de los instrumentos y de las válvulas y dice el estado de cada punto de la revisión.',
+ s4='El Registro guarda, por equipo, la fecha de la última revisión anual con sus siete puntos, el nivel, la fecha y el resultado de la última inspección periódica con la foto del acta, y las reparaciones y modificaciones que la persona cuente.',
+ s5='Comparta el Enlace con el organismo de control o descargue el PDF o una hoja de cálculo con todos los equipos.',
+ no='No inspecciona los equipos, no decide su categoría ni su plazo, no notifica un accidente y no habla en nombre del órgano de industria de su comunidad autónoma.',
+))

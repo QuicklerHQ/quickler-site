@@ -146,3 +146,17 @@ GUIDE = base('agentes-quimicos-peligrosos-rd-374-2001', **B2,
   ('¿Puedo anotar el inventario y las mediciones por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No mide agentes químicos ni sustituye a la evaluación de riesgos.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='El inventario de productos, sus fichas y las razones de no medir',
+ pt='Hay que determinar primero si hay agentes químicos peligrosos (artículo 3.1) y, si los hay, evaluar y medir en el aire "salvo que demuestre claramente por otros medios que la protección es adecuada y deje por escrito las razones". Para el responsable del centro, el trabajo está en tener la lista de productos con su ficha de datos de seguridad, las mediciones o las razones de no medir, y la información dada a cada persona.',
+ sh='Mantenga el inventario de agentes químicos y sus anotaciones en un solo Registro',
+ s1='Cree el Check de centro o de tarea con la lista de esta guía: inventario de agentes con la ficha de datos de seguridad recibida y su fecha, tareas incluido el mantenimiento, medidas aplicadas por orden, mediciones con su fecha o las razones de no medir, y la información dada.',
+ s2='Envíelo a quien lleva el almacén o el taller, repetido en los días que elija, por ejemplo cuando llegue un producto nuevo.',
+ s3='La persona manda una foto de la etiqueta y de la ficha de cada producto y dice dónde y cómo se usa.',
+ s4='El Registro guarda, por producto, la etiqueta y la ficha con su fecha, las tareas en que se usa, las medidas que la persona cuenta y si se midió en el aire, con quién lo envió y cuándo.',
+ s5='Comparta el Enlace con quien lo pida o descargue el PDF o una hoja de cálculo con el inventario.',
+ no='No evalúa el riesgo químico, no mide el aire, no decide si hay un riesgo para la salud y no habla en nombre de la autoridad laboral.',
+))

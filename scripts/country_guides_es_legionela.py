@@ -258,3 +258,17 @@ GUIDE = base('legionela-plan-de-prevencion-y-control',
   ('¿Puedo hacer la ronda por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas de la ronda por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye al responsable técnico ni al plan de la instalación.'),
   ('¿Cuánto cuesta Quickler?', PRICE),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Temperaturas a diario, purgas cada semana y registros durante cinco años',
+ pt='El mínimo del anexo IV para el agua sanitaria es de "temperaturas diarias, purga semanal, drenaje mensual, revisión trimestral de acumuladores y limpieza y desinfección al menos una vez al año", y la documentación y los registros se conservan "al menos cinco años". Eso son muchas anotaciones con frecuencias distintas, hechas por quien está en la instalación, que luego hay que poder enseñar.',
+ sh='Anote cada lectura y cada tarea de mantenimiento el día que se hace',
+ s1='Cree el Check de la ronda con la lista de esta guía: temperatura del acumulador final, del retorno y de grifos y duchas, nivel y pH del desinfectante, purga semanal, drenaje mensual, revisión de acumuladores y la fecha del último análisis de Legionella con su resultado.',
+ s2='Envíelo al encargado de mantenimiento, repetido a diario o en los días que elija, según la tarea que toque.',
+ s3='En cada punto, la persona manda una foto de la lectura del termómetro o del medidor y dice el valor, y si hizo la purga o el drenaje de esa semana.',
+ s4='El Registro guarda cada lectura con su punto, su fecha, quién la tomó y su foto, los resultados de los análisis en UFC/L con la entidad que tomó la muestra y la acción tomada si un valor quedó fuera de lo previsto, de modo que los registros se puedan consultar después.',
+ s5='Comparta el Enlace con la autoridad sanitaria o con su responsable técnico, o descargue el PDF o una hoja de cálculo.',
+ no='No mide el agua, no elabora el plan, no decide qué hacer según el resultado del análisis y no habla en nombre de la autoridad sanitaria.',
+))

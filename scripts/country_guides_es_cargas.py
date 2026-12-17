@@ -121,3 +121,17 @@ GUIDE = base('manipulacion-manual-de-cargas-rd-487-1997', **B2,
   ('¿Puedo anotar las evaluaciones y la formación por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye a la evaluación de riesgos.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Evaluar cada puesto con carga y dejar constancia sin un modelo oficial',
+ pt='El real decreto no da un modelo oficial y no obliga a un registro: lo recomendable, dice la guía, es anotar por puesto si hay manipulación manual de cargas y por qué no se evita con equipos mecánicos, los factores del anexo que concurren, la información sobre el peso dada a los trabajadores y la formación por persona y fecha (artículos 3 y 4). Sin esa constancia, la evaluación vive en la cabeza de quien la hizo.',
+ sh='Deje la evaluación de cada puesto con carga anotada, puesto a puesto',
+ s1='Cree el Check del puesto con la lista de esta guía: puesto o tarea con carga, si se ha valorado evitarla con equipos de manejo mecánico, los factores del anexo que concurren (carga, esfuerzo, medio, actividad, individuales), medidas de organización decididas y fecha.',
+ s2='Envíelo al responsable de cada puesto o almacén, repetido en los días que elija, por ejemplo cuando cambie la tarea.',
+ s3='La persona manda una foto de la carga y del recorrido y dice con una nota de voz cuánto pesa, con qué frecuencia se levanta y si hay un equipo mecánico a mano.',
+ s4='El Registro guarda, por puesto, los factores que la persona señala, las medidas decididas y las fotos; y por persona, la fecha de la información sobre el peso y de la formación dada.',
+ s5='Comparta el Enlace con quien lo pida o descargue una hoja de cálculo con los puestos evaluados.',
+ no='No evalúa la carga, no dice cuánto peso es seguro para una persona y no habla en nombre del INSST.',
+))

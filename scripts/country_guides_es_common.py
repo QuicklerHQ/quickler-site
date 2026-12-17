@@ -79,3 +79,18 @@ SANC_MG = table(['Grado', 'Muy graves'], [  # LISOS art. 40.2, muy graves
  ['Medio', '196.746 a 491.865 euros'],
  ['Máximo', '491.866 a 983.736 euros'],
 ])
+
+# "El problema" and "Cómo lo resuelve Quickler" panels (17 Dec 2026, Philip 11:52 and 12:10). Fixed sentences are translations of the
+# English standard (areas/website/plans/guide-solution-standard.md); each page supplies its own problem and its own five steps.
+CHASE_ES = 'A quien no ha respondido se le insiste por WhatsApp, y sus responsables reciben un correo electrónico cuando sale ese aviso.'
+DONE_ES = 'Tras cada mensaje, Quickler muestra lo que aún no ha mencionado. Nada se archiva hasta que dice que ha terminado.'
+SAVE_ES = ('Lo que ahorra es la redacción. Un cliente midió la suya tras una visita: bajó de entre 1 y 2 horas en una mesa a entre 12 y 22 minutos para revisar y enviar. '
+           'Quickler registra lo que su equipo le cuenta.')
+def es_panels(ph, pt, sh, s1, s2, s3, s4, s5, no):
+    """Return {'problem': ..., 'solve': ...} for a guide. s1..s5 are the page's own step texts; steps 2 and 3 get the fixed sentences."""
+    steps = [('Prepare el Check una vez.', s1), ('Envíelo a la persona adecuada.', s2 + ' ' + CHASE_ES),
+             ('La persona que hace el trabajo responde por WhatsApp o Telegram.', s3 + ' ' + DONE_ES),
+             ('El Registro guarda las respuestas.', s4), ('Entréguelo.', s5)]
+    html = '<ol>' + ''.join(f'<li><strong>{t}</strong> {x}</li>' for t, x in steps) + '</ol><p>' + SAVE_ES + ' ' + no + '</p>'
+    return {'problem': {'eyebrow': 'El problema', 'heading': ph, 'html': f'<p>{pt}</p>'},
+            'solve': {'eyebrow': 'Cómo lo resuelve Quickler', 'heading': sh, 'html': html}}

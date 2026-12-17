@@ -154,3 +154,17 @@ GUIDE = base('obras-de-construccion-libro-de-incidencias-rd-1627', **B2,
   ('¿Puedo llevar el control de la obra por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas de la visita por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye al libro de incidencias, al libro de subcontratación ni al coordinador.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Dos libros que deben estar en la obra y anotaciones que no se pueden olvidar',
+ pt='El libro de incidencias se tiene en la obra "con hojas por duplicado" (artículo 13), y cada contratista debe tener su libro de subcontratación, que "debe permanecer en todo momento en la obra". Cada subcontratación se anota por orden cronológico y antes de que empiece. En cada visita, quien está en la obra tiene que ver qué hay en cada libro y qué falta.',
+ sh='Haga la visita de obra con su ficha y deje lo visto anotado',
+ s1='Cree el Check de la visita con la lista de esta guía: obra, promotor, contratista, coordinador de seguridad y salud designado, plan de seguridad y salud aprobado, libro de incidencias (última anotación y fecha), libro de subcontratación y subcontrataciones anotadas, recursos preventivos.',
+ s2='Envíelo ahora a quien visita la obra o repítalo en los días que elija, por ejemplo cada semana.',
+ s3='La persona manda fotos de la última página de cada libro y de la obra, y dice qué hay nuevo desde la visita anterior.',
+ s4='El Registro guarda, por visita, qué libros estaban en la obra, la fecha de su última anotación con su foto, las subcontrataciones vistas y los defectos de la obra con quién lo envió y cuándo.',
+ s5='Comparta el Enlace con el coordinador o con quien lo pida, o descargue el PDF o el Word.',
+ no='No sustituye al libro de incidencias ni al libro de subcontratación, que siguen siendo los oficiales, no aprueba el plan y no habla en nombre de la Inspección de Trabajo y Seguridad Social.',
+))

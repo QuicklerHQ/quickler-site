@@ -130,3 +130,17 @@ GUIDE = base('ascensores-inspecciones-rd-355-2024', **B2,
   ('¿Puedo llevar las fechas del ascensor por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye a la empresa conservadora ni al organismo de control.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Las fechas de cada ascensor y los papeles del titular',
+ pt='La inspección periódica se hace "cada dos, cuatro o seis años, según el edificio, como mínimo" (artículo 11.4) y la empresa conservadora debe avisar "con tres meses de antelación como mínimo". Además el titular guarda la documentación del artículo 4.8: registro de puesta en servicio, ficha técnica, manual, registro de mantenimiento, contrato y certificados de inspección. Con varios ascensores, las fechas y los papeles acaban en sitios distintos.',
+ sh='Tenga a mano las fechas y los certificados de cada ascensor',
+ s1='Cree un Check por ascensor con la lista de esta guía: número RAE, dirección, tipo de edificio, empresa conservadora, última inspección con su resultado y etiqueta, fecha límite de la siguiente, defectos con su fecha límite y la documentación del artículo 4.8.',
+ s2='Envíelo al encargado o administrador de cada edificio, repetido en los días que elija, por ejemplo cada mes, para repasar fechas y defectos.',
+ s3='La persona manda una foto del certificado de la última inspección y de la etiqueta del ascensor, y dice la fecha de la última revisión del conservador.',
+ s4='El Registro tiene, por ascensor, la fecha de la última inspección con la foto del certificado, la fecha límite de la siguiente, el aviso de tres meses (recibido o no), los defectos leves o graves con su fecha límite y si se repararon, quién lo dijo y cuándo.',
+ s5='Comparta el Enlace con la empresa conservadora o el organismo de control, o descargue el PDF o una hoja de cálculo con todos los ascensores.',
+ no='No contrata el mantenimiento ni la inspección, no calcula la fecha límite de la siguiente inspección y no habla en nombre del órgano de industria de su comunidad autónoma.',
+))

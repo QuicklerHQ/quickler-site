@@ -154,3 +154,17 @@ GUIDE = base('higiene-alimentaria-comercio-minorista-rd-1021-2022', **B2,
   ('¿Puedo hacer la ronda por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas de la ronda por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye a su plan APPCC ni a la persona responsable.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Un plan APPCC que solo se ve en la ronda de cada día',
+ pt='El real decreto "no fija cada cuánto se anotan las temperaturas ni exige una hoja de registro diaria": ese registro es práctica del plan APPCC de cada establecimiento. Lo que sí exige es un procedimiento permanente con una persona responsable (artículo 20) y respetar las temperaturas de la tabla del artículo 4.1. La dificultad está en que las lecturas de cámaras, vitrinas y congeladores se tomen y se guarden a diario, con la hora y quién las hizo.',
+ sh='Haga la ronda de temperaturas desde el móvil y deje cada lectura anotada',
+ s1='Cree el Check de la ronda a partir de su hoja actual de temperaturas o de la lista de esta guía. Preguntas: cada cámara, vitrina y congelador con su temperatura y el límite del artículo 4.1, la hora de corte de melón, sandía, piña o papaya, y la fecha y hora de elaboración de los alimentos con huevo.',
+ s2='Envíelo a la persona de cada turno que hace la ronda, repetido en los días y a la hora que elija.',
+ s3='Delante de cada equipo manda una foto de la pantalla del termómetro y dice la lectura, y si se pasó del límite, qué hizo.',
+ s4='Cada lectura queda con su equipo, su hora, quién la tomó y su foto. Si la persona dice que se superó el límite, queda anotada la acción que dijo haber tomado, y su empresa puede pasar ese Fallo a la Lista por hacer.',
+ s5='Comparta el Enlace con quien vaya a verlo o descargue el PDF, o una hoja de cálculo con las lecturas de cada día.',
+ no='No mide las temperaturas, no sustituye a su plan APPCC ni a la persona responsable, no decide qué límite se aplica a cada producto y no habla en nombre de la autoridad competente.',
+))

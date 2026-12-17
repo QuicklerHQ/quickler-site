@@ -176,3 +176,17 @@ GUIDE = base('lugares-de-trabajo-rd-486-orden-limpieza-botiquin', **B2,
   ('¿Puedo hacer la ronda por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas de la ronda por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye a la evaluación de riesgos ni al empresario.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Una ronda sin plazo legal que nadie se acuerda de hacer',
+ pt='El real decreto pide limpiar "periódicamente y siempre que sea necesario" y mantener pasos, salidas y vías de evacuación libres "en todo momento", pero "el texto no da un plazo en meses o años". La ronda por el local depende por tanto de que usted fije su propio ritmo y de que alguien deje por escrito qué vio, dónde y qué arregló.',
+ sh='Fije su propia ronda por el local y deje cada punto anotado',
+ s1='Cree el Check de la ronda con la lista de esta guía: por zona, pasos y salidas libres, puertas de emergencia sin llave, extintores accesibles, orden y limpieza, iluminación, temperatura y ventilación; y el botiquín con su contenido y caducidades.',
+ s2='Envíelo a quien hace la ronda, repetido en los días que usted elija; esa frecuencia la fija usted, no el real decreto.',
+ s3='La persona recorre las zonas, manda una foto de cada defecto y dice dónde está.',
+ s4='Cada punto queda con su estado, la foto del defecto si lo hubo y quién lo envió y cuándo. Si su empresa lo decide, un defecto pasa como Fallo a la Lista por hacer, con la fecha de arreglo cuando se anote.',
+ s5='Comparta el Enlace con quien lo pida o descargue el PDF o el Word en su propio formato.',
+ no='No inspecciona el local, no decide si la temperatura o la iluminación están dentro de las cifras de los anexos y no habla en nombre de la autoridad laboral.',
+))

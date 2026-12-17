@@ -266,3 +266,17 @@ GUIDE = base('mantenimiento-proteccion-contra-incendios',
   ('¿Puedo hacer la ronda por WhatsApp o Telegram?', 'Con Quickler contesta las preguntas de la lista por WhatsApp o Telegram, con notas de voz, texto y fotos, y recibe el informe en su formato en PDF o Word. La ley no exige un formato concreto. Quickler no sustituye a la persona responsable ni al técnico o la empresa mantenedora.'),
   ('¿Cuánto cuesta Quickler?', PRICE),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Pedir el certificado completo y no solo la factura',
+ pt='El consejo de esta guía es pedir a la empresa mantenedora "el certificado con las listas de comprobación de cada mantenimiento, no solo la factura", anotar las revisiones de tres y seis meses que haga su propio personal y conservar las actas "al menos cinco años" (artículos 21.2 y 22.3). Con extintores, BIE, detección y alumbrado repartidos por el edificio, lo difícil es tener las fechas, las etiquetas y los certificados en un solo sitio.',
+ sh='Haga la ronda de los equipos y deje cada revisión con su fecha',
+ s1='Cree el Check de la ronda con la lista de esta guía: extintores (fecha de fabricación, retimbrado, etiqueta, presión, precinto), BIE, central de detección, alumbrado de emergencia, vías libres y puertas de emergencia, y la empresa mantenedora con su número del Registro Integrado Industrial.',
+ s2='Envíelo a quien hace la revisión del establecimiento, repetido en los días que elija, por ejemplo cada tres meses.',
+ s3='La persona recorre los equipos, manda una foto de cada etiqueta, manómetro y precinto, y dice el resultado y quién hizo cada operación.',
+ s4='Cada equipo queda con la fecha de su última revisión, el resultado y su foto, las operaciones que haya hecho su propio personal, las deficiencias anotadas con su plazo y la fecha de cierre, y el historial de cambios.',
+ s5='Comparta el Enlace con la empresa mantenedora o con quien inspeccione, o descargue el PDF o una hoja de cálculo con las revisiones.',
+ no='No revisa los equipos, no sustituye a la empresa mantenedora, no decide si le toca la inspección por organismo de control y no habla en nombre de Industria ni de la Inspección de Trabajo y Seguridad Social.',
+))

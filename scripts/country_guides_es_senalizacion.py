@@ -139,3 +139,17 @@ GUIDE = base('senalizacion-de-seguridad-rd-485-1997', **B2,
   ('¿Puedo anotar la ronda por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas de la ronda por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye al análisis de riesgos ni al mantenimiento de las señales.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Una ronda de señales sin intervalo fijado por la ley',
+ pt='La señalización no sustituye a las medidas de protección colectiva ni a la formación (artículo 4.2), y las señales deben estar visibles, limpias, bien iluminadas y sin tapar, y retirarse cuando cese el riesgo. La guía lo dice así: "La ley no fija el intervalo: elija el suyo". La dificultad es hacer esa ronda con regularidad y dejar constancia de qué señal faltaba o estaba tapada.',
+ sh='Haga su ronda de señales con fecha y deje cada defecto anotado',
+ s1='Cree el Check de la ronda con la lista de esta guía: señales de advertencia, prohibición y obligación donde el análisis de riesgos las pide, vías de evacuación y salidas con señal verde, extintores y bocas señalizados, desniveles marcados, alarmas y etiquetado de sustancias.',
+ s2='Envíelo a quien hace la ronda, repetido en los días que usted elija, porque la ley no fija el intervalo.',
+ s3='La persona recorre cada zona, manda una foto de cada señal que falta, está sucia o tapada y dice en qué zona está.',
+ s4='El Registro guarda, por zona y fecha, qué señales estaban bien y cuáles no, con la foto, quién lo envió y cuándo, y la fecha de la prueba de las alarmas si la persona la dijo.',
+ s5='Comparta el Enlace con quien lo pida o descargue el PDF o el Word.',
+ no='No decide qué señales exige su análisis de riesgos y no habla en nombre de la Inspección.',
+))

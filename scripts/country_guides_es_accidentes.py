@@ -138,3 +138,17 @@ GUIDE = base('accidentes-de-trabajo-parte-delta-orden-tas-2926-2002', **B2,
   ('¿Puedo llevar el registro de accidentes por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas del accidente por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No presenta el parte ni sustituye a Delt@.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Cinco días hábiles y los datos repartidos entre varias personas',
+ pt='El parte se presenta "en un máximo de cinco días hábiles desde el accidente o desde la baja médica" (Orden de 1987, artículo 3.a), y los accidentes sin baja se relacionan "en los cinco primeros días hábiles del mes siguiente" (artículo 3.b). Si hay fallecimiento o accidente grave, hay además una comunicación en un máximo de 24 horas. Cuando llega el momento de rellenar Delt@, la hora, los testigos y las fotos suelen estar repartidos entre varias personas.',
+ sh='Deje cada accidente anotado el mismo día, con los datos que pide el parte',
+ s1='Cree un Check de accidente con las preguntas de la lista de esta guía: fecha y hora, lugar, tarea, persona accidentada, testigos, descripción breve, si hubo baja médica y su fecha, y si procede la comunicación de 24 horas.',
+ s2='En cuanto ocurre un accidente, envíe el Check ahora a quien estaba allí o a su responsable. Para la relación mensual sin baja, repita otro Check en los días que elija.',
+ s3='La persona cuenta lo ocurrido con una nota de voz y manda fotos del lugar. Quienes fueron testigos pueden añadir su parte en el mismo Registro.',
+ s4='El Registro guarda cada accidente con sus fotos, quién lo envió y cuándo, la fecha de la baja, la hora de envío y el destinatario de la comunicación de 24 horas si la hubo, y el número de Referencia Delt@ que la persona anote.',
+ s5='Descargue el PDF o el Word para tener a mano los datos al rellenar Delt@, o comparta el Enlace con quien tramita el parte. Una hoja de cálculo o un CSV sirve para el listado de cada mes.',
+ no='No presenta el parte, no sustituye a Delt@, no decide si el accidente exige la comunicación de 24 horas y no habla en nombre de la autoridad laboral.',
+))

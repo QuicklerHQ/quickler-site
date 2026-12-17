@@ -194,3 +194,17 @@ GUIDE = base('formacion-e-informacion-prl-trabajadores',
   ('¿Puedo hacer la ronda por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas de la lista por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye a la persona responsable ni al técnico de prevención.'),
   ('¿Cuánto cuesta Quickler?', PRICE),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Si la Inspección pregunta, la prueba es lo que usted pueda enseñar',
+ pt='La ley no dice cómo acreditar la formación ni cuánto conservar esa constancia: "si la Inspección pregunta por la formación, la prueba es lo que usted pueda enseñar". La formación se da al contratar, se repite cuando cambian las funciones, la tecnología o los equipos, y no puede costar nada al trabajador (artículo 19.2). El problema es reunir, sesión a sesión, quién asistió, qué se explicó y qué papeles se entregaron.',
+ sh='Deje cada sesión de formación y cada entrega de información anotada',
+ s1='Cree el Check de la sesión con la lista de esta guía: fecha, tema, duración, quién la impartió, si fue en jornada, asistentes, documentos entregados y, por persona, si recibió la información de riesgos antes de empezar.',
+ s2='Envíelo ahora a quien imparte o coordina la sesión, o repítalo en los días que elija para las altas y los cambios de puesto.',
+ s3='La persona dice el tema y los asistentes con una nota de voz y manda una foto de la hoja de asistencia firmada y de los documentos entregados.',
+ s4='El Registro guarda cada sesión con su fecha, su tema, los asistentes y la foto de la hoja firmada, quién la envió y cuándo, y se puede descargar por persona.',
+ s5='Comparta el Enlace con quien lo pida o descargue el PDF o el Word.',
+ no='No imparte la formación, no decide qué formación necesita cada puesto y no habla en nombre de la Inspección de Trabajo.',
+))

@@ -149,3 +149,17 @@ GUIDE = base('inspeccion-instalacion-electrica-baja-tension', **B2,
   ('¿Puedo hacer la ronda por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas de la ronda por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye a la empresa instaladora ni al organismo de control.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Una inspección cada cinco años y defectos con plazo de seis meses',
+ pt='Solo las instalaciones del apartado 4.1 de la ITC-BT-05 necesitan inspección inicial, y las que la necesitaron, "inspección periódica cada 5 años" (apartado 4.2). Si sale un defecto grave en una instalación en servicio, el organismo de control fija "un plazo de corrección que no puede superar los 6 meses" (apartado 5.2.2). Entre una inspección y la siguiente, el titular tiene que acordarse de dónde están el certificado, el esquema unifilar y el último informe.',
+ sh='Tenga la instalación, sus papeles y sus defectos en un mismo Registro',
+ s1='Cree el Check de la ronda a partir del último informe del organismo de control y la lista de esta guía: uso y potencia, certificado de instalación, esquema unifilar y croquis, fecha de la última inspección con su calificación y número de certificado, defectos y fecha de subsanación.',
+ s2='Envíelo al responsable de mantenimiento del local, repetido en los días que elija, por ejemplo cada trimestre.',
+ s3='La persona manda fotos de cuadros, enchufes y cables y una nota de voz sobre el estado visible, y dice si se ha hecho alguna modificación y quién la hizo.',
+ s4='El Registro guarda la calificación, el número de certificado y la fecha de la última inspección con la foto del certificado, los defectos leves, graves o muy graves con su fecha de subsanación, y las modificaciones hechas por una empresa instaladora.',
+ s5='Comparta el Enlace con la empresa instaladora o el organismo de control, o descargue el PDF o el Word.',
+ no='No inspecciona su instalación, no decide si figura en el apartado 4.1 de la ITC-BT-05 y no habla en nombre del organismo de control.',
+))

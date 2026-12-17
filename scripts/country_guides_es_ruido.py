@@ -139,3 +139,17 @@ GUIDE = base('ruido-en-el-trabajo-rd-286-2006', **B2,
   ('¿Puedo anotar las mediciones y las entregas por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No mide el ruido ni sustituye a la evaluación de riesgos.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Medir cada año en unos puestos y cada tres en otros, y acordarse de las audiometrías',
+ pt='La evaluación se repite como mínimo "cada año en los puestos de trabajo en los que se sobrepasen los valores superiores de exposición que dan lugar a una acción, o cada tres años cuando se sobrepasen los valores inferiores" (artículo 6.4), y las audiometrías, como mínimo cada tres o cinco años (artículo 11.2). Con varios puestos y personas, las fechas de la última medición y de la siguiente audiometría se pierden con facilidad.',
+ sh='Lleve las mediciones, las entregas de protectores y las fechas de cada puesto',
+ s1='Cree el Check por puesto con la lista de esta guía: nivel LAeq,d y Lpico medidos, fecha, método e instrumento, quién midió, calibración antes y después, programa de medidas si se superan 85 dB(A), protectores entregados y fecha de la última audiometría.',
+ s2='Envíelo a quien mide o coordina los puestos, repetido en los días que elija, por ejemplo cada año.',
+ s3='La persona manda una foto del sonómetro y de su calibración y dice los valores con una nota de voz; para los protectores, dice quién los recibió.',
+ s4='El Registro guarda, por puesto, las mediciones con su fecha, el instrumento y la foto, la fecha de la próxima evaluación según el tramo, y por persona, la entrega de protectores, la información dada y la fecha de la última audiometría.',
+ s5='Comparta el Enlace con quien lo pida o descargue el PDF o una hoja de cálculo con todos los puestos.',
+ no='No mide el ruido, no sustituye a la evaluación de riesgos ni a la vigilancia de la salud y no habla en nombre de la autoridad laboral.',
+))

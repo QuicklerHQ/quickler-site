@@ -139,3 +139,17 @@ GUIDE = base('itv-vehiculos-de-empresa-rd-920-2017', **B2,
   ('¿Puedo llevar la flota por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas de la flota por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. No sustituye a la estación ITV ni a la tarjeta ITV.'),
   ('¿Cuánto cuesta Quickler?', PRICE_T),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='La fecha de la ITV de cada vehículo y un plazo de dos meses para reparar',
+ pt='La frecuencia depende de la categoría y de la fecha de primera matriculación (artículo 6.1), el vencimiento se calcula con la inspección favorable más esa frecuencia (artículo 6.5) y, si sale un defecto grave o muy grave, "hay un plazo máximo de dos meses para repararlo y volver" (artículo 11). Con una flota de furgonetas, las fechas viven en tarjetas, correos y calendarios distintos.',
+ sh='Lleve la flota con una ficha por vehículo y sus fechas a la vista',
+ s1='Cree un Check de flota con la lista de esta guía: matrícula, categoría de la tarjeta ITV, fecha de primera matriculación, uso, fecha de la última ITV, resultado, número de informe y validez, distintivo V-19, seguro, y defectos con su fecha límite de reparación.',
+ s2='Envíelo al responsable de la flota o a cada conductor, repetido en los días que elija, por ejemplo cada mes.',
+ s3='La persona manda una foto de la tarjeta ITV y del distintivo V-19 y dice si hubo accidente, reforma o cambio de uso desde la última inspección.',
+ s4='El Registro guarda, por vehículo, la fecha de la última ITV y su validez con la foto de la tarjeta, el resultado, los defectos con su fecha límite y los cambios de uso, con quién lo dijo y cuándo.',
+ s5='Comparta el Enlace con quien lo pida o descargue una hoja de cálculo con todos los vehículos.',
+ no='No calcula el vencimiento por usted, no decide qué frecuencia corresponde a cada vehículo y no habla en nombre de la estación de ITV.',
+))

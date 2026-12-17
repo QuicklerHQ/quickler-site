@@ -223,3 +223,17 @@ GUIDE = base('coordinacion-de-actividades-empresariales',
   ('¿Puedo hacer la ronda por WhatsApp o Telegram?', 'Con Quickler responde a las preguntas de la ficha por WhatsApp o Telegram, con notas de voz, texto o fotos, y recibe el informe en su formato en PDF o Word. La norma no exige un formato concreto, y Quickler no sustituye a la persona responsable ni a su servicio de prevención.'),
   ('¿Cuánto cuesta Quickler?', PRICE),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Un montón de papeles por cada empresa que entra al centro',
+ pt='La información de riesgos se da antes de empezar y "por escrito si hay riesgos graves o muy graves", y la empresa principal exige por escrito a cada contratista la acreditación de su evaluación, su planificación y la formación de sus trabajadores. Lo escrito, dice el Real Decreto 171/2004, "formará parte de la documentación a que se refiere el artículo 23 de la Ley 31/1995". El problema práctico es juntar y ordenar la información, las instrucciones y las actas de cada empresa y cada visita.',
+ sh='Deje constancia de la coordinación en una ficha por centro',
+ s1='Cree el Check de la ficha del centro con la lista de esta guía: titular, empresas y autónomos que concurren, información e instrucciones entregadas (fecha y forma), acreditación escrita de cada contratista, medios de coordinación elegidos, persona coordinadora y recursos preventivos.',
+ s2='Envíelo ahora a quien recibe a las empresas en el centro cuando una entra, o repítalo en los días que elija para repasar la ficha.',
+ s3='La persona manda notas de voz y fotos, por ejemplo de la información firmada, de la acreditación recibida o de la zona acotada.',
+ s4='El Registro guarda, por empresa y visita, qué información e instrucciones se dieron y cuándo, qué acreditación se recibió, qué medio de coordinación se eligió y por qué, con las fotos, quién lo envió y el historial de cambios.',
+ s5='Comparta el Enlace con la empresa concurrente que lo pida o descargue el PDF o el Word en su propio formato.',
+ no='No decide qué medios de coordinación corresponden ni quién es la persona coordinadora y no habla en nombre de la Inspección de Trabajo.',
+))

@@ -226,3 +226,17 @@ GUIDE = base('equipos-de-trabajo-comprobaciones-rd-1215',
   ('¿Puedo hacer la ronda por WhatsApp o Telegram?', 'Con Quickler contesta las preguntas de la lista por WhatsApp o Telegram, con notas de voz, texto y fotos, y recibe el informe en su formato en PDF o Word. La ley no exige un formato concreto. Quickler no sustituye a la persona responsable ni al técnico competente.'),
   ('¿Cuánto cuesta Quickler?', PRICE),
  ])
+
+# "El problema" and "Cómo lo resuelve Quickler" (17 Dec 2026): see country_guides_es_common.es_panels for the fixed sentences.
+from country_guides_es_common import es_panels
+GUIDE.update(es_panels(
+ ph='Un plazo que el real decreto no da y un registro que dura toda la vida del equipo',
+ pt='Para las comprobaciones periódicas, "el artículo 4 no da cifra, así que sale de la norma específica del equipo, del fabricante y de su evaluación de riesgos". Y el registro se conserva "durante toda la vida útil del equipo". Con carretillas, escaleras, sierras y compresores, el trabajo es acordarse de qué plazo fijó la empresa para cada equipo, quién lo comprobó y dónde quedó el resultado.',
+ sh='Deje la comprobación de cada equipo en su propia ficha',
+ s1='Cree un Check de ficha de equipo con la lista de esta guía: tipo, fabricante, modelo, número de serie, ubicación, plazo adoptado y por qué, última comprobación, quién la hizo y qué competencia acredita, resultado y defectos.',
+ s2='Envíelo a quien hace la ronda de equipos, repetido en los días que elija, en línea con el plazo que haya fijado por escrito.',
+ s3='La persona manda fotos del equipo, de sus protecciones y de la placa, y dice el resultado de la comprobación.',
+ s4='Cada equipo queda con su historial de comprobaciones: fecha, quién, resultado, defectos y fecha de reparación, con las fotos, quién lo envió y cuándo.',
+ s5='Comparta el Enlace con quien lo pida o descargue el PDF o una hoja de cálculo con todos los equipos.',
+ no='No hace las comprobaciones, no fija el plazo de las periódicas y no habla en nombre de la autoridad laboral.',
+))
