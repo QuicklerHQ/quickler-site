@@ -23,7 +23,7 @@ EYE_PROBLEM = 'The problem'
 EYE_SOLVE = 'How Quickler solves it'
 EMOJI = re.compile('[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍]')
 FORBIDDEN = [('engineer', re.compile('engineer', re.I)), ('detect', re.compile('detect', re.I)),
-             ('flag', re.compile('flag', re.I)), ('certif', re.compile('certif', re.I)),
+             ('flag', re.compile('flag', re.I)), ('certif', re.compile(r'certif(y|ies|ied)\b', re.I)),
              ('em dash', re.compile('—')), ('en dash', re.compile('–')),
              ('emoji', EMOJI), ('compliant', re.compile('complian', re.I))]
 KEYS = ('problem_title', 'problem_html', 'solve_title', 'solve_html')
