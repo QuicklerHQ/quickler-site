@@ -290,7 +290,7 @@ solve(GUIDE,
  s1='Bauen Sie den Check aus Ihrer Produktliste und dem Sicherheitsdatenblatt. Die Fragen je Produkt: Name und Stand des Datenblatts, Tätigkeit, Menge und Dauer, Einatmen, Haut und Augen, weniger gefährliches Produkt geprüft, Betriebsanweisung vorhanden.',
  s2='Senden Sie den Check jetzt an die Person, die mit dem Produkt arbeitet, oder lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen. Mehrere Produkte können mehrere Checks sein.',
  s3='Die Person fotografiert das Etikett und das Datenblatt und sagt per Sprachnachricht, wie lange und wie viel sie damit arbeitet.',
- s4='Je Produkt stehen Etikett, Datenblatt und die Antworten zu Menge, Dauer und Wegen zusammen, dazu wer sie wann geschickt hat. Eine fehlende Betriebsanweisung kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s4='Je Produkt stehen Etikett, Datenblatt und die Antworten zu Menge, Dauer und Wegen zusammen, dazu wer sie wann geschickt hat. Ein Nein bei „Betriebsanweisung vorhanden“ kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
  s5='Laden Sie die Antworten aller Produkte als Tabelle herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
  closing='Es stuft keinen Stoff ein, entscheidet nicht über Ersatzstoffe und spricht nicht für die Arbeitsschutzbehörde oder die Berufsgenossenschaft.',
 )

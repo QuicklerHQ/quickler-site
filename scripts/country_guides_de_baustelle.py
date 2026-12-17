@@ -372,7 +372,7 @@ solve(GUIDE,
  s1='Bauen Sie den Check aus Ihren Unterlagen zur Baustelle. Die Fragen: Vorankündigung übermittelt (Datum) und ausgehängt, SiGe-Plan vor Einrichtung erstellt, Koordinator bestellt (Name), welche Arbeitgeber heute auf der Baustelle sind.',
  s2='Senden Sie den Check jetzt an die Bauleitung oder lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, etwa wöchentlich. Mehrere Personen können denselben Check gleichzeitig beantworten.',
  s3='Die Person fotografiert den Aushang und den Plan an der Baustelle und sagt per Sprachnachricht, wer heute da ist.',
- s4='Jede Antwort steht mit ihrem Foto da, dazu wer sie wann geschickt hat. Die Namen der tätigen Firmen stehen je Datum nebeneinander. Fehlt der Aushang, kann das nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s4='Jede Antwort steht mit ihrem Foto da, dazu wer sie wann geschickt hat. Die Namen der tätigen Firmen stehen je Datum nebeneinander. Ein Nein bei „ausgehängt“ kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
  s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, mit dem Koordinator oder dem Bauherrn, oder laden Sie das Protokoll als PDF herunter.',
  closing='Es entscheidet nicht, ob eine Vorankündigung oder ein SiGe-Plan nötig ist, bestellt keinen Koordinator und spricht nicht für die zuständige Behörde oder die Berufsgenossenschaft.',
 )

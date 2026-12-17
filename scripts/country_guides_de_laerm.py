@@ -310,7 +310,7 @@ solve(GUIDE,
  s1='Bauen Sie den Check aus Ihrer Gefährdungsbeurteilung. Die Fragen je Arbeitsplatz: Maschine und Herstellerangabe zum Lärm, Einordnung (unter den unteren Werten, bei oder über den unteren, bei oder über den oberen), Gehörschutz zur Verfügung gestellt und benutzt, Lärmbereich gekennzeichnet, Datum der Unterweisung.',
  s2='Senden Sie den Check an die Person der Abteilung und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel einmal im Jahr.',
  s3='Die Person fotografiert das Typenschild der Maschine, das Schild am Lärmbereich und den Gehörschutz und sagt per Sprachnachricht, wie lange die Maschine läuft.',
- s4='Je Arbeitsplatz stehen die Einordnung und die Antworten zu Gehörschutz und Kennzeichnung mit Foto und Datum da. Messwerte, die eine fachkundige Person nennt, erscheinen so, wie sie genannt wurden. Eine fehlende Kennzeichnung kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s4='Je Arbeitsplatz stehen die Einordnung und die Antworten zu Gehörschutz und Kennzeichnung mit Foto und Datum da. Messwerte, die eine fachkundige Person nennt, erscheinen so, wie sie genannt wurden. Ein Nein bei „Lärmbereich gekennzeichnet“ kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
  s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie die Protokolle als Tabelle und PDF herunter.',
  closing='Es misst keinen Lärm, rechnet keinen Expositionswert aus und spricht nicht für die Behörde oder die Berufsgenossenschaft.',
 )

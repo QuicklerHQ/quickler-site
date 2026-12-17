@@ -217,7 +217,7 @@ solve(GUIDE,
  s1='Bauen Sie den Check aus dem Aufbau Ihres Verzeichnisses. Die Fragen je Produkt: Bezeichnung, Einstufung oder Gefahrenpiktogramm, Mengenbereich nach Ihrer Legende, Arbeitsbereich, Sicherheitsdatenblatt vorhanden.',
  s2='Senden Sie den Check an die Person je Werkstatt, Lager oder Fahrzeug und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel einmal im Jahr. Mehrere Personen können denselben Check gleichzeitig beantworten.',
  s3='Die Person fotografiert das Etikett jedes Produkts und das Datenblatt und sagt per Sprachnachricht, wo und wie oft es gebraucht wird.',
- s4='Je Produkt stehen Etikett, Mengenbereich, Arbeitsbereich und Datenblatt-Verweis zusammen, dazu wer es wann geschickt hat. Ein Produkt ohne Datenblatt kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
+ s4='Je Produkt stehen Etikett, Mengenbereich, Arbeitsbereich und Datenblatt-Verweis zusammen, dazu wer es wann geschickt hat. Ein Nein bei „Sicherheitsdatenblatt vorhanden“ kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
  s5='Laden Sie die Antworten aller Produkte als Tabelle oder CSV herunter und bauen Sie daraus Ihr Verzeichnis, oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
  closing='Es stuft keinen Stoff ein, entscheidet nicht, ob die Ausnahme bei geringer Gefährdung gilt, und spricht nicht für die Behörde.',
 )

@@ -212,13 +212,13 @@ GUIDE = base('belehrung-infektionsschutzgesetz-43',
 
 # Das Problem / So löst Quickler das (17 Dec 2026)
 solve(GUIDE,
- ptitle='Bescheinigung, Folgebelehrung alle zwei Jahre und der Nachweis dazu',
+ ptitle='Bescheinigung, Folgebelehrung alle zwei Jahre und die Dokumentation dazu',
  ptext='Die erste Belehrung macht das Gesundheitsamt, danach ist der Arbeitgeber dran: Er belehrt „nach Aufnahme ihrer Tätigkeit und im Weiteren alle zwei Jahre“, und „Die Teilnahme an der Belehrung ist zu dokumentieren“ (§ 43 Absatz 4). Bescheinigung und letzte Dokumentation müssen an der Betriebsstätte verfügbar sein. Bei Aushilfen, Teilzeit- und Saisonkräften hat jede Person ein eigenes Datum für Eintritt, Bescheinigung und nächste Belehrung.',
  stitle='Belehrungen und Bescheinigungen je Person an einer Stelle festhalten',
- s1='Bauen Sie den Check aus Ihrer Liste der Beschäftigten. Die Fragen je Person: Eintritt, Datum der Bescheinigung des Gesundheitsamts, Datum der letzten Belehrung, Inhalt der Belehrung (Tätigkeitsverbote, Pflicht zur Meldung), wer belehrt hat.',
+ s1='Bauen Sie den Check aus Ihrer Liste der Beschäftigten. Die Fragen je Person: Eintritt, Bescheinigung des Gesundheitsamts liegt vor (Ja oder Nein), Datum der Bescheinigung, Datum der letzten Belehrung, Inhalt der Belehrung (Tätigkeitsverbote, Pflicht zur Meldung), wer belehrt hat.',
  s2='Senden Sie den Check an die Person, die belehrt, und lassen Sie ihn sich in dem Abstand wiederholen, den Sie wählen, etwa alle 24 Monate.',
  s3='Die Person sagt per Sprachnachricht, wer teilgenommen hat und worüber belehrt wurde, und schickt ein Foto der Bescheinigung des Gesundheitsamts.',
- s4='Je Person stehen Bescheinigung und Datum der Belehrung nebeneinander, dazu wer es wann geschickt hat. Eine fehlende Bescheinigung kann nach Ihrer Regel auf die Liste zu erledigen kommen. Der Änderungsverlauf zeigt jede Korrektur.',
+ s4='Je Person stehen Bescheinigung und Datum der Belehrung nebeneinander, dazu wer es wann geschickt hat. Ein Nein bei „Bescheinigung liegt vor“ kann nach Ihrer Regel auf die Liste zu erledigen kommen. Der Änderungsverlauf zeigt jede Korrektur.',
  s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie die Liste als Tabelle herunter, um sie an der Betriebsstätte bereitzuhalten.',
  closing='Es belehrt niemanden, stellt keine Bescheinigung aus und spricht nicht für das Gesundheitsamt.',
 )

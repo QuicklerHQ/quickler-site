@@ -277,8 +277,8 @@ GUIDE = base('brandschutz-checkliste',
 
 # Das Problem / So löst Quickler das (17 Dec 2026)
 solve(GUIDE,
- ptitle='Löscher, Fluchtwege und Helfer: Nachweise an vielen Stellen',
- ptext='Sicherheitseinrichtungen sind instand zu halten und „in regelmäßigen Abständen auf ihre Funktionsfähigkeit prüfen zu lassen“, Fluchtwege müssen „ständig freigehalten werden“ (ArbStättV § 4). Feuerlöscher lassen Sie alle zwei Jahre von einem Fachkundigen instand halten und heben die Nachweise auf, dazu kommen Brandschutzhelfer und die jährliche Unterweisung. Bei mehreren Gebäuden verteilen sich Vermerke, Rechnungen und Namen leicht.',
+ ptitle='Löscher, Fluchtwege und Helfer: Unterlagen an vielen Stellen',
+ ptext='Sicherheitseinrichtungen sind instand zu halten und „in regelmäßigen Abständen auf ihre Funktionsfähigkeit prüfen zu lassen“, Fluchtwege müssen „ständig freigehalten werden“ (ArbStättV § 4). Feuerlöscher lassen Sie alle zwei Jahre von einem Fachkundigen instand halten und heben die Unterlagen auf, dazu kommen Brandschutzhelfer und die jährliche Unterweisung. Bei mehreren Gebäuden verteilen sich Vermerke, Rechnungen und Namen leicht.',
  stitle='Rundgang durch Löscher, Fluchtwege und Helfer mit dem Telefon festhalten',
  s1='Bauen Sie den Check aus Ihrer Brandschutz-Checkliste. Die Fragen je Bereich: Feuerlöscher am Platz und mit Vermerk der letzten Instandhaltung, Fluchtwege und Notausgänge frei, Brandschutzhelfer benannt, Datum der letzten Unterweisung und Räumungsübung.',
  s2='Senden Sie den Check an die Person, die die Gebäude begeht, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel monatlich.',

@@ -262,7 +262,7 @@ solve(GUIDE,
  s1='Bauen Sie den Check aus Ihrer Geräteliste. Die Fragen je Gerät: Inventarnummer, Standort, Sichtkontrolle ohne Mangel, Datum auf dem Prüfaufkleber, Ergebnis der letzten Prüfung.',
  s2='Senden Sie den Check an die Person je Standort und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel monatlich. Der Prüfabstand je Gerätegruppe steht in Ihrer Gefährdungsbeurteilung.',
  s3='Die Person fotografiert den Prüfaufkleber und das Gerät und sagt per Sprachnachricht, welche Geräte beschädigt aussehen.',
- s4='Je Gerät stehen Inventarnummer, Aufkleberdatum und Foto beisammen, dazu wer es wann geschickt hat. Ein beschädigtes Gerät kommt nach Ihrer Regel auf die Liste zu erledigen, bis es geprüft ist.',
+ s4='Je Gerät stehen Inventarnummer, Aufkleberdatum und Foto beisammen, dazu wer es wann geschickt hat. Ein Nein bei „Sichtkontrolle ohne Mangel“ kommt nach Ihrer Regel auf die Liste zu erledigen.',
  s5='Laden Sie die Geräteliste als Tabelle oder CSV herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
  closing='Es misst nichts, bewertet keine Messwerte, rechnet keine Fehlerquote und spricht nicht für die Berufsgenossenschaft.',
 )

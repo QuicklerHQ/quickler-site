@@ -257,7 +257,7 @@ solve(GUIDE,
  s1='Bauen Sie den Check aus Ihrer Ausgabeliste. Die Fragen je Person: PSA-Modell, Größe, Ausgabedatum, Datum der Unterweisung in der Benutzung, Zustand, Ersatz nötig.',
  s2='Senden Sie den Check an die Person, die die PSA ausgibt, oder an jede Person selbst, und lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen, zum Beispiel einmal im Jahr zur Unterweisung.',
  s3='Die Person fotografiert die PSA, auch das Etikett mit dem Modell, und sagt per Sprachnachricht, ob sie passt und in welchem Zustand sie ist.',
- s4='Je Person stehen Modell, Größe, Ausgabedatum und Datum der Unterweisung nebeneinander, mit Foto, Absender und Zeit. Ein Ersatzbedarf kommt nach Ihrer Regel auf die Liste zu erledigen. Die Unterweisung selbst bleibt Ihre Aufgabe; das Protokoll hält fest, dass sie stattfand.',
+ s4='Je Person stehen Modell, Größe, Ausgabedatum und Datum der Unterweisung nebeneinander, mit Foto, Absender und Zeit. Ein Ja bei „Ersatz nötig“ kommt nach Ihrer Regel auf die Liste zu erledigen. Die Unterweisung selbst bleibt Ihre Aufgabe; das Protokoll hält fest, dass sie stattfand.',
  s5='Laden Sie die Ausgabeliste als Tabelle herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
  closing='Es wählt keine PSA aus, beurteilt nicht, ob sie den Anforderungen entspricht, und spricht nicht für die Berufsgenossenschaft.',
 )

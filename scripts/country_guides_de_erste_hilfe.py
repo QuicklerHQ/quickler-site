@@ -265,13 +265,13 @@ GUIDE = base('erste-hilfe-im-betrieb-ersthelfer',
 
 # Das Problem / So löst Quickler das (17 Dec 2026)
 solve(GUIDE,
- ptitle='Verbandkästen, Ersthelfer und Verbandbuch: vier Stellen, ein Nachweis',
+ ptitle='Verbandkästen, Ersthelfer und Verbandbuch: vier Stellen, eine Übersicht',
  ptext='Der Arbeitgeber muss „Mittel und Einrichtungen zur Ersten Hilfe zur Verfügung zu stellen und regelmäßig auf ihre Vollständigkeit und Verwendungsfähigkeit prüfen zu lassen“ (ArbStättV § 4 Absatz 5). Dazu kommen die Fortbildung der Ersthelfer, in der Regel alle zwei Jahre, und die Dokumentation jeder Erste-Hilfe-Leistung, auch des kleinen Pflasters. Verfalldaten, Termine und Einträge liegen schnell in Schränken, Kalendern und Büchern an verschiedenen Orten.',
  stitle='Verbandkästen und Ersthelfer auf dem Rundgang festhalten',
  s1='Bauen Sie den Check aus Ihrer Liste der Standorte. Die Fragen je Verbandkasten: Standort gekennzeichnet, vollständig, Verfalldatum, Aushang aktuell, Ersthelfer in dieser Schicht benannt, Datum der letzten Fortbildung.',
  s2='Senden Sie den Check jetzt an die Person, die die Kästen betreut, oder lassen Sie ihn sich an den Tagen wiederholen, die Sie wählen. Für jede Erste-Hilfe-Leistung kann ein zweiter Check dienen, den die Person danach in WhatsApp ausfüllt.',
  s3='Die Person fotografiert den geöffneten Kasten mit den Verfalldaten und den Aushang und sagt per Sprachnachricht, was fehlt.',
- s4='Je Kasten stehen die Antworten mit Foto, Datum und Absender da. Ein fehlendes Material kommt nach Ihrer Regel mit einem Satz aus der Sprachnachricht auf die Liste zu erledigen. Erste-Hilfe-Leistungen stehen als eigene Protokolle mit Datum und Person da.',
+ s4='Je Kasten stehen die Antworten mit Foto, Datum und Absender da. Ein Nein bei „vollständig“ kommt nach Ihrer Regel mit einem Satz aus der Sprachnachricht auf die Liste zu erledigen. Erste-Hilfe-Leistungen stehen als eigene Protokolle mit Datum und Person da.',
  s5='Laden Sie die Protokolle als Tabelle herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann.',
  closing='Es entscheidet nicht, wie viele Ersthelfer Sie brauchen, bildet niemanden aus und spricht nicht für die Berufsgenossenschaft.',
 )
