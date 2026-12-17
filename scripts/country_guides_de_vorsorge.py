@@ -290,5 +290,5 @@ solve(GUIDE,
  s3='Die Person schickt ein Foto der Vorsorgebescheinigung und sagt per Sprachnachricht, ob die Vorsorge angeboten, abgelehnt oder wahrgenommen wurde.',
  s4='Je Person stehen Anlass, Art und Daten nebeneinander, mit Foto der Bescheinigung, Absender und Zeit. Befunde gehören nicht hinein, und die Bescheinigung nennt sie dem Arbeitgeber auch nicht. Ein Nein bei „Angebot gemacht“ kann nach Ihrer Regel auf die Liste zu erledigen kommen.',
  s5='Laden Sie die Kartei als Tabelle herunter oder teilen Sie den Link, den jeder ohne Login öffnen kann, nur dort, wo es nötig ist.',
- closing='Es entscheidet nicht, wer zur Vorsorge muss, ersetzt keine Ärztin und keinen Arzt, legt keinen Turnus fest und spricht nicht für die Berufsgenossenschaft.',
+ closing='Es entscheidet nicht, wer zur Vorsorge muss, ersetzt keine Ärztin und keinen Arzt, legt keinen Turnus fest und spricht nicht für den Unfallversicherungsträger.',
 )

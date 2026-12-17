@@ -328,5 +328,5 @@ solve(GUIDE,
  s3='Die Person fotografiert jeden Schaden mit dem Regal im Bild und sagt per Sprachnachricht, in welchem Gang er ist.',
  s4='Je Regal stehen Bewertung und Foto mit Datum da, dazu wer es wann geschickt hat. Eine rote Bewertung kommt nach Ihrer Regel sofort auf die Liste zu erledigen, mit dem Satz aus der Sprachnachricht.',
  s5='Teilen Sie den Link, den jeder ohne Login öffnen kann, oder laden Sie das Protokoll als PDF oder Tabelle herunter.',
- closing='Es bewertet keinen Schaden, ersetzt nicht die befähigte Person und spricht nicht für die Gewerbeaufsicht oder die Berufsgenossenschaft.',
+ closing='Es bewertet keinen Schaden, ersetzt nicht die befähigte Person und spricht nicht für die Behörde oder den Unfallversicherungsträger.',
 )

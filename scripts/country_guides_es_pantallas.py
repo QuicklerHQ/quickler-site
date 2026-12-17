@@ -141,5 +141,5 @@ GUIDE.update(es_panels(
  s3='La persona manda una foto de su mesa, pantalla y silla y dice en una nota de voz cuántas horas pasa delante de la pantalla y si tiene molestias.',
  s4='El Registro guarda, por puesto, las respuestas sobre tiempos y riesgos, la foto del puesto, las pausas o la alternancia acordadas, si se ofreció la vigilancia de la salud y la formación dada, con fecha, quién lo envió y cuándo.',
  s5='Comparta el Enlace con quien lo pida o descargue una hoja de cálculo con todos los puestos.',
- no='No evalúa el puesto, no fija cuántos minutos de pausa corresponden y no habla en nombre del INSST.',
+ no='No evalúa el puesto, no fija cuántos minutos de pausa corresponden y no habla en nombre de la autoridad laboral.',
 ))
