@@ -282,3 +282,7 @@ GUIDE = dict(
  ],
  faq=FAQ,
  more=None)
+
+# The problem / How Quickler solves it panels (17 Dec 2026).
+from country_guides_solve import solve_panels
+GUIDE['problem'], GUIDE['solve'] = solve_panels('nl', **{'pt': 'Een logboek van drie jaar en monsters minstens om de zes maanden', 'p': 'Valt uw locatie onder artikel 35 van het Drinkwaterbesluit, dan voert u de maatregelen uit, spoelt u wekelijks wat langer dan een week stilstaat, houdt u een logboek bij dat u drie jaar bewaart en laat u ten minste om de zes maanden bemonsteren door een geaccrediteerde monsternemer. Dat zijn handelingen op verschillende dagen.', 'st': 'Het logboek vult zich met wat uw team op de dag zelf meldt', 's1': 'Bouw een Check vanuit uw beheersplan of logboek. Vragen: tappunt of installatie, gespoeld (ja of nee, datum), temperatuur, uitgevoerde maatregel, datum laatste monsterneming en uitslag, en wijziging sinds de laatste risicoanalyse.', 's2': 'Stuur de Check naar degene die spoelt of de technische dienst, nu of herhaald op de dagen die u kiest, bijvoorbeeld wekelijks.', 's3': 'Hij of zij stuurt de temperatuur, een foto van het tappunt en een spraakbericht over wat gedaan is.', 's4': 'Elk antwoord blijft bewaard met zijn foto, wie het stuurde en wanneer, en elke wijziging staat in de geschiedenis. Een uitslag kan als document bij het antwoord.', 's5': 'Deel de Link zonder login, of download PDF, Word of een spreadsheet van het logboek.', 'nots': 'Het neemt geen monsters, beoordeelt de uitslag niet en spreekt niet namens de ILT.'})
