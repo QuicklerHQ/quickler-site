@@ -20,7 +20,13 @@ eleventyComputed:
   <p class="site-words" style="margin:0"><time datetime="{{ item.date }}">{{ item.dateText }}</time></p>
   <h1 class="site-home-h2" style="font-size:2rem">{{ item.title }}</h1>
   {%- for p in item.body %}
+  {%- if p.startsWith('<h2') %}
+  {{ p | replace('<h2>', '<h2 class="site-h" style="margin:18px 0 6px">') | safe }}
+  {%- elif p.startsWith('<ol') %}
+  {{ p | replace('<ol>', '<ol class="site-words" style="margin:0 0 12px;padding-left:1.4em">') | safe }}
+  {%- else %}
   <p class="site-words">{{ p | safe }}</p>
+  {%- endif %}
   {%- endfor %}
   <p class="site-words">Quickler. More in the <a href="/news/">news archive</a>.</p>
 </div>
