@@ -9,10 +9,11 @@
 .sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
 @media(max-width:900px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.sg{grid-template-columns:minmax(0,1fr)}}
-.sg-c{display:block;border:1px solid var(--line,#e5e5e5);border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;background:var(--card,transparent)}
+.sg-c{display:block;border:1px solid var(--line,#e5e5e5);border-radius:12px;overflow:hidden;color:inherit;background:var(--card,transparent)}
 .sg-i{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:rgba(127,127,127,.14)}
 .sg-ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/9;background:rgba(127,127,127,.14);font-weight:600}
 .sg-b{padding:12px 14px}
+.sg-t a{color:inherit;text-decoration:none}.sg-t a:hover{text-decoration:underline}
 .sg-t{font-size:1.02rem;margin:0 0 4px;line-height:1.3}
 .sg-m{margin:0;font-size:.85rem;opacity:.75}
 </style>
@@ -20,11 +21,18 @@
   <h1 class="site-home-h2" style="font-size:2rem">Videos.</h1>
   <p class="site-words">Every Quickler video, each with its full transcript.</p>
   <div class="sg">
+  {%- set mons = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] %}
   {%- for v in videos %}
-    <a class="sg-c" href="{{ v.page or ('/videos/' + v.slug + '/') }}">
-      <img class="sg-i" src="{{ v.poster }}" alt="" loading="lazy" width="640" height="360">
-      <span class="sg-b"><h2 class="sg-t">{{ v.title }}</h2><p class="sg-m">{{ v.uploadDate }}, {{ v.durationText }}</p></span>
-    </a>
+    {%- set dp = v.uploadDate.split("-") %}
+    <div class="sg-c">
+      {%- if v.video %}
+      <video class="sg-i" controls preload="none" playsinline poster="{{ v.poster }}" src="{{ v.video }}" width="640" height="360"></video>
+      {%- else %}
+      <a href="{{ v.page or ('/videos/' + v.slug + '/') }}"><img class="sg-i" src="{{ v.poster }}" alt="" loading="lazy" width="640" height="360"></a>
+      {%- endif %}
+      <div class="sg-b"><h2 class="sg-t"><a href="{{ v.page or ('/videos/' + v.slug + '/') }}">{{ v.title }}</a></h2><p class="sg-m">{{ dp[2] | int }} {{ mons[(dp[1] | int) - 1] }} {{ dp[0] }}{% if v.durationText %}, {{ v.durationText }}{% endif %}</p></div>
+    </div>
   {%- endfor %}
   </div>
 </div>
+<script>document.addEventListener("play",function(e){document.querySelectorAll(".sg video").forEach(function(v){if(v!==e.target)v.pause()})},true)</script>
