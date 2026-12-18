@@ -17,6 +17,7 @@ NOT_A_POST = re.compile(r"^(first comment|first-comment|link reply|reply to|link
 VIDEOS = {v["slug"]: v["poster"] for v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "_data", "videos.json")))}
 R2 = "https://videos.quickler.co/"
 EXTRA = {"graeme-3min-film": R2 + "graeme-3-minute-film-thumb.jpg", "graeme-main-film": R2 + "graeme-main-film-thumb.jpg"}
+OVR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "social_posts_overrides.json")))  # real title and picture per content_id, found in the sched/in captions and covers
 rows = list(csv.DictReader(open(LOG, newline="", encoding="utf-8")))
 titles = {}
 for r in rows:
@@ -50,6 +51,9 @@ for r in rows:
     if not d:
         continue
     img = VIDEOS.get(r["content_id"]) or EXTRA.get(r["content_id"]) or ""
+    o = OVR.get(r["content_id"], {})
+    t = o.get("title") or t
+    img = img or o.get("image", "")
     out.append({"date": d, "platform": p, "platformLabel": LABEL[p], "text": t, "url": r["url"], "image": img})
 out.sort(key=lambda x: x["date"], reverse=True)
 with open(OUT, "w", encoding="utf-8") as f:
