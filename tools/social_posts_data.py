@@ -2,7 +2,7 @@
 """Make src/_data/socialPosts.json from the live post log (postlog's CSV).
 Run: python3 tools/social_posts_data.py   (then commit, push, publish)
 Only live posts with a real link to the post itself; comment/reply rows, profile pages and search links are left out."""
-import csv, json, os, re
+import csv, datetime, json, os, re
 LOG = os.environ.get("POSTLOG_FILE", "/home/claude/areas/website/plans/POST-LOG.csv")
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "_data", "socialPosts.json")
 LABEL = {"youtube": "YouTube", "linkedin": "LinkedIn", "x": "X", "facebook": "Facebook", "instagram": "Instagram"}
@@ -14,7 +14,9 @@ REAL = {  # a URL counts as the post itself only if it matches
     "instagram": r"instagram\.com/quicklerhq/(p|reel)/",
 }
 NOT_A_POST = re.compile(r"^(first comment|first-comment|link reply|reply to|link before)", re.I)
-VIDEOS = {v["slug"]: v["poster"] for v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "_data", "videos.json")))}
+_VJ = (json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "_data", "videos.json"))))
+VIDEOS = {v["slug"]: v["poster"] for v in _VJ}
+VIDFILE = {v["slug"]: v["video"] for v in _VJ}
 R2 = "https://videos.quickler.co/"
 EXTRA = {"graeme-3min-film": R2 + "graeme-3-minute-film-thumb.jpg", "graeme-main-film": R2 + "graeme-main-film-thumb.jpg"}
 OVR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "social_posts_overrides.json")))  # real title and picture per content_id, found in the sched/in captions and covers
@@ -54,7 +56,9 @@ for r in rows:
     o = OVR.get(r["content_id"], {})
     t = o.get("title") or t
     img = img or o.get("image", "")
-    out.append({"date": d, "platform": p, "platformLabel": LABEL[p], "text": t, "url": r["url"], "image": img})
+    vid = o.get("video") or VIDFILE.get(r["content_id"], "")
+    dt = datetime.date.fromisoformat(d)
+    out.append({"dateText": f"{dt.day} {dt.strftime('%b %Y')}", "video": vid, "vertical": bool(o.get("vertical")), "date": d, "platform": p, "platformLabel": LABEL[p], "text": t, "url": r["url"], "image": img})
 out.sort(key=lambda x: x["date"], reverse=True)
 with open(OUT, "w", encoding="utf-8") as f:
     json.dump(out, f, indent=2, ensure_ascii=False)

@@ -1,46 +1,83 @@
 {
   "graeme-short-d": {
     "title": "\"We're now spending that time speaking directly to people. So looking people in the eye and talking to them, having easier conversations\"",
-    "image": "/assets/social/graeme-short-d.jpg"
+    "image": "/assets/social/graeme-short-d.jpg",
+    "video": "https://videos.quickler.co/graeme-looking-people-in-the-eye-720.mp4",
+    "vertical": true
   },
   "graeme-short-g": {
     "title": "\"It was deceptively easy to capture the data by purely just describing it or just taking a short series of photographs.\"",
-    "image": "/assets/social/graeme-short-g.jpg"
+    "image": "/assets/social/graeme-short-g.jpg",
+    "video": "https://videos.quickler.co/graeme-deceptively-easy-v3-720.mp4",
+    "vertical": true
   },
   "graeme-short-c": {
     "title": "\"I wouldn't hesitate to recommend it to anybody else.\"",
-    "image": "/assets/social/graeme-short-c.jpg"
+    "image": "/assets/social/graeme-short-c.jpg",
+    "video": "https://videos.quickler.co/graeme-recommend-it-720.mp4",
+    "vertical": true
   },
   "graeme-short-e": {
     "title": "Graeme Clark of Ethos Safety Ltd on the moment Quickler really worked in the field.",
-    "image": "/assets/social/graeme-short-e.jpg"
+    "image": "/assets/social/graeme-short-e.jpg",
+    "video": "https://videos.quickler.co/graeme-when-it-really-worked-720.mp4",
+    "vertical": true
   },
   "graeme-short-b": {
     "title": "Graeme Clark of Ethos Safety Ltd on how long a report takes to edit.",
-    "image": "/assets/social/graeme-short-b.jpg"
+    "image": "/assets/social/graeme-short-b.jpg",
+    "video": "https://videos.quickler.co/graeme-editing-time-720.mp4",
+    "vertical": true
   },
   "graeme-short-a": {
-    "image": "/assets/social/graeme-short-a.jpg"
+    "image": "/assets/social/graeme-short-a.jpg",
+    "video": "https://videos.quickler.co/graeme-a-fifth-of-the-time-720.mp4",
+    "vertical": true
   },
   "carousel-2": {
     "title": "How a walk works with Quickler.",
-    "image": "/assets/social/carousel-2.jpg"
+    "image": "/assets/social/carousel-2.jpg",
+    "vertical": true
   },
   "carousel-5": {
     "title": "43 minutes on site, 61 photos, 28 voice notes, and 6 minutes 12 seconds of editing afterwards.",
-    "image": "/assets/social/carousel-5.jpg"
+    "image": "/assets/social/carousel-5.jpg",
+    "vertical": true
   },
   "carousel-1": {
-    "image": "/assets/social/carousel-1.jpg"
+    "image": "/assets/social/carousel-1.jpg",
+    "vertical": true
   },
   "graeme-carousel-1": {
-    "image": "/assets/social/carousel-1.jpg"
+    "image": "/assets/social/carousel-1.jpg",
+    "vertical": true
   },
   "graeme-main-film-pin": {
     "title": "Graeme Clark, Ethos Safety: site inspections with Quickler",
-    "image": "https://videos.quickler.co/graeme-main-film-thumb.jpg"
+    "image": "https://videos.quickler.co/graeme-main-film-thumb.jpg",
+    "video": "https://videos.quickler.co/graeme-main-film-720.mp4"
   },
   "graeme-3min-film": {
-    "title": "Graeme Clark, Ethos Safety: \"A one and done\""
+    "title": "Graeme Clark, Ethos Safety: \"A one and done\"",
+    "video": "https://videos.quickler.co/graeme-3-minute-film-720.mp4"
+  },
+  "graeme-short-f": {
+    "video": "https://videos.quickler.co/graeme-one-and-done-720.mp4",
+    "vertical": true
+  },
+  "graeme-main-film": {
+    "video": "https://videos.quickler.co/graeme-main-film-720.mp4"
+  },
+  "old-consulting-own-your-software": {
+    "image": "/assets/social/old-consulting-own-your-software.jpg"
+  },
+  "old-consulting-book-tracker": {
+    "image": "/assets/social/old-consulting-book-tracker.jpg"
+  },
+  "old-consulting-43000-formulas": {
+    "image": "/assets/social/old-consulting-43000-formulas.jpg"
+  },
+  "old-consulting-11-days-a-year": {
+    "image": "/assets/social/old-consulting-11-days-a-year.jpg"
   }
 }
