@@ -7,7 +7,7 @@ LOG = os.environ.get("POSTLOG_FILE", "/home/claude/areas/website/plans/POST-LOG.
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "_data", "socialPosts.json")
 LABEL = {"youtube": "YouTube", "linkedin": "LinkedIn", "x": "X", "facebook": "Facebook", "instagram": "Instagram"}
 REAL = {  # a URL counts as the post itself only if it matches
-    "youtube": r"youtube\.com/watch\?v=|youtu\.be/",
+    "youtube": r"youtube\.com/(watch\?v=|shorts/)|youtu\.be/",
     "linkedin": r"linkedin\.com/feed/update/",
     "x": r"x\.com/QuicklerHQ/status/",
     "facebook": r"facebook\.com/(reel/|\d+/videos/|permalink\.php)",

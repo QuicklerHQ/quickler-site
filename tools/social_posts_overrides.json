@@ -79,5 +79,11 @@
   },
   "old-consulting-11-days-a-year": {
     "image": "/assets/social/old-consulting-11-days-a-year.jpg"
+  },
+  "tapper-final-v3": {
+    "title": "The app tapper and the traditionalist",
+    "image": "https://videos.quickler.co/the-app-tapper-and-the-traditionalist-thumb.jpg?v=1",
+    "video": "https://videos.quickler.co/the-app-tapper-and-the-traditionalist.mp4?v=1",
+    "vertical": false
   }
 }

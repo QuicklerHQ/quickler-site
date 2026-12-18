@@ -1,5 +1,49 @@
 [
   {
+    "dateText": "18 Dec 2026",
+    "video": "https://videos.quickler.co/the-app-tapper-and-the-traditionalist.mp4?v=1",
+    "vertical": false,
+    "date": "2026-12-18",
+    "platform": "youtube",
+    "platformLabel": "YouTube",
+    "text": "The app tapper and the traditionalist",
+    "url": "https://www.youtube.com/shorts/zXZv16JjfZs",
+    "image": "https://videos.quickler.co/the-app-tapper-and-the-traditionalist-thumb.jpg?v=1"
+  },
+  {
+    "dateText": "18 Dec 2026",
+    "video": "https://videos.quickler.co/the-app-tapper-and-the-traditionalist.mp4?v=1",
+    "vertical": false,
+    "date": "2026-12-18",
+    "platform": "x",
+    "platformLabel": "X",
+    "text": "The app tapper and the traditionalist",
+    "url": "https://x.com/QuicklerHQ/status/2133936902072144247",
+    "image": "https://videos.quickler.co/the-app-tapper-and-the-traditionalist-thumb.jpg?v=1"
+  },
+  {
+    "dateText": "18 Dec 2026",
+    "video": "https://videos.quickler.co/the-app-tapper-and-the-traditionalist.mp4?v=1",
+    "vertical": false,
+    "date": "2026-12-18",
+    "platform": "facebook",
+    "platformLabel": "Facebook",
+    "text": "The app tapper and the traditionalist",
+    "url": "https://www.facebook.com/reel/1478416330527230",
+    "image": "https://videos.quickler.co/the-app-tapper-and-the-traditionalist-thumb.jpg?v=1"
+  },
+  {
+    "dateText": "18 Dec 2026",
+    "video": "https://videos.quickler.co/the-app-tapper-and-the-traditionalist.mp4?v=1",
+    "vertical": false,
+    "date": "2026-12-18",
+    "platform": "instagram",
+    "platformLabel": "Instagram",
+    "text": "The app tapper and the traditionalist",
+    "url": "https://www.instagram.com/quicklerhq/reel/DhF-5kCQhce/",
+    "image": "https://videos.quickler.co/the-app-tapper-and-the-traditionalist-thumb.jpg?v=1"
+  },
+  {
     "dateText": "11 Dec 2026",
     "video": "https://videos.quickler.co/graeme-looking-people-in-the-eye-720.mp4",
     "vertical": true,
@@ -180,6 +224,17 @@
     "video": "https://videos.quickler.co/graeme-recommend-it-720.mp4",
     "vertical": true,
     "date": "2026-12-07",
+    "platform": "youtube",
+    "platformLabel": "YouTube",
+    "text": "\"I wouldn't hesitate to recommend it to anybody else.\"",
+    "url": "https://youtube.com/shorts/8e3N_E-3s9k",
+    "image": "/assets/social/graeme-short-c.jpg"
+  },
+  {
+    "dateText": "7 Dec 2026",
+    "video": "https://videos.quickler.co/graeme-recommend-it-720.mp4",
+    "vertical": true,
+    "date": "2026-12-07",
     "platform": "linkedin",
     "platformLabel": "LinkedIn",
     "text": "\"I wouldn't hesitate to recommend it to anybody else.\"",
@@ -207,6 +262,17 @@
     "text": "Graeme Clark, Ethos Safety: \"A one and done\"",
     "url": "https://www.facebook.com/61596960896781/videos/1927957658394490",
     "image": "https://videos.quickler.co/graeme-3-minute-film-thumb.jpg"
+  },
+  {
+    "dateText": "4 Dec 2026",
+    "video": "https://videos.quickler.co/graeme-deceptively-easy-v3-720.mp4",
+    "vertical": true,
+    "date": "2026-12-04",
+    "platform": "youtube",
+    "platformLabel": "YouTube",
+    "text": "\"It was deceptively easy to capture the data by purely just describing it or just taking a short series of photographs.\"",
+    "url": "https://youtube.com/shorts/SUNxTR5_db8",
+    "image": "/assets/social/graeme-short-g.jpg"
   },
   {
     "dateText": "4 Dec 2026",
@@ -448,6 +514,17 @@
     "platformLabel": "LinkedIn",
     "text": "Graeme Clark on time saved with Quickler",
     "url": "https://www.linkedin.com/feed/update/urn:li:activity:7530999809428815872/",
+    "image": "/assets/social/graeme-short-a.jpg"
+  },
+  {
+    "dateText": "24 Nov 2026",
+    "video": "https://videos.quickler.co/graeme-a-fifth-of-the-time-720.mp4",
+    "vertical": true,
+    "date": "2026-11-24",
+    "platform": "youtube",
+    "platformLabel": "YouTube",
+    "text": "Graeme Clark on time saved with Quickler",
+    "url": "https://www.youtube.com/shorts/K6Xv3R5iTR0",
     "image": "/assets/social/graeme-short-a.jpg"
   },
   {
