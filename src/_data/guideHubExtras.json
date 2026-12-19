@@ -233,5 +233,17 @@
       "heading": "Koji vodič za koju situaciju",
       "html": "<p>Imate radnike i niste sigurni je li zaštita na radu složena: vodič o procjeni rizika prolazi kroz Pravilnik o izradi procjene rizika i plan mjera, a vodič o osposobljavanju za rad na siguran način objašnjava rok od 60 dana i Obrazac ZOS.</p><p>Netko se ozlijedio: vodič o ozljedi na radu objašnjava kada se odmah zove inspekcija, a kada se u osam dana podnosi prijava HZZO-u. Vodič o prvoj pomoći prolazi kroz broj osposobljenih radnika i opremu. Za strojeve i dizalice tu je vodič o pregledu i ispitivanju radne opreme, za sredstva i proizvode vodič o opasnim kemikalijama i sigurnosno-tehničkom listu, a za zgradu i izlaze vodič o zaštiti od požara i evakuaciji.</p>"
     }
+  ],
+  "lv": [
+    {
+      "type": "prose",
+      "heading": "Kā lietot šos ceļvežus",
+      "html": "<p>Šie ir praktiski ceļveži darba devējiem Latvijā, rakstīti cilvēkiem, kuri vada uzņēmumu un Latvijas Vēstnesi katru dienu nelasa. Katrs vienkāršiem vārdiem pasaka, ko prasa tiesību akts, ko tas nozīmē mazākam uzņēmumam un kā darbu paveikt tieši darba vietā. Tās nav juridiskas konsultācijas: katram ceļvedim ir datums un saraksts ar oficiālajiem avotiem, ko lasījām Likumi.lv, un aktuālo redakciju vienmēr pārbaudiet avotā.</p><p>Pantus un punktus norādām precīzi, piemēram, Darba aizsardzības likuma 8. panta pirmā daļa vai Ministru kabineta noteikumu Nr. 660 18. punkts.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Kurš ceļvedis kurā situācijā",
+      "html": "<p>Jums ir darbinieki, un neesat pārliecināts, vai darba aizsardzība ir kārtībā: sāciet ar ceļvedi par darba vides riska novērtēšanu un ceļvedi par instruktāžu darba aizsardzībā. Kāds ir cietis: ceļvedis par nelaimes gadījumu darbā parāda, kurus gadījumus izmeklē, kas jādara pirmajās stundās un kādi ir termiņi. Ceļvedis par pirmo palīdzību stāsta par aptieciņām, to saturu un apmācītiem cilvēkiem.</p><p>Mašīnām, darbarīkiem un iekārtām ir ceļvedis par darba aprīkojuma pārbaudēm.</p>"
+    }
   ]
 }
