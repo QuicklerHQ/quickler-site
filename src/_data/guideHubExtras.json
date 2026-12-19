@@ -120,5 +120,17 @@
       "heading": "Vilken guide för vilken situation",
       "html": "<p>Ni har anställda och vet inte om arbetsmiljöarbetet håller: guiden om systematiskt arbetsmiljöarbete går igenom AFS 2023:1, som gäller sedan den 1 januari 2025, och vad som ska vara skriftligt när ni är tio eller fler. Guiden om riskbedömning visar hur risker undersöks, dokumenteras och blir en handlingsplan.</p><p>Någon har skadat sig eller nästan gjort det: guiden om tillbud och arbetsskador visar vad som anmäls till Arbetsmiljöverket och till Försäkringskassan, och hur händelsen utreds. Guiden om första hjälpen och krisstöd går igenom beredskapen på varje arbetsställe. För maskiner, kranar och lyftar finns guiden om kontroll och besiktning av arbetsutrustning, för kemiska produkter guiden om förteckning och säkerhetsdatablad, och för byggnaden guiden om systematiskt brandskyddsarbete.</p>"
     }
+  ],
+  "cs": [
+    {
+      "type": "prose",
+      "heading": "Jak tyto průvodce používat",
+      "html": "<p>Toto jsou praktičtí průvodci pro zaměstnavatele v Česku, psaní pro toho, kdo vede firmu a nečte každý den Sbírku zákonů. Každý jednoduše říká, co předpis požaduje, co to znamená pro malou firmu a jak mít zapsané, co se děje přímo na pracovišti. Nejde o právní poradenství: každý průvodce uvádí datum aktualizace a seznam úředních zdrojů, které jsme četli, a aktuální znění předpisů je vždy potřeba ověřit u zdroje.</p><p>Máte jednu konkrétní otázku? Začněte situací níže. Chcete dát věci do pořádku od začátku? Začněte vyhledáváním a hodnocením rizik: z něj vychází školení, ochranné prostředky i kontroly.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Který průvodce pro jakou situaci",
+      "html": "<p>Máte zaměstnance a nevíte, zda máte rizika v pořádku: průvodce vyhledáváním a hodnocením rizik ukazuje, co chce § 102 zákoníku práce a kdo smí úkoly v prevenci rizik zajišťovat. Přichází nový člověk nebo se mění práce: průvodce školením BOZP prochází § 103 odst. 2 a 3. Na co myslet u lékárničky a lidí pro první pomoc, říká průvodce první pomocí na pracovišti.</p><p>Někdo se zranil: průvodce pracovním úrazem popisuje knihu úrazů a ohlášení a záznam přes portál Státního úřadu inspekce práce podle nařízení vlády č. 322/2025 Sb., platného od roku 2026. Pro stroje, nářadí a elektroinstalace je průvodce kontrolami a revizemi, pro požární ochranu průvodce preventivními požárními prohlídkami a pro chemické látky průvodce bezpečnostními listy a hodnocením zdravotního rizika.</p>"
+    }
   ]
 }
