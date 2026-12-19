@@ -7,6 +7,11 @@
     },
     {
       "type": "prose",
+      "heading": "Voor werkgevers in België",
+      "html": "<p>De meeste gidsen op deze pagina volgen het Nederlandse recht. Voor België zijn er vijf aparte gidsen, met “België” in de titel, die het Belgische recht volgen: de welzijnswet van 4 augustus 1996, de codex over het welzijn op het werk, de arbeidsongevallenwet van 10 april 1971 en het koninklijk besluit van 25 januari 2001 over tijdelijke of mobiele bouwplaatsen. Ze gaan over het globaal preventieplan en het jaaractieplan, de aangifte van een arbeidsongeval, de controles van arbeidsmiddelen, de eerste hulp en de bouwplaatsen. Elke Belgische gids bestaat ook in het Frans en verwijst naar de officiële teksten van de FOD Werkgelegenheid, Justel en Fedris.</p>"
+    },
+    {
+      "type": "prose",
       "heading": "Welke gids bij welke situatie",
       "html": "<p>Heeft u personeel en weet u niet zeker of uw papieren in orde zijn, dan is de gids over de RI&E het eerste wat u opent. Daarna volgt de gids over bedrijfshulpverlening.</p><p>Werkt u met schoonmaakmiddelen, verf, kit of andere producten met een gevarensymbool, dan zijn er twee gidsen: de gids over het veiligheidsinformatieblad (wat het is, hoe u het controleert en gebruikt) en de gids over het register van gevaarlijke stoffen (wat in het overzicht moet en wat de Arbeidsinspectie wil zien). Gebruikt u ladders, steigers, machines of hijsgereedschap, dan is er de gids over de keuring van arbeidsmiddelen. Wie een bedrijfspand heeft, leest de gids over brandveiligheid, en wie een zorginstelling, hotel, camping, sauna of andere prioritaire locatie beheert, ook die over legionellapreventie. In een keuken, bakkerij of kinderopvang met eigen keuken is de gids over HACCP en de hygiënecode de plek om te beginnen.</p><p>Voor de bouw zijn er drie praktische gidsen: het dagrapport van de bouwplaats, de opleverpuntenlijst en de VGM-veiligheidsrondgang. Heeft u bedrijfsauto's of bestelbussen, dan is er een sjabloon voor de dagelijkse of wekelijkse voertuigcontrole. En wilt u een inspectierapport opstellen, dan staat de opbouw van een bruikbaar rapport in de gids over het inspectierapport.</p>"
     },
@@ -48,6 +53,11 @@
       "type": "prose",
       "heading": "Comment utiliser ces guides",
       "html": "<p>Ces guides pratiques s'adressent aux employeurs français et sont écrits pour celles et ceux qui dirigent une entreprise sans être spécialistes du Code du travail. Chacun dit en mots simples ce que le texte demande, ce que cela veut dire pour une petite structure et comment le tenir à jour. Ils ne constituent pas un avis juridique : chaque guide porte la date de sa dernière mise à jour, et il vous revient de vérifier, à la source, que le texte n'a pas changé depuis.</p><p>Si vous n'avez qu'une question, partez de la situation décrite plus bas. Si vous voulez tout mettre en ordre, commencez par le document unique : notre lecture, pas une règle officielle, est que ce qu'il contient oriente le reste, des exercices d'évacuation aux vérifications.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Pour les employeurs en Belgique",
+      "html": "<p>La plupart des guides de cette page suivent le droit français. Pour la Belgique, cinq guides distincts, avec « Belgique » dans le titre, suivent le droit belge : la loi du 4 août 1996 relative au bien-être des travailleurs, le code du bien-être au travail, la loi du 10 avril 1971 sur les accidents du travail et l'arrêté royal du 25 janvier 2001 concernant les chantiers temporaires ou mobiles. Ils traitent du plan global de prévention et du plan d'action annuel, de la déclaration d'un accident du travail, des vérifications des équipements de travail, des premiers secours et des chantiers. Chaque guide belge existe aussi en néerlandais et renvoie aux textes officiels du SPF Emploi, de Justel et de Fedris.</p>"
     },
     {
       "type": "prose",
