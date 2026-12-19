@@ -221,5 +221,17 @@
       "heading": "Кое ръководство за кой случай",
       "html": "<p>Имате персонал и не сте сигурни, че документите ви са наред: започнете с оценката на риска по Наредба № 5 и с ръководството за инструктажите по Наредба № РД-07-2. Ако работите с препарати и химикали, ръководството за опасните химични агенти обяснява какво влиза в оценката и какво получават работещите.</p><p>Някой е пострадал: ръководството за трудовата злополука показва какво се декларира в НОИ и в какъв срок. За организацията на първата помощ има отделно ръководство, за пожарогасителите и учебната евакуация ръководството за пожарна безопасност, а за машините и инструментите ръководството за периодичните проверки на работното оборудване.</p>"
     }
+  ],
+  "hr": [
+    {
+      "type": "prose",
+      "heading": "Kako koristiti vodiče",
+      "html": "<p>Ovdje su praktični vodiči za poslodavce u Hrvatskoj, napisani za one koji vode posao i ne čitaju Narodne novine svaki dan. Svaki vodič jednostavnim riječima kaže što propisi traže, što to znači za manju tvrtku i kako se posao obavlja na terenu. Vodiči nisu pravni savjet: svaki ima datum i popis službenih izvora koje smo pročitali, a važeći tekst uvijek treba provjeriti kod izvora.</p><p>Ako imate jedno pitanje, krenite od situacije u nastavku. Ako želite složiti sve, krenite od procjene rizika: osposobljavanje, radna oprema i kemikalije oslanjaju se na nju.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Koji vodič za koju situaciju",
+      "html": "<p>Imate radnike i niste sigurni je li zaštita na radu složena: vodič o procjeni rizika prolazi kroz Pravilnik o izradi procjene rizika i plan mjera, a vodič o osposobljavanju za rad na siguran način objašnjava rok od 60 dana i Obrazac ZOS.</p><p>Netko se ozlijedio: vodič o ozljedi na radu objašnjava kada se odmah zove inspekcija, a kada se u osam dana podnosi prijava HZZO-u. Vodič o prvoj pomoći prolazi kroz broj osposobljenih radnika i opremu. Za strojeve i dizalice tu je vodič o pregledu i ispitivanju radne opreme, za sredstva i proizvode vodič o opasnim kemikalijama i sigurnosno-tehničkom listu, a za zgradu i izlaze vodič o zaštiti od požara i evakuaciji.</p>"
+    }
   ]
 }
