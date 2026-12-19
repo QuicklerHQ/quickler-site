@@ -16,7 +16,7 @@
   "hero": {
     "eyebrow": "Ominaisuus",
     "heading": "Kuvat sijoitetaan automaattisesti oikeaan kysymykseen.",
-    "lede": "Lähetä kuvia WhatsAppissa tai Telegramissa kierroksen aikana. Kun sanot valmis, Quickler lukee koko keskustelun ja sijoittaa jokaisen kuvan kysymykseen, johon se kuuluu, merkittynä puutekuvaksi tai OK-kuvaksi, käännettynä oikein päin. Jos yksi päätyy väärään paikkaan, vedät sen oikeaan pöytäkirjasivulla.",
+    "lede": "Lähetä kuvia WhatsAppissa tai Telegramissa kierroksen aikana. Kun sanot valmis, Quickler lukee koko keskustelun ja sijoittaa jokaisen kuvan kysymykseen, johon se kuuluu, käännettynä oikein päin ja, kun kysymys on puute, merkittynä puutekuvaksi tai OK-kuvaksi. Jos yksi päätyy väärään paikkaan, vedät sen oikeaan pöytäkirjasivulla.",
     "actions": [
       {
         "label": "Kokeile demoa",
@@ -42,12 +42,12 @@
   "articlePanels": [
     {
       "kind": "lede",
-      "html": "<p>Lähetä kuvia WhatsAppissa tai Telegramissa kierroksen aikana. Kun sanot valmis, Quickler lukee koko keskustelun ja sijoittaa jokaisen kuvan kysymykseen, johon se kuuluu, merkittynä puutekuvaksi tai OK-kuvaksi, käännettynä oikein päin. Jos yksi päätyy väärään paikkaan, vedät sen oikeaan pöytäkirjasivulla.</p>"
+      "html": "<p>Lähetä kuvia WhatsAppissa tai Telegramissa kierroksen aikana. Kun sanot valmis, Quickler lukee koko keskustelun ja sijoittaa jokaisen kuvan kysymykseen, johon se kuuluu, käännettynä oikein päin ja, kun kysymys on puute, merkittynä puutekuvaksi tai OK-kuvaksi. Jos yksi päätyy väärään paikkaan, vedät sen oikeaan pöytäkirjasivulla.</p>"
     },
     {
       "kind": "takeaways",
       "heading": "Lyhyt versio",
-      "html": "<ul><li>Kuvat sijoitetaan kysymykseen, jota ne esittävät, eikä niitä jätetä kasaan loppuun.</li><li>Jokainen kuva lajitellaan puutekuvaksi tai OK-kuvaksi ja käännetään pystyyn.</li><li>Kuvassa oleva teksti luetaan, ja kuvateksti menee kysymykseen, jota sen sanat kuvaavat.</li><li>Checkillä voi olla kuvaohje, joka kertoo, mihin sen kuvia tarvitaan.</li><li>Pöytäkirjasivulla voit vetää, pudottaa, liittää, ladata, kääntää, monistaa ja poistaa kuvia sekä palauttaa poistetun.</li><li>Käsin sijoittamasi kuva pysyy siellä, minne sen laitoit.</li></ul>"
+      "html": "<ul><li>Kuvat sijoitetaan kysymykseen, jota ne esittävät, eikä niitä jätetä kasaan loppuun.</li><li>Kysymyksessä, joka on puute, jokainen kuva merkitään puutekuvaksi tai OK-kuvaksi. Jokainen kuva käännetään pystyyn.</li><li>Kuvassa oleva teksti luetaan, ja kuvateksti menee kysymykseen, jota sen sanat kuvaavat.</li><li>Checkillä voi olla kuvaohje, joka kertoo, mihin sen kuvia tarvitaan.</li><li>Pöytäkirjasivulla voit vetää, pudottaa, liittää, ladata, kääntää, monistaa ja poistaa kuvia sekä palauttaa poistetun.</li><li>Käsin sijoittamasi kuva pysyy siellä, minne sen laitoit.</li></ul>"
     },
     {
       "kind": "default",
@@ -57,7 +57,7 @@
     {
       "kind": "default",
       "heading": "Puutekuva tai OK-kuva",
-      "html": "<p>Jokainen kuva luetaan ja lajitellaan joko puutetta esittäväksi tai kunnossa olevaa esittäväksi, jotta pöytäkirja voi näyttää puutekuvan puutteen vieressä ja OK-kuvan läpäistyn kysymyksen vieressä.</p>"
+      "html": "<p>Kysymyksessä, joka on puute, jokainen kuva luetaan ja merkitään joko puutetta esittäväksi tai kunnossa olevaa esittäväksi, jotta pöytäkirja voi näyttää puutekuvat puutteen vieressä. Kuvat kysymyksessä, joka ei ole puute, eivät saa merkintää.</p>"
     },
     {
       "kind": "default",
@@ -77,7 +77,7 @@
     {
       "kind": "faq",
       "heading": "Kysymyksiä ja vastauksia",
-      "html": "<h3>Sijoittaako Quickler kuvat todella oikeaan kysymykseen?</h3><p>Kyllä. Kun sanot valmis, se lukee koko keskustelun ja sijoittaa jokaisen kuvan kysymykseen, johon se kuuluu. Voit siirtää minkä tahansa kuvan pöytäkirjasivulla.</p><h3>Voinko siirtää kuvaa?</h3><p>Kyllä. Vedä se toiseen kysymykseen pöytäkirjasivulla. Käsin sijoittamasi kuva pysyy siellä.</p><h3>Mikä on puutekuva?</h3><p>Kuva, joka esittää puutteen. Quickler lajittelee jokaisen kuvan puutekuvaksi tai OK-kuvaksi.</p><h3>Käännetäänkö kuvat oikein päin?</h3><p>Kyllä. Quickler kääntää kuvat pystyyn.</p><h3>Sisältääkö PDF täysikokoisia kuvia?</h3><p>PDF sisältää jokaisesta kuvasta pienemmän kopion, jotta se mahtuu sähköpostiin. Linkki näyttää edelleen alkuperäisen.</p><h3>Aiheeseen liittyvät sivut</h3><ul><li><a href=\"/pages/feature-fault-and-to-do-list.html\">Puutteet ja tehtävälista</a></li><li><a href=\"/pages/feature-edit-the-record-page.html\">Pöytäkirjasivun muokkaus</a></li><li><a href=\"/pages/feature-downloads.html\">Lataukset</a></li><li><a href=\"/pages/feature-usual-answers.html\">Tavalliset vastaukset</a></li><li><a href=\"/pages/pricing.html\">Hinnat</a></li><li><a href=\"/pages/help/faq.html\">Ohje: UKK</a></li></ul>"
+      "html": "<h3>Sijoittaako Quickler kuvat todella oikeaan kysymykseen?</h3><p>Kyllä. Kun sanot valmis, se lukee koko keskustelun ja sijoittaa jokaisen kuvan kysymykseen, johon se kuuluu. Voit siirtää minkä tahansa kuvan pöytäkirjasivulla.</p><h3>Voinko siirtää kuvaa?</h3><p>Kyllä. Vedä se toiseen kysymykseen pöytäkirjasivulla. Käsin sijoittamasi kuva pysyy siellä.</p><h3>Mikä on puutekuva?</h3><p>Kuva, joka esittää puutteen. Kysymyksessä, joka on puute, Quickler merkitsee jokaisen kuvan puutekuvaksi tai OK-kuvaksi.</p><h3>Käännetäänkö kuvat oikein päin?</h3><p>Kyllä. Quickler kääntää kuvat pystyyn.</p><h3>Sisältääkö PDF täysikokoisia kuvia?</h3><p>PDF sisältää jokaisesta kuvasta pienemmän kopion, jotta se mahtuu sähköpostiin. Linkki näyttää edelleen alkuperäisen.</p><h3>Aiheeseen liittyvät sivut</h3><ul><li><a href=\"/pages/feature-fault-and-to-do-list.html\">Puutteet ja tehtävälista</a></li><li><a href=\"/pages/feature-edit-the-record-page.html\">Pöytäkirjasivun muokkaus</a></li><li><a href=\"/pages/feature-downloads.html\">Lataukset</a></li><li><a href=\"/pages/feature-usual-answers.html\">Tavalliset vastaukset</a></li><li><a href=\"/pages/pricing.html\">Hinnat</a></li><li><a href=\"/pages/help/faq.html\">Ohje: UKK</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -104,7 +104,7 @@
   ],
   "seo": {
     "title": "Kuvat sijoitetaan automaattisesti oikeaan kysymykseen | Quickler",
-    "description": "Lähetä kuvia WhatsAppissa tai Telegramissa, niin Quickler sijoittaa jokaisen kysymykseen, jota se esittää, puutekuvana tai OK-kuvana. Vedä mikä tahansa kuva korjataksesi sen.",
+    "description": "Lähetä kuvia WhatsAppissa tai Telegramissa, niin Quickler sijoittaa jokaisen kysymykseen, jota se esittää, ja puutteen kohdalla merkitsee sen puutekuvaksi tai OK-kuvaksi. Vedä mikä tahansa kuva korjataksesi sen.",
     "canonical": "https://quickler.co/fi/kuvat-sijoitetaan-automaattisesti-oikeaan-kysymykseen/",
     "keywords": "",
     "hasAuthor": true,

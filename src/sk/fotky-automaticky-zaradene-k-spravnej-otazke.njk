@@ -16,7 +16,7 @@
   "hero": {
     "eyebrow": "Funkcia",
     "heading": "Fotky automaticky zaradené k správnej otázke.",
-    "lede": "Posielajte fotky vo WhatsAppe alebo v Telegrame počas obchôdzky. Keď poviete hotovo, Quickler prečíta celý rozhovor a každú fotku zaradí k otázke, ku ktorej patrí, označí ju ako fotku Nedostatku alebo fotku v poriadku a otočí správnou stranou nahor. Ak jedna pristane na nesprávnom mieste, presuniete ju na stránke Záznamu na správne.",
+    "lede": "Posielajte fotky vo WhatsAppe alebo v Telegrame počas obchôdzky. Keď poviete hotovo, Quickler prečíta celý rozhovor a každú fotku zaradí k otázke, ku ktorej patrí, otočí ju správnou stranou nahor a pri otázke, ktorá je Nedostatkom, ju označí ako fotku Nedostatku alebo fotku v poriadku. Ak jedna pristane na nesprávnom mieste, presuniete ju na stránke Záznamu na správne.",
     "actions": [
       {
         "label": "Vyskúšajte ukážku",
@@ -42,12 +42,12 @@
   "articlePanels": [
     {
       "kind": "lede",
-      "html": "<p>Posielajte fotky vo WhatsAppe alebo v Telegrame počas obchôdzky. Keď poviete hotovo, Quickler prečíta celý rozhovor a každú fotku zaradí k otázke, ku ktorej patrí, označí ju ako fotku Nedostatku alebo fotku v poriadku a otočí správnou stranou nahor. Ak jedna pristane na nesprávnom mieste, presuniete ju na stránke Záznamu na správne.</p>"
+      "html": "<p>Posielajte fotky vo WhatsAppe alebo v Telegrame počas obchôdzky. Keď poviete hotovo, Quickler prečíta celý rozhovor a každú fotku zaradí k otázke, ku ktorej patrí, otočí ju správnou stranou nahor a pri otázke, ktorá je Nedostatkom, ju označí ako fotku Nedostatku alebo fotku v poriadku. Ak jedna pristane na nesprávnom mieste, presuniete ju na stránke Záznamu na správne.</p>"
     },
     {
       "kind": "takeaways",
       "heading": "Stručná verzia",
-      "html": "<ul><li>Fotky sa zaradia k otázke, ktorú ukazujú, a nezostanú v kope na konci.</li><li>Každá fotka sa zaradí ako fotka Nedostatku alebo fotka v poriadku a otočí sa vzpriamene.</li><li>Text na fotke sa prečíta a popis fotky ide k otázke, ktorú jeho slová opisujú.</li><li>Check môže niesť zadanie k fotkám, ktoré hovorí, na čo fotky slúžia.</li><li>Na stránke Záznamu môžete fotky presúvať, púšťať, vkladať, nahrávať, otáčať, duplikovať a mazať a vymazanú vrátiť späť.</li><li>Fotka, ktorú umiestnite ručne, ostane tam, kde ste ju dali.</li></ul>"
+      "html": "<ul><li>Fotky sa zaradia k otázke, ktorú ukazujú, a nezostanú v kope na konci.</li><li>Pri otázke, ktorá je Nedostatkom, sa každá fotka označí ako fotka Nedostatku alebo fotka v poriadku. Každá fotka sa otočí vzpriamene.</li><li>Text na fotke sa prečíta a popis fotky ide k otázke, ktorú jeho slová opisujú.</li><li>Check môže niesť zadanie k fotkám, ktoré hovorí, na čo fotky slúžia.</li><li>Na stránke Záznamu môžete fotky presúvať, púšťať, vkladať, nahrávať, otáčať, duplikovať a mazať a vymazanú vrátiť späť.</li><li>Fotka, ktorú umiestnite ručne, ostane tam, kde ste ju dali.</li></ul>"
     },
     {
       "kind": "default",
@@ -57,7 +57,7 @@
     {
       "kind": "default",
       "heading": "Fotka Nedostatku alebo fotka v poriadku",
-      "html": "<p>Každá fotka sa prečíta a zaradí ako fotka ukazujúca Nedostatok alebo ako fotka ukazujúca niečo, čo je v poriadku, takže Záznam môže ukázať fotku Nedostatku vedľa Nedostatku a fotku v poriadku vedľa splnenej otázky.</p>"
+      "html": "<p>Pri otázke, ktorá je Nedostatkom, sa každá fotka prečíta a označí ako fotka ukazujúca Nedostatok alebo ako fotka ukazujúca niečo, čo je v poriadku, takže Záznam môže ukázať fotky Nedostatku vedľa Nedostatku. Fotky pri otázke, ktorá Nedostatkom nie je, nemajú žiadne označenie.</p>"
     },
     {
       "kind": "default",
@@ -82,7 +82,7 @@
     {
       "kind": "default",
       "heading": "Príklad, vymyslený: mesačná obhliadka skladu",
-      "html": "<p>Príklad, vymyslený: Príkladná údržba, s.r.o. robí mesačnú obhliadku skladu. Pracovník pošle fotku regálu s poznámkou „spodná polica prehnutá“, potom fotku štítku s nosnosťou a nakoniec fotku čistého priechodu. Prvá fotka skončí pri otázke o stave regálov ako fotka Nedostatku, druhá pri nosnosti a tretia pri priechodoch ako fotka v poriadku. Všetko je vymyslené, rovnako ako firma a jej sklad.</p><p>Check „Mesačná obhliadka skladu“ môže mať zadanie k fotkám „Vždy celý regál z diaľky a potom štítok s nosnosťou zblízka.“ Keď potom príde fotka štítku, Quickler má podľa čoho rozhodnúť, že patrí k otázke o nosnosti, a nie k otázke o stave regálu.</p>"
+      "html": "<p>Príklad, vymyslený: Príkladná údržba, s.r.o. robí mesačnú obhliadku skladu. Pracovník pošle fotku regálu s poznámkou „spodná polica prehnutá“, potom fotku štítku s nosnosťou a nakoniec fotku čistého priechodu. Prvá fotka skončí pri otázke o stave regálov ako fotka Nedostatku, druhá pri nosnosti a tretia pri priechodoch bez označenia. Všetko je vymyslené, rovnako ako firma a jej sklad.</p><p>Check „Mesačná obhliadka skladu“ môže mať zadanie k fotkám „Vždy celý regál z diaľky a potom štítok s nosnosťou zblízka.“ Keď potom príde fotka štítku, Quickler má podľa čoho rozhodnúť, že patrí k otázke o nosnosti, a nie k otázke o stave regálu.</p>"
     },
     {
       "kind": "default",
@@ -112,7 +112,7 @@
     {
       "kind": "faq",
       "heading": "Otázky a odpovede",
-      "html": "<h3>Naozaj Quickler zaradí fotky k správnej otázke?</h3><p>Áno. Keď poviete hotovo, prečíta celý rozhovor a každú fotku zaradí k otázke, ku ktorej patrí. Ľubovoľnú fotku môžete presunúť na stránke Záznamu.</p><h3>Môžem fotku presunúť?</h3><p>Áno. Presuňte ju na inú otázku na stránke Záznamu. Fotka, ktorú umiestnite ručne, tam ostane.</p><h3>Čo je fotka Nedostatku?</h3><p>Fotka, ktorá ukazuje Nedostatok. Quickler zaradí každú fotku ako fotku Nedostatku alebo fotku v poriadku.</p><h3>Otáčajú sa fotky správnou stranou nahor?</h3><p>Áno. Quickler fotky otočí vzpriamene.</p><h3>Obsahuje PDF fotky v plnej veľkosti?</h3><p>PDF obsahuje menšiu kópiu každej fotky, aby sa zmestilo do e-mailu. Odkaz stále ukazuje originál.</p><h3>Môže inšpektor práce vyžadovať fotodokumentáciu?</h3><p>Zákon uvádza, že inšpektor práce môže pri inšpekcii používať technické prostriedky na zhotovenie fotodokumentácie (§ 12 ods. 1 písm. f) zákona č. 125/2006 Z. z., znenie účinné od 2. 12. 2026) a že zamestnávateľ je povinný poskytnúť na požiadanie podklady vrátane fotodokumentácie (§ 16 ods. 2 písm. a) zákona č. 125/2006 Z. z., znenie účinné od 2. 12. 2026).</p><h3>Čo ak sa na fotke objaví človek?</h3><p>Pri obchôdzke fotte radšej miesta a zariadenia. Zákonník práce chráni súkromie zamestnanca na pracovisku pred monitorovaním bez vážnych dôvodov a bez predchádzajúceho upozornenia (§ 13 ods. 4 Zákonníka práce č. 311/2001 Z. z., znenie účinné od 2. 12. 2026); či a ako smiete uchovávať fotky ľudí, sme nehodnotili.</p><h3>Súvisiace stránky</h3><ul><li><a href=\"/pages/feature-fault-and-to-do-list.html\">Nedostatky a Zoznam úloh</a></li><li><a href=\"/pages/feature-edit-the-record-page.html\">Úprava stránky Záznamu</a></li><li><a href=\"/pages/feature-downloads.html\">Stiahnutia</a></li><li><a href=\"/pages/feature-usual-answers.html\">Obvyklé odpovede</a></li><li><a href=\"/pages/pricing.html\">Ceny</a></li><li><a href=\"/pages/help/faq.html\">Pomoc: časté otázky</a></li></ul>"
+      "html": "<h3>Naozaj Quickler zaradí fotky k správnej otázke?</h3><p>Áno. Keď poviete hotovo, prečíta celý rozhovor a každú fotku zaradí k otázke, ku ktorej patrí. Ľubovoľnú fotku môžete presunúť na stránke Záznamu.</p><h3>Môžem fotku presunúť?</h3><p>Áno. Presuňte ju na inú otázku na stránke Záznamu. Fotka, ktorú umiestnite ručne, tam ostane.</p><h3>Čo je fotka Nedostatku?</h3><p>Fotka, ktorá ukazuje Nedostatok. Pri otázke, ktorá je Nedostatkom, Quickler označí každú fotku ako fotku Nedostatku alebo fotku v poriadku.</p><h3>Otáčajú sa fotky správnou stranou nahor?</h3><p>Áno. Quickler fotky otočí vzpriamene.</p><h3>Obsahuje PDF fotky v plnej veľkosti?</h3><p>PDF obsahuje menšiu kópiu každej fotky, aby sa zmestilo do e-mailu. Odkaz stále ukazuje originál.</p><h3>Môže inšpektor práce vyžadovať fotodokumentáciu?</h3><p>Zákon uvádza, že inšpektor práce môže pri inšpekcii používať technické prostriedky na zhotovenie fotodokumentácie (§ 12 ods. 1 písm. f) zákona č. 125/2006 Z. z., znenie účinné od 2. 12. 2026) a že zamestnávateľ je povinný poskytnúť na požiadanie podklady vrátane fotodokumentácie (§ 16 ods. 2 písm. a) zákona č. 125/2006 Z. z., znenie účinné od 2. 12. 2026).</p><h3>Čo ak sa na fotke objaví človek?</h3><p>Pri obchôdzke fotte radšej miesta a zariadenia. Zákonník práce chráni súkromie zamestnanca na pracovisku pred monitorovaním bez vážnych dôvodov a bez predchádzajúceho upozornenia (§ 13 ods. 4 Zákonníka práce č. 311/2001 Z. z., znenie účinné od 2. 12. 2026); či a ako smiete uchovávať fotky ľudí, sme nehodnotili.</p><h3>Súvisiace stránky</h3><ul><li><a href=\"/pages/feature-fault-and-to-do-list.html\">Nedostatky a Zoznam úloh</a></li><li><a href=\"/pages/feature-edit-the-record-page.html\">Úprava stránky Záznamu</a></li><li><a href=\"/pages/feature-downloads.html\">Stiahnutia</a></li><li><a href=\"/pages/feature-usual-answers.html\">Obvyklé odpovede</a></li><li><a href=\"/pages/pricing.html\">Ceny</a></li><li><a href=\"/pages/help/faq.html\">Pomoc: časté otázky</a></li></ul>"
     }
   ],
   "relatedLinks": [
@@ -139,7 +139,7 @@
   ],
   "seo": {
     "title": "Fotky automaticky zaradené k správnej otázke | Quickler",
-    "description": "Posielajte fotky vo WhatsAppe alebo v Telegrame a Quickler každú zaradí k otázke, ktorú ukazuje, ako fotku Nedostatku alebo fotku v poriadku. Ľubovoľnú fotku opravíte presunutím.",
+    "description": "Posielajte fotky vo WhatsAppe alebo v Telegrame a Quickler každú zaradí k otázke, ktorú ukazuje, a pri Nedostatku ju označí ako fotku Nedostatku alebo fotku v poriadku. Ľubovoľnú fotku opravíte presunutím.",
     "canonical": "https://quickler.co/sk/fotky-automaticky-zaradene-k-spravnej-otazke/",
     "keywords": "",
     "hasAuthor": true,
