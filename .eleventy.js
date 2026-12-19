@@ -512,6 +512,8 @@ module.exports = function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy(f));
 
   // Static directories served verbatim (not module pages).
+  // RFC 9116 security contact; dot-folders are skipped by default, so copy it explicitly.
+  eleventyConfig.addPassthroughCopy(".well-known");
   eleventyConfig.addPassthroughCopy("print");
   eleventyConfig.addPassthroughCopy("docs");
   eleventyConfig.addPassthroughCopy("twiml");
