@@ -86,5 +86,17 @@
       "heading": "Leitfäden für Österreich",
       "html": "<p>Die meisten Leitfäden auf dieser Seite folgen deutschem Recht. Für Betriebe in Österreich gelten das ArbeitnehmerInnenschutzgesetz (ASchG) und seine Verordnungen, kontrolliert vom Arbeitsinspektorat; Unfallversicherungsträger ist meist die AUVA. Diese Leitfäden folgen österreichischem Recht:</p><ul><li><a href=\"/de/arbeitsplatzevaluierung-sige-dokumente-oesterreich/\">Arbeitsplatzevaluierung und SiGe-Dokumente (Österreich)</a></li><li><a href=\"/de/arbeitsmittel-pruefung-am-vo-oesterreich/\">Arbeitsmittel prüfen nach AM-VO (Österreich)</a></li><li><a href=\"/de/elektrische-anlagen-pruefung-esv-2012-oesterreich/\">Elektrische Anlagen und Betriebsmittel nach ESV 2012 (Österreich)</a></li><li><a href=\"/de/arbeitsunfall-meldung-auva-oesterreich/\">Arbeitsunfall: Meldung an die AUVA und Aufzeichnung (Österreich)</a></li><li><a href=\"/de/erste-hilfe-ersthelfer-oesterreich/\">Erste Hilfe und Erst-Helfer:innen (Österreich)</a></li><li><a href=\"/de/brandschutz-arbeitsstaette-oesterreich/\">Brandschutz in der Arbeitsstätte (Österreich)</a></li><li><a href=\"/de/baukg-baustellenkoordination-oesterreich/\">Bauarbeitenkoordination nach BauKG (Österreich)</a></li></ul>"
     }
+  ],
+  "ro": [
+    {
+      "type": "prose",
+      "heading": "Cum folosiți aceste ghiduri",
+      "html": "<p>Acestea sunt ghiduri practice pentru angajatorii din România, scrise pentru cine conduce o firmă și nu citește zilnic Monitorul Oficial. Fiecare spune în cuvinte simple ce cere textul, ce înseamnă asta pentru o firmă mică și cum țineți lucrurile la zi pe teren. Nu sunt consultanță juridică: fiecare ghid are data ultimei actualizări și lista surselor oficiale citite, iar forma în vigoare a textelor trebuie verificată la sursă.</p><p>Dacă aveți o singură întrebare, porniți de la situația de mai jos. Dacă vreți să puneți totul în ordine, începeți cu evaluarea riscurilor: din ea decurg planul de prevenire și protecție, instruirea și echipamentul de protecție.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Ce ghid pentru ce situație",
+      "html": "<p>Aveți angajați și nu știți dacă documentele sunt în regulă: ghidul despre evaluarea riscurilor arată ce cer art. 7, 12 și 13 din Legea nr. 319/2006 și când se revizuiește planul de prevenire și protecție (HG nr. 1.425/2006, art. 46). Vine un om nou sau se schimbă ceva la un post: ghidul despre instruirea SSM parcurge cele 3 faze, intervalul de cel mult 6 luni pentru instruirea periodică și fișa de instruire individuală, care din 2022 poate fi și electronică. Același om trebuie trimis la medicina muncii: ghidul despre examenul medical arată ce explică Inspecția Muncii.</p><p>Cineva s-a accidentat: ghidul despre accidentul de muncă arată comunicarea de îndată, cel târziu în 24 de ore, comisia de cercetare și termenele. Pentru utilaje și instalații, ghidul despre echipamentele de muncă tratează verificările din HG nr. 1.146/2006 și instalațiile ISCIR din Legea nr. 64/2008. Pentru oameni, ghidul despre echipamentul individual de protecție, iar pentru produsele chimice, ghidul despre fișele cu date de securitate.</p>"
+    }
   ]
 }
