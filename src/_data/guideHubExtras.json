@@ -209,5 +209,17 @@
       "heading": "Mikä opas mihinkin tilanteeseen",
       "html": "<p>Sinulla on työntekijöitä etkä tiedä, onko työsuojelu kunnossa: opas työn vaarojen selvittämisestä ja arvioinnista käy läpi työturvallisuuslain 10 §:n, ja opas työsuojelun toimintaohjelmasta 9 §:n. Joku loukkaantui: työtapaturmaa koskeva opas kertoo, milloin ilmoitetaan vakuutusyhtiölle ja milloin myös poliisille ja työsuojeluviranomaiselle. Ensiapuvälineistä ja nimetyistä ensiaputaitoisista kertoo ensiapuvalmiutta koskeva opas.</p><p>Nostimiin, nostureihin ja muihin työvälineisiin liittyy työvälineiden tarkastuksia koskeva opas, kemikaaleihin kemikaaliluetteloa ja käyttöturvallisuustiedotteita koskeva opas, ja rakennukseen pelastussuunnitelmaa ja paloturvallisuutta koskeva opas.</p>"
     }
+  ],
+  "bg": [
+    {
+      "type": "prose",
+      "heading": "Как да използвате тези ръководства",
+      "html": "<p>Това са практически ръководства за работодатели в България, писани за хората, които управляват фирма и не четат „Държавен вестник“ всеки ден. Всяко казва с прости думи какво изисква законът, какво означава това за малка фирма и как работата се върши на обекта. Не са правен съвет: всяко ръководство има дата и списък с официалните източници, които прочетохме, а действащата редакция винаги проверявате в източника.</p><p>Цитираме Закона за здравословни и безопасни условия на труд (ЗЗБУТ), Кодекса за социално осигуряване и наредбите към тях по текстовете, публикувани от Министерството на труда и социалната политика, Националния осигурителен институт и Министерството на регионалното развитие и благоустройството.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Кое ръководство за кой случай",
+      "html": "<p>Имате персонал и не сте сигурни, че документите ви са наред: започнете с оценката на риска по Наредба № 5 и с ръководството за инструктажите по Наредба № РД-07-2. Ако работите с препарати и химикали, ръководството за опасните химични агенти обяснява какво влиза в оценката и какво получават работещите.</p><p>Някой е пострадал: ръководството за трудовата злополука показва какво се декларира в НОИ и в какъв срок. За организацията на първата помощ има отделно ръководство, за пожарогасителите и учебната евакуация ръководството за пожарна безопасност, а за машините и инструментите ръководството за периодичните проверки на работното оборудване.</p>"
+    }
   ]
 }
