@@ -185,5 +185,17 @@
       "heading": "Hvilken guide til hvilken situation",
       "html": "<p>I har ansatte og ved ikke, om arbejdsmiljøarbejdet holder: guiden om arbejdspladsvurdering gennemgår de fire elementer i APV'en efter bekendtgørelsen om systematisk arbejdsmiljøarbejde fra 2026, og guiden om arbejdsmiljøorganisation viser, hvornår I skal have en, og hvad den årlige arbejdsmiljødrøftelse skal handle om.</p><p>Nogen er kommet til skade: guiden om anmeldelse af arbejdsulykker gennemgår de nye regler fra 1. juli 2026 med mindst 3 dages fravær, fristen på 14 dage og EASY. Guiden om førstehjælp går igennem udstyr og udpegede personer. For maskiner, kraner og løfteudstyr er der guiden om eftersyn af tekniske hjælpemidler, for kemiske produkter guiden om kemisk risikovurdering og sikkerhedsdatablade, og for bygningen guiden om brandsikkerhed og brandsyn.</p>"
     }
+  ],
+  "sk": [
+    {
+      "type": "prose",
+      "heading": "Ako tieto príručky používať",
+      "html": "<p>Toto sú praktické príručky pre zamestnávateľov na Slovensku, písané pre ľudí, ktorí vedú prevádzku a Zbierku zákonov nečítajú každý deň. Každá jednoducho povie, čo žiada predpis, čo to znamená pre menšiu firmu a ako sa práca robí priamo na pracovisku. Nie sú to právne rady: každá príručka má dátum a zoznam oficiálnych zdrojov, ktoré sme čítali na Slov-Lexe a na stránke Národného inšpektorátu práce, a aktuálne znenie si vždy overte v zdroji.</p><p>Paragrafy uvádzame presne, napríklad § 6 ods. 1 písm. c) zákona č. 124/2006 Z. z. o bezpečnosti a ochrane zdravia pri práci, spolu so znením, z ktorého sme vychádzali.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Ktorá príručka na čo",
+      "html": "<p>Máte zamestnancov a nie ste si istí, či máte BOZP v poriadku: začnite príručkou o posúdení rizika a príručkou o oboznamovaní zamestnancov. Niekto sa zranil: príručka o pracovnom úraze ukáže, kedy je úraz registrovaný, čo treba do ôsmich dní a čo pri závažnom úraze. Príručka o prvej pomoci sa venuje písomnému postupu, prostriedkom a vyškoleným ľuďom.</p><p>Na stroje, náradie a vyhradené technické zariadenia je príručka o kontrolách pracovných prostriedkov, na budovu príručka o preventívnych protipožiarnych prehliadkach a požiarnej knihe a na čistiace prostriedky, riedidlá a iné látky príručka o chemických faktoroch a kartách bezpečnostných údajov.</p>"
+    }
   ]
 }
