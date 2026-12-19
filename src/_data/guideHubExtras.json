@@ -173,5 +173,17 @@
       "heading": "Ποιος οδηγός για ποια περίπτωση",
       "html": "<p>Έχετε προσωπικό και δεν είστε σίγουροι ότι τα χαρτιά σας είναι σε τάξη: ξεκινήστε από τη γραπτή εκτίμηση επαγγελματικού κινδύνου και από τον οδηγό για τον τεχνικό ασφάλειας και τον ιατρό εργασίας. Ο οδηγός για το βιβλίο υποδείξεων εξηγεί πώς λειτουργεί πλέον ηλεκτρονικά στο ΟΠΣ της Επιθεώρησης Εργασίας.</p><p>Κάποιος τραυματίστηκε: ο οδηγός για το εργατικό ατύχημα δείχνει τι αναγγέλλεται μέσα σε 24 ώρες και πού. Για το φαρμακείο, τους υπεύθυνους και την εκπαίδευση ΚΑΡΠΑ υπάρχει ο οδηγός για τις πρώτες βοήθειες, για τους πυροσβεστήρες και το βιβλίο ελέγχου ο οδηγός πυρασφάλειας, και για μηχανήματα και εργαλεία ο οδηγός για τους ελέγχους εξοπλισμού εργασίας.</p>"
     }
+  ],
+  "da": [
+    {
+      "type": "prose",
+      "heading": "Sådan bruger du guiderne",
+      "html": "<p>Her finder du praktiske guider til arbejdsgivere i Danmark, skrevet til dem, der driver en virksomhed og ikke læser Retsinformation hver dag. Hver lovguide siger med almindelige ord, hvad reglerne kræver, hvad det betyder for en mindre virksomhed, og hvordan arbejdet bliver gjort ude på stedet. Guiderne er ikke juridisk rådgivning: hver guide har en dato og en liste over de officielle kilder, vi har læst, og den gældende tekst skal altid tjekkes hos kilden.</p><p>Har du et enkelt spørgsmål, så start med situationen nedenfor. Vil du have styr på det hele, så start med arbejdspladsvurderingen: risikovurderingen, handlingsplanen og den årlige arbejdsmiljødrøftelse bygger på den.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Hvilken guide til hvilken situation",
+      "html": "<p>I har ansatte og ved ikke, om arbejdsmiljøarbejdet holder: guiden om arbejdspladsvurdering gennemgår de fire elementer i APV'en efter bekendtgørelsen om systematisk arbejdsmiljøarbejde fra 2026, og guiden om arbejdsmiljøorganisation viser, hvornår I skal have en, og hvad den årlige arbejdsmiljødrøftelse skal handle om.</p><p>Nogen er kommet til skade: guiden om anmeldelse af arbejdsulykker gennemgår de nye regler fra 1. juli 2026 med mindst 3 dages fravær, fristen på 14 dage og EASY. Guiden om førstehjælp går igennem udstyr og udpegede personer. For maskiner, kraner og løfteudstyr er der guiden om eftersyn af tekniske hjælpemidler, for kemiske produkter guiden om kemisk risikovurdering og sikkerhedsdatablade, og for bygningen guiden om brandsikkerhed og brandsyn.</p>"
+    }
   ]
 }
