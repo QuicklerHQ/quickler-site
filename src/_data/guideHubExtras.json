@@ -108,5 +108,17 @@
       "heading": "Ce ghid pentru ce situație",
       "html": "<p>Aveți angajați și nu știți dacă documentele sunt în regulă: ghidul despre evaluarea riscurilor arată ce cer art. 7, 12 și 13 din Legea nr. 319/2006 și când se revizuiește planul de prevenire și protecție (HG nr. 1.425/2006, art. 46). Vine un om nou sau se schimbă ceva la un post: ghidul despre instruirea SSM parcurge cele 3 faze, intervalul de cel mult 6 luni pentru instruirea periodică și fișa de instruire individuală, care din 2022 poate fi și electronică. Același om trebuie trimis la medicina muncii: ghidul despre examenul medical arată ce explică Inspecția Muncii.</p><p>Cineva s-a accidentat: ghidul despre accidentul de muncă arată comunicarea de îndată, cel târziu în 24 de ore, comisia de cercetare și termenele. Pentru utilaje și instalații, ghidul despre echipamentele de muncă tratează verificările din HG nr. 1.146/2006 și instalațiile ISCIR din Legea nr. 64/2008. Pentru oameni, ghidul despre echipamentul individual de protecție, iar pentru produsele chimice, ghidul despre fișele cu date de securitate.</p>"
     }
+  ],
+  "sv": [
+    {
+      "type": "prose",
+      "heading": "Så använder du guiderna",
+      "html": "<p>Det här är praktiska guider för arbetsgivare i Sverige, skrivna för den som driver en verksamhet och inte läser Arbetsmiljöverkets författningssamling varje dag. Varje guide säger med enkla ord vad reglerna kräver, vad det betyder för ett mindre företag och hur arbetet blir gjort ute i verksamheten. De är inte juridisk rådgivning: varje guide har ett datum och en lista över de officiella källor vi har läst, och gällande lydelse ska alltid kontrolleras hos källan.</p><p>Har du en enskild fråga, börja med situationen nedan. Vill du få ordning på helheten, börja med systematiskt arbetsmiljöarbete: riskbedömningen, handlingsplanen och den årliga uppföljningen bygger på det.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Vilken guide för vilken situation",
+      "html": "<p>Ni har anställda och vet inte om arbetsmiljöarbetet håller: guiden om systematiskt arbetsmiljöarbete går igenom AFS 2023:1, som gäller sedan den 1 januari 2025, och vad som ska vara skriftligt när ni är tio eller fler. Guiden om riskbedömning visar hur risker undersöks, dokumenteras och blir en handlingsplan.</p><p>Någon har skadat sig eller nästan gjort det: guiden om tillbud och arbetsskador visar vad som anmäls till Arbetsmiljöverket och till Försäkringskassan, och hur händelsen utreds. Guiden om första hjälpen och krisstöd går igenom beredskapen på varje arbetsställe. För maskiner, kranar och lyftar finns guiden om kontroll och besiktning av arbetsutrustning, för kemiska produkter guiden om förteckning och säkerhetsdatablad, och för byggnaden guiden om systematiskt brandskyddsarbete.</p>"
+    }
   ]
 }
