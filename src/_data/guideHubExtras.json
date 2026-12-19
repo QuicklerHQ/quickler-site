@@ -257,5 +257,17 @@
       "heading": "Milline juhend millisesse olukorda",
       "html": "<p>Teil on töötajad ja te pole kindel, kas tööohutus on korras: juhend töökeskkonna riskianalüüsi kohta käib läbi töötervishoiu ja tööohutuse seaduse § 13⁴ ning juhend juhendamise ja väljaõppe kohta § 13³. Keegi sai viga: tööõnnetuse juhend selgitab, millal teatada Tööinspektsioonile ja politseile, kui kiiresti uurida ja millal koostada raport. Esmaabiandjast, koolitusest ja esmaabivahenditest räägib esmaabi juhend.</p><p>Masinate, redelite ja tellingute kohta on töövahendite kontrolli juhend ning hoone kohta tuleohutuse juhend, mis käsitleb enesekontrolli ja tuleohutusaruannet.</p>"
     }
+  ],
+  "sl": [
+    {
+      "type": "prose",
+      "heading": "Kako uporabljati te vodnike",
+      "html": "<p>To so praktični vodniki za delodajalce v Sloveniji, napisani za ljudi, ki vodijo podjetje in ne berejo Uradnega lista vsak dan. Vsak s preprostimi besedami pove, kaj zahteva predpis, kaj to pomeni za manjše podjetje in kako se delo opravi na objektu. Niso pravni nasvet: vsak vodnik ima datum in seznam uradnih virov, ki smo jih prebrali, veljavno besedilo pa vedno preverite v viru.</p><p>Navajamo Zakon o varnosti in zdravju pri delu (ZVZD-1), Zakon o varstvu pred požarom (ZVPoz) in pravilnike k njima po besedilih v Pravno informacijskem sistemu (PISRS), ter strani Inšpektorata Republike Slovenije za delo in portala SPOT.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Kateri vodnik za kateri primer",
+      "html": "<p>Imate zaposlene in niste prepričani, da je dokumentacija v redu: začnite z vodnikom o izjavi o varnosti z oceno tveganja in z vodnikom o usposabljanju za varno delo. Če delate s stroji, orodji ali napravami, je tu vodnik o pregledih in preizkusih delovne opreme.</p><p>Nekdo se je poškodoval ali se je zgodil nevaren dogodek: vodnik o nezgodi pri delu pove, kaj prijaviti inšpekciji in kako. Za omarice in usposobljene delavce je vodnik o prvi pomoči na delovnem mestu, za požarni red, kontrolne preglede in vajo evakuacije pa vodnik o požarnem redu in požarnem načrtu.</p>"
+    }
   ]
 }
