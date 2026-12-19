@@ -79,5 +79,12 @@
       "heading": "Du guide à la ronde",
       "html": "<p>Chaque guide propose un tableau de suivi et une partie sur la façon de tenir ce suivi avec Quickler. Si vous préférez ne pas marcher avec du papier, vous pouvez en faire un Check dans Quickler : les questions arrivent une à une dans WhatsApp ou Telegram, vous répondez par texte, message vocal ou photo, et le Rapport se télécharge en PDF, en Word ou en feuille de calcul. Quickler ne juge pas la conformité d'une installation et ne remplace pas la personne compétente : il garde ce que vous avez vu, avec sa date et ses photos.</p>"
     }
+  ],
+  "de": [
+    {
+      "type": "prose",
+      "heading": "Leitfäden für Österreich",
+      "html": "<p>Die meisten Leitfäden auf dieser Seite folgen deutschem Recht. Für Betriebe in Österreich gelten das ArbeitnehmerInnenschutzgesetz (ASchG) und seine Verordnungen, kontrolliert vom Arbeitsinspektorat; Unfallversicherungsträger ist meist die AUVA. Diese Leitfäden folgen österreichischem Recht:</p><ul><li><a href=\"/de/arbeitsplatzevaluierung-sige-dokumente-oesterreich/\">Arbeitsplatzevaluierung und SiGe-Dokumente (Österreich)</a></li><li><a href=\"/de/arbeitsmittel-pruefung-am-vo-oesterreich/\">Arbeitsmittel prüfen nach AM-VO (Österreich)</a></li><li><a href=\"/de/elektrische-anlagen-pruefung-esv-2012-oesterreich/\">Elektrische Anlagen und Betriebsmittel nach ESV 2012 (Österreich)</a></li><li><a href=\"/de/arbeitsunfall-meldung-auva-oesterreich/\">Arbeitsunfall: Meldung an die AUVA und Aufzeichnung (Österreich)</a></li><li><a href=\"/de/erste-hilfe-ersthelfer-oesterreich/\">Erste Hilfe und Erst-Helfer:innen (Österreich)</a></li><li><a href=\"/de/brandschutz-arbeitsstaette-oesterreich/\">Brandschutz in der Arbeitsstätte (Österreich)</a></li><li><a href=\"/de/baukg-baustellenkoordination-oesterreich/\">Bauarbeitenkoordination nach BauKG (Österreich)</a></li></ul>"
+    }
   ]
 }

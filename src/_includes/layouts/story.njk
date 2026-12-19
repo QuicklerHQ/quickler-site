@@ -121,7 +121,7 @@
 </div>
 {%- endmacro %}
 <!DOCTYPE html>
-<html lang="{{ seo.lang or 'en' }}">
+<html lang="{{ seo.htmlLang or seo.lang or 'en' }}">
 {% include "partials/head.njk" %}
 <body class="page-app app-{{ _mode }}">
 {% include "partials/nav.njk" %}
