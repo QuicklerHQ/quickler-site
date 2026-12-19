@@ -245,5 +245,17 @@
       "heading": "Kurš ceļvedis kurā situācijā",
       "html": "<p>Jums ir darbinieki, un neesat pārliecināts, vai darba aizsardzība ir kārtībā: sāciet ar ceļvedi par darba vides riska novērtēšanu un ceļvedi par instruktāžu darba aizsardzībā. Kāds ir cietis: ceļvedis par nelaimes gadījumu darbā parāda, kurus gadījumus izmeklē, kas jādara pirmajās stundās un kādi ir termiņi. Ceļvedis par pirmo palīdzību stāsta par aptieciņām, to saturu un apmācītiem cilvēkiem.</p><p>Mašīnām, darbarīkiem un iekārtām ir ceļvedis par darba aprīkojuma pārbaudēm.</p>"
     }
+  ],
+  "et": [
+    {
+      "type": "prose",
+      "heading": "Kuidas juhendeid kasutada",
+      "html": "<p>Need on praktilised juhendid Eesti tööandjatele, neile, kes juhivad ettevõtet ega loe Riigi Teatajat iga päev. Iga juhend selgitab lihtsate sõnadega, mida õigusakt nõuab, mida see väikesele ettevõttele tähendab ja kuidas andmed töökohalt dokumentidesse jõuavad. Need ei ole õigusnõustamine: igas juhendis on kuupäev ja nimekiri ametlikest allikatest, mida lugesime, ning kehtivat teksti tasub alati allikast kontrollida.</p><p>Kui teil on konkreetne küsimus, alustage allpool toodud olukordadest. Kui soovite kogu tööohutuse korralduse korda teha, alustage töökeskkonna riskianalüüsist: juhendamine, esmaabi ja töövahendid toetuvad sellele.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Milline juhend millisesse olukorda",
+      "html": "<p>Teil on töötajad ja te pole kindel, kas tööohutus on korras: juhend töökeskkonna riskianalüüsi kohta käib läbi töötervishoiu ja tööohutuse seaduse § 13⁴ ning juhend juhendamise ja väljaõppe kohta § 13³. Keegi sai viga: tööõnnetuse juhend selgitab, millal teatada Tööinspektsioonile ja politseile, kui kiiresti uurida ja millal koostada raport. Esmaabiandjast, koolitusest ja esmaabivahenditest räägib esmaabi juhend.</p><p>Masinate, redelite ja tellingute kohta on töövahendite kontrolli juhend ning hoone kohta tuleohutuse juhend, mis käsitleb enesekontrolli ja tuleohutusaruannet.</p>"
+    }
   ]
 }
