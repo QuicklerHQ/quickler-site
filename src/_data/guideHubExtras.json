@@ -149,5 +149,17 @@
       "heading": "Guide per la Svizzera",
       "html": "<p>La maggior parte delle guide di questa pagina segue il diritto italiano. Per le aziende in Svizzera, tre guide con «Svizzera» nel titolo seguono il diritto svizzero: l'ordinanza sulla prevenzione degli infortuni (OPI), la direttiva CFSL 6508, la legge federale sull'assicurazione contro gli infortuni (LAINF) e l'ordinanza 3 concernente la legge sul lavoro (OLL 3). Ognuna esiste anche in tedesco e in francese:</p><ul><li><a href=\"/it/individuazione-dei-pericoli-direttiva-cfsl-6508-svizzera/\">Individuazione dei pericoli e direttiva CFSL 6508 (Svizzera)</a></li><li><a href=\"/it/notifica-infortunio-lainf-svizzera/\">Notificare un infortunio secondo la LAINF (Svizzera)</a></li><li><a href=\"/it/pronto-soccorso-sul-lavoro-svizzera/\">Pronto soccorso sul lavoro (Svizzera)</a></li></ul>"
     }
+  ],
+  "hu": [
+    {
+      "type": "prose",
+      "heading": "Hogyan használja az útmutatókat",
+      "html": "<p>Ezek gyakorlati útmutatók magyarországi munkáltatóknak, azoknak, akik egy céget vezetnek, és nem a Nemzeti Jogszabálytárat olvassák minden nap. Mindegyik egyszerű szavakkal leírja, mit ír elő a jogszabály, mit jelent ez egy kisebb cégnek, és hogyan kerül az információ a helyszínről a dokumentumokba. Nem jogi tanácsadás: minden útmutatónak van dátuma és listája az általunk olvasott hivatalos forrásokról, a hatályos szöveget pedig mindig a forrásnál érdemes megnézni.</p><p>Ha egy konkrét kérdése van, kezdje az alábbi helyzetekkel. Ha az egészet szeretné rendbe tenni, kezdje a kockázatértékeléssel: az oktatás, a munkaeszközök és a veszélyes anyagok kezelése is erre épül.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Melyik útmutató melyik helyzetre",
+      "html": "<p>Munkavállalókat foglalkoztat, és nem tudja, rendben van-e a munkavédelem: a kockázatértékelésről szóló útmutató végigveszi az Mvt. 54. §-át, a munkavédelmi oktatásról szóló pedig az 55. §-t. Valaki megsérült: a munkabalesetről szóló útmutató megmutatja, mit kell kivizsgálni, nyilvántartani és bejelenteni, és mi a teendő súlyos munkabalesetnél. Az elsősegélyről szóló útmutató a mentődobozt és a kijelölt elsősegélynyújtót tárgyalja.</p><p>Gépekhez, targoncákhoz, emelőkhöz a munkaeszközök időszakos biztonsági felülvizsgálatáról szóló útmutató, vegyszerekhez a veszélyes anyagokról és a biztonsági adatlapról szóló, az épülethez pedig a tűzvédelmi szabályzatról és oktatásról szóló útmutató tartozik.</p>"
+    }
   ]
 }
