@@ -197,5 +197,17 @@
       "heading": "Ktorá príručka na čo",
       "html": "<p>Máte zamestnancov a nie ste si istí, či máte BOZP v poriadku: začnite príručkou o posúdení rizika a príručkou o oboznamovaní zamestnancov. Niekto sa zranil: príručka o pracovnom úraze ukáže, kedy je úraz registrovaný, čo treba do ôsmich dní a čo pri závažnom úraze. Príručka o prvej pomoci sa venuje písomnému postupu, prostriedkom a vyškoleným ľuďom.</p><p>Na stroje, náradie a vyhradené technické zariadenia je príručka o kontrolách pracovných prostriedkov, na budovu príručka o preventívnych protipožiarnych prehliadkach a požiarnej knihe a na čistiace prostriedky, riedidlá a iné látky príručka o chemických faktoroch a kartách bezpečnostných údajov.</p>"
     }
+  ],
+  "fi": [
+    {
+      "type": "prose",
+      "heading": "Näin käytät oppaita",
+      "html": "<p>Nämä ovat käytännön oppaita suomalaisille työnantajille, niille, jotka pyörittävät yritystä eivätkä lue Finlexiä joka päivä. Jokainen kertoo selkein sanoin, mitä säädös vaatii, mitä se tarkoittaa pienelle yritykselle ja miten tieto kulkee työpaikalta asiakirjoihin. Ne eivät ole oikeudellista neuvontaa: jokaisessa oppaassa on päivämäärä ja luettelo lukemistamme virallisista lähteistä, ja voimassa oleva teksti kannattaa aina tarkistaa lähteestä.</p><p>Jos sinulla on tietty kysymys, aloita alla olevista tilanteista. Jos haluat laittaa kokonaisuuden kuntoon, aloita työn vaarojen selvittämisestä ja arvioinnista: toimintaohjelma, ensiapuvalmius, työvälineet ja kemikaalit rakentuvat sen päälle.</p>"
+    },
+    {
+      "type": "prose",
+      "heading": "Mikä opas mihinkin tilanteeseen",
+      "html": "<p>Sinulla on työntekijöitä etkä tiedä, onko työsuojelu kunnossa: opas työn vaarojen selvittämisestä ja arvioinnista käy läpi työturvallisuuslain 10 §:n, ja opas työsuojelun toimintaohjelmasta 9 §:n. Joku loukkaantui: työtapaturmaa koskeva opas kertoo, milloin ilmoitetaan vakuutusyhtiölle ja milloin myös poliisille ja työsuojeluviranomaiselle. Ensiapuvälineistä ja nimetyistä ensiaputaitoisista kertoo ensiapuvalmiutta koskeva opas.</p><p>Nostimiin, nostureihin ja muihin työvälineisiin liittyy työvälineiden tarkastuksia koskeva opas, kemikaaleihin kemikaaliluetteloa ja käyttöturvallisuustiedotteita koskeva opas, ja rakennukseen pelastussuunnitelmaa ja paloturvallisuutta koskeva opas.</p>"
+    }
   ]
 }
