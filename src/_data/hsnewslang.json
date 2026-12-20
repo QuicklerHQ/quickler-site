@@ -126,5 +126,15 @@
     ]
    }
   ]
+ },
+ "fi": {
+  "kind": "Työturvallisuusuutiset", "crumb": "Uutiset", "ogLocale": "fi_FI", "dateFmt": "{d}. {m} {y}",
+  "months": ["tammikuuta","helmikuuta","maaliskuuta","huhtikuuta","toukokuuta","kesäkuuta","heinäkuuta","elokuuta","syyskuuta","lokakuuta","marraskuuta","joulukuuta"],
+  "h1": "Työturvallisuusuutiset.",
+  "intro": "Uutisia työsuojeluviranomaiselta, selitettynä suomalaisten säännösten kannalta: mitä tapahtui, mitä säännökset sanovat ja mitä voit tarkistaa tällä viikolla. Yleistä tietoa, ei oikeudellista neuvontaa.",
+  "seoTitle": "Työturvallisuusuutiset suomalaisten säännösten mukaan | Quickler",
+  "seoDesc": "Työsuojeluviranomaisen uutiset selitettynä suomalaisten säännösten kannalta, ja asioita, jotka voit tarkistaa tällä viikolla.",
+  "back": "Lisää: <a href=\"/fi/news/health-and-safety/\">työturvallisuusuutiset</a>.",
+  "extras": [{"heading": "Näin luemme uutisen", "paras": ["Lähtökohtana on viranomaisen oma julkaisu, ja toistamme tosiasiat niin kuin viranomainen ne esittää. Sen jälkeen kysymme, mitä suomalaisen työnantajan kannattaa kysyä: mitä säännökset sanovat juuri tästä asiasta ja mitä voit tarkistaa työpaikalla tällä viikolla?", "Kerromme, mitä olemme lukeneet ja mitä emme. Tässä oleva teksti on yleistä tietoa eikä oikeudellista neuvontaa. Mikä pätee sinun tapauksessasi, riippuu toiminnasta ja säännösten voimassa olevasta sanamuodosta."]}]
  }
 }
