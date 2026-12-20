@@ -160,7 +160,7 @@
      "source": ""
     },
     {
-     "label": "Hebben de gebruikers de verplichte opleiding gehad, minder dan vijf jaar geleden, als het product meer dan 0,1 procent diisocyanaten bevat?",
+     "label": "Hebben de gebruikers de verplichte opleiding gehad, minder dan vijf jaar geleden, als het product 0,1 procent of meer diisocyanaten bevat?",
      "type": "yes_no",
      "options": [],
      "help": "",
