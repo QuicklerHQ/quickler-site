@@ -92,5 +92,6 @@
     ]
    }
   ]
- }
+ },
+ "cs": {"kind": "Novinky o bezpečnosti práce", "crumb": "Novinky", "ogLocale": "cs_CZ", "dateFmt": "{d}. {m} {y}", "months": ["ledna", "února", "března", "dubna", "května", "června", "července", "srpna", "září", "října", "listopadu", "prosince"], "h1": "Novinky o bezpečnosti práce.", "intro": "Novinky ze Státního úřadu inspekce práce, vysvětlené podle českých předpisů: co se stalo, co říkají předpisy a co si můžete zkontrolovat tento týden. Obecná informace, ne právní poradenství.", "seoTitle": "Novinky o bezpečnosti práce podle českých předpisů | Quickler", "seoDesc": "Novinky ze SÚIP o bezpečnosti práce, vysvětlené podle českých předpisů a s body, které si můžete zkontrolovat tento týden.", "back": "Více v <a href=\"/cs/news/health-and-safety/\">novinkách o bezpečnosti práce</a>.", "extras": [{"heading": "Jak čteme novinku", "paras": ["Vycházíme z toho, co úřad sám zveřejnil, a fakta uvádíme tak, jak je úřad popisuje. Pak se ptáme tak, jak by se měl ptát český zaměstnavatel: co o tom říkají předpisy a co si můžete tento týden zkontrolovat na pracovišti?", "Uvádíme, co jsme četli a co ne. To, co tu stojí, je obecná informace, ne právní poradenství. Co platí u vás, záleží na vaší činnosti a na aktuálním znění předpisů."]}]}
 }
