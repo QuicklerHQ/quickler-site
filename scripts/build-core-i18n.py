@@ -10,6 +10,12 @@ from telegram_i18n_texts import T as TG
 OLD = {'telegram': 'telegram', 'feature-several-checks-and-people': 'several', 'feature-your-own-format': 'own'}  # existing es/it/pt pages
 chrome = json.load(open('src/_data/chrome.json'))
 SHARE = {'ledeQ': 'The answer', 'introQ': 'About this guide', 'introLabel': 'In short', 'blocksLabel': 'At a glance', 'panelsLabel': 'The guide'}
+HELD_RE = re.compile(r'(^|-)(help|faq|privacy|terms|cookies|security|passkey|support)(-|$)')  # never written by this script
+HELD_SLUGS = {'personen-in-quickler-hinzufuegen'}
+def held(key, slug): return bool(HELD_RE.search(key)) or slug in HELD_SLUGS
+skipped = {}  # (lang, key) -> missing-key count
+held_pages = []
+would_change = []  # existing live files that differ from a fresh generate: never overwritten
 want = sys.argv[1:] or LANGS
 
 def complete(l):
@@ -38,15 +44,20 @@ try:  # legal pages (scripts/build-legal-i18n.py) live in the same map: keep the
 except Exception: pass
 json.dump(pagemap, open('src/_data/pagemap.json', 'w'), indent=1, ensure_ascii=False)
 
+MISSING = []
 def t_of(tr, s):
     if s.startswith('/') or s.startswith('http'): return s
-    return tr[sid(s)]
+    k = sid(s)
+    if k not in tr: MISSING.append(k); return s
+    return tr[k]
 for l in done:
     tr = {}
     for n in range(1, 7): tr.update(json.load(open(f'scripts/i18n/out/{l}-{n}.json')))
     slugs = json.load(open(f'scripts/i18n/out/{l}-slugs.json'))
     for key, (path, enurl) in PAGES.items():
         if key in OLD and l in TG: continue
+        if held(key, slugs[key]): held_pages.append((l, key)); continue
+        del MISSING[:]
         fm, body = load(path); fm = copy.deepcopy(fm)
         art = 'articlePanels' in fm
         fm['blocks'] = [b for b in fm.get('blocks', []) if b.get('type') != 'featureVideos'] if 'blocks' in fm else None
@@ -67,9 +78,18 @@ for l in done:
         fm['permalink'] = slug + 'index.html'
         if fm.get('appMode') == 'share' or 'share' in fm:
             fm.setdefault('share', {}).update({k: chrome[l][v] for k, v in SHARE.items()})
+        if MISSING: skipped[(l, key)] = len(set(MISSING)); continue
         os.makedirs(f'src/{l}', exist_ok=True)
-        open(f'src/{l}/{slugs[key]}.njk', 'w').write(dump(fm, body))
+        out = f'src/{l}/{slugs[key]}.njk'; new = dump(fm, body)
+        if os.path.exists(out):  # live pages carry hand fixes: never overwrite, only report
+            if open(out).read() != new: would_change.append(f'{l}/{slugs[key]}')
+            continue
+        open(out, 'w').write(new)
     print('wrote', l)
+print('held (not written):', len(held_pages), 'pages')
+print('skipped for missing keys:', len(skipped), 'pages,', sum(skipped.values()), 'missing keys')
+print('existing pages that differ from a fresh generate (left untouched):', len(would_change))
+for (l, key), n in sorted(skipped.items()): print(f'  {l}/{key}: {n} missing')
 # the existing English telegram/several/own pages and their es/it/pt copies: hreflang now comes from the map
 for key in OLD:
     for p in [PAGES[key][0]] + [f'src/{l}/{TG[l]["slugs"][OLD[key]]}.njk' for l in TG]:
