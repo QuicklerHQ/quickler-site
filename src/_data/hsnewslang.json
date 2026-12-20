@@ -92,5 +92,39 @@
     ]
    }
   ]
+ },
+ "da": {
+  "kind": "Nyheder om arbejdsmiljø",
+  "crumb": "Nyheder",
+  "ogLocale": "da_DK",
+  "dateFmt": "{d}. {m} {y}",
+  "months": [
+   "januar",
+   "februar",
+   "marts",
+   "april",
+   "maj",
+   "juni",
+   "juli",
+   "august",
+   "september",
+   "oktober",
+   "november",
+   "december"
+  ],
+  "h1": "Nyheder om arbejdsmiljø.",
+  "intro": "Nyheder fra Arbejdstilsynet, forklaret ud fra danske regler: hvad der skete, hvad reglerne siger, og hvad du kan tjekke i denne uge. Almen information, ikke juridisk rådgivning.",
+  "seoTitle": "Nyheder om arbejdsmiljø efter danske regler | Quickler",
+  "seoDesc": "Arbejdsmiljønyheder fra Arbejdstilsynet, forklaret ud fra danske regler og med punkter, du kan tjekke i denne uge.",
+  "back": "Mere i <a href=\"/da/news/health-and-safety/\">nyheder om arbejdsmiljø</a>.",
+  "extras": [
+   {
+    "heading": "Sådan læser vi en nyhed",
+    "paras": [
+     "Vi tager udgangspunkt i myndighedens egen offentliggørelse og gengiver fakta, som den angiver dem. Derefter stiller vi det spørgsmål, en dansk arbejdsgiver bør stille: hvad siger reglerne om netop det her, og hvad kan du tjekke på arbejdspladsen i denne uge?",
+     "Vi skriver, hvad vi har læst, og hvad vi ikke har læst. Det, der står her, er almen information og ikke juridisk rådgivning. Hvad der gælder hos dig, afhænger af virksomheden og af den gældende udgave af reglerne."
+    ]
+   }
+  ]
  }
 }
