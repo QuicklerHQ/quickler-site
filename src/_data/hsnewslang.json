@@ -58,5 +58,39 @@
   "seoDesc": "Des informations sur la santé et la sécurité au travail dans le monde, lues à travers le Code du travail, avec des points à vérifier cette semaine.",
   "back": "Plus d'informations dans l'<a href=\"/fr/news/health-and-safety/\">actualité santé et sécurité</a>.",
   "extras": [{"heading": "Comment nous lisons une affaire étrangère", "paras": ["La plupart des articles de cette rubrique partent d'un communiqué officiel de l'autorité britannique de sécurité au travail, la HSE. Nous reprenons les faits tels que le communiqué les donne, avec le nom de l'entreprise et le montant de l'amende, puis nous posons la question qu'un employeur français devrait se poser : que dit le Code du travail sur ce point précis, et que pourriez-vous vérifier chez vous cette semaine ?", "Les articles du Code du travail cités viennent du Code du travail numérique (code.travail.gouv.fr), consultés le 11 décembre 2026 ; les pages de l'INRS qui les complètent sont citées par leur sujet. Quand nous tirons une conclusion qui ne figure pas dans un texte, nous l'écrivons en toutes lettres : « Notre lecture, pas une règle officielle ». Ce que nous n'avons pas lu est dit à la fin de la plupart des articles. Rien de tout cela n'est un conseil juridique : ce qui s'applique à votre entreprise dépend de votre activité, de votre effectif et de la version en vigueur des textes."]}, {"heading": "Ce que nous ne lisons pas", "paras": ["Nous ne lisons pas les décisions de justice elles-mêmes, seulement le communiqué officiel, et nous ne disons rien du droit britannique au-delà de ce que ce communiqué en dit. Nous ne couvrons pas tous les accidents : une affaire absente de cette liste n'est pas une affaire sans intérêt."]}]
+ },
+ "sv": {
+  "kind": "Nyheter om arbetsmiljö",
+  "crumb": "Nyheter",
+  "ogLocale": "sv_SE",
+  "dateFmt": "{d} {m} {y}",
+  "months": [
+   "januari",
+   "februari",
+   "mars",
+   "april",
+   "maj",
+   "juni",
+   "juli",
+   "augusti",
+   "september",
+   "oktober",
+   "november",
+   "december"
+  ],
+  "h1": "Nyheter om arbetsmiljö.",
+  "intro": "Nyheter från svenska och utländska arbetsmiljömyndigheter, förklarade utifrån svenska regler: vad som hände, vad Arbetsmiljöverkets föreskrifter säger och vad du kan kontrollera i veckan. Allmän information, inte juridisk rådgivning.",
+  "seoTitle": "Nyheter om arbetsmiljö enligt svenska regler | Quickler",
+  "seoDesc": "Arbetsmiljönyheter från Arbetsmiljöverket, förklarade med svenska föreskrifter och med punkter att kontrollera i veckan.",
+  "back": "Mer i <a href=\"/sv/news/health-and-safety/\">nyheter om arbetsmiljö</a>.",
+  "extras": [
+   {
+    "heading": "Så läser vi en nyhet",
+    "paras": [
+     "Vi utgår från myndighetens egen publicering och återger fakta så som den anger dem. Därefter ställer vi frågan som en svensk arbetsgivare bör ställa sig: vad säger Arbetsmiljöverkets föreskrifter om just den här punkten, och vad kan du kontrollera på arbetsplatsen i veckan?",
+     "Vi anger vad vi har läst och inte läst. Det som står här är allmän information och inte juridisk rådgivning. Vad som gäller hos dig beror på verksamheten och den lydelse som gäller."
+    ]
+   }
+  ]
  }
 }
