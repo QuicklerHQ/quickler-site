@@ -487,9 +487,10 @@
 {#- Articles (Philip 21 Dec 2026, W-D-S-1): the reading-page template, partials/article.njk. Held pages keep the Record below. -#}
 {%- from "partials/article.njk" import article as artPage %}
 {%- set _aRest = [] %}{% for g in groups %}{% if g.id != 'related-guides' %}{% set _aRest = (_aRest.push(g), _aRest) %}{% endif %}{% endfor %}
+{%- set _aRel = (relatedLinks or []) | relatedUnion(_aRest, ('Related guides' | tr(seo.lang))) %}
 {%- set _aTry = '' %}{% if _tcShow %}{% set _aTry = tryCheck(_tcSlug) %}{% endif %}
 <div id="top">
-{{ artPage(sh.check or hero.eyebrow or 'Quickler guide', sh.day or 'Quickler guide', sh.time or '', sh.who or 'Quickler', hero.heading, sh.sub or '', _todoItems, ('To do list' | tr(seo.lang)), _aRest | tightRows, relatedLinks or [], ('Related guides' | tr(seo.lang)), (seo.lang or 'en'), _aTry, _aTry) }}
+{{ artPage(sh.check or hero.eyebrow or 'Quickler guide', sh.day or 'Quickler guide', sh.time or '', sh.who or 'Quickler', hero.heading, sh.sub or '', _todoItems, ('To do list' | tr(seo.lang)), _aRest | tightRows | dropRelatedRow(_aRel, ('Related guides' | tr(seo.lang))), _aRel, ('Related guides' | tr(seo.lang)), (seo.lang or 'en'), _aTry, _aTry) }}
 </div>
 {%- else %}
 {{ recHead(sh.check or hero.eyebrow or 'Quickler guide', sh.day or 'Quickler guide', sh.time or '', sh.who or 'Quickler', 'div') }}

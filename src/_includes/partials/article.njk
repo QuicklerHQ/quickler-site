@@ -1,13 +1,16 @@
 {#- THE ARTICLE TEMPLATE (Philip 21 Dec 2026, aye W-D-S-1: "i wonder if the articles might be done in a better way, copy these sites"):
     guides, comparisons and other share-mode articles drawn as a calm reading page, not a Record table. Title block (kicker, big title, one-line
     standfirst), a contents list built from the section headings (side on wide screens, folded at the top on a phone), the page's own To do list
-    as the key-facts box, sections as plain headings and words, the related guides as cards. Every word, link and id the Record version
+    as the key-facts box (labelled "Key points" in every language), sections as plain headings and words, the related guides as cards. Every word, link and id the Record version
     carried is still here; only the markup is new. Styles: css/article.css (tokens only). Held pages never use this. -#}
 {%- set _artToc = { bg: 'На тази страница', cs: 'Na této stránce', da: 'På denne side', de: 'Auf dieser Seite', el: 'Σε αυτή τη σελίδα', es: 'En esta página', et: 'Sellel lehel', fi: 'Tällä sivulla', fr: 'Sur cette page', ga: 'Ar an leathanach seo', hr: 'Na ovoj stranici', hu: 'Ezen az oldalon', it: 'In questa pagina', lt: 'Šiame puslapyje', lv: 'Šajā lapā', mt: "F'din il-paġna", nl: 'Op deze pagina', pl: 'Na tej stronie', pt: 'Nesta página', ro: 'Pe această pagină', sk: 'Na tejto stránke', sl: 'Na tej strani', sv: 'På den här sidan' } %}
+
+{%- set _artKey = { en: 'Key points', bg: 'Основни моменти', cs: 'Hlavní body', da: 'Nøglepunkter', de: 'Das Wichtigste', el: 'Βασικά σημεία', es: 'Puntos clave', et: 'Põhipunktid', fi: 'Tärkeimmät kohdat', fr: 'Points clés', ga: 'Príomhphointí', hr: 'Ključne točke', hu: 'Főbb pontok', it: 'Punti chiave', lt: 'Svarbiausia', lv: 'Galvenie punkti', mt: 'Punti ewlenin', nl: 'Belangrijkste punten', pl: 'Najważniejsze punkty', pt: 'Pontos principais', ro: 'Puncte cheie', sk: 'Kľúčové body', sl: 'Ključne točke', sv: 'Viktiga punkter' } %}
 
 {#- head: kicker parts and title. groups: [{label,id,rows:[{q,a,note,id}]}]. todo: [{html}]. related: [{href,label,blurb}]. try: HTML of the sign-up line or ''. -#}
 {% macro article(check, day, time, who, title, sub, todo, todoHeading, groups, related, relatedLabel, lang, tryTop, tryBottom) -%}
 {%- set tocLabel = _artToc[lang] or 'On this page' %}
+{%- set factsLabel = _artKey[lang] or _artKey.en %}
 {#- Every section gets an id no row already uses, so a contents link always lands on its own heading. -#}
 {%- set _used = ['top'] %}{% for g in groups %}{% for r in g.rows %}{% if r.id %}{% set _used = (_used.push(r.id), _used) %}{% endif %}{% endfor %}{% endfor %}
 {%- set _rid = 'related-guides' %}{% if _rid in _used %}{% set _rid = 'related-guides-cards' %}{% endif %}{% set _used = (_used.push(_rid), _used) %}
@@ -31,7 +34,7 @@
   <div class="art-main">
     {%- if todo | length %}
     <aside class="art-facts">
-      <h2 class="art-facts-h">{{ todoHeading }}</h2>
+      <h2 class="art-facts-h">{{ factsLabel }}</h2>
       <ul>{% for it in todo %}<li>{{ it.html | safe }}</li>{% endfor %}</ul>
     </aside>
     {%- endif %}

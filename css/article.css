@@ -11,7 +11,7 @@
 .art-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: var(--q-space-2); margin: 0 0 var(--q-space-4); font-size: var(--q-text-meta); line-height: 1.3; color: var(--q-ink-500); }
 .art-cat { font-weight: 700; letter-spacing: .06em; text-transform: uppercase; font-size: var(--q-text-eyebrow); color: var(--q-fuchsia-700); }
 .art-dot { width: 3px; height: 3px; border-radius: var(--q-radius-pill); background: var(--q-ink-400); }
-.art-title { margin: 0; color: var(--q-ink-900); font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.3rem); line-height: 1.12; letter-spacing: -.02em; font-weight: 700; overflow-wrap: break-word; text-wrap: balance; }
+.art-title { margin: 0; color: var(--q-ink-900); font-size: clamp(28px, 20px + 1.6vw, 36.8px); /* px, not rem: the site root is 17.333px (appui/base.css), so 2.3rem drew 39.9px, not 36.8 */ line-height: 1.12; letter-spacing: -.02em; font-weight: 700; overflow-wrap: break-word; text-wrap: balance; }
 .art-sub { margin: var(--q-space-4) 0 0; color: var(--q-ink-500); font-size: 1.1875rem; line-height: 1.5; font-weight: 400; text-wrap: pretty; }
 .art-head .site-try-check { text-align: left !important; margin: var(--q-space-5) 0 0 !important; }
 

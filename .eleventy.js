@@ -284,6 +284,25 @@ module.exports = function (eleventyConfig) {
       .replace(/\s*\n\s*/g, " ").trim();
   });
   eleventyConfig.addFilter("tightRows", (groups) => groups.map((g) => Object.assign({}, g, { rows: g.rows.map((r) => Object.assign({}, r, { a: r.a == null ? r.a : eleventyConfig.getFilter("tightHtml")(r.a), note: r.note ? eleventyConfig.getFilter("tightHtml")(r.note) : r.note })) })));
+  // Links a "Related guides" body row has that the cards do not are added to the cards, so dropping the row loses no link (W-D-S-1).
+  eleventyConfig.addFilter("relatedUnion", (related, groups, label) => {
+    const out = (related || []).slice(), seen = new Set(out.map((r) => r.href)), lab = String(label || "").trim().toLowerCase();
+    (groups || []).forEach((g) => g.rows.forEach((r) => {
+      if (String(r.q || "").replace(/<[^>]*>/g, "").trim().toLowerCase() !== lab) return;
+      [...String(r.a || "").matchAll(/<a\s[^>]*href="([^"]+)"[^>]*>(.*?)<\/a>/gs)].forEach((m) => { if (!seen.has(m[1])) { seen.add(m[1]); out.push({ href: m[1], label: m[2].replace(/<[^>]*>/g, "") }); } });
+    }));
+    return out;
+  });
+  // A row that only repeats the "Related guides" cards (same label, every link already in the cards) is dropped from the article body, so the heading shows once (Philip 21 Dec 2026, W-D-S-1). A row with any other link or a different heading stays.
+  eleventyConfig.addFilter("dropRelatedRow", (groups, related, label) => {
+    const hrefs = new Set((related || []).map((r) => r.href)), lab = String(label || "").trim().toLowerCase();
+    if (!hrefs.size) return groups;
+    return groups.map((g) => Object.assign({}, g, { _n: g.rows.length, rows: g.rows.filter((r) => {
+      if (String(r.q || "").replace(/<[^>]*>/g, "").trim().toLowerCase() !== lab) return true;
+      const found = [...String(r.a || "").matchAll(/<a\s[^>]*href="([^"]+)"/g)].map((m) => m[1]);
+      return !(found.length && found.every((h) => hrefs.has(h)));
+    }) })).filter((g) => g.rows.length || !g._n);
+  });
   eleventyConfig.addFilter("qaRows", (html) => {
     const s = String(html || "");
     // <h3 data-short="..."> carries the blunt answer shown small at the right
