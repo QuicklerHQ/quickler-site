@@ -381,7 +381,7 @@ details.site-drop[open] .wf-expand-chevron { transform: rotate(180deg); }
 details.site-drop:not([open]) .site-drop-body { display: none; }
 /* Footer in columns (Philip 5 Nov 2026: "tidy that up"). */
 footer { text-align: left; max-width: 960px; margin: 0 auto; padding: var(--space-6) var(--space-3) var(--space-5); }
-.site-foot-cols { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-4) var(--space-3); padding: var(--space-4) 0; border-top: 1px solid var(--line); }
+.site-foot-cols { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-4) var(--space-3); padding: var(--space-4) 0; border-top: 1px solid var(--line); }
 .site-foot-col { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .site-foot-head { font-weight: var(--fw-bold); color: var(--heading); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-1); padding-bottom: var(--space-1); border-bottom: 1px solid var(--line); }
 .site-foot-col a { color: var(--ink-soft); font-size: 0.8rem; line-height: 1.3; text-decoration: none; overflow-wrap: break-word; hyphens: auto; }
@@ -891,7 +891,7 @@ html.aw-lb-on { overflow: hidden; }
 .fv-media { min-width: 0; }
 /* Quotes wall (Philip 17 Nov 2026: "our quotes a bit big"): masonry in CSS columns,
    small text, the credit line as a small white pill on the card's top edge. */
-.hey-bubbles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-4); max-width: 1100px; margin: 0 auto; padding-top: var(--space-3); text-align: left; }
+.hey-bubbles { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-4); max-width: 1100px; margin: 0 auto; padding-top: var(--space-3); text-align: left; }
 .hey-bubble { grid-column: span 2; }
 .hey-bubble:first-child { grid-column: 1 / -1; }
 .hey-bubble:nth-child(n+5) { grid-column: span 3; }
@@ -1107,7 +1107,7 @@ body.app-home footer, body.app-heypage footer { background: var(--bg) !important
 .hey-split .fc { margin: 0 auto; }
 
 /* Quotes between the film sections (Philip 21 Dec 2026): a quiet pull-quote, centred, no card. */
-.hey-pq { max-width: 760px; margin: 0 auto var(--space-7); padding: 0 var(--space-3); text-align: center; }
+.hey-pq { max-width: 760px; margin: 0 auto var(--space-5); padding: 0 var(--space-3); text-align: center; }
 .hey-pq-quote { margin: 0; font-size: clamp(1.35rem, 2.6vw, 2rem); line-height: 1.3; color: var(--q-ink-900, var(--text-strong)); text-wrap: balance; }
 .hey-pq-quote b { font-weight: var(--fw-bold); }
 .hey-pq-stat { margin: var(--space-2) 0 0; font-size: 1rem; line-height: 1.45; color: var(--q-ink-700, var(--q-ink-500)); }
@@ -1130,12 +1130,12 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
 .hey-pq .hey-pq-who::before { content: ""; display: block; width: 28px; height: 2px; margin: 0 auto var(--space-2); background: var(--q-fuchsia-600); }
 .hey-pq-who { font-weight: var(--fw-bold); color: var(--q-ink-700, var(--q-ink-500)); }
 
-/* THE SEVEN FILMS AS A COLLAGE (Philip 21 Dec 2026 22:37 "1 is good idea", 22:39 "make each film and its words read as one unit").
-   Three groups; each film and its words are ONE card (shared border and radius, no gap). The smaller film of a pair sits on top and
-   overlaps its pair by about 11% of its own width. Widths and offsets are percentages of the group's width, so the whole group scales as one
-   picture between 901px and the 1040px column; at 900px and below it is one column, words above the film, no overlap. */
-.hc-group { display: flex; align-items: flex-start; margin: 0 auto var(--space-7); padding: 0 var(--space-3); max-width: 1040px; }
-.hc-g2 { justify-content: flex-end; }
+/* THE SEVEN FILMS AS A COLLAGE (Philip 21 Dec 2026 22:37 "1 is good idea", 22:39 "make each film and its words read as one unit", 22:58 "why is there so much random empty space").
+   Three groups; each film and its words are ONE card (shared border and radius, no gap). The smaller film of a pair sits on top and overlaps its pair by about 11% of its own
+   width. The pairs are sized so both cards are about the same height and together fill the row: no empty space wider than a gutter beside a film. Group one's third column holds
+   the film AND the join card under it, stretched to the group's height. Widths and offsets are percentages of the group's width, so the group scales as one picture between 901px
+   and the 1040px column; at 900px and below it is one column, words above the film, no overlap. */
+.hc-group { display: flex; align-items: flex-start; margin: 0 auto var(--space-5); padding: 0 var(--space-3); max-width: 1040px; }
 .hc-fig { flex: none; position: relative; margin: 0; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; }
 .hc-cap { order: 2; padding: var(--space-3) var(--space-4) var(--space-4); border-top: 1px solid var(--line); text-align: left; }
 .hc-film { order: 1; background: var(--surface); }
@@ -1144,38 +1144,41 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
 .hc-h { margin: 0 0 var(--space-2); font-size: clamp(1.1rem, 2.1vw, 1.4rem); line-height: 1.15; letter-spacing: var(--tracking-title); font-weight: var(--fw-bold); color: var(--text-strong); overflow-wrap: break-word; }
 .hc-p { margin: 0; font-size: clamp(0.95rem, 1.45vw, 1.05rem); line-height: 1.45; color: var(--text); overflow-wrap: break-word; }
 .hc-top { z-index: 2; box-shadow: 0 0 0 4px var(--bg); }
-/* group 1: chat (left), place (on top, lower), snap */
-.hc-chat { width: 38.5%; }
-.hc-place { width: 28.8%; margin: 10% 0 0 -3.17%; }
-.hc-snap { width: 32.7%; margin: 2.3% 0 0 3%; }
-.hc-chat .hc-cap { padding-right: calc(8.3% + 20px); }
-/* group 2, on the right: done (on top, lower) overlapping photos */
-.hc-done { width: 25.4%; margin: 9.2% -2.8% 0 0; }
-.hc-photos { width: 44.2%; }
-.hc-photos .hc-cap { padding-left: calc(6.4% + 20px); }
-/* group 3: todo, edit (on top, much lower) */
-.hc-todo { width: 50%; }
-.hc-edit { width: 30.8%; margin: 28.5% 0 0 -3.4%; }
-.hc-todo .hc-cap { padding-right: calc(7% + 20px); }
+.hc-band-dark .hc-top { box-shadow: 0 0 0 4px var(--hc-dark); }
+/* group 1: chat, place (on top, a little lower), then a column: snap with the join card stretched under it */
+.hc-chat { width: 34.5%; }
+.hc-place { width: 30%; margin: 3.5% 0 0 -3.3%; }
+.hc-col { flex: none; width: 36.4%; margin-left: 2.4%; align-self: stretch; display: flex; flex-direction: column; gap: 24px; }
+.hc-col .hc-fig { width: 100%; }
+.hc-col .hc-cta { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0; max-width: none; }
+.hc-chat .hc-cap { padding-right: calc(9.5% + 20px); }
+/* group 2: done (on top, a little lower) overlapping photos; together the full row */
+.hc-done { width: 42%; margin: 3.6% 0 0 0; }
+.hc-photos { width: 62.6%; margin-left: -4.6%; }
+.hc-photos .hc-cap { padding-left: calc(8% + 20px); }
+/* group 3: todo, edit (on top); together the full row */
+.hc-todo { width: 55.5%; }
+.hc-edit { width: 44.5%; margin-left: 2%; }   /* a gutter, not an overlap: the To do film's list runs to its right edge, so an overlap would hide words and the Copy button */
 
-/* A film and its card come in gently as the group scrolls into view (js/feature-clips.js adds .hc-js and .hc-in). */
-.hc-js .hc-fig { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
-.hc-js .hc-fig.hc-in { opacity: 1; transform: none; }
-.hc-js .hc-fig:nth-child(2) { transition-delay: .12s; }
-.hc-js .hc-fig:nth-child(3) { transition-delay: .24s; }
-@media (prefers-reduced-motion: reduce) { .hc-js .hc-fig { opacity: 1; transform: none; transition: none; } }
+/* A film card comes in with a short fade as its group nears the screen (js/feature-clips.js adds .hc-js to the page, and .hc-pre only to a card that is still BELOW the screen when the page opens;
+   it takes .hc-pre away as soon as the card is near, passed or the page is scrolled to it). Nothing is ever hidden without the script, with reduced motion, or for a card already on screen. */
+.hc-js .hc-fig { transition: opacity .45s ease; }
+.hc-js .hc-fig.hc-pre { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .hc-js .hc-fig, .hc-js .hc-fig.hc-pre { opacity: 1; transition: none; } }
 
 @media (max-width: 900px) {
-  .hc-group, .hc-g2 { display: block; margin-bottom: 0; padding: 0 var(--space-3); }
-  .hc-fig, .hc-place, .hc-snap, .hc-done, .hc-photos, .hc-edit, .hc-chat, .hc-todo { width: 100%; max-width: 400px; margin: 0 auto var(--space-5); box-shadow: none; }
+  .hc-group { display: block; margin-bottom: 0; padding: 0 var(--space-3); }
+  .hc-fig, .hc-place, .hc-done, .hc-photos, .hc-edit, .hc-chat, .hc-todo { width: 100%; max-width: 400px; margin: 0 auto var(--space-5); box-shadow: none; }
+  .hc-col { display: block; width: 100%; margin: 0; }
+  .hc-col .hc-fig { margin-bottom: var(--space-5); }
+  .hc-col .hc-cta { display: block; max-width: 400px; margin: 0 auto var(--space-5); }
   .hc-cap, .hc-chat .hc-cap, .hc-photos .hc-cap, .hc-todo .hc-cap { order: 0; padding: var(--space-3); border-top: 0; border-bottom: 1px solid var(--line); }
   .hc-h { font-size: 1.25rem; }
   .hc-p { font-size: 1rem; }
-  .hc-js .hc-fig:nth-child(n) { transition-delay: 0s; }
 }
 
 /* The join action after each group (Philip 21 Dec 2026 22:38): a soft card, one line about what was just shown, the one pink button. */
-.hc-cta { max-width: 760px; margin: 0 auto var(--space-7); padding: var(--space-5) var(--space-4); text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-xl); }
+.hc-cta { max-width: 760px; margin: 0 auto var(--space-5); padding: var(--space-5) var(--space-4); text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-xl); }
 .hc-cta-t { margin: 0 auto var(--space-3); max-width: 560px; font-size: clamp(1.1rem, 2.2vw, 1.4rem); line-height: 1.3; font-weight: var(--fw-bold); letter-spacing: var(--tracking-title); color: var(--text-strong); text-wrap: balance; }
 .hc-btn { display: inline-flex; align-items: center; justify-content: center; min-height: var(--q-touch, 44px); padding: 11px 24px; border-radius: var(--q-radius-md, 12px); background: var(--q-fuchsia-600); color: #fff !important; font-size: 1rem; font-weight: 700; line-height: 1.2; text-decoration: none; }
 .hc-btn:hover { background: var(--q-fuchsia-700); }
@@ -1185,4 +1188,19 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
 .hc-pill { position: absolute; left: 12px; bottom: 12px; z-index: 3; display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 999px; background: var(--surface); color: var(--text-strong); font-size: 0.82rem; font-weight: 700; text-decoration: none; box-shadow: 0 0 0 1px var(--line); }
 .hc-pill:hover { background: var(--bg); }
 .hc-photos .hc-pill { left: auto; right: 12px; }
-@media (max-width: 900px) { .hc-cta { margin: var(--space-3) var(--space-3) var(--space-5); padding: var(--space-4) var(--space-3); } .hc-cta, .hc-group + .hc-cta { margin-bottom: var(--space-6); } }
+@media (max-width: 900px) { .hc-cta { margin: var(--space-3) var(--space-3) var(--space-6); padding: var(--space-4) var(--space-3); } }
+
+/* LIGHT AND DARK (Philip 21 Dec 2026 22:59, "more of a mix of dark and light"): full-width dark bands in the kit's darkest ink, white words, fuchsia only for the small rule and the button.
+   Band one holds the first film group straight under the (dark) film; bands two and three hold the quotes. The page colour is the other half of the rhythm. */
+.hc-band { --hc-dark: #141018; position: relative; width: 100vw; max-width: none; margin: 0 0 var(--space-5) calc(50% - 50vw); padding: var(--space-5) 0 var(--space-1); box-sizing: border-box; }
+.hc-band-dark { background: var(--hc-dark); color: #fff; }
+.hey .fi + .hc-band { margin-top: calc(-1 * clamp(36px, 6vw, 72px)); }
+.hc-band-dark .hc-group { margin-bottom: var(--space-5); }
+.hc-band-dark .hey-pq { margin-bottom: var(--space-5); }
+.hc-band-dark .hey-pq-quote, .hc-band-dark .hey-pq-stat b { color: #fff; }
+.hc-band-dark .hey-pq-stat, .hc-band-dark .hey-pq-who { color: #D9D5DE; }
+.hc-band-dark a.hey-pq-link { color: inherit; }
+.hc-band-dark .hc-fig, .hc-band-dark .hc-cta { border-color: transparent; }
+@media (max-width: 900px) { .hc-band { padding-top: var(--space-5); } }
+
+.hey-sec.hey-end { margin-bottom: var(--space-4); }

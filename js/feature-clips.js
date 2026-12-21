@@ -7,14 +7,28 @@
     if (!vids.length) return;
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce || !("IntersectionObserver" in window)) return;
-    // Gentle reveal of each film card as its group scrolls in (nothing is hidden without this script, or with reduced motion).
+    // A short fade for each film card as it comes near the screen. Safe by design: only a card still BELOW the screen when the page opens is faded out, and it
+    // comes back the moment it is at the bottom edge of the screen, already passed, or the page jumps to it (scroll, resize, anchor links, tab shown again).
+    // Nothing is hidden if this script fails.
     var cards = [].slice.call(document.querySelectorAll(".hc-fig"));
     if (cards.length) {
         document.documentElement.classList.add("hc-js");
-        var rv = new IntersectionObserver(function (entries) {
-            entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("hc-in"); rv.unobserve(e.target); } });
-        }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-        cards.forEach(function (c) { rv.observe(c); });
+        var hidden = cards.filter(function (c) { return c.getBoundingClientRect().top > window.innerHeight; });
+        hidden.forEach(function (c) { c.classList.add("hc-pre"); });
+        var check = function () {
+            hidden = hidden.filter(function (c) {
+                if (c.getBoundingClientRect().top < window.innerHeight * 1.05) { c.classList.remove("hc-pre"); return false; }
+                return true;
+            });
+            if (!hidden.length) {
+                window.removeEventListener("scroll", check); window.removeEventListener("resize", check);
+                window.removeEventListener("hashchange", check); document.removeEventListener("visibilitychange", check);
+            }
+        };
+        window.addEventListener("scroll", check, { passive: true });
+        window.addEventListener("resize", check);
+        window.addEventListener("hashchange", check);
+        document.addEventListener("visibilitychange", check);
     }
     var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {

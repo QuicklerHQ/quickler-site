@@ -1,0 +1,1370 @@
+{
+ "en": [
+  {
+   "label": "Switching over",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "See the demo",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, spreadsheet and CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "A share link for every report",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Edit any word",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Photos placed on the right question",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "The full WhatsApp transcript",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Schedules and reminders",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Works with no signal",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Telegram too",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Why AI gets things wrong",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "bg": [
+  {
+   "label": "Преминаване",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Вижте демото",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, електронна таблица и CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Връзка за споделяне към всеки отчет",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Редактирайте всяка дума",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Снимки при правилния въпрос",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Пълният запис на разговора от WhatsApp",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Графици и напомняния",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Работи и без сигнал",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Telegram също",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Защо ИИ греши",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "cs": [
+  {
+   "label": "Přechod na Quickler",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Podívejte se na ukázku",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, tabulka a CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Odkaz ke sdílení u každé zprávy",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Upravte jakékoli slovo",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotky u správné otázky",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Úplný přepis konverzace z WhatsAppu",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Plánování a připomínky",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Funguje bez signálu",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Také Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Proč se AI mýlí",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "da": [
+  {
+   "label": "Skift til Quickler",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Se demoen",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, regneark og CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Et delingslink til hver rapport",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Redigér ethvert ord",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotos ved det rigtige spørgsmål",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Hele WhatsApp-samtalen",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Tidsplaner og påmindelser",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Virker uden dækning",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Telegram også",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Hvorfor AI tager fejl",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "de": [
+  {
+   "label": "Umsteigen",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Demo ansehen",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, Tabelle und CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Ein Link zum Teilen für jedes Protokoll",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Jedes Wort bearbeiten",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotos bei der richtigen Frage",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Der vollständige WhatsApp-Verlauf",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Zeitpläne und Erinnerungen",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Ohne Empfang warten Ihre Nachrichten",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Auch mit Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Warum KI Fehler macht",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "el": [
+  {
+   "label": "Η μετάβαση",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Δείτε το demo",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, υπολογιστικό φύλλο και CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Σύνδεσμος κοινής χρήσης για κάθε αναφορά",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Επεξεργασία κάθε λέξης",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Φωτογραφίες στη σωστή ερώτηση",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Ολόκληρη η συνομιλία του WhatsApp",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Προγραμματισμοί και υπενθυμίσεις",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Λειτουργεί χωρίς σήμα",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Και το Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Γιατί η τεχνητή νοημοσύνη κάνει λάθη",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "es": [
+  {
+   "label": "Cambiar de herramienta",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Vea la demo",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, hoja de cálculo y CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Un enlace para compartir cada informe",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Edite cualquier palabra",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotos en la pregunta correcta",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "La transcripción completa de WhatsApp",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Calendarios y recordatorios",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Sin cobertura, sus mensajes esperan",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Telegram también",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Por qué la IA se equivoca",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "et": [
+  {
+   "label": "Üleminek",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Vaadake demot",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, arvutustabel ja CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Jagamislink igale aruandele",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Muutke mis tahes sõna",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotod õige küsimuse juures",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "WhatsAppi vestluse täielik ärakiri",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Ajakavad ja meeldetuletused",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Töötab ka ilma levita",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Ka Telegramis",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Miks tehisintellekt eksib",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "fi": [
+  {
+   "label": "Siirtyminen",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Katso esittely",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, taulukko ja CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Jakolinkki jokaiseen raporttiin",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Muokkaa mitä tahansa sanaa",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Kuvat oikean kysymyksen kohdalla",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Koko WhatsApp-keskustelu tallessa",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Aikataulut ja muistutukset",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Toimii ilman kenttää",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Myös Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Miksi tekoäly erehtyy",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "fr": [
+  {
+   "label": "Changer d'outil",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Voir la démo",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, feuille de calcul et CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Un lien de partage pour chaque rapport",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Modifiez chaque mot",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Les photos placées sur la bonne question",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "La transcription WhatsApp complète",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Plannings et rappels",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Sans réseau, vos messages attendent",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Telegram aussi",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Pourquoi l'IA se trompe",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "ga": [
+  {
+   "label": "An t-athrú",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Féach ar an taispeántas",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, scarbhileog agus CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Nasc comhroinnte do gach tuarascáil",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Cuir aon fhocal in eagar",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Grianghraif sa cheist cheart",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Tras-scríbhinn iomlán WhatsApp",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Sceidil agus meabhrúcháin",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Oibríonn sé gan líonra",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Telegram freisin",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Cén fáth a ndéanann AI botúin",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "hr": [
+  {
+   "label": "Prelazak",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Pogledajte demo",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, proračunska tablica i CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Poveznica za dijeljenje uz svako izvješće",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Uredite bilo koju riječ",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotografije uz pravo pitanje",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Cjelovit zapis razgovora s WhatsAppa",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Rasporedi i podsjetnici",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Radi i bez signala",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "I Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Zašto umjetna inteligencija griješi",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "hu": [
+  {
+   "label": "Az átállás",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Bemutató megtekintése",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, táblázat és CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Megosztási hivatkozás minden jelentéshez",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Bármelyik szó szerkeszthető",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotók a megfelelő kérdésnél",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "A teljes WhatsApp-beszélgetés",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Ütemezések és emlékeztetők",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Térerő nélkül is működik",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Telegram is",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Miért téved az MI",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "it": [
+  {
+   "label": "Cambiare strumento",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Guardate la demo",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, foglio di calcolo e CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Un link di condivisione per ogni rapporto",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Modificate ogni parola",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Foto sulla domanda giusta",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "La trascrizione completa di WhatsApp",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Programmi e promemoria",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Funziona senza segnale",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Anche Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Perché l'IA sbaglia",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "lt": [
+  {
+   "label": "Perėjimas",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Žiūrėti demonstraciją",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, skaičiuoklė ir CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Bendrinimo nuoroda kiekvienai ataskaitai",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Redaguokite bet kurį žodį",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Nuotraukos prie tinkamo klausimo",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Visas WhatsApp pokalbio nuorašas",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Tvarkaraščiai ir priminimai",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Veikia be ryšio",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Taip pat Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Kodėl DI klysta",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "lv": [
+  {
+   "label": "Pāreja",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Skatīt demonstrāciju",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, izklājlapa un CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Kopīgošanas saite katrai atskaitei",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Rediģējiet jebkuru vārdu",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Foto pie īstā jautājuma",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Visa WhatsApp sarakste",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Grafiki un atgādinājumi",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Darbojas arī bez signāla",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Arī Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Kāpēc MI kļūdās",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "mt": [
+  {
+   "label": "Il-bidla",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Ara d-demo",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, spreadsheet u CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Link tal-kondiviżjoni għal kull rapport",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Editja kwalunkwe kelma",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Ritratti fil-mistoqsija t-tajba",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "It-traskrizzjoni sħiħa ta' WhatsApp",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Skedi u tfakkiriet",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Jaħdem mingħajr netwerk",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Telegram ukoll",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Għaliex l-IA tiżbalja",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "nl": [
+  {
+   "label": "Overstappen",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Bekijk de demo",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, spreadsheet en CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Een deellink voor elk rapport",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Pas elk woord aan",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Foto's bij de juiste vraag",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Het volledige WhatsApp-gesprek",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Planningen en herinneringen",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Werkt zonder bereik",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Ook Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Waarom AI fouten maakt",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "pl": [
+  {
+   "label": "Przejście na Quickler",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Zobacz demo",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, arkusz kalkulacyjny i CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Link do udostępniania dla każdego raportu",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Edytuj dowolne słowo",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Zdjęcia przy właściwym pytaniu",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Pełny zapis rozmowy w WhatsApp",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Harmonogramy i przypomnienia",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Działa bez zasięgu",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Także Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Dlaczego AI się myli",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "pt": [
+  {
+   "label": "Mudar para o Quickler",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Ver a demonstração",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, folha de cálculo e CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Um link de partilha para cada relatório",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Edite qualquer palavra",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotos na pergunta certa",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "A transcrição completa do WhatsApp",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Agendamentos e lembretes",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Funciona sem rede",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Também no Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Porque é que a IA se engana",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "ro": [
+  {
+   "label": "Trecerea la Quickler",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Vedeți demonstrația",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, foaie de calcul și CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Un link de partajare pentru fiecare raport",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Editați orice cuvânt",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotografii la întrebarea potrivită",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Transcrierea completă a conversației WhatsApp",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Programări și mementouri",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Funcționează fără semnal",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Și pe Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "De ce greșește IA",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "sk": [
+  {
+   "label": "Prechod",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Pozrite si ukážku",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, tabuľka a CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Odkaz na zdieľanie pre každú správu",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Upravte ľubovoľné slovo",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotky pri správnej otázke",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Celá konverzácia z WhatsAppu",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Plány a pripomenutia",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Funguje bez signálu",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Aj Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Prečo sa umelá inteligencia mýli",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "sl": [
+  {
+   "label": "Prehod",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Oglejte si predstavitev",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, preglednica in CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "Povezava za deljenje za vsako poročilo",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Urejajte vsako besedo",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Fotografije pri pravem vprašanju",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Celoten prepis pogovora v WhatsApp",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Urniki in opomniki",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Deluje tudi brez signala",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Tudi Telegram",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Zakaj se umetna inteligenca moti",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ],
+ "sv": [
+  {
+   "label": "Byta till Quickler",
+   "href": "/pages/alternatives.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Se demon",
+   "href": "/pages/demo.html",
+   "col": "quickler"
+  },
+  {
+   "label": "Word, PDF, kalkylblad och CSV",
+   "href": "/features/download-formats/",
+   "col": "features"
+  },
+  {
+   "label": "En delningslänk för varje rapport",
+   "href": "/features/share-link/",
+   "col": "features"
+  },
+  {
+   "label": "Redigera vilket ord som helst",
+   "href": "/features/edit-any-word/",
+   "col": "features"
+  },
+  {
+   "label": "Foton vid rätt fråga",
+   "href": "/features/photos-on-the-right-question/",
+   "col": "features"
+  },
+  {
+   "label": "Hela WhatsApp-konversationen",
+   "href": "/features/whatsapp-transcript/",
+   "col": "features"
+  },
+  {
+   "label": "Scheman och påminnelser",
+   "href": "/features/schedules-and-reminders/",
+   "col": "features"
+  },
+  {
+   "label": "Fungerar utan täckning",
+   "href": "/features/works-with-no-signal/",
+   "col": "features"
+  },
+  {
+   "label": "Telegram också",
+   "href": "/features/telegram/",
+   "col": "features"
+  },
+  {
+   "label": "Varför AI tar fel",
+   "href": "/features/why-ai-gets-things-wrong/",
+   "col": "features"
+  }
+ ]
+}
