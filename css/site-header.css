@@ -44,7 +44,7 @@ html body nav.nav-primary[aria-label] .nav-menu:not(#nx) {
   width: 100% !important; max-width: none !important; min-width: 0 !important; height: auto !important; max-height: calc(100vh - 70px); overflow-y: auto;
   display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: flex-start !important; gap: 2px !important;
   padding: 14px 16px 22px !important; margin: 0 !important; background: var(--bg, #F7F6F4) !important; border: 0 !important;
-  border-radius: 0 !important; box-shadow: inset 0 -1px 0 var(--q-border) !important;
+  border-radius: 0 !important; box-shadow: none !important;
   opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; transform: translateY(-12px) !important;
   transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s linear 0.2s !important; z-index: 999;
 }

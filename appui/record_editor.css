@@ -20,7 +20,7 @@ body.em-on::before { content: ''; position: fixed; inset: 0; background: var(--s
 /* The "Editing mode" pop-up: in the middle, never in the way. */
 .em-pop { position: fixed; left: 50%; top: 42%; transform: translate(-50%, -50%); z-index: 1001; pointer-events: none;
   display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 16px 26px; border-radius: 14px;
-  background: rgba(13, 26, 58, 0.88); color: #fff; box-shadow: 0 12px 36px rgba(13, 26, 58, 0.25); text-align: center;
+  background: rgba(13, 26, 58, 0.88); color: #fff; box-shadow: var(--ring); text-align: center;
   animation: em-pop-in .14s ease-out; }
 .em-pop b { font-size: 1.05rem; font-weight: 700; }
 .em-pop span { font-size: 0.82rem; opacity: 0.85; }

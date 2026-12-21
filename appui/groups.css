@@ -10,11 +10,11 @@
 .wfo-group {
   border:1px solid var(--line,var(--line)); border-radius:18px; padding:20px 22px;
   background:var(--surface-card,#fff);
-  box-shadow:0 2px 8px rgba(20, 16, 24,0.06);
+  box-shadow:none;
   transition:box-shadow 0.15s;
   box-sizing:border-box; max-width:100%;
 }
-.wfo-group:hover { box-shadow:0 4px 18px rgba(13,26,58,0.08); }
+.wfo-group:hover { box-shadow:var(--ring-strong); }
 .wfo-group-head {
   display:flex; align-items:center; gap:10px; cursor:pointer; user-select:none;
   min-height:45px;

@@ -114,14 +114,27 @@
   --radius-xl: var(--q-radius-xl); /* large panels */
   --radius-pill: var(--q-radius-pill);
 
-  /* ---- SHADOW: the kit has none; cards get a 1px Border edge -- */
-  --shadow-sm: inset 0 0 0 1px var(--q-border);
-  --shadow-md: inset 0 0 0 1px var(--q-border);
-  --shadow-lg: inset 0 0 0 1px var(--q-border);
-  --shadow-soft: inset 0 0 0 1px var(--q-border);
-  --shadow-card: inset 0 0 0 1px var(--q-border);
-  --shadow-hover: inset 0 0 0 1px var(--line-strong);
+  /* ---- EDGES, NO SHADOWS (Philip 21 Dec 2026: "get rid of any shadows") ----
+     There are no drop shadows on this site. A card, window or chip gets a
+     1px edge (--border) or a tonal fill (--surface-alt). --ring is the same
+     1px edge drawn inside the box, for places where a real border would move
+     the layout by a pixel. Focus uses --focus-ring. The only text-shadow left
+     is white words over moving video (home film heading, captions). */
+  --border: 1px solid var(--q-border);
+  --border-strong: 1px solid var(--line-strong);
+  --border-accent: 1px solid var(--q-fuchsia-600);
+  --divider: 1px solid var(--q-divider);
+  --ring: inset 0 0 0 1px var(--q-border);
+  --ring-strong: inset 0 0 0 1px var(--line-strong);
+  --ring-accent: inset 0 0 0 2px var(--q-fuchsia-600);
   --focus-ring: var(--q-focus);
+  /* Old names, kept only so nothing breaks: all are the edge, never a shadow. */
+  --shadow-sm: var(--ring);
+  --shadow-md: var(--ring);
+  --shadow-lg: var(--ring);
+  --shadow-soft: var(--ring);
+  --shadow-card: var(--ring);
+  --shadow-hover: var(--ring-strong);
 
   /* ---- TYPE: Space Grotesk everywhere ------------------------ */
   --font: "Space Grotesk", "Space Grotesk Fallback", system-ui, sans-serif;
@@ -154,7 +167,12 @@
   --note-line: 1.5;
 
   /* ---- MOTION ------------------------------------------------ */
-  --transition: 0.2s ease;
+  --ease: ease;
+  --motion-fast: 0.12s;
+  --motion-base: 0.2s;
+  --motion-slow: 0.4s;
+  --transition: var(--motion-base) var(--ease);
+  --transition-fast: var(--motion-fast) var(--ease);
 
   /* ---- LEGACY NAMES: aliases only, point at the tokens above - */
   --ink-strong: var(--text-strong);
