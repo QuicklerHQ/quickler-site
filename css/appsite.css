@@ -89,9 +89,9 @@ footer a:hover { color: var(--accent); }
     justify-content: space-between;
     gap: var(--space-3) var(--space-5);
     padding: var(--space-3) var(--space-4);
-    border: 1px solid rgba(17, 19, 24, 0.08);
+    border: 1px solid var(--line);
     border-radius: var(--radius-lg);
-    background: rgba(244, 245, 247, 0.92);
+    background: var(--bg);
     -webkit-backdrop-filter: blur(14px) saturate(1.2);
     backdrop-filter: blur(14px) saturate(1.2);
     box-shadow: 0 10px 36px rgba(20, 16, 24, 0.16), 0 1px 3px rgba(20, 16, 24, 0.08);
@@ -109,7 +109,7 @@ footer a:hover { color: var(--accent); }
 }
 .cookie-banner-copy {
     margin: 0;
-    color: var(--ink-soft, #5b6170);
+    color: var(--text-muted);
     font-size: 0.88rem;
     line-height: 1.5;
 }

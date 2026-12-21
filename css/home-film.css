@@ -2,7 +2,7 @@
    Full width right under the header. A slim white band above the film holds the heading; the film
    itself is never covered after its first 8 seconds, and the band sits outside it, so it cannot
    hide Philip's head or the app. White, calm, no new controls: the player's own bar shows on hover or tap. */
-.hey .fi, .fi { --fi-ink: var(--ink-strong, #141018); --fi-bg: var(--surface, #F7F6F4); font-family: var(--font, 'Space Grotesk', system-ui, sans-serif); font-style: normal; position: relative; box-sizing: border-box; width: 100vw !important; max-width: none !important; margin: 0 0 clamp(36px, 6vw, 72px) calc(50% - 50vw) !important; padding: 0 !important; background: var(--fi-bg); color: var(--fi-ink); }
+.hey .fi, .fi { --fi-ink: var(--ink-strong, #141018); --fi-bg: var(--bg, #f7f6f4); font-family: var(--font, 'Space Grotesk', system-ui, sans-serif); font-style: normal; position: relative; box-sizing: border-box; width: 100vw !important; max-width: none !important; margin: 0 0 clamp(36px, 6vw, 72px) calc(50% - 50vw) !important; padding: 0 !important; background: var(--fi-bg); color: var(--fi-ink); }
 body.app-home { margin: 0 !important; }  /* the browser's 8px body margin would clip the full-width film */
 body.app-home main { margin-top: 0 !important; padding-top: 0 !important; }  /* the film sits straight under the sticky bar */
 body.app-home .app-section { padding-top: 0 !important; overflow: visible !important; }  /* the film is full width, so the section must not clip it */
@@ -13,15 +13,13 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-h1 { margin: 0 auto; max-width: 1100px; font-size: clamp(1.05rem, 2.3vw, 1.55rem); line-height: 1.25; font-weight: 700; letter-spacing: -.015em; color: var(--fi-ink); text-wrap: balance; }
 .fi-p { margin: 6px auto 0; max-width: 760px; font-size: clamp(.95rem, 1.8vw, 1.15rem); line-height: 1.4; color: var(--ink, #2A2530); text-wrap: balance; }
 
-/* The film: as wide as the screen, but never taller than the window under the header and band,
-   so the picture and its bar fit on one screen (never narrower than 88% of the width). */
+/* The film: as wide as the screen at every width (Philip 21 Dec 2026). */
 .fi-stage.qp-wrap { width: 100%; max-width: 100vw; margin: 0 auto; border-radius: 0; background: #000; aspect-ratio: 16 / 9; }
-@media (min-width: 900px) {
-  .fi-stage.qp-wrap { width: max(88%, min(100%, calc((100vh - 190px) * 16 / 9))); }
-}
 .fi-stage video { border-radius: 0 !important; }
 .fi-stage .qp-bar { border-radius: 0; z-index: 7; }
 .fi-stage .qp-cap { z-index: 3; }
+.fi-stage.fi-over .qp-bar { bottom: var(--fi-bar, 0px); }
+.fi-stage.fi-over.qp-wrap .qp-cap, .fi-stage.fi-over.qp-wrap.qp-idle .qp-cap { bottom: var(--fi-cap, 64px); }
 
 /* Animated intro (JS adds .fi-anim; without it, or with reduced motion, both lines stay as plain text). */
 .fi-anim .fi-p { display: none; }
@@ -29,13 +27,12 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-anim .fi-h1.fi-show { opacity: 1; }
 .fi-anim.fi-gone .fi-band { max-height: 0; padding-top: 0; padding-bottom: 0; opacity: 0; }
 
-.fi-white { position: absolute; inset: 0; z-index: 4; background: var(--fi-bg); pointer-events: none; opacity: 1; transition: opacity 1.3s ease; display: flex; align-items: center; justify-content: center; }
+.fi-white { position: absolute; inset: 0; z-index: 4; background: var(--fi-bg); pointer-events: none; opacity: 1; transition: opacity .9s ease; display: flex; align-items: center; justify-content: center; }
 .fi-white.fi-clear { opacity: 0; }
 .fi-white.fi-off { display: none; }
-.fi-l2 { position: absolute; left: 0; right: 0; top: 54%; box-sizing: border-box; padding: 0 clamp(18px, 8vw, 140px); text-align: center; font-size: clamp(1.15rem, 3.1vw, 2.5rem); line-height: 1.22; letter-spacing: -.02em; font-weight: 400; color: var(--ink, #2A2530); text-wrap: balance; }
 .fi-big { position: absolute; left: 0; right: 0; z-index: 5; box-sizing: border-box; padding: 0 clamp(14px, 4vw, 48px); text-align: center; pointer-events: none; font-weight: 700;
   line-height: 1.05; letter-spacing: -.04em; color: var(--fi-ink); top: var(--fi-big-top, 22%); font-size: var(--fi-big-fs, 3rem); text-wrap: balance;
-  transition: top 1s cubic-bezier(.65,0,.25,1), font-size 1s cubic-bezier(.65,0,.25,1), letter-spacing 1s ease, font-weight 1s ease; }
+  transition: top .7s cubic-bezier(.65,0,.25,1), font-size .7s cubic-bezier(.65,0,.25,1), letter-spacing .7s ease, font-weight .7s ease; }
 .fi-big.fi-up { top: var(--fi-small-top, -40px); font-size: var(--fi-small-fs, 1.2rem); letter-spacing: -.015em; font-weight: 700; line-height: 1.25; }
 .fi-big.fi-hide { visibility: hidden; }
 .fi-w { display: inline-block; white-space: nowrap; }
@@ -48,3 +45,6 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 @media (prefers-reduced-motion: reduce) {
   .fi-band, .fi-h1, .fi-white, .fi-big { transition: none !important; }
 }
+
+/* The floating chat button stays off the film while the film is on screen (JS sets .fi-film-on on the page). */
+html.fi-film-on .lc-chat { opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }

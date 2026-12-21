@@ -185,6 +185,8 @@
     }
     // Only one video plays at a time.
     document.addEventListener("play", function (e) {
+        // Only a video the viewer started pauses the others: not audio (the app windows' voice notes), not a muted autoplay (the home film).
+        if (!e.target || e.target.tagName !== "VIDEO" || e.target.muted) return;
         var vids = document.querySelectorAll(".qp-wrap video");
         for (var i = 0; i < vids.length; i++) if (vids[i] !== e.target && !vids[i].paused) vids[i].pause();
     }, true);
