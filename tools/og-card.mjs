@@ -19,16 +19,12 @@
 // of the run. No system install is needed and the card can never silently fall
 // back to Arial, which is what the previous version did.
 //
-// KNOWN LIMITATION, found 2026-09-11: assets/fonts/space-grotesk-{400,500,600,
-// 700}.woff2 are BYTE-IDENTICAL. All four are subsets of the LIGHT master
-// (name records say family "Space Grotesk Light", usWeightClass 300, and the
-// glyf tables hash the same). So there is no real bold on disk. Asking librsvg
-// for font-weight:700 matched nothing and it fell back to a SERIF.
-// We therefore ask for the family that actually exists and let the renderer
-// synthesise emphasis, and we carry the weight with SIZE and COLOUR instead.
-// The browser does the same synthesis for every bold heading on the site.
-// Fixing that properly means sourcing genuine weight files; see the note left
-// for Philip.
+// FONT NOTE (21 Dec 2026): assets/fonts/space-grotesk-{400..700}.woff2 are the
+// official Google VARIABLE font (weight axis 300..700, default instance Light), so
+// they are byte-identical on purpose. Browsers read the real weights from the axis
+// (the site stylesheets inline the same file with font-weight 300 700). librsvg
+// cannot select a variable axis, so this card still gets the default instance and
+// carries emphasis with size and colour.
 //
 // Run: node tools/og-card.mjs
 import sharp from "sharp";

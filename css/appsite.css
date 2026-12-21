@@ -869,6 +869,14 @@ html.aw-lb-on { overflow: hidden; }
   }
 }
 
+/* A split with no side column (a template page with no To do list): the main
+   column takes the width, kept to a reading measure, one left edge. */
+.split-body:not(:has(> .split-side)), .split-body:has(> .split-side:empty) { grid-template-columns: minmax(0, 760px); }
+.split-body:has(> .split-side:empty) > .split-side { display: none; }
+@container split (min-width: 760px) {
+  .split-body:not(:has(> .split-side)), .split-body:has(> .split-side:empty) { grid-template-columns: minmax(0, 760px); }
+}
+
 /* Features page: one feature per row with its video, sides alternating on a
    wide screen, stacked on a phone (Philip 11 Nov 2026, after hey.com and
    basecamp.com features pages). */

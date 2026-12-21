@@ -478,14 +478,14 @@
 {%- for g in groups %}{% if _tcShow and g.id == 'related-guides' %}{% set _relG = (_relG.push(g), _relG) %}{% else %}{% set _rest = (_rest.push(g), _rest) %}{% endif %}{% endfor %}
 {%- if _split %}
 <div class="split"><div class="split-body">
-<div class="split-side">
-{%- endif %}
 {%- if _todoItems | length %}
+<div class="split-side">
 {{ recTodo(_todoItems, 'To do list' | tr(seo.lang)) }}
-{%- endif %}
-{%- if _split %}
 </div>
+{%- endif %}
 <div class="split-main">
+{%- elif _todoItems | length %}
+{{ recTodo(_todoItems, 'To do list' | tr(seo.lang)) }}
 {%- endif %}
 {%- if _rest | length %}
 {{ recSections(_rest | tightRows) }}
