@@ -72,6 +72,16 @@ function altsFor(loc) {
   const a = hreflangs(u);
   return a.length > 1 ? a : [];
 }
+// Footer links in a language that have no page in that language used to fall back to that language's home (Philip 21 Dec 2026 23:14).
+// Those links are now left out of the footer columns, and a column left with no link goes with them. Nothing else on the page changes.
+function pruneFooter(html, l) {
+  const a = html.indexOf('<div class="site-foot-cols">'); if (a < 0) return html;
+  const b = html.indexOf('<div class="site-foot-social"', a); if (b < 0) return html;
+  const keep = (h) => h[0] !== "/" || h[1] === "/" || lurl(h, l) !== "/" + l + "/" || h === "/" + l + "/" || h === "/" + l;
+  let cols = html.slice(a, b).replace(/<a\b[^>]*?\bhref="([^"]*)"[^>]*>[\s\S]*?<\/a>/g, (all, h) => (keep(h) ? all : ""));
+  cols = cols.replace(/<div class="site-foot-col">\s*<div class="site-foot-head">[^<]*<\/div>((?:(?!<\/div>)[\s\S])*)<\/div>/g, (all, inner) => (/<a\b/.test(inner) ? all : ""));
+  return html.slice(0, a) + cols + html.slice(b);
+}
 function transform(content, outputPath) {
   const m = /^\/(\w\w)\//.exec(this.page && this.page.url || "");
   if (!m || !has(m[1]) || !(outputPath || "").endsWith(".html")) return content;
@@ -79,7 +89,7 @@ function transform(content, outputPath) {
   // Sign-up links carry the page's language (lang=xx) so the app opens in it; any existing query (?check=slug) is kept.
   // src and cta are added in the browser by js/signup-src.js, same as on English pages.
   const tag = (h) => /[?&]lang=/.test(h) ? h : h + (h.includes("?") ? "&" : "?") + "lang=" + l;
-  return content
+  return pruneFooter(content, l)
     .replace(/(<a\b[^>]*?\bhref=")(\/[^"]*)(")/g, (all, a, h, z) => a + lurl(h, l) + z)
     .replace(/(<a\b[^>]*?\bhref=")(https:\/\/app\.quickler\.co\/signup[^"#]*)(#[^"]*)?(")/g, (all, a, h, f, z) => a + tag(h) + (f || "") + z);
 }

@@ -237,6 +237,44 @@
   --grey-900: var(--text-strong);
   --content-width: var(--width-page);
   --page-gutter: var(--gutter);
+
+  /* ---- WHATSAPP AND PHONE PICTURES: colours of the drawn WhatsApp chats and phone screens on the site (the film frames, the snap
+     phones, the app windows). They are pictures of someone else's app, so they stay their own colours, one name each. ---- */
+  --wa-ink: #111b21;
+  --wa-ink-soft: #3b4a54;
+  --wa-meta: #54656f;
+  --wa-chat-bg: #efeae2;
+  --wa-bubble-out: #d9fdd3;
+  --wa-tick: #53bdeb;
+  --wa-line: #e9edef;
+  --wa-line-2: #dfe5e7;
+  --wa-green: #25d366;
+
+  /* ---- COMPONENTS: ONE BUTTON FAMILY, ONE CARD (design system part 4) ----
+     Primary (fuchsia), secondary (quiet: white, 1px edge), text link. Every
+     button class on the site reads these; changing one changes them all.
+     Cards: one background, one corner, one edge, two paddings. */
+  --btn-h: var(--q-touch);
+  --btn-h-sm: 36px;
+  --btn-radius: var(--radius-md);
+  --btn-pad-x: var(--q-space-5);
+  --btn-pad-x-sm: var(--q-space-4);
+  --btn-weight: var(--fw-bold);
+  --btn-primary-bg: var(--q-fuchsia-600);
+  --btn-primary-bg-hover: var(--q-fuchsia-700);
+  --btn-primary-fg: var(--on-dark);
+  --btn-secondary-bg: var(--q-surface);
+  --btn-secondary-bg-hover: var(--q-sunken);
+  --btn-secondary-fg: var(--q-ink-900);
+  --btn-secondary-edge: var(--ring);
+  --link-color: var(--q-fuchsia-600);
+  --link-color-hover: var(--q-fuchsia-700);
+  --card-bg: var(--q-surface);
+  --card-radius: var(--radius-lg);
+  --card-border: var(--border);
+  --card-border-hover: var(--border-strong);
+  --card-pad: var(--q-space-5);
+  --card-pad-sm: var(--q-space-4);
 }
 
 /* ---- ONE FONT, NO ITALICS (Philip 21 Dec 2026 16:59) ----------

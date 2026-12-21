@@ -1508,17 +1508,6 @@ section#top {
     box-shadow: none;
 }
 
-.btn-primary {
-    background: var(--accent);
-    color: var(--on-dark);
-    border-color: var(--accent);
-}
-
-.btn-primary:hover {
-    background: var(--blue-strong);
-    border-color: var(--blue-strong);
-    color: var(--on-dark);
-}
 
 .btn-secondary {
     border-color: var(--line);
@@ -1654,24 +1643,6 @@ section#top {
     gap: var(--space-2);
     margin: 0;
 }
-.cookie-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-width: 96px;
-    min-height: 46px;
-    padding: var(--space-2) var(--space-4);
-    border-radius: var(--radius-pill);
-    border: 1px solid var(--grey-900, var(--text-strong));
-    background: var(--grey-900, var(--text-strong));
-    color: var(--on-dark);
-    font: inherit;
-    font-size: var(--fs-ui);
-    font-weight: 600;
-    cursor: pointer;
-    transition: background-color var(--motion-base) ease, box-shadow var(--motion-base) ease;
-}
-.cookie-button:hover { background: var(--q-ink-700); }
 .cookie-button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 @media (max-width: 640px) {
     .cookie-banner {
@@ -5301,7 +5272,7 @@ nav {
     flex: 0 0 auto;
     width: 16px;
     height: 16px;
-    color: #25d366; /* WhatsApp green, on the white pill */
+    color: var(--wa-green); /* WhatsApp green, on the white pill */
 }
 .nav-menu a.nav-cta-pill:hover,
 .nav-menu a.nav-cta-pill:focus-visible {

@@ -2,8 +2,8 @@
    Loaded LAST in partials/head.njk. Tokens live in css/tokens.css. */
 
 /* Links are fuchsia; hover is Fuchsia 700. */
-main a:not([class]), .site-words a:not([class]), .sm-share a:not([class]), footer .site-foot-small a { color: var(--q-fuchsia-600); }
-main a:not([class]):hover, .site-words a:not([class]):hover, .sm-share a:not([class]):hover { color: var(--q-fuchsia-700); }
+main a:not([class]), .site-words a:not([class]), .sm-share a:not([class]), footer .site-foot-small a { color: var(--link-color); }
+main a:not([class]):hover, .site-words a:not([class]):hover, .sm-share a:not([class]):hover { color: var(--link-color-hover); }
 
 /* Visible focus with the kit ring on every interactive element. */
 a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible,
@@ -88,7 +88,7 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
 .sm-score-card .sm-todo-body { border-top: var(--q-row-line) !important; margin-top: var(--q-space-4) !important; padding-top: 0 !important; }
 .sm-score-card .sm-issue-row { border-top: var(--q-row-line); }
 .sm-score-card .sm-issue-row:first-child { border-top: 0; }
-.sm-score-card .sm-issue-item { border: 0 !important; border-left: 0 !important; box-shadow: none !important; background: none !important; padding: var(--q-space-3) 0 !important; color: var(--q-ink-700) !important; }
+.sm-score-card .sm-issue-item { border: 0 !important; border-left: 0 !important;  background: none !important; padding: var(--q-space-3) 0 !important; color: var(--q-ink-700) !important; }
 .sm-score-card .sm-issue-item::before, .sm-score-card .sm-issue-row::before { display: none !important; }
 .sm-score-card a.sm-issue-item .sm-issue-label { color: var(--q-fuchsia-600); }
 
@@ -100,45 +100,58 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
 
 /* Cookie card: white card with a Border edge, kit buttons. */
 .cookie-banner { background: var(--q-surface) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important; border: 0 !important; border-radius: var(--q-radius-lg) !important; color: var(--q-ink-700) !important; }
-.cookie-banner .cookie-button { background: var(--q-surface) !important; color: var(--q-ink-900) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important; border: 0 !important; border-radius: var(--q-radius-md) !important; }
-.cookie-banner .cookie-button:hover { background: var(--q-sunken) !important; }
 
-/* ---- ONE PRIMARY PER SCREEN ---------------------------------------------
-   The sticky top bar's "14 days free" is the one fuchsia button on every
-   screen, so every other button on the page is the kit's secondary:
-   white, Border edge, Ink 900 text, 12px corners, at least 44px tall. */
-.hey-btn, .hey-btn-light, .hey-float, .hey-body .site-actions .wf-action-btn,
-.hey-body .site-actions .wf-action-btn + .wf-action-btn, .hey-body .site-pills .btn-round-add {
-  display: inline-flex; align-items: center; justify-content: center; min-height: var(--q-touch); box-sizing: border-box;
-  background: var(--q-surface) !important; color: var(--q-ink-900) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important;
-  border: 0 !important; border-radius: var(--q-radius-md) !important; filter: none !important;
-  text-transform: none !important; letter-spacing: 0 !important; font-weight: 700 !important; padding: 0 var(--q-space-5) !important;
+/* ---- COMPONENTS (design system part 4, aye W-D-S-1) ------------------------------
+   ONE BUTTON FAMILY, three looks, all read the --btn-* tokens in tokens.css:
+   primary (fuchsia), secondary (quiet: white, 1px edge) and the text link (--link-color).
+   The sticky top bar's "14 days free" is the one primary on every screen; the pages' own
+   buttons are secondary, except the one closing card button and the floating button.
+   The video player's round icon buttons (.qp-btn) are controls, not part of the family. */
+.btn, .btn-secondary, .btn-round-add, .hey-btn, .hey-btn-light, .hey-float, .wf-action-btn, .hc-btn, .hc-pill, .cookie-button,
+.footer-cta-actions a, .hey-body .site-actions .wf-action-btn, .hey-body .site-actions .wf-action-btn + .wf-action-btn,
+.hey-body .site-pills .btn-round-add, main .btn-round-add.btn-round-add-primary {
+  display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+  min-height: var(--btn-h); padding: 0 var(--btn-pad-x) !important; border: 0 !important; border-radius: var(--btn-radius) !important;
+  font-weight: var(--btn-weight) !important; font-size: var(--fs-ui); line-height: 1.2; text-transform: none !important;
+  letter-spacing: 0 !important; text-decoration: none; filter: none !important;
+  background: var(--btn-secondary-bg) !important; color: var(--btn-secondary-fg) !important; box-shadow: var(--btn-secondary-edge) !important;
+  transition: background var(--motion-fast) ease;
 }
-.hey-btn:hover, .hey-btn-light:hover, .hey-float:hover, .hey-body .site-actions .wf-action-btn:hover, .hey-body .site-pills .btn-round-add:hover {
-  background: var(--q-sunken) !important; color: var(--q-ink-900) !important; text-decoration: none !important;
+.btn:hover, .btn-secondary:hover, .btn-round-add:hover, .hey-btn:hover, .hey-btn-light:hover, .wf-action-btn:hover, .hc-pill:hover,
+.cookie-button:hover, .footer-cta-actions a:hover, .hey-body .site-actions .wf-action-btn:hover, .hey-body .site-pills .btn-round-add:hover, main .btn-round-add.btn-round-add-primary:hover {
+  background: var(--btn-secondary-bg-hover) !important; color: var(--btn-secondary-fg) !important; border-color: transparent !important; text-decoration: none !important;
 }
-.hey-float { background: var(--q-fuchsia-600, var(--q-fuchsia-600)) !important; color: var(--on-dark) !important; box-shadow: none !important; }
-.hey-float:hover { background: var(--q-fuchsia-700, var(--q-fuchsia-700)) !important; color: var(--on-dark) !important; }
+.hc-pill { min-height: var(--btn-h-sm); padding: 0 var(--btn-pad-x-sm) !important; font-size: var(--fs-card); }
+.btn-round-add, .wf-action-btn { min-height: var(--btn-h-sm); padding: 0 var(--btn-pad-x-sm) !important; }
+.hey-body .site-actions .wf-action-btn, .hey-body .site-pills .btn-round-add, .hey-btn { min-height: var(--btn-h); padding: 0 var(--btn-pad-x) !important; }
+/* Primary: the fuchsia one. */
+.btn-primary, .btn.btn-primary, .hc-btn, .hey-float, .hey-band .hey-btn, .footer-cta-actions .btn-primary, .nav-cta-pill {
+  background: var(--btn-primary-bg) !important; color: var(--btn-primary-fg) !important; box-shadow: none !important;
+}
+.btn-primary:hover, .btn.btn-primary:hover, .hc-btn:hover, .hey-float:hover, .hey-band .hey-btn:hover, .footer-cta-actions .btn-primary:hover, .nav-cta-pill:hover {
+  background: var(--btn-primary-bg-hover) !important; color: var(--btn-primary-fg) !important;
+}
+.cookie-button { min-height: var(--btn-h); }
+
 /* No big fuchsia fills: the film frame, the old coloured band, the mock tint. */
 .hey-frame { background: var(--q-sunken) !important; }
 .hey-frame-mock::after { display: none !important; }
-.hey-band { background: var(--q-surface) !important; color: var(--q-ink-700) !important; box-shadow: none; }
+.hey-band { background: var(--q-surface) !important; color: var(--q-ink-700) !important;  }
 .hey-band-h, .hey-band-sub { color: var(--q-ink-900) !important; }
 .hey-note-light { color: var(--q-ink-500) !important; }
 /* The "NEW!" tag in the menu is not a status and not a link: Sunken chip, Ink 900. */
 nav .nav-new { background: var(--q-sunken) !important; color: var(--q-ink-900) !important; border-radius: var(--q-radius-sm) !important; }
 /* App-window hint reads as the kit toast; scrollbar thumb is neutral. */
-.aw-hover-hint { background: var(--q-ink-900) !important; color: var(--on-dark) !important; border-radius: var(--q-radius-md) !important; box-shadow: none !important; }
-.aw-sb-thumb { background: var(--line-strong) !important; box-shadow: none !important; }
+.aw-hover-hint { background: var(--q-ink-900) !important; color: var(--on-dark) !important; border-radius: var(--q-radius-md) !important;  }
+.aw-sb-thumb { background: var(--line-strong) !important;  }
 /* Cards: a 1px Border edge, no drop shadows. */
 .hey-shot, .hey-long, .hey-body .site-raw, .hey-paper, .hey-paper::before, .hey-paper::after { box-shadow: inset 0 0 0 1px var(--q-border) !important; }
 .hey-faq-row { border-bottom-color: var(--q-divider) !important; }
 /* The page cloud: white chips with a Border edge, Ink 900 words; the tick is Ink 500 (green means OK, and these are not statuses). */
-html body .hey-cloud a:is(*, :nth-child(n)) { background: var(--q-surface) !important; color: var(--q-ink-900) !important; border: 1px solid var(--q-border) !important; box-shadow: none !important; }
+html body .hey-cloud a:is(*, :nth-child(n)) { background: var(--q-surface) !important; color: var(--q-ink-900) !important; border: 1px solid var(--q-border) !important;  }
 html body .hey-cloud a:is(*, :nth-child(n)):hover { background: var(--q-sunken) !important; color: var(--q-ink-900) !important; }
 html body .hey-cloud a::before, html body .hey-cloud a:hover::before { color: var(--q-ink-500) !important; }
-/* In-page "Contact"-style round buttons on site pages are secondary; the top bar holds the one primary. */
-main .btn-round-add.btn-round-add-primary { background: var(--q-surface) !important; color: var(--q-ink-900) !important; border-color: var(--q-border) !important; box-shadow: none !important; }
+main .btn-round-add.btn-round-add-primary { background: var(--q-surface) !important; color: var(--q-ink-900) !important; border-color: var(--q-border) !important;  }
 main .btn-round-add.btn-round-add-primary:hover { background: var(--q-sunken) !important; }
 /* One left edge in Record cards: 24px card padding (16 on phones), rows start on the card's edge. */
 .sm-submission .card:not(:has(> .sm-answers-scroll)), .site-record .card:not(:has(> .sm-answers-scroll)) { padding: var(--q-space-5) !important; }
@@ -154,14 +167,13 @@ main .btn-round-add.btn-round-add-primary:hover { background: var(--q-sunken) !i
 .lc-chat, .lc-panel, .aw-lb-btn, .skip-link {
   box-shadow: inset 0 0 0 1px var(--q-border) !important;
 }
-nav:is([aria-label="Primary"],.nav-primary) { box-shadow: none !important; }
 /* Quote name chips are labels, not links: Ink 500 on white. The linked quote is a plain card, Sunken on hover. */
 .hey-bubble-who, .hey-bubble-who b { color: var(--q-ink-500) !important; }
 a.hey-bubble-link { border-color: var(--q-border) !important; }
 a.hey-bubble-link:hover, a.hey-bubble-link:focus-visible { border-color: var(--line-strong) !important; background: var(--q-sunken) !important; box-shadow: inset 0 0 0 1px var(--line-strong) !important; transform: none !important; }
 a.hey-bubble-link:hover .hey-bubble-who, a.hey-bubble-link:focus-visible .hey-bubble-who { color: var(--q-ink-900) !important; }
 /* "TAP" marks on the phone pictures: status red is only for status, so Ink 900. */
-.snap-tap-label { background: var(--q-ink-900) !important; box-shadow: none !important; border-radius: var(--q-radius-pill) !important; }
+.snap-tap-label { background: var(--q-ink-900) !important;  border-radius: var(--q-radius-pill) !important; }
 .snap-tap-ring { border-color: var(--q-ink-900) !important; box-shadow: 0 0 0 4px var(--white-a90) !important; }
 .aw-ph-hot { box-shadow: 0 0 0 3px var(--q-ink-900) !important; }
 .aw-ph-shutter.aw-ph-hot { box-shadow: 0 0 0 4px #000, 0 0 0 7px var(--on-dark), 0 0 0 10px var(--q-ink-900) !important; }
@@ -181,8 +193,7 @@ html body nav.nav-primary[aria-label] .nav-toggle { color: var(--q-ink-900) !imp
   padding: clamp(32px, 5vw, 56px) clamp(20px, 4vw, 48px) !important; }
 .hey-band-h { margin: 0 0 12px; font-size: var(--fs-h2); line-height: var(--lh-tight); text-wrap: balance; }
 .hey-band-sub { margin: 0 auto 24px; max-width: 36rem; font-size: 1.1rem; line-height: 1.5; text-wrap: balance; }
-.hey-band .hey-btn { background: var(--q-fuchsia-600, var(--q-fuchsia-600)) !important; color: var(--on-dark) !important; box-shadow: none !important; max-width: 100%; text-align: center; }
-.hey-band .hey-btn:hover { background: var(--q-fuchsia-700, var(--q-fuchsia-700)) !important; color: var(--on-dark) !important; }
+.hey-band .hey-btn { max-width: 100%; text-align: center; }
 .hey-band .hey-note { margin: 20px auto 0; max-width: 40rem; font-size: 0.95rem; line-height: 1.5; text-wrap: balance; }
 
 /* ---- NO SHADOWS: the app's own shadows (appui/base, dashboard, record are copies of prod and are re-synced daily, so they are not edited) become the 1px edge here. Generated 21 Dec 2026 from the copies; regenerate with the design-system job if the copies change. ---- */
@@ -195,8 +206,6 @@ nav .nav-menu { box-shadow: var(--ring) !important; }
 .tm.tm-grown .tm-clip { box-shadow: none !important; }
 .tm .tm-clip.tm-float { box-shadow: none !important; }
 .tm .tm-close { box-shadow: var(--ring) !important; }
-.wf-card, .rec-tile, .rc-cb-card { box-shadow: var(--ring) !important; }
-.wf-card:hover, .rec-tile:hover, .rc-cb-card:hover { box-shadow: var(--ring-strong) !important; }
 .ql-pill-active, .wf-sched-pill-active, .dispatch-icon-btn.dispatch-icon-active { box-shadow: none !important; }
 .ql-pill-off, .wf-sched-pill-off-active, .dispatch-off-btn.dispatch-icon-active { box-shadow: none !important; }
 .eng-row.eng-expanded { box-shadow: var(--ring) !important; }
@@ -206,7 +215,6 @@ nav .nav-menu { box-shadow: var(--ring) !important; }
 .wf-save-btn:hover { box-shadow: none !important; }
 .modal-dialog { box-shadow: var(--ring) !important; }
 .toggle-track::before { box-shadow: none !important; }
-.wf-card.wf-client-card:hover { box-shadow: var(--ring-strong) !important; }
 .sm-issue-row.sm-todo-dragging { box-shadow: none !important; }
 #sm-copy-toast { box-shadow: var(--ring) !important; }
 #sm-todo-back { box-shadow: var(--ring) !important; }
@@ -225,3 +233,21 @@ img[data-gallery="1"]:hover, img.wa-photo:hover { box-shadow: 0 0 0 3px var(--q-
 .wa-vdot { box-shadow: none !important; }
 .sm-pit-lab { box-shadow: none !important; }
 .sm-qe-ghost { box-shadow: none !important; }
+
+/* ---- ONE CARD (design system part 4): white, one 1px edge, one corner, no shadow, a firmer edge on hover.
+   Two paddings (--card-pad, --card-pad-sm). Every card class on the site reads the --card-* tokens in tokens.css.
+   Record-style pages keep their own card rules above (the same look, drawn as the app draws it). */
+.card, .wf-card, .rec-tile, .rc-cb-card, .hc-fig, .hc-cta, .hey-bubble, .hey-long, .hey-shot, .hey-band, .hey-panel, .card-link {
+  background: var(--card-bg); border: var(--card-border) !important; border-radius: var(--card-radius) !important; box-shadow: none !important;
+}
+.wf-card:hover, .rec-tile:hover, .rc-cb-card:hover, .card-link:hover, .wf-card.wf-client-card:hover { border-color: var(--line-strong) !important; box-shadow: none !important; }
+.card, .wf-card, .hey-long, .hey-band { padding: var(--card-pad); }
+.rec-tile, .rc-cb-card, .hey-bubble { padding: var(--card-pad-sm); }
+
+/* Cookie banner on a phone: compact, so the first screen stays free (Philip 21 Dec 2026 23:14). The title runs on into the sentence, text a size
+   smaller, tighter edge to the screen. Same words, same two choices, buttons keep the 44px tap height. */
+@media (max-width: 640px) {
+  .cookie-banner { width: calc(100vw - 16px); bottom: 8px; padding: var(--q-space-2) var(--q-space-3); gap: var(--q-space-2); }
+  .cookie-banner-title { display: inline; margin: 0 var(--q-space-1) 0 0; font-size: var(--fs-card); line-height: 1.3; }
+  .cookie-banner-copy { display: inline; font-size: var(--fs-label); line-height: 1.3; }
+}
