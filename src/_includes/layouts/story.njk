@@ -158,7 +158,7 @@
 
 
   {%- for f in homeFeatures or [] %}
-  {%- set _isClip = f.window in ['chat', 'done', 'photos', 'edit', 'todo'] %}
+  {%- set _isClip = f.window in ['chat', 'snap', 'done', 'photos', 'edit', 'todo'] %}
   {%- if _isClip %}
   {#- A film section uses the site's one 60/40 split (Philip 21 Dec 2026 19:36): text left, film right, sides alternating; stacked text first on a phone. -#}
   <section class="hey-sec aw-sec hey-split">
