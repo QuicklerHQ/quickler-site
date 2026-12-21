@@ -1,16 +1,18 @@
 /* ============================================================
    QUICKLER DESIGN TOKENS - THE SINGLE SOURCE OF TRUTH
    ------------------------------------------------------------
-   Brand kit, Philip 21 Dec 2026 17:41 ("apply to web and dash in
-   full be 100% consistent"): /home/claude/shared/brand/
-   quickler-brand/ BRAND.md and tokens.css. Light mode only.
-   Fuchsia ONLY for the logo i-mark, links and ONE primary
-   button per screen; status colours ONLY for status; no
-   gradients anywhere. Loaded FIRST on every layout
-   (partials/head.njk). See plans/design-tokens.md.
+   Brand kit of 21 Dec 2026 (Philip 20:41): /home/claude/shared/
+   brand/quickler-brand/ (BRAND.md, tokens.css). Light mode only,
+   there is no dark mode. Fuchsia #D01678 is the main colour: the
+   wordmark (the only logo, always the SVG file, never retyped in
+   a font), links, focus and ONE primary button per screen. Status
+   colours ONLY for status; no gradients anywhere. The two-slash
+   symbol is for favicons and avatars only. Loaded FIRST on every
+   layout (partials/head.njk). See plans/design-tokens.md.
    ============================================================ */
 
 :root {
+  color-scheme: light; /* no dark mode (brand kit 21 Dec 2026) */
   /* ---- BRAND KIT (--q-*), copied as is from quickler-brand/tokens.css ---- */
   --q-fuchsia-600: #D01678; /* logo, primary button, links. 5.2:1 on white */
   --q-fuchsia-700: #AE1163; /* hover/pressed, fuchsia text on tints */
