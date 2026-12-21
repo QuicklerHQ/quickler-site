@@ -174,3 +174,13 @@ html body nav.nav-primary[aria-label] .nav-toggle { color: var(--q-ink-900) !imp
   html body nav.nav-primary[aria-label] > :not(.nav-name):not(#nx) { display: none !important; }
 }
 .hey-hero { box-shadow: none !important; }
+
+/* Home closing card (Philip 21 Dec 2026, "messy"): calm centred card, solid fuchsia primary button,
+   short balanced text blocks, heading size as the other section headings. */
+.hey-band { box-sizing: border-box; width: calc(100% - 32px); max-width: 880px; margin: 0 auto var(--q-space-7, 56px) !important;
+  padding: clamp(32px, 5vw, 56px) clamp(20px, 4vw, 48px) !important; }
+.hey-band-h { margin: 0 0 12px; font-size: var(--fs-h2); line-height: var(--lh-tight); text-wrap: balance; }
+.hey-band-sub { margin: 0 auto 24px; max-width: 36rem; font-size: 1.1rem; line-height: 1.5; text-wrap: balance; }
+.hey-band .hey-btn { background: var(--q-fuchsia-600, #D01678) !important; color: #fff !important; box-shadow: 0 8px 22px rgba(208, 22, 120, 0.28) !important; max-width: 100%; text-align: center; }
+.hey-band .hey-btn:hover { background: var(--q-fuchsia-700, #AE1163) !important; color: #fff !important; }
+.hey-band .hey-note { margin: 20px auto 0; max-width: 40rem; font-size: 0.95rem; line-height: 1.5; text-wrap: balance; }
