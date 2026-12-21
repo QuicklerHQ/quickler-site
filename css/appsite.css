@@ -1118,3 +1118,14 @@ a.hey-pq-link:hover .hey-pq-quote, a.hey-pq-link:focus-visible .hey-pq-quote { t
 
 /* The letter's paper stack is tilted and pokes a few pixels past the page on a phone; clip it so the page is exactly the screen wide (Philip 21 Dec 2026). */
 body.app-home .hey { overflow-x: clip; }
+/* Home quotes as silent clips (Philip 21 Dec 2026): words fade in a few at a time, then the name, a hold, a gentle
+   fade and a loop. Every word keeps its place, so nothing below moves. Without the script, or with reduced motion,
+   the quote just shows (the .qa class is only added by js/quote-clips.js). */
+.hey-pq.qa .qw { opacity: 0; transition: opacity .45s ease; }
+.hey-pq.qa .qw.qw-on { opacity: 1; }
+.hey-pq.qa .hey-pq-stat, .hey-pq.qa .hey-pq-who { opacity: 0; transition: opacity .6s ease; }
+.hey-pq.qa .hey-pq-stat.qw-on, .hey-pq.qa .hey-pq-who.qw-on { opacity: 1; }
+.hey-pq.qa:not(.qa-play) .qw, .hey-pq.qa:not(.qa-play) .hey-pq-stat, .hey-pq.qa:not(.qa-play) .hey-pq-who { opacity: 1; transition: none; }
+.hey-pq.qa.qa-out .qw, .hey-pq.qa.qa-out .hey-pq-stat, .hey-pq.qa.qa-out .hey-pq-who { opacity: 0; transition: opacity .8s ease; }
+.hey-pq .hey-pq-who::before { content: ""; display: block; width: 28px; height: 2px; margin: 0 auto var(--space-2); background: var(--q-fuchsia-600); }
+.hey-pq-who { font-weight: var(--fw-bold); color: var(--q-ink-700, var(--q-ink-500)); }
