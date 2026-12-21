@@ -20,17 +20,17 @@ footer .site-foot-social a { min-width: var(--q-touch); min-height: var(--q-touc
 
 /* Print / PDF: white page, sections whole, no big fuchsia fills, logo top-left. */
 @media print {
-  html, body { background: #fff !important; color: var(--q-ink-700) !important; }
+  html, body { background: var(--surface) !important; color: var(--q-ink-700) !important; }
   nav.nav-primary, .hey-float, .lc-chat, .cookie-banner, .skip-link, .site-foot-social, .site-foot-lang,
   .site-foot-cols, .qp-wrap, video, .yt-lite, .site-actions, .nav-menu { display: none !important; }
-  nav.nav-primary { display: flex !important; position: static !important; background: #fff !important; padding: 0 0 16px !important; }
+  nav.nav-primary { display: flex !important; position: static !important; background: var(--surface) !important; padding: 0 0 16px !important; }
   nav.nav-primary > :not(.nav-name) { display: none !important; }
   .card, .sm-section, section, .site-record > *, .sm-submission > *, details, figure, tr { break-inside: avoid; }
   h1, h2, h3 { break-after: avoid; }
   a { color: var(--q-ink-900) !important; text-decoration: underline; }
   * { box-shadow: none !important; }
   .card, .sm-section { box-shadow: inset 0 0 0 1px var(--q-border) !important; }
-  .nav-cta-pill, .btn-primary, .site-action-main { background: #fff !important; color: var(--q-ink-900) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important; }
+  .nav-cta-pill, .btn-primary, .site-action-main { background: var(--surface) !important; color: var(--q-ink-900) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important; }
   details > *:not(summary) { display: block !important; }
 }
 
@@ -117,8 +117,8 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
 .hey-btn:hover, .hey-btn-light:hover, .hey-float:hover, .hey-body .site-actions .wf-action-btn:hover, .hey-body .site-pills .btn-round-add:hover {
   background: var(--q-sunken) !important; color: var(--q-ink-900) !important; text-decoration: none !important;
 }
-.hey-float { background: var(--q-fuchsia-600, #D01678) !important; color: #fff !important; box-shadow: none !important; }
-.hey-float:hover { background: var(--q-fuchsia-700, #AE1163) !important; color: #fff !important; }
+.hey-float { background: var(--q-fuchsia-600, var(--q-fuchsia-600)) !important; color: var(--on-dark) !important; box-shadow: none !important; }
+.hey-float:hover { background: var(--q-fuchsia-700, var(--q-fuchsia-700)) !important; color: var(--on-dark) !important; }
 /* No big fuchsia fills: the film frame, the old coloured band, the mock tint. */
 .hey-frame { background: var(--q-sunken) !important; }
 .hey-frame-mock::after { display: none !important; }
@@ -128,7 +128,7 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
 /* The "NEW!" tag in the menu is not a status and not a link: Sunken chip, Ink 900. */
 nav .nav-new { background: var(--q-sunken) !important; color: var(--q-ink-900) !important; border-radius: var(--q-radius-sm) !important; }
 /* App-window hint reads as the kit toast; scrollbar thumb is neutral. */
-.aw-hover-hint { background: var(--q-ink-900) !important; color: #fff !important; border-radius: var(--q-radius-md) !important; box-shadow: none !important; }
+.aw-hover-hint { background: var(--q-ink-900) !important; color: var(--on-dark) !important; border-radius: var(--q-radius-md) !important; box-shadow: none !important; }
 .aw-sb-thumb { background: var(--line-strong) !important; box-shadow: none !important; }
 /* Cards: a 1px Border edge, no drop shadows. */
 .hey-shot, .hey-long, .hey-body .site-raw, .hey-paper, .hey-paper::before, .hey-paper::after { box-shadow: inset 0 0 0 1px var(--q-border) !important; }
@@ -162,15 +162,15 @@ a.hey-bubble-link:hover, a.hey-bubble-link:focus-visible { border-color: var(--l
 a.hey-bubble-link:hover .hey-bubble-who, a.hey-bubble-link:focus-visible .hey-bubble-who { color: var(--q-ink-900) !important; }
 /* "TAP" marks on the phone pictures: status red is only for status, so Ink 900. */
 .snap-tap-label { background: var(--q-ink-900) !important; box-shadow: none !important; border-radius: var(--q-radius-pill) !important; }
-.snap-tap-ring { border-color: var(--q-ink-900) !important; box-shadow: 0 0 0 4px rgba(255,255,255,.85) !important; }
+.snap-tap-ring { border-color: var(--q-ink-900) !important; box-shadow: 0 0 0 4px var(--white-a90) !important; }
 .aw-ph-hot { box-shadow: 0 0 0 3px var(--q-ink-900) !important; }
-.aw-ph-shutter.aw-ph-hot { box-shadow: 0 0 0 4px #000, 0 0 0 7px #fff, 0 0 0 10px var(--q-ink-900) !important; }
+.aw-ph-shutter.aw-ph-hot { box-shadow: 0 0 0 4px #000, 0 0 0 7px var(--on-dark), 0 0 0 10px var(--q-ink-900) !important; }
 .skip-link { color: var(--q-ink-900) !important; background: var(--q-surface) !important; }
 .site-version { color: var(--q-ink-500) !important; }
 .lc-chat { background: var(--q-surface) !important; color: var(--q-ink-900) !important; }
 html body nav.nav-primary[aria-label] .nav-toggle { color: var(--q-ink-900) !important; }
 @media print {
-  html body nav.nav-primary[aria-label]:not(#nx) { position: static !important; background: #fff !important; padding: 0 0 16px !important; }
+  html body nav.nav-primary[aria-label]:not(#nx) { position: static !important; background: var(--surface) !important; padding: 0 0 16px !important; }
   html body nav.nav-primary[aria-label] > :not(.nav-name):not(#nx) { display: none !important; }
 }
 .hey-hero { box-shadow: none !important; }
@@ -181,8 +181,8 @@ html body nav.nav-primary[aria-label] .nav-toggle { color: var(--q-ink-900) !imp
   padding: clamp(32px, 5vw, 56px) clamp(20px, 4vw, 48px) !important; }
 .hey-band-h { margin: 0 0 12px; font-size: var(--fs-h2); line-height: var(--lh-tight); text-wrap: balance; }
 .hey-band-sub { margin: 0 auto 24px; max-width: 36rem; font-size: 1.1rem; line-height: 1.5; text-wrap: balance; }
-.hey-band .hey-btn { background: var(--q-fuchsia-600, #D01678) !important; color: #fff !important; box-shadow: none !important; max-width: 100%; text-align: center; }
-.hey-band .hey-btn:hover { background: var(--q-fuchsia-700, #AE1163) !important; color: #fff !important; }
+.hey-band .hey-btn { background: var(--q-fuchsia-600, var(--q-fuchsia-600)) !important; color: var(--on-dark) !important; box-shadow: none !important; max-width: 100%; text-align: center; }
+.hey-band .hey-btn:hover { background: var(--q-fuchsia-700, var(--q-fuchsia-700)) !important; color: var(--on-dark) !important; }
 .hey-band .hey-note { margin: 20px auto 0; max-width: 40rem; font-size: 0.95rem; line-height: 1.5; text-wrap: balance; }
 
 /* ---- NO SHADOWS: the app's own shadows (appui/base, dashboard, record are copies of prod and are re-synced daily, so they are not edited) become the 1px edge here. Generated 21 Dec 2026 from the copies; regenerate with the design-system job if the copies change. ---- */
@@ -213,7 +213,7 @@ nav .nav-menu { box-shadow: var(--ring) !important; }
 #sm-drop-overlay .sm-drop-card { box-shadow: var(--ring) !important; }
 .sm-key-row.sm-key-moving { box-shadow: none !important; }
 .sm-wx-hide.on { box-shadow: none !important; }
-.sm-issue-mark > span { box-shadow: 0 0 0 0.5px rgba(13,26,58,0.18) !important; }
+.sm-issue-mark > span { box-shadow: 0 0 0 0.5px var(--q-ink-a24) !important; }
 button.sm-issue-mark[aria-pressed="false"]:hover > span, button.sm-issue-mark[aria-pressed="false"]:focus-visible > span { box-shadow: none !important; }
 .sm-photo-grid img:hover, .sm-gallery-grid img:hover { box-shadow: var(--ring-strong) !important; }
 #sm-placed { box-shadow: var(--ring) !important; }

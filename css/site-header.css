@@ -6,7 +6,7 @@ html body nav.nav-primary[aria-label]:not(#nx) {
   width: 100% !important; max-width: none !important; margin: 0 !important; box-sizing: border-box !important;
   display: grid !important; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important; align-items: center !important; gap: var(--q-space-3) !important;
   border-radius: 0 !important; border: 0 !important; outline: 0 !important;
-  background: var(--bg, #F7F6F4) !important; box-shadow: none !important;
+  background: var(--bg, var(--q-page)) !important; box-shadow: none !important;
   padding: var(--q-space-3) var(--q-space-6) !important;
   z-index: 1000 !important;
 }
@@ -25,7 +25,7 @@ html body nav.nav-primary[aria-label] .nav-actions a.nav-login:hover:not(#nx) { 
 html body nav.nav-primary[aria-label] .nav-actions a.nav-cta-pill:not(#nx) {
   display: inline-flex !important; align-items: center; margin: 0 !important; white-space: nowrap !important;
   padding: var(--q-space-3) var(--q-space-5) !important; font-size: var(--fs-base) !important; font-weight: 700 !important; line-height: 1.2 !important;
-  text-transform: none !important; letter-spacing: 0 !important; border-radius: var(--q-radius-md) !important; color: #fff !important;
+  text-transform: none !important; letter-spacing: 0 !important; border-radius: var(--q-radius-md) !important; color: var(--on-dark) !important;
   min-height: var(--q-touch); box-sizing: border-box; background: var(--q-fuchsia-600) !important;
   box-shadow: none !important; transform: none !important;
 }
@@ -43,7 +43,7 @@ html body nav.nav-primary[aria-label] .nav-menu:not(#nx) {
   position: absolute !important; top: 100% !important; left: 0 !important; right: 0 !important; inset: 100% 0 auto 0 !important;
   width: 100% !important; max-width: none !important; min-width: 0 !important; height: auto !important; max-height: calc(100vh - 70px); overflow-y: auto;
   display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: flex-start !important; gap: 2px !important;
-  padding: var(--q-space-4) var(--q-space-4) var(--q-space-5) !important; margin: 0 !important; background: var(--bg, #F7F6F4) !important; border: 0 !important;
+  padding: var(--q-space-4) var(--q-space-4) var(--q-space-5) !important; margin: 0 !important; background: var(--bg, var(--q-page)) !important; border: 0 !important;
   border-radius: 0 !important; box-shadow: none !important;
   opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; transform: translateY(-12px) !important;
   transition: opacity var(--motion-base) ease, transform var(--motion-base) ease, visibility 0s linear var(--motion-base) !important; z-index: 999;

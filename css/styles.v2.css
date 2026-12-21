@@ -465,14 +465,14 @@ section#top {
 .router-button:hover span,
 .router-button:focus-visible span,
 .router-button:active span {
-    color: #ffffff;
+    color: var(--on-dark);
 }
 
 .router-button-featured {
     background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(250, 252, 255, 0.82)),
         linear-gradient(135deg, rgba(208, 22, 120, 0.16), rgba(208, 22, 120, 0.12));
-    border-color: rgba(208, 22, 120, 0.18);
+    border-color: var(--q-fuchsia-a15);
 }
 
 .router-footer {
@@ -551,7 +551,7 @@ section#top {
     gap: var(--space-2);
     padding: var(--space-2) var(--space-3);
     border-radius: var(--radius-pill);
-    background: rgba(255, 255, 255, 0.62);
+    background: var(--white-a72);
     border: var(--border);
     color: var(--accent);
     font-size: var(--fs-label);
@@ -631,7 +631,7 @@ section#top {
 
 .impact-box {
     background: var(--ink-strong);
-    color: #ffffff;
+    color: var(--on-dark);
     padding: clamp(28px, 4vw, 40px);
     display: flex;
     flex-direction: column;
@@ -643,7 +643,7 @@ section#top {
     font-size: var(--fs-label);
     letter-spacing: var(--tracking-label);
     text-transform: uppercase;
-    color: rgba(255, 255, 255, 0.72);
+    color: var(--white-a72);
     max-width: 18ch;
 }
 
@@ -653,7 +653,7 @@ section#top {
 
 .impact-title {
     margin: var(--space-4) 0 var(--space-3);
-    color: #ffffff;
+    color: var(--on-dark);
     font-size: clamp(1.25rem, 1.6vw, 1.7rem);
     line-height: 1.18;
     font-weight: var(--fw-regular);
@@ -666,12 +666,12 @@ section#top {
     font-size: clamp(3.2rem, 8vw, 5.5rem);
     line-height: 0.9;
     font-weight: var(--fw-medium);
-    color: #ffffff;
+    color: var(--on-dark);
 }
 
 .impact-explain {
     font-size: var(--fs-base);
-    color: rgba(255, 255, 255, 0.82);
+    color: var(--white-a90);
 }
 
 .section-header {
@@ -926,7 +926,7 @@ section#top {
     padding: var(--space-4);
     border-radius: var(--radius-lg);
     border: var(--border);
-    background: rgba(255, 255, 255, 0.9);
+    background: var(--white-a90);
     box-shadow: none;
 }
 
@@ -1006,7 +1006,7 @@ section#top {
 
 .approval-demo-action-primary {
     background: var(--accent);
-    color: #ffffff;
+    color: var(--on-dark);
     border-color: var(--accent);
 }
 
@@ -1139,7 +1139,7 @@ section#top {
     padding: var(--space-2) var(--space-3);
     border-radius: var(--radius-pill);
     background: var(--accent);
-    color: #ffffff;
+    color: var(--on-dark);
     font-weight: var(--fw-bold);
 }
 
@@ -1233,7 +1233,7 @@ section#top {
     align-self: flex-start;
     padding: var(--space-2) var(--space-3);
     border-radius: var(--radius-pill);
-    background: rgba(255, 255, 255, 0.72);
+    background: var(--white-a72);
     border: var(--border);
     color: var(--accent);
     font-size: var(--fs-label);
@@ -1270,7 +1270,7 @@ section#top {
     background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(250, 252, 255, 0.84)),
         linear-gradient(135deg, rgba(208, 22, 120, 0.14), rgba(208, 22, 120, 0.12));
-    border-color: rgba(208, 22, 120, 0.18);
+    border-color: var(--q-fuchsia-a15);
 }
 
 .benefit-card,
@@ -1379,7 +1379,7 @@ section#top {
     display: inline-flex;
     padding: var(--space-2);
     gap: var(--space-2);
-    background: rgba(255, 255, 255, 0.72);
+    background: var(--white-a72);
     border: var(--border);
     border-radius: var(--radius-pill);
     margin-bottom: var(--space-5);
@@ -1398,7 +1398,7 @@ section#top {
 #tab-completed:checked ~ .tab-labels label[for="tab-completed"],
 #tab-current:checked ~ .tab-labels label[for="tab-current"] {
     background: var(--accent);
-    color: #ffffff;
+    color: var(--on-dark);
     box-shadow: none;
 }
 
@@ -1472,7 +1472,7 @@ section#top {
     gap: var(--space-2);
     padding: var(--space-2) var(--space-3);
     border-radius: var(--radius-pill);
-    background: rgba(255, 255, 255, 0.64);
+    background: var(--white-a72);
     border: var(--border);
     color: var(--accent);
     font-size: var(--fs-card);
@@ -1496,7 +1496,7 @@ section#top {
     font-size: var(--fs-ui);
     font-weight: 600;
     cursor: pointer;
-    background: rgba(255, 255, 255, 0.72);
+    background: var(--white-a72);
     color: var(--ink);
     transition: transform var(--motion-base) ease, box-shadow var(--motion-base) ease, background-color var(--motion-base) ease, border-color var(--motion-base) ease, color var(--motion-base) ease;
 }
@@ -1510,19 +1510,19 @@ section#top {
 
 .btn-primary {
     background: var(--accent);
-    color: #ffffff;
+    color: var(--on-dark);
     border-color: var(--accent);
 }
 
 .btn-primary:hover {
     background: var(--blue-strong);
     border-color: var(--blue-strong);
-    color: #ffffff;
+    color: var(--on-dark);
 }
 
 .btn-secondary {
     border-color: var(--line);
-    background: rgba(255, 255, 255, 0.72);
+    background: var(--white-a72);
     color: var(--ink);
 }
 
@@ -1637,7 +1637,7 @@ section#top {
 }
 .cookie-banner-copy {
     margin: 0;
-    color: var(--ink-soft, #5b6170);
+    color: var(--ink-soft, var(--q-ink-500));
     font-size: var(--fs-intro);
     line-height: 1.5;
 }
@@ -1664,14 +1664,14 @@ section#top {
     border-radius: var(--radius-pill);
     border: 1px solid var(--grey-900, var(--text-strong));
     background: var(--grey-900, var(--text-strong));
-    color: #ffffff;
+    color: var(--on-dark);
     font: inherit;
     font-size: var(--fs-ui);
     font-weight: 600;
     cursor: pointer;
     transition: background-color var(--motion-base) ease, box-shadow var(--motion-base) ease;
 }
-.cookie-button:hover { background: #2a2e38; }
+.cookie-button:hover { background: var(--q-ink-700); }
 .cookie-button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 @media (max-width: 640px) {
     .cookie-banner {
@@ -1716,22 +1716,22 @@ section#top {
     padding: var(--space-6) var(--space-6);
     text-align: center;
     background: var(--ink-strong);
-    color: #ffffff;
+    color: var(--on-dark);
     margin-top: var(--space-2);
 }
 
 .cta-banner h3 {
-    color: #ffffff;
+    color: var(--on-dark);
 }
 
 .cta-banner p {
-    color: rgba(255, 255, 255, 0.82);
+    color: var(--white-a90);
     margin: var(--space-3) auto var(--space-4);
     max-width: 40rem;
 }
 
 .cta-banner .btn {
-    background: rgba(255, 255, 255, 0.92);
+    background: var(--white-a90);
     color: var(--accent);
 }
 
@@ -1762,7 +1762,7 @@ footer a {
     padding: var(--space-2) var(--space-3);
     border-radius: var(--radius-pill);
     border: var(--border);
-    background: rgba(255, 255, 255, 0.72);
+    background: var(--white-a72);
     color: var(--accent);
     font-weight: 600;
     transition: transform var(--motion-base) ease, box-shadow var(--motion-base) ease, border-color var(--motion-base) ease;
@@ -2007,8 +2007,8 @@ a.callout-btn {
 }
 
 .detail-chip-accent {
-    background: rgba(208, 22, 120, 0.1);
-    border-color: rgba(208, 22, 120, 0.18);
+    background: var(--q-fuchsia-a8);
+    border-color: var(--q-fuchsia-a15);
     color: #c4206a;
 }
 
@@ -2037,7 +2037,7 @@ a.callout-btn {
 .detail-note {
     padding: var(--space-3) var(--space-4);
     border-left: 3px solid var(--highlight);
-    background: rgba(208, 22, 120, 0.08);
+    background: var(--q-fuchsia-a8);
     border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
 }
 
@@ -2172,7 +2172,7 @@ a.callout-btn {
 .contact-panel li {
     padding: var(--space-3) var(--space-3);
     border-radius: var(--radius-lg);
-    background: rgba(255, 255, 255, 0.64);
+    background: var(--white-a72);
     border: var(--border);
 }
 
@@ -2237,7 +2237,7 @@ a.callout-btn {
     padding: var(--q-space-2) var(--q-space-4);
     border-radius: var(--radius-pill);
     border: var(--border);
-    background: rgba(255, 255, 255, 0.7);
+    background: var(--white-a72);
     color: var(--accent);
     font-size: var(--fs-card);
     font-weight: 700;
@@ -2359,7 +2359,7 @@ a.callout-btn {
     padding: var(--q-space-5) var(--q-space-5);
     border: var(--border);
     border-radius: 26px;
-    background: rgba(255, 255, 255, 0.72);
+    background: var(--white-a72);
     box-shadow: none;
     text-align: center;
 }
@@ -2421,7 +2421,7 @@ a.callout-btn {
     border-radius: var(--radius-lg);
     background:
         linear-gradient(160deg, rgba(12, 23, 52, 0.98), rgba(24, 44, 113, 0.94) 40%, rgba(208, 22, 120, 0.9) 70%, rgba(208, 22, 120, 0.88) 100%);
-    color: #ffffff;
+    color: var(--on-dark);
     box-shadow: var(--ring);
     padding: clamp(24px, 3vw, 34px);
     max-width: 48rem;
@@ -2430,12 +2430,12 @@ a.callout-btn {
 }
 
 .home-workflow-intro h3 {
-    color: #ffffff;
+    color: var(--on-dark);
     margin-bottom: var(--space-3);
 }
 
 .home-workflow-intro p {
-    color: rgba(255, 255, 255, 0.84);
+    color: var(--white-a90);
     max-width: 34rem;
     margin-left: auto;
     margin-right: auto;
@@ -2523,7 +2523,7 @@ a.callout-btn {
     height: 44px;
     border-radius: 50%;
     background: var(--accent);
-    color: #ffffff;
+    color: var(--on-dark);
     font-size: var(--fs-intro);
     font-weight: var(--fw-bold);
     letter-spacing: 0.05em;
@@ -2584,19 +2584,19 @@ a.callout-btn {
     .nav-menu a {
         border-radius: var(--radius-pill);
         padding: clamp(8px, 1.6vh, 14px) 22px;
-        color: #ffffff !important;
+        color: var(--on-dark) !important;
         font-size: clamp(1.1rem, 4.5vw, 1.6rem);
         font-weight: 700;
     }
     .nav-menu a:hover,
     .nav-menu a:focus-visible,
     .nav-menu a[aria-current="page"] {
-        background: rgba(255, 255, 255, 0.16) !important;
-        color: #ffffff !important;
+        background: var(--white-a14) !important;
+        color: var(--on-dark) !important;
     }
     /* The CTA pill stays solid white inside the overlay so it stands out. */
     .nav-menu a.nav-cta-pill {
-        background: #ffffff !important;
+        background: var(--surface) !important;
         color: var(--blue-text) !important;
         margin-top: clamp(6px, 1.5vh, 14px);
     }
@@ -2615,7 +2615,7 @@ a.callout-btn {
     .page-dark-hero nav .nav-menu a,
     .page-inner nav .nav-menu a,
     .nav-menu a {
-        color: var(--ink, #0d1a3a);
+        color: var(--ink, var(--q-ink-700));
     }
     .page-dark-hero nav .nav-menu a:hover,
     .page-dark-hero nav .nav-menu a[aria-current="page"],
@@ -3268,7 +3268,7 @@ a.callout-btn {
 .faq-item[open] .faq-question::after {
     content: "−";
     background: var(--accent);
-    color: #ffffff;
+    color: var(--on-dark);
 }
 
 .faq-question:focus-visible {
@@ -3395,7 +3395,7 @@ body.page-dark-hero {
       hero CTA carries the brand gradient instead of a flat accent. */
 .home-hero-copy .hero-label {
     position: relative;
-    background: rgba(255, 255, 255, 0.62);
+    background: var(--white-a72);
     color: var(--brand-violet);
 }
 
@@ -3413,7 +3413,7 @@ body.page-dark-hero {
 .home-hero-copy .hero-actions .btn-primary {
     background: var(--blue);
     border-color: var(--blue);
-    color: #ffffff;
+    color: var(--on-dark);
     transition: background var(--motion-base) ease, transform var(--motion-base) ease, box-shadow var(--motion-base) ease;
     box-shadow: none;
 }
@@ -3546,13 +3546,13 @@ body.page-dark-hero {
    white but on the dark hero we want text to sit directly on the navy bg */
 .page-dark-hero .home-hero-panel {
     background: transparent;
-    border-color: rgba(255, 255, 255, 0.08);
+    border-color: var(--white-a14);
     box-shadow: none;
 }
 
 /* H1 - white on dark, no gradient (gradient doesn't read on dark) */
 .page-dark-hero .home-hero-copy h1 {
-    color: #ffffff;
+    color: var(--on-dark);
     background: none;
     -webkit-background-clip: unset;
     background-clip: unset;
@@ -3561,14 +3561,14 @@ body.page-dark-hero {
 
 /* Body text */
 .page-dark-hero .hero-text {
-    color: rgba(255, 255, 255, 0.72);
+    color: var(--white-a72);
 }
 
 /* Hero label on dark - lighter pill with gradient text */
 .hero-label-dark {
-    background: rgba(255, 255, 255, 0.1) !important;
-    border: 1px solid rgba(255, 255, 255, 0.18) !important;
-    color: rgba(255, 255, 255, 0.85) !important;
+    background: var(--white-a14) !important;
+    border: 1px solid var(--white-a14) !important;
+    color: var(--white-a90) !important;
 }
 
 .hero-label-dark::before {
@@ -3577,7 +3577,7 @@ body.page-dark-hero {
 
 /* Credentials line */
 .page-dark-hero .hero-credentials-dark {
-    color: rgba(255, 255, 255, 0.45) !important;
+    color: var(--white-a50) !important;
 }
 
 /* Hero CTAs on dark background */
@@ -3614,59 +3614,59 @@ body.page-dark-hero {
     font-weight: 600;
     text-decoration: none;
     letter-spacing: var(--tracking-title);
-    background: rgba(255, 255, 255, 0.1);
-    color: rgba(255, 255, 255, 0.88);
-    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: var(--white-a14);
+    color: var(--white-a90);
+    border: 1px solid var(--white-a14);
     transition: background var(--motion-base) ease, transform var(--motion-base) ease;
 }
 
 .btn-hero-secondary:hover {
-    background: rgba(255, 255, 255, 0.17);
+    background: var(--white-a14);
     transform: translateY(-1px);
-    color: #ffffff;
+    color: var(--on-dark);
 }
 
 /* Video/dashboard cards on dark - elevate with light border */
 .page-dark-hero .home-hero-video-card,
 .page-dark-hero .home-hero-dashboard-card {
-    background: rgba(255, 255, 255, 0.06);
-    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: var(--white-a14);
+    border: 1px solid var(--white-a14);
     box-shadow: none;
 }
 
 .page-dark-hero .home-hero-video-meta {
-    color: rgba(255, 255, 255, 0.85);
+    color: var(--white-a90);
 }
 
 .page-dark-hero .home-hero-video-kicker {
-    color: rgba(255, 255, 255, 0.55);
+    color: var(--white-a50);
 }
 
 .page-dark-hero .home-hero-video-caption span {
-    color: rgba(255, 255, 255, 0.5);
+    color: var(--white-a50);
 }
 
 .page-dark-hero .home-hero-video-caption a {
-    color: rgba(255, 255, 255, 0.65);
+    color: var(--white-a72);
 }
 
 /* Funnel strip on dark */
 .page-dark-hero .home-funnel-strip {
-    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-top: 1px solid var(--white-a14) !important;
     background: transparent !important;
 }
 
 .page-dark-hero .home-funnel-chip {
-    background: rgba(255, 255, 255, 0.06) !important;
-    border-color: rgba(255, 255, 255, 0.12) !important;
+    background: var(--white-a14) !important;
+    border-color: var(--white-a14) !important;
 }
 
 .page-dark-hero .home-funnel-chip strong {
-    color: rgba(255, 255, 255, 0.9) !important;
+    color: var(--white-a90) !important;
 }
 
 .page-dark-hero .home-funnel-chip p {
-    color: rgba(255, 255, 255, 0.5) !important;
+    color: var(--white-a50) !important;
 }
 
 /* Dark nav - homepage (dark-hero) and all inner pages (page-inner).
@@ -3675,7 +3675,7 @@ body.page-dark-hero {
 .page-dark-hero nav,
 .page-inner nav {
     background: rgba(7, 18, 43, 0.88);
-    border-color: rgba(255, 255, 255, 0.12);
+    border-color: var(--white-a14);
     backdrop-filter: blur(20px) saturate(140%);
     -webkit-backdrop-filter: blur(20px) saturate(140%);
     box-shadow: none;
@@ -3683,20 +3683,20 @@ body.page-dark-hero {
 
 .page-dark-hero nav .nav-menu a,
 .page-inner nav .nav-menu a {
-    color: rgba(255, 255, 255, 0.7);
+    color: var(--white-a72);
 }
 
 .page-dark-hero nav .nav-menu a:hover,
 .page-dark-hero nav .nav-menu a[aria-current="page"],
 .page-inner nav .nav-menu a:hover,
 .page-inner nav .nav-menu a[aria-current="page"] {
-    background: rgba(255, 255, 255, 0.1);
-    color: #ffffff;
+    background: var(--white-a14);
+    color: var(--on-dark);
 }
 
 .page-dark-hero .nav-login,
 .page-inner .nav-login {
-    color: rgba(255, 255, 255, 0.5) !important;
+    color: var(--white-a50) !important;
 }
 
 /* Inner pages: dark navy body - nav floats seamlessly over the dark inner-hero
@@ -3776,7 +3776,7 @@ body.page-dark-hero {
 nav {
     backdrop-filter: blur(18px) saturate(160%);
     -webkit-backdrop-filter: blur(18px) saturate(160%);
-    background: rgba(255, 255, 255, 0.84);
+    background: var(--white-a90);
 }
 
 .nav-login {
@@ -3788,7 +3788,7 @@ nav {
     margin-left: var(--q-space-2);
     padding: var(--q-space-2) var(--q-space-4) !important;
     background: var(--blue) !important;
-    color: #ffffff !important;
+    color: var(--on-dark) !important;
     border-radius: var(--radius-pill) !important;
     font-weight: 700 !important;
     font-size: var(--fs-intro) !important;
@@ -3803,7 +3803,7 @@ nav {
     background: var(--blue-strong) !important;
     transform: translateY(-1px) !important;
     box-shadow: none !important;
-    color: #ffffff !important;
+    color: var(--on-dark) !important;
 }
 
 /* ---------------------------------------------------------------------------
@@ -3937,7 +3937,7 @@ nav {
 .footer-cta-actions .btn-primary {
     background: var(--blue);
     border-color: var(--blue);
-    color: #ffffff;
+    color: var(--on-dark);
     box-shadow: none;
 }
 .footer-cta-actions .btn-primary:hover {
@@ -3987,11 +3987,11 @@ nav {
 }
 
 .dark-band .home-number-unit {
-    color: rgba(255, 255, 255, 0.88);
+    color: var(--white-a90);
 }
 
 .dark-band .home-number-desc {
-    color: rgba(255, 255, 255, 0.48);
+    color: var(--white-a50);
 }
 
 .dark-band .home-number-divider {
@@ -4046,8 +4046,8 @@ nav {
 }
 
 .inner-hero .eyebrow {
-    color: rgba(255, 255, 255, 0.7);
-    background: rgba(255, 255, 255, 0.07);
+    color: var(--white-a72);
+    background: var(--white-a14);
     border-color: transparent;
     margin-bottom: var(--space-4);
 }
@@ -4057,7 +4057,7 @@ nav {
 }
 
 .inner-hero h1 {
-    color: #ffffff;
+    color: var(--on-dark);
     background: none;
     -webkit-background-clip: unset;
     background-clip: unset;
@@ -4071,7 +4071,7 @@ nav {
 }
 
 .inner-hero p {
-    color: rgba(255, 255, 255, 0.65);
+    color: var(--white-a72);
     font-size: var(--fs-h3);
     max-width: 600px;
     margin: 0 auto;
@@ -4103,22 +4103,22 @@ nav {
 .dark-band .home-funnel-number {
     background: var(--brand-gradient);
     box-shadow: none;
-    color: #ffffff;
+    color: var(--on-dark);
 }
 
 /* Funnel chips on dark band: more visible */
 .dark-band .home-funnel-chip {
-    background: rgba(255, 255, 255, 0.06) !important;
-    border-color: rgba(255, 255, 255, 0.14) !important;
+    background: var(--white-a14) !important;
+    border-color: var(--white-a14) !important;
 }
 
 .dark-band .home-funnel-chip strong {
-    color: rgba(255, 255, 255, 0.92) !important;
+    color: var(--white-a90) !important;
     font-size: var(--fs-base);
 }
 
 .dark-band .home-funnel-chip p {
-    color: rgba(255, 255, 255, 0.52) !important;
+    color: var(--white-a50) !important;
 }
 
 /* ===========================================================================
@@ -4137,7 +4137,7 @@ nav {
     font-weight: 800;
     line-height: 1.1 !important;
     letter-spacing: -0.05em;
-    color: #ffffff;
+    color: var(--on-dark);
     background: none;
     -webkit-background-clip: unset;
     background-clip: unset;
@@ -4153,7 +4153,7 @@ nav {
 .page-dark-hero .home-hero-copy .hero-text,
 .home-hero-section .home-hero-copy .hero-text {
     font-size: var(--fs-h3);
-    color: rgba(255, 255, 255, 0.72);
+    color: var(--white-a72);
     line-height: 1.65;
     max-width: 40ch;
     margin: 0;
@@ -4165,7 +4165,7 @@ nav {
 .page-dark-hero .home-hero-copy .hero-credentials,
 .page-dark-hero .home-hero-copy .hero-credentials-dark {
     font-size: var(--fs-intro);
-    color: rgba(255, 255, 255, 0.42);
+    color: var(--white-a50);
     margin: 0;
 }
 
@@ -4185,7 +4185,7 @@ nav {
     /* Gradient border via background-clip trick */
     background: rgba(7, 18, 43, 0.6) !important;
     border: none !important;
-    color: rgba(255, 255, 255, 0.88) !important;
+    color: var(--white-a90) !important;
 }
 
 /* Gradient border ring using pseudo-element */
@@ -4239,7 +4239,7 @@ nav {
 
 .home-hero-centre .hero-text {
     font-size: var(--fs-h3);
-    color: rgba(255,255,255,0.68);
+    color: var(--white-a72);
     line-height: 1.65;
     max-width: 54ch;
     margin: 0;
@@ -4255,7 +4255,7 @@ nav {
 .home-hero-centre .hero-credentials,
 .home-hero-centre .hero-credentials-dark {
     font-size: var(--fs-intro);
-    color: rgba(255,255,255,0.38);
+    color: var(--white-a50);
     margin: 0;
 }
 
@@ -4265,7 +4265,7 @@ nav {
     max-width: 760px;
     border-radius: var(--radius-xl);
     overflow: hidden;
-    box-shadow: 0 0 0 1px rgba(255,255,255,0.08);
+    box-shadow: 0 0 0 1px var(--white-a14);
     margin-top: var(--q-space-2);
 }
 
@@ -4302,7 +4302,7 @@ nav {
    --------------------------------------------------------------------------- */
 .btn-hero-primary {
     background: var(--blue) !important;
-    color: #ffffff !important;
+    color: var(--on-dark) !important;
     border: none !important;
     padding: var(--space-3) var(--space-5) !important;
     font-size: var(--fs-base) !important;
@@ -4323,8 +4323,8 @@ nav {
 
 .btn-hero-secondary {
     background: transparent !important;
-    color: rgba(255, 255, 255, 0.88) !important;
-    border: 1px solid rgba(255, 255, 255, 0.35) !important;
+    color: var(--white-a90) !important;
+    border: 1px solid var(--white-a50) !important;
     padding: var(--space-3) var(--space-5) !important;
     font-size: var(--fs-base) !important;
     font-weight: 600 !important;
@@ -4332,9 +4332,9 @@ nav {
 }
 
 .btn-hero-secondary:hover {
-    background: rgba(255, 255, 255, 0.1) !important;
-    border-color: rgba(255, 255, 255, 0.6) !important;
-    color: #ffffff !important;
+    background: var(--white-a14) !important;
+    border-color: var(--white-a50) !important;
+    color: var(--on-dark) !important;
     transform: translateY(-2px) !important;
 }
 
@@ -4360,13 +4360,13 @@ nav {
 .dark-band .home-number-unit {
     font-size: var(--fs-h3) !important;
     font-weight: 600;
-    color: rgba(255, 255, 255, 0.85) !important;
+    color: var(--white-a90) !important;
     margin-top: var(--space-2);
 }
 
 .dark-band .home-number-desc {
     font-size: var(--fs-intro) !important;
-    color: rgba(255, 255, 255, 0.45) !important;
+    color: var(--white-a50) !important;
     max-width: 20ch;
 }
 
@@ -4380,8 +4380,8 @@ nav {
 .home-funnel-chip,
 .page-dark-hero .home-funnel-chip,
 .dark-band .home-funnel-chip {
-    background: rgba(255, 255, 255, 0.05) !important;
-    border: 1px solid rgba(255, 255, 255, 0.18) !important;
+    background: var(--white-a14) !important;
+    border: 1px solid var(--white-a14) !important;
     border-radius: var(--radius-lg) !important;
     padding: var(--space-4) var(--space-4) !important;
     gap: var(--space-2) !important;
@@ -4391,8 +4391,8 @@ nav {
 
 .home-funnel-chip:hover,
 .dark-band .home-funnel-chip:hover {
-    background: rgba(255, 255, 255, 0.09) !important;
-    border-color: rgba(255, 255, 255, 0.28) !important;
+    background: var(--white-a14) !important;
+    border-color: var(--white-a14) !important;
     transform: translateY(-2px) !important;
 }
 
@@ -4400,7 +4400,7 @@ nav {
 .home-funnel-number {
     background: var(--q-fuchsia-600) !important;
     box-shadow: none !important;
-    color: #ffffff !important;
+    color: var(--on-dark) !important;
     font-size: var(--fs-card) !important;
     font-weight: var(--fw-bold) !important;
     width: 44px !important;
@@ -4411,7 +4411,7 @@ nav {
 .home-funnel-chip strong,
 .dark-band .home-funnel-chip strong,
 .page-dark-hero .home-funnel-chip strong {
-    color: rgba(255, 255, 255, 0.95) !important;
+    color: var(--white-a90) !important;
     font-size: var(--fs-base) !important;
     font-weight: var(--fw-bold);
 }
@@ -4419,7 +4419,7 @@ nav {
 .home-funnel-chip p,
 .dark-band .home-funnel-chip p,
 .page-dark-hero .home-funnel-chip p {
-    color: rgba(255, 255, 255, 0.55) !important;
+    color: var(--white-a50) !important;
     font-size: var(--fs-intro);
     margin: 0;
     line-height: 1.5;
@@ -4430,7 +4430,7 @@ nav {
    --------------------------------------------------------------------------- */
 .section-proof .proof-card,
 .proof-card {
-    border: 1px solid rgba(208, 22, 120, 0.15) !important;
+    border: 1px solid var(--q-fuchsia-a15) !important;
     border-radius: var(--radius-lg) !important;
     box-shadow: none !important;
     padding: var(--card-padding) !important;
@@ -4442,7 +4442,7 @@ nav {
 .proof-card:hover {
     transform: translateY(-4px) !important;
     box-shadow: var(--ring-strong) !important;
-    border-color: rgba(208, 22, 120, 0.3) !important;
+    border-color: var(--q-fuchsia-a35) !important;
 }
 
 .section-proof .proof-card strong,
@@ -4464,7 +4464,7 @@ nav {
     background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(247, 250, 255, 0.9)),
         linear-gradient(135deg, rgba(208, 22, 120, 0.14), rgba(208, 22, 120, 0.09)) !important;
-    border-color: rgba(208, 22, 120, 0.2) !important;
+    border-color: var(--q-fuchsia-a15) !important;
 }
 
 /* ---------------------------------------------------------------------------
@@ -4539,12 +4539,12 @@ nav {
    it stays special. The eyebrow underline and accents flip to white here. */
 .story-feature {
     background: var(--brand-gradient);
-    color: #ffffff;
+    color: var(--on-dark);
 }
-.story-feature .story-eyebrow { color: rgba(255, 255, 255, 0.85); }
-.story-feature .story-h2 { color: #ffffff; }
-.story-feature .story-h2::after { background: rgba(255, 255, 255, 0.85); }
-.story-feature .story-text { color: rgba(255, 255, 255, 0.94); }
+.story-feature .story-eyebrow { color: var(--white-a90); }
+.story-feature .story-h2 { color: var(--on-dark); }
+.story-feature .story-h2::after { background: var(--white-a90); }
+.story-feature .story-text { color: var(--white-a90); }
 
 /* Photo-backed panel: a real photo fills the panel (var(--bg-photo) set inline
    per block) with a dark navy scrim ON TOP so white text stays legible across
@@ -4563,35 +4563,35 @@ nav {
     background-size: cover, cover;
     background-position: center, center;
     background-repeat: no-repeat, no-repeat;
-    color: #ffffff;
+    color: var(--on-dark);
 }
-.story-photo .story-eyebrow { color: #ffffff; }
-.story-photo .story-h2 { color: #ffffff; }
-.story-photo .story-h2::after { background: rgba(255, 255, 255, 0.85); }
-.story-photo .story-text { color: rgba(255, 255, 255, 0.96); }
+.story-photo .story-eyebrow { color: var(--on-dark); }
+.story-photo .story-h2 { color: var(--on-dark); }
+.story-photo .story-h2::after { background: var(--white-a90); }
+.story-photo .story-text { color: var(--white-a90); }
 .story-photo .story-eyebrow,
 .story-photo .story-h2,
 .story-photo .story-text { text-shadow: none; }
 /* Inline links over a photo scrim: white + underlined so they read on the
    dark scrim (the default dark-blue link would vanish). */
-.story-photo .story-text a { color: #ffffff; text-decoration: underline; text-underline-offset: 3px; }
-.story-photo .story-text a:hover { color: rgba(255, 255, 255, 0.82); }
+.story-photo .story-text a { color: var(--on-dark); text-decoration: underline; text-underline-offset: 3px; }
+.story-photo .story-text a:hover { color: var(--white-a90); }
 /* Secondary (outline) button over a photo: white outline + white text so it
    reads on the dark scrim instead of the light-pill-on-white look. */
 .story-photo .btn-secondary {
-    background: rgba(255, 255, 255, 0.12);
-    border-color: rgba(255, 255, 255, 0.7);
-    color: #ffffff;
+    background: var(--white-a14);
+    border-color: var(--white-a72);
+    color: var(--on-dark);
 }
-.story-photo .btn-secondary:hover { background: rgba(255, 255, 255, 0.22); border-color: #ffffff; }
+.story-photo .btn-secondary:hover { background: var(--white-a14); border-color: var(--surface); }
 /* A gradient panel can hold any block type. Keep its contents readable:
    the white step cards stay white (they pop nicely on the gradient), and
    the tag pills invert to white-outline. */
-.story-feature .story-step { border-color: rgba(255, 255, 255, 0.5); }
+.story-feature .story-step { border-color: var(--white-a50); }
 .story-feature .story-tag {
-    color: #ffffff;
-    border-color: rgba(255, 255, 255, 0.7);
-    background: rgba(255, 255, 255, 0.12);
+    color: var(--on-dark);
+    border-color: var(--white-a72);
+    background: var(--white-a14);
 }
 .story-feature .story-tag:hover,
 .story-feature .story-tag:focus-visible {
@@ -4601,7 +4601,7 @@ nav {
 .story-feature .story-tag-strong {
     background: var(--surface);
     color: var(--blue-text);
-    border-color: #ffffff;
+    border-color: var(--surface);
 }
 .story-inner {
     /* --content-width, not the fixed --width-page token: it tracks the wide
@@ -4663,12 +4663,12 @@ nav {
 .story-action-note {
     margin: 0.8em 0 0;
     font-size: clamp(0.82rem, 1vw, 0.92rem);
-    color: var(--ink-soft, #5a6478);
+    color: var(--ink-soft, var(--q-ink-500));
     opacity: 0.85;
     text-align: center;
 }
 .story-feature .story-action-note,
-.story-photo .story-action-note { color: rgba(255,255,255,0.85); }
+.story-photo .story-action-note { color: var(--white-a90); }
 
 /* Eyebrow + headings shared across story sections */
 .story-eyebrow {
@@ -4989,7 +4989,7 @@ nav {
     width: clamp(56px, 7vw, 76px);
     height: clamp(56px, 7vw, 76px);
     border-radius: var(--radius-pill);
-    background: rgba(255, 255, 255, 0.92);
+    background: var(--white-a90);
     box-shadow: var(--ring);
     display: inline-flex;
     align-items: center;
@@ -5012,7 +5012,7 @@ nav {
     bottom: 18px;
     left: 50%;
     transform: translateX(-50%);
-    color: #ffffff;
+    color: var(--on-dark);
     font-weight: 600;
     font-size: var(--fs-ui);
     text-shadow: 0 1px 6px rgba(0, 0, 0, 0.35);
@@ -5277,20 +5277,20 @@ nav {
     -webkit-backdrop-filter: none !important;
 }
 .nav-menu a {
-    color: rgba(255, 255, 255, 0.92) !important;
+    color: var(--white-a90) !important;
 }
 .nav-menu a:hover,
 .nav-menu a:focus-visible,
 .nav-menu a[aria-current="page"] {
-    background: rgba(255, 255, 255, 0.16) !important;
-    color: #ffffff !important;
+    background: var(--white-a14) !important;
+    color: var(--on-dark) !important;
 }
 /* CTA pill on the gradient: solid white so it stands out.
    Selector is .nav-menu a.nav-cta-pill so it beats the generic
    ".nav-menu a { color: white }" rule above (which was bleaching
    the pill text to white-on-white -- the "empty pill" bug). */
 .nav-menu a.nav-cta-pill {
-    background: #ffffff !important;
+    background: var(--surface) !important;
     color: var(--blue-text) !important;
     box-shadow: none !important;
     display: inline-flex !important;
@@ -5305,14 +5305,14 @@ nav {
 }
 .nav-menu a.nav-cta-pill:hover,
 .nav-menu a.nav-cta-pill:focus-visible {
-    background: #ffffff !important;
+    background: var(--surface) !important;
     color: var(--blue-strong) !important;
     transform: translateY(-1px) !important;
 }
-.nav-login { color: rgba(255, 255, 255, 0.85) !important; }
+.nav-login { color: var(--white-a90) !important; }
 /* Hamburger (mobile) on the gradient */
-.nav-toggle { background: rgba(255, 255, 255, 0.18) !important; border-color: rgba(255,255,255,0.3) !important; }
-.hamburger-line { background: #ffffff !important; }
+.nav-toggle { background: var(--white-a14) !important; border-color: var(--white-a14) !important; }
+.hamburger-line { background: var(--surface) !important; }
 /* Full-screen mobile menu uses the brand gradient (set in the 1040px
    block above); this just keeps it gradient, not the old dark panel. */
 @media (max-width: 1040px) {
@@ -5355,7 +5355,7 @@ nav {
     padding: var(--space-3) 0 var(--space-3);
     border-radius: var(--radius-pill);
     pointer-events: none;
-    color: #ffffff;
+    color: var(--on-dark);
     /* Solid brand-gradient pill so the white arrow always reads against
        whatever panel (white or gradient) sits behind it. */
     background: var(--brand-gradient);
@@ -5429,11 +5429,11 @@ nav {
 /* White text on gradient/photo article panels (inherits .story-feature /
    .story-photo, but make links + h3 explicitly white too). */
 .story-feature .story-article-body,
-.story-photo .story-article-body { color: rgba(255,255,255,0.96); }
+.story-photo .story-article-body { color: var(--white-a90); }
 .story-feature .story-article-body a,
 .story-photo .story-article-body a,
 .story-feature .story-article-body h3,
-.story-photo .story-article-body h3 { color: #ffffff; }
+.story-photo .story-article-body h3 { color: var(--on-dark); }
 /* Lede panel: bigger intro, always plain white panel (set in template). */
 .story-article-lede .story-article-body { font-size: clamp(1.2rem, 1.8vw, 1.5rem); color: var(--ink-soft, var(--text)); line-height: 1.5; }
 /* Takeaways: ticked points. */
@@ -5497,7 +5497,7 @@ nav {
 .story-feature .story-article-body th,
 .story-feature .story-article-body td,
 .story-photo .story-article-body th,
-.story-photo .story-article-body td { border-color: rgba(255,255,255,0.28); }
+.story-photo .story-article-body td { border-color: var(--white-a14); }
 
 /* Related guides: internal-linking panel. Centred list of guide links, one per
    line, with an optional muted blurb. Inherits white text on gradient panels. */
@@ -5512,7 +5512,7 @@ nav {
     font-size: clamp(1.02rem, 1.3vw, 1.15rem);
 }
 .story-related-blurb { display: block; font-size: 0.92em; opacity: 0.72; margin-top: 0.15em; }
-.story-feature .story-related-list a { color: #ffffff; }
+.story-feature .story-related-list a { color: var(--on-dark); }
 
 .story-seo {
     scroll-snap-align: none;
@@ -5636,7 +5636,7 @@ nav {
 .contact-clean-form textarea:focus {
     outline: none;
     border-color: var(--blue);
-    box-shadow: 0 0 0 3px rgba(208, 22, 120, 0.15);
+    box-shadow: 0 0 0 3px var(--q-fuchsia-a15);
 }
 .contact-clean-form .btn { width: 100%; margin-top: var(--space-1); }
 .contact-clean-alt { margin-top: var(--space-3); font-size: var(--fs-intro); color: var(--ink-soft); }
@@ -5644,8 +5644,8 @@ nav {
 /* On a gradient (feature) panel the dark helper text + link are illegible.
    Force them light so "Prefer email? hello@quickler.co" reads on the brand
    gradient. */
-.story-feature .contact-clean-alt { color: rgba(255, 255, 255, 0.9); }
-.story-feature .contact-clean-alt a { color: #ffffff; text-decoration: underline; }
+.story-feature .contact-clean-alt { color: var(--white-a90); }
+.story-feature .contact-clean-alt a { color: var(--on-dark); text-decoration: underline; }
 @media (max-width: 460px) { .ccf-row { grid-template-columns: 1fr; } }
 
 
@@ -5887,8 +5887,8 @@ nav {
 .contact-clean-form select { width: 100%; padding: var(--space-3) var(--space-3); font: inherit; font-size: var(--fs-ui); border: var(--border-strong); border-radius: var(--radius-md); background: var(--surface-card); color: var(--ink); }
 
 /* Accessibility (5 Nov 2026): skip link (seen only on focus) and darker small grey text. */
-.skip-link { position: absolute; left: 8px; top: -60px; z-index: 10000; background: var(--surface); color: #1b1f3a; padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); font-weight: var(--fw-bold); text-decoration: none; box-shadow: var(--ring); }
+.skip-link { position: absolute; left: 8px; top: -60px; z-index: 10000; background: var(--surface); color: var(--q-ink-700); padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); font-weight: var(--fw-bold); text-decoration: none; box-shadow: var(--ring); }
 .skip-link:focus { top: 8px; outline: 3px solid #3f50b8; outline-offset: 2px; }
 [tabindex="-1"]:focus { outline: none; }
-.site-version { opacity: 1; color: #5a5f78; }
+.site-version { opacity: 1; color: var(--q-ink-500); }
 .hey-float { display: none; } /* floating button is styled only on the app-style pages */
