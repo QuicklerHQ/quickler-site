@@ -1,7 +1,6 @@
 /* The home page film intro (Philip 21 Dec 2026, 16:30, aye W-H-W-1). Behaviour: /js/home-film.js.
-   Full width right under the header. A slim white band above the film holds the heading; the film
-   itself is never covered after its first 8 seconds, and the band sits outside it, so it cannot
-   hide Philip's head or the app. White, calm, no new controls: the player's own bar shows on hover or tap. */
+   Full width right under the header. The film carries its opening words in its own pictures, so nothing
+   covers it; the heading is a small corner line from 8 s. White, calm, no new controls: the player's own bar shows on hover or tap. */
 .hey .fi, .fi { --fi-ink: var(--ink-strong, #141018); --fi-bg: var(--bg, #f7f6f4); font-family: var(--font, 'Space Grotesk', system-ui, sans-serif); font-style: normal; position: relative; box-sizing: border-box; width: calc(100vw / var(--fi-z, 1)) !important; max-width: none !important; margin: 0 0 clamp(36px, 6vw, 72px) calc(50% - 50vw / var(--fi-z, 1)) !important; padding: 0 !important; background: var(--fi-bg); color: var(--fi-ink); }
 body.app-home { margin: 0 !important; }  /* the browser's 8px body margin would clip the full-width film */
 body.app-home main { margin-top: 0 !important; padding-top: 0 !important; }  /* the film sits straight under the sticky bar */
@@ -37,31 +36,13 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-stage .qp-btn { display: none !important; }   /* only the thin line along the bottom stays */
 .fi-stage.qp-idle .qp-bar { opacity: 1; }
 .fi-stage .qp-bar { padding: 0; }
-.fi-anim .fi-h1 { opacity: 1; }
-.fi-anim .fi-h1.fi-show { opacity: 1; }
+/* The corner heading waits until the words baked into the film have gone (JS adds .fi-show from 8 s, removes it on a seek back or the loop). */
+.fi-anim .fi-band .fi-h1 { opacity: 0; transition: opacity .4s ease; }
+.fi-anim .fi-band .fi-h1.fi-show { opacity: 1; }
 
-
-.fi-white { position: absolute; inset: 0; z-index: 4; background: var(--fi-bg); pointer-events: none; opacity: 1; transition: opacity .9s ease; display: flex; align-items: center; justify-content: center; }
-.fi-white.fi-clear { opacity: 0; }
-.fi-white.fi-off { display: none; }
-.fi-big { position: absolute; left: 0; right: 0; z-index: 5; box-sizing: border-box; padding: 0 clamp(14px, 4vw, 48px); text-align: center; pointer-events: none; font-weight: 700;
-  line-height: 1.05; letter-spacing: -.04em; color: var(--fi-ink); top: var(--fi-big-top, 22%); font-size: var(--fi-big-fs, 3rem); text-wrap: balance;
-  transition: top .7s cubic-bezier(.65,0,.25,1), font-size .7s cubic-bezier(.65,0,.25,1), letter-spacing .7s ease, font-weight .7s ease; }
-.fi-big.fi-up { top: var(--fi-small-top, -40px); font-size: var(--fi-small-fs, 1.2rem); letter-spacing: -.015em; font-weight: 700; line-height: 1.25; }
-.fi-big2 { position: absolute; left: 0; right: 0; z-index: 5; box-sizing: border-box; padding: 0 clamp(14px, 4vw, 48px); text-align: center; pointer-events: none; font-weight: 600;
-  line-height: 1.2; letter-spacing: -.02em; color: var(--fi-ink); top: var(--fi-big2-top, 45%); font-size: clamp(1.1rem, 3.4vw, 3.2rem); text-wrap: balance; max-width: 1500px; margin: 0 auto; transition: opacity .4s ease; }
-.fi-big2.fi-hide2 { opacity: 0; }
-.fi-big { transition: opacity .5s ease; }
-.fi-big.fi-hide { opacity: 0; }
-.fi-w { display: inline-block; white-space: nowrap; }
-.fi-c { opacity: 0; }
-.fi-c.fi-on { opacity: 1; }
-.fi-caret { position: relative; }
-.fi-caret::after { content: ""; position: absolute; right: -.06em; top: .08em; bottom: .06em; width: .07em; min-width: 2px; background: var(--fi-ink); animation: fi-blink 1s steps(1) infinite; }
-@keyframes fi-blink { 50% { opacity: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .fi-band, .fi-h1, .fi-white, .fi-big, .fi-big2 { transition: none !important; }
+  .fi-band, .fi-h1 { transition: none !important; }
 }
 
 /* The floating chat button stays off the film while the film is on screen (JS sets .fi-film-on on the page). */

@@ -140,18 +140,16 @@
     gradient headline and a few lines; "And there's so much more" with the
     letter on a stack of paper; a coloured band; a cloud of every page. -#}
 <div class="hey">
-  {#- The film opens the home page (Philip 21 Dec 2026, 16:30, aye W-H-W-1): full width under the header, playing at once
-      (muted, subtitles on). A white layer types the film's first two lines, the first shrinks up into a slim heading
-      band above the film (never over it), the second types under it on the white layer, which dissolves into Philip speaking at the end of that caption. The words are the
-      film's own first two captions in this page's language (src/_data/homeIntro.js). Behaviour: /js/home-film.js,
-      look: /css/home-film.css. Without JS or with reduced motion: both lines as plain text above the film, no autoplay. -#}
+  {#- The film opens the home page (Philip 21 Dec 2026, aye W-H-W-1): full width under the header, playing at once (muted). Its opening words are
+      baked into the video's pictures (quickler-tour-10.mp4), so nothing is drawn over it. The film file and poster are named in ONE place, src/_data/homeFilm.json. Behaviour: /js/home-film.js, look: /css/home-film.css.
+      Without JS or with reduced motion: both lines as plain text above the film, no autoplay. -#}
   {%- if homeVideo and homeVideo.src %}
   {%- set _fi = homeIntro[seo.lang or 'en'] or homeIntro.en %}
   {%- set _hl = seo.lang if (seo and seo.lang and seo.lang in (captionLangs['how-quickler-works'] or [])) else '' %}
   <section class="fi" id="fi" data-v="{{ site.version }}" data-t1="{{ _fi.t1 }}" data-t2s="{{ _fi.t2s }}" data-t2e="{{ _fi.t2e }}"{% if _fi.w1 %} data-w1="{{ _fi.w1 | join(',') }}" data-w2="{{ _fi.w2 | join(',') }}"{% endif %}>
     <div class="fi-band"><h1 class="fi-h1" id="fi-h1">{{ _fi.l1 }}</h1><p class="fi-p" id="fi-p">{{ _fi.l2 }}</p></div>
     <div class="fi-stage qp-wrap" id="fi-stage" data-qp data-qp-muted>
-      <video src="{{ homeVideo.src }}" poster="{{ homeVideo.poster }}" muted playsinline controls preload="metadata" aria-label="{{ ('Play the Quickler walkthrough video' | tr(seo.lang)) | striptags }}">{% if _hl %}<track kind="captions" srclang="{{ _hl }}" label="{{ captionLangNames[_hl] }}" default src="/captions/{{ _hl }}/how-quickler-works.vtt">{% endif %}<track kind="captions" srclang="en" label="English"{% if not _hl %} default{% endif %} src="/captions/how-quickler-works.vtt"></video>
+      <video src="{{ homeFilm.src }}" poster="{{ homeFilm.poster }}" muted playsinline controls preload="metadata" aria-label="{{ ('Play the Quickler walkthrough video' | tr(seo.lang)) | striptags }}">{% if _hl %}<track kind="captions" srclang="{{ _hl }}" label="{{ captionLangNames[_hl] }}" default src="/captions/{{ _hl }}/how-quickler-works.vtt">{% endif %}<track kind="captions" srclang="en" label="English"{% if not _hl %} default{% endif %} src="/captions/how-quickler-works.vtt"></video>
     </div>
   </section>
   {%- endif %}

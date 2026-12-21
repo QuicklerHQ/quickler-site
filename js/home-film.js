@@ -1,12 +1,8 @@
-// The home page film intro (Philip 21 Dec 2026, 16:30, aye W-H-W-1). Markup: story.njk (#fi), look:
-// /css/home-film.css, player: qplayer.js. The film starts at once, muted (browsers block sound autoplay; a tap on
-// the picture turns the sound on). A page-colour layer types the film's first line in time with the words; at 2.4 s
-// the line moves up into the slim heading band above the film (never over it) and the layer dissolves into the
-// picture, so the film is visible from about 3 s with its captions (which carry the second line). The band stays
-// for 30 seconds, then folds away. The layer also clears whenever the film is paused or the page has waited 7
-// seconds, so the picture is never hidden. Everything is a function of the film's own clock (apply(T)), so
-// pausing, seeking and replaying always show the right state. Reduced motion or no JS: both lines stay as plain
-// text above the film and nothing autoplays.
+// The home page film (Philip 21 Dec 2026, aye W-H-W-1; words baked into the video 21 Dec 2026 20:19, aye W-V-3). Markup: story.njk (#fi), look:
+// /css/home-film.css, player: qplayer.js. The film (quickler-tour-10.mp4) carries its own opening words in its pictures, so this file draws
+// nothing over it. It starts at once, muted (a tap on the picture turns the sound on), loops, shows a thin progress line, its own captions
+// (not for the opening words) and, from 8 s, the heading in the corner. Reduced motion or no JS: both lines stay as plain text above the
+// film and nothing autoplays.
 (function () {
     var fi = document.getElementById("fi"), stage = document.getElementById("fi-stage"), h1 = document.getElementById("fi-h1");
     if (!fi || !stage || !h1) return;
@@ -55,81 +51,19 @@
     try { reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
     if (reduce) return;
 
-    // seconds, from the film's own first two captions in this page's language (data-t1, data-t2s, data-t2e on #fi): line 1 types by the end of
-    // cue 1, line 2 types under it during cue 2, and only at the end of cue 2 does line 1 move up and the white layer dissolve into the picture.
-    var T1 = parseFloat(fi.getAttribute("data-t1")) || 2.76, T2S = parseFloat(fi.getAttribute("data-t2s")) || T1, T2E = parseFloat(fi.getAttribute("data-t2e")) || 8.02;
-    if (T2E < T2S + 1) T2E = T2S + 1;
-    var T_UP = T2E, T_CLEAR = T2E, T_OFF = T2E + 1.2, WALL_MAX = T2E + 3;
-    stage.setAttribute("data-qp-nocap", String(T1 - 0.01));   // the first line is on screen as the corner heading, so it gets no caption
+    // The film's opening words (0 to 7.76 s) are in the picture itself (quickler-tour-10.mp4), so the page draws nothing over the film:
+    // no cover, no typed words, no timing that hides it. The page only controls playback: sound, loop, the thin line, captions, and the
+    // corner heading, which waits until the baked words have gone (BAKED seconds) so the two never double up.
+    var BAKED = 7.8;
     fi.classList.add("fi-anim");
-    v.muted = true; v.preload = "auto"; v.loop = true; v.setAttribute("loop", "");   // the home film loops; the cover runs on the first play only
+    v.muted = true; v.preload = "auto"; v.loop = true; v.setAttribute("loop", "");   // the home film loops
 
-    function words(el, text) {
-        el.textContent = "";
-        var chars = [];
-        text.split(" ").forEach(function (w, i, all) {
-            var s = document.createElement("span"); s.className = "fi-w";
-            for (var k = 0; k < w.length; k++) { var c = document.createElement("span"); c.className = "fi-c"; c.textContent = w.charAt(k); c.wn = i; s.appendChild(c); chars.push(c); }
-            el.appendChild(s);
-            if (i < all.length - 1) el.appendChild(document.createTextNode(" "));
-        });
-        return chars;
-    }
-    var white = document.createElement("div"); white.className = "fi-white"; white.setAttribute("aria-hidden", "true");
-    var big = document.createElement("div"); big.className = "fi-big"; big.setAttribute("aria-hidden", "true");
-    var c1 = words(big, h1.textContent.trim());
-    stage.insertBefore(white, stage.querySelector(".qp-bar") || null);
-    stage.insertBefore(big, stage.querySelector(".qp-bar") || null);
-    var p2 = document.getElementById("fi-p");
-    var big2 = document.createElement("div"); big2.className = "fi-big2"; big2.setAttribute("aria-hidden", "true");
-    var c2 = words(big2, p2 ? p2.textContent.trim() : "");
-    stage.insertBefore(big2, stage.querySelector(".qp-bar") || null);
-
-    // The two sizes of line 1 and the places it moves between, measured from the real band.
-    function measure() {
-        if (fi.classList.contains("fi-gone")) return;
-        var sr = stage.getBoundingClientRect(), hr = h1.getBoundingClientRect();
-        var cs = getComputedStyle(h1);
-        fi.style.setProperty("--fi-small-top", Math.round(hr.top - sr.top) + "px");
-        fi.style.setProperty("--fi-small-fs", cs.fontSize);
-        fi.style.setProperty("--fi-big-top", Math.round(sr.height * (sr.width < 600 ? 0.1 : 0.2)) + "px");
-        fi.style.setProperty("--fi-big-fs", "clamp(1.7rem, 6.2vw, 5rem)");
-        // Line 2 sits under line 1 at its big size: measure line 1 there (without its move-up transition), then put it back.
-        var wasUp = big.classList.contains("fi-up"), tr = big.style.transition;
-        big.style.transition = "none"; big.classList.remove("fi-up");
-        var bt = Math.round(sr.height * (sr.width < 600 ? 0.1 : 0.2)), bh = big.offsetHeight;
-        if (wasUp) big.classList.add("fi-up");
-        void big.offsetHeight; big.style.transition = tr;
-        fi.style.setProperty("--fi-big2-top", (bt + bh + Math.round(sr.height * 0.04)) + "px");
-    }
-    // The custom properties live on #fi, so the clone inherits them.
-    measure();
-    window.addEventListener("resize", measure);
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
-
-    // Each word appears when Philip says it: ws[i] is the second word i starts in the film's audio (data-w1, data-w2 on #fi,
-    // from word timings; languages without their own timings split the caption cue evenly, see src/_data/homeIntro.js).
-    function times(attr, n, from, to) {
-        var a = (fi.getAttribute(attr) || "").split(",").map(parseFloat).filter(function (x) { return !isNaN(x); });
-        if (a.length === n) return a;
-        a = []; for (var i = 0; i < n; i++) a.push(from + (to - from) * i / n);
-        return a;
-    }
-    var nw1 = h1.textContent.trim().split(" ").length, nw2 = p2 ? p2.textContent.trim().split(" ").length : 0;
-    var ws1 = times("data-w1", nw1, 0.05, T1 - 0.3), ws2 = times("data-w2", nw2, T2S + 0.05, T2E - 0.6);
-    function show(chars, ws, T, all) {
-        for (var i = 0; i < chars.length; i++) chars[i].classList.toggle("fi-on", all || T >= ws[chars[i].wn] - 0.03);
-    }
-    var t0 = performance.now(), played = false, failed = false, done1 = false;
-    function clock() {
-        if (failed && v.paused && v.currentTime < 0.05) return T2E + 10;            // autoplay refused: show the settled page
-        if (played) return v.currentTime;
-        return 0;                                                            // film not started yet: the cover waits, blank, for his voice
-    }
+    var played = false, failed = false;
+    function clock() { return played || v.currentTime > 0 ? v.currentTime : 0; }
 
     // The home film's own captions (Philip 21 Dec 2026): the word being spoken is fuchsia, the rest of the line white. The player's native caption
     // line is switched off for this film (css). Word times: the English audio has its own (/js/home-film-words.json, from whisper on the audio);
-    // every other language splits each cue evenly across its words. The first cue is the corner heading on screen, so it has no caption.
+    // every other language splits each cue evenly across its words. Cues that start before BAKED are the words already in the picture, so they get no caption.
     var capEl = document.createElement("div"); capEl.className = "fi-cap"; capEl.setAttribute("aria-hidden", "true");
     stage.insertBefore(capEl, stage.querySelector(".qp-bar") || null);
     var lang = (document.documentElement.getAttribute("lang") || "en").slice(0, 2).toLowerCase(), wlist = null, cueCache = {}, lastCue = null, lastIdx = -2;
@@ -148,8 +82,8 @@
         return (cueCache[key] = { ws: ws, st: st });
     }
     function renderCap(T) {
-        var cues = played && (done1 || T >= T_UP) ? cueList() : null, cur = null;   // no caption while the cover shows the words as typed text
-        if (cues) for (var i = 0; i < cues.length; i++) { if (T >= cues[i].startTime && T < cues[i].endTime && cues[i].startTime >= T1 - 0.01) { cur = cues[i]; break; } }
+        var cues = played ? cueList() : null, cur = null;
+        if (cues) for (var i = 0; i < cues.length; i++) { if (T >= cues[i].startTime && T < cues[i].endTime && cues[i].startTime >= BAKED) { cur = cues[i]; break; } }
         if (!cur) { if (lastCue) { capEl.textContent = ""; capEl.style.display = "none"; lastCue = null; } return; }
         var cw = cueWords(cur), idx = 0;
         for (var k = 0; k < cw.st.length; k++) if (T >= cw.st[k] - 0.02) idx = k;
@@ -161,23 +95,11 @@
         }
         if (idx !== lastIdx) { var sp2 = capEl.firstChild.children; for (var m = 0; m < sp2.length; m++) sp2[m].className = m === idx ? "fi-cap-on" : ""; lastIdx = idx; }
     }
-    var lastT = -1;
     function apply() {
         var T = clock();
-        // The picture must never stay hidden: once the film is paused, or the page has waited WALL_MAX seconds, the layer clears.
-        if (T >= T_OFF) done1 = true;                                   // the cover has done its job: later loops and seeks never bring it back
-        var Tl = done1 ? Math.max(T, T_OFF) : (played && v.paused) || (!played && (performance.now() - t0) / 1000 > WALL_MAX) ? Math.max(T, T_OFF) : T;
-        lastT = T;
         renderCap(v.currentTime);
-        var covered = !done1 && T < T_UP;
-        show(c1, ws1, T, !covered); show(c2, ws2, T, !covered);
-        big2.classList.toggle("fi-hide2", Tl >= T_UP);
-        var up = Tl >= T_UP;
-        big.classList.toggle("fi-hide", up);      // line 1 dissolves with the layer; no band above the film, so nothing moves the picture down
-        h1.classList.toggle("fi-show", false);
-        white.classList.toggle("fi-clear", Tl >= T_CLEAR);
-        white.classList.toggle("fi-off", Tl >= T_OFF);
-            }
+        h1.classList.toggle("fi-show", T >= BAKED + 0.2);   // hidden while the baked words show, on a seek back and on the loop seam
+    }
     var raf = 0;
     function loop() { apply(); raf = (!v.paused || !played) ? requestAnimationFrame(loop) : 0; }
     function kick() { if (!raf) raf = requestAnimationFrame(loop); }
@@ -191,7 +113,7 @@
     try { p = v.play(); } catch (e) {}
     function refused() { failed = true; stage.classList.remove("qp-idle"); apply(); }
     if (p && p.catch) p.catch(refused);
-    // A slow connection: if the film has not started after 12 seconds, settle the page rather than wait on white.
+    // A slow connection or a refused autoplay: the poster (the opening words) stays and the player bar shows.
     setTimeout(function () { if (!played && v.paused) refused(); }, 12000);
     apply(); kick();
     // The floating "Chat with us" button stays off the film while the film is on screen (Philip 21 Dec 2026, 17:41); it is only hidden, never removed.
