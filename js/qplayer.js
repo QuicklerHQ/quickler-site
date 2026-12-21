@@ -94,7 +94,8 @@
         // data-qp-muted (home film, 21 Dec 2026): the page starts the film muted because browsers block
         // sound autoplay; one tap or click on the picture, or Play after a pause, turns the sound on.
         var mutedStart = wrap.hasAttribute("data-qp-muted");
-        function full() { if (mutedStart) return; v.muted = false; v.volume = 1; }
+        var userMuted = false;   // the home film's own sound button can turn sound off again
+        function full() { if (mutedStart || userMuted) return; v.muted = false; v.volume = 1; }
         function paint() {
             seek.style.setProperty("--p", (seek.value / 10) + "%");
         }
@@ -103,7 +104,7 @@
             pp.innerHTML = p ? SVG.play : SVG.pause;
             pp.setAttribute("aria-label", p ? "Play" : "Pause");
         }
-        function toggle() { if (v.paused) { mutedStart = false; full(); v.play(); } else { v.pause(); } }
+        function toggle() { if (v.paused) { mutedStart = false; userMuted = false; full(); v.play(); } else { v.pause(); } }
         full();
         v.addEventListener("play", function () { full(); sync(); });
         v.addEventListener("pause", sync);
@@ -121,13 +122,17 @@
         seek.addEventListener("change", function () { seeking = false; });
         pp.addEventListener("click", toggle);
         v.addEventListener("click", function () {
-            if (mutedStart && !v.paused) { // first tap: sound on, and from the start if the opening has hardly begun
-                revealTap = false; mutedStart = false; full();
-                if (v.currentTime < 12) v.currentTime = 0;
+            if ((mutedStart || userMuted) && !v.paused) { // a tap only turns the sound on; the film carries on from where it is (Philip 21 Dec 2026, 20:19)
+                revealTap = false; mutedStart = false; userMuted = false; full();
                 return;
             }
             if (revealTap) { revealTap = false; return; } // this tap only brought the bar back
             toggle();
+        });
+        // qp-sound (home film): the film's sound button asks for sound on or off. Never moves the film.
+        wrap.addEventListener("qp-sound", function (e) {
+            if (e.detail && e.detail.on) { mutedStart = false; userMuted = false; full(); }
+            else { userMuted = true; v.muted = true; }
         });
         fs.addEventListener("click", function () {
             var d = document;

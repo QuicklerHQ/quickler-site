@@ -12,6 +12,24 @@
     if (!fi || !stage || !h1) return;
     var v = stage.querySelector("video");
     if (!v) return;
+    // The sound button (Philip 21 Dec 2026, 20:17: "a big obvious symbol that gets you to click to unmute"): a speaker with a cross in the
+    // middle of the film while it is muted and the pointer is over it (always, in a corner, on touch screens); a small plain speaker when unmuted.
+    var ICON_OFF = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="m16 9 5 6M21 9l-5 6"/></svg>';
+    var ICON_ON = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.5a8 8 0 0 1 0 11"/></svg>';
+    var snd = document.createElement("button"); snd.type = "button"; snd.className = "fi-snd";
+    stage.appendChild(snd);
+    function sndSync() {
+        var m = v.muted;
+        stage.classList.toggle("fi-muted", m);
+        snd.innerHTML = m ? ICON_OFF : ICON_ON;
+        snd.setAttribute("aria-label", m ? "Turn sound on" : "Turn sound off");
+    }
+    snd.addEventListener("click", function (e) {
+        e.stopPropagation();
+        stage.dispatchEvent(new CustomEvent("qp-sound", { detail: { on: v.muted } }));
+        sndSync();
+    });
+    v.addEventListener("volumechange", sndSync); sndSync();
     // On a tall screen section the film is taller than the window under the header (full width, 16:9). Keep the captions and
     // the player bar inside what is on screen: they ride up by however much of the film is below the fold.
     var rafO = 0;
@@ -20,6 +38,12 @@
         var r = stage.getBoundingClientRect(), vh = window.innerHeight || document.documentElement.clientHeight;
         var o = Math.max(0, Math.min(r.bottom - vh, r.height * 0.6));
         var c = Math.min(r.height * 0.7, Math.max(64, r.bottom - (vh - 150)));   // captions stay clear of the bottom 150px (cookie card)
+        // html is zoomed on very wide screens (brand.css); vw and vh are then too big for the page, so measure the zoom and divide by it.
+        fi.style.setProperty("--fi-z", "1");
+        var k = fi.getBoundingClientRect().width / (window.innerWidth || 1); if (!(k > 0.5 && k < 3)) k = 1; if (Math.abs(k - 1) < 0.01) k = 1;
+        fi.style.setProperty("--fi-z", String(k));
+        var nav = document.querySelector("nav.nav-primary"), nh = nav ? nav.offsetHeight : 64;
+        fi.style.setProperty("--fi-h", Math.max(240, Math.round(vh / k - nh)) + "px");
         stage.classList.toggle("fi-over", o > 4 || c > 64);
         stage.style.setProperty("--fi-bar", Math.round(o) + "px");
         stage.style.setProperty("--fi-cap", Math.round(c) + "px");

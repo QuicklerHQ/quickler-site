@@ -2,7 +2,7 @@
    Full width right under the header. A slim white band above the film holds the heading; the film
    itself is never covered after its first 8 seconds, and the band sits outside it, so it cannot
    hide Philip's head or the app. White, calm, no new controls: the player's own bar shows on hover or tap. */
-.hey .fi, .fi { --fi-ink: var(--ink-strong, #141018); --fi-bg: var(--bg, #f7f6f4); font-family: var(--font, 'Space Grotesk', system-ui, sans-serif); font-style: normal; position: relative; box-sizing: border-box; width: 100vw !important; max-width: none !important; margin: 0 0 clamp(36px, 6vw, 72px) calc(50% - 50vw) !important; padding: 0 !important; background: var(--fi-bg); color: var(--fi-ink); }
+.hey .fi, .fi { --fi-ink: var(--ink-strong, #141018); --fi-bg: var(--bg, #f7f6f4); font-family: var(--font, 'Space Grotesk', system-ui, sans-serif); font-style: normal; position: relative; box-sizing: border-box; width: calc(100vw / var(--fi-z, 1)) !important; max-width: none !important; margin: 0 0 clamp(36px, 6vw, 72px) calc(50% - 50vw / var(--fi-z, 1)) !important; padding: 0 !important; background: var(--fi-bg); color: var(--fi-ink); }
 body.app-home { margin: 0 !important; }  /* the browser's 8px body margin would clip the full-width film */
 body.app-home main { margin-top: 0 !important; padding-top: 0 !important; }  /* the film sits straight under the sticky bar */
 body.app-home .app-section { padding-top: 0 !important; overflow: visible !important; }  /* the film is full width, so the section must not clip it */
@@ -14,20 +14,21 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-p { margin: 6px auto 0; max-width: 760px; font-size: clamp(.95rem, 1.8vw, 1.15rem); line-height: 1.4; color: var(--ink, #2A2530); text-wrap: balance; }
 
 /* The film: as wide as the screen at every width (Philip 21 Dec 2026). */
-.fi-stage.qp-wrap { width: min(100%, 1920px, calc((100svh - 80px) * 16 / 9)); max-width: 100vw; margin: 0 auto; border-radius: 0; background: #000; aspect-ratio: 16 / 9; }
+.fi-stage.qp-wrap { width: 100%; max-width: none; margin: 0; border-radius: 0; background: #000; aspect-ratio: auto; height: var(--fi-h, calc(100svh - 64px)); }
+.fi-stage video { object-fit: cover !important; object-position: center; }
+@media (max-aspect-ratio: 1/1) { .fi-stage.qp-wrap { height: auto; aspect-ratio: 16 / 9; } .fi-stage video { object-fit: contain !important; } }
 .fi-stage video { border-radius: 0 !important; }
 .fi-stage .qp-bar { border-radius: 0; z-index: 7; }
-.fi-stage.fi-over .qp-bar { bottom: var(--fi-bar, 0px); }
 /* Own captions: low in the film (about 5% up, never across his face), the word being said in fuchsia; the player's native line is off here. */
 .fi-stage .qp-cap { display: none !important; }
-.fi-cap { display: none; position: absolute; left: 0; right: 0; bottom: 5%; z-index: 3; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(.95rem, 1.15vw, 1.4rem); line-height: 1.4; color: #fff; }
+.fi-cap { display: none; position: absolute; left: 0; right: 0; bottom: 3.5%; z-index: 3; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(.95rem, 1.15vw, 1.4rem); line-height: 1.4; color: #fff; }
 .fi-cap-t { background: rgba(0,0,0,.8); padding: 3px 10px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .fi-cap-on { color: #D01678; font-weight: 700; }
 
 /* Animated intro (JS adds .fi-anim; without it, or with reduced motion, both lines stay as plain text). */
 .fi-anim .fi-p { display: none; }
 /* Home film only: no heading band above it (the h1 stays for search and screen readers), no player bar (so no CC or full screen button), loops. */
-.fi-anim .fi-band { position: absolute; z-index: 3; top: 0; left: 50%; transform: translateX(-50%); width: min(100%, 1920px, calc((100svh - 80px) * 16 / 9)); box-sizing: border-box; max-height: none; overflow: visible; padding: 10px 14px; text-align: left; pointer-events: none; opacity: 1; transition: none; }
+.fi-anim .fi-band { position: absolute; z-index: 3; top: 0; left: 50%; transform: translateX(-50%); width: 100%; box-sizing: border-box; max-height: none; overflow: visible; padding: 10px 14px; text-align: left; pointer-events: none; opacity: 1; transition: none; }
 .fi-anim .fi-band .fi-h1 { opacity: 1; margin: 0; max-width: 80%; font-size: clamp(.9rem, 1.1vw, 1.3rem); font-weight: 600; letter-spacing: 0; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.75), 0 0 10px rgba(0,0,0,.45); text-wrap: balance; }
 @media (min-width: 700px) { .fi-anim .fi-band { padding: 16px 22px; } .fi-anim .fi-band .fi-h1 { font-size: clamp(1.15rem, 1.15vw, 1.4rem); } }
 .fi-stage .qp-btn { display: none !important; }   /* only the thin line along the bottom stays */
@@ -62,3 +63,19 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 
 /* The floating chat button stays off the film while the film is on screen (JS sets .fi-film-on on the page). */
 html.fi-film-on .lc-chat { opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }
+
+/* Sound button (Philip 21 Dec 2026, 20:17). Muted: big speaker-with-a-cross in the middle on hover or keyboard focus; on touch screens a 44px one in the corner. Unmuted: a small plain speaker top right on hover. */
+.fi-snd { position: absolute; z-index: 6; top: 12px; right: 12px; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: rgba(20,16,24,.5); color: #fff; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s ease, background .2s ease; }
+.fi-snd svg { width: 52%; height: 52%; display: block; }
+.fi-stage:hover .fi-snd { opacity: .75; pointer-events: auto; }
+.fi-stage .fi-snd:hover, .fi-stage .fi-snd:focus-visible { opacity: 1; pointer-events: auto; }
+.fi-stage .fi-snd:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.fi-stage.fi-muted .fi-snd { top: 50%; right: auto; left: 50%; width: 96px; height: 96px; transform: translate(-50%, -50%); }
+.fi-stage.fi-muted:hover .fi-snd, .fi-stage.fi-muted .fi-snd:focus-visible { opacity: 1; }
+.fi-stage.fi-muted .fi-snd:hover { background: rgba(208,22,120,.85); }
+@media (hover: none) {
+  .fi-stage.fi-muted .fi-snd { top: 12px; left: auto; right: 12px; width: 44px; height: 44px; transform: none; opacity: 1; pointer-events: auto; }
+  .fi-stage:not(.fi-muted) .fi-snd { opacity: 0; pointer-events: none; }
+}
+@media (prefers-reduced-motion: reduce) { .fi-snd { transition: none; } }
