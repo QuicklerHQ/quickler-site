@@ -150,16 +150,16 @@ main .btn-round-add.btn-round-add-primary:hover { background: var(--q-sunken) !i
 
 /* ---- No drop shadows: cards, windows, phones, quotes get a 1px Border edge. */
 .story-video-embed, .hey-body .rec-tile.site-tile, .hey-body .wf-q-read, .hey-watch, .hey-shot-phone, .aw,
-.aw-ba2-col, .aw-ba2-arrow, .aw-phone, .aw-snap-arrow, .aw-dl-menu, .aw-phone2 img, .hey-bubble, .hey-bubble-who,
+.aw-ba2-col, .aw-ba2-arrow, .aw-phone, .aw-snap-arrow, .aw-dl-menu, .aw-phone2 img, .hey-bubble,
 .lc-chat, .lc-panel, .aw-lb-btn, .skip-link {
   box-shadow: inset 0 0 0 1px var(--q-border) !important;
 }
 nav:is([aria-label="Primary"],.nav-primary) { box-shadow: none !important; }
 /* Quote name chips are labels, not links: Ink 500 on white. The linked quote is a plain card, Sunken on hover. */
-.hey-bubble-who, .hey-bubble-who b { color: var(--q-ink-500) !important; border-color: var(--q-border) !important; }
+.hey-bubble-who, .hey-bubble-who b { color: var(--q-ink-500) !important; }
 a.hey-bubble-link { border-color: var(--q-border) !important; }
 a.hey-bubble-link:hover, a.hey-bubble-link:focus-visible { border-color: var(--line-strong) !important; background: var(--q-sunken) !important; box-shadow: inset 0 0 0 1px var(--line-strong) !important; transform: none !important; }
-a.hey-bubble-link:hover .hey-bubble-who, a.hey-bubble-link:focus-visible .hey-bubble-who { background: var(--q-surface) !important; color: var(--q-ink-900) !important; border-color: var(--line-strong) !important; }
+a.hey-bubble-link:hover .hey-bubble-who, a.hey-bubble-link:focus-visible .hey-bubble-who { color: var(--q-ink-900) !important; }
 /* "TAP" marks on the phone pictures: status red is only for status, so Ink 900. */
 .snap-tap-label { background: var(--q-ink-900) !important; box-shadow: none !important; border-radius: var(--q-radius-pill) !important; }
 .snap-tap-ring { border-color: var(--q-ink-900) !important; box-shadow: 0 0 0 4px rgba(255,255,255,.85) !important; }
