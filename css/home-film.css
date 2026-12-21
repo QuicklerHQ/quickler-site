@@ -14,18 +14,28 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-p { margin: 6px auto 0; max-width: 760px; font-size: clamp(.95rem, 1.8vw, 1.15rem); line-height: 1.4; color: var(--ink, #2A2530); text-wrap: balance; }
 
 /* The film: as wide as the screen at every width (Philip 21 Dec 2026). */
-.fi-stage.qp-wrap { width: 100%; max-width: 100vw; margin: 0 auto; border-radius: 0; background: #000; aspect-ratio: 16 / 9; }
+.fi-stage.qp-wrap { width: min(100%, 1920px, calc((100svh - 80px) * 16 / 9)); max-width: 100vw; margin: 0 auto; border-radius: 0; background: #000; aspect-ratio: 16 / 9; }
 .fi-stage video { border-radius: 0 !important; }
 .fi-stage .qp-bar { border-radius: 0; z-index: 7; }
-.fi-stage .qp-cap { z-index: 3; }
 .fi-stage.fi-over .qp-bar { bottom: var(--fi-bar, 0px); }
-.fi-stage.fi-over.qp-wrap .qp-cap, .fi-stage.fi-over.qp-wrap.qp-idle .qp-cap { bottom: var(--fi-cap, 64px); }
+/* Own captions: low in the film (about 5% up, never across his face), the word being said in fuchsia; the player's native line is off here. */
+.fi-stage .qp-cap { display: none !important; }
+.fi-cap { display: none; position: absolute; left: 0; right: 0; bottom: 5%; z-index: 3; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(.95rem, 1.15vw, 1.4rem); line-height: 1.4; color: #fff; }
+.fi-cap-t { background: rgba(0,0,0,.8); padding: 3px 10px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.fi-cap-on { color: #D01678; font-weight: 700; }
 
 /* Animated intro (JS adds .fi-anim; without it, or with reduced motion, both lines stay as plain text). */
 .fi-anim .fi-p { display: none; }
-.fi-anim .fi-h1 { opacity: 0; transition: opacity .35s ease; }
+/* Home film only: no heading band above it (the h1 stays for search and screen readers), no player bar (so no CC or full screen button), loops. */
+.fi-anim .fi-band { position: absolute; z-index: 3; top: 0; left: 50%; transform: translateX(-50%); width: min(100%, 1920px, calc((100svh - 80px) * 16 / 9)); box-sizing: border-box; max-height: none; overflow: visible; padding: 10px 14px; text-align: left; pointer-events: none; opacity: 1; transition: none; }
+.fi-anim .fi-band .fi-h1 { opacity: 1; margin: 0; max-width: 80%; font-size: clamp(.9rem, 1.1vw, 1.3rem); font-weight: 600; letter-spacing: 0; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.75), 0 0 10px rgba(0,0,0,.45); text-wrap: balance; }
+@media (min-width: 700px) { .fi-anim .fi-band { padding: 16px 22px; } .fi-anim .fi-band .fi-h1 { font-size: clamp(1.15rem, 1.15vw, 1.4rem); } }
+.fi-stage .qp-btn { display: none !important; }   /* only the thin line along the bottom stays */
+.fi-stage.qp-idle .qp-bar { opacity: 1; }
+.fi-stage .qp-bar { padding: 0; }
+.fi-anim .fi-h1 { opacity: 1; }
 .fi-anim .fi-h1.fi-show { opacity: 1; }
-.fi-anim.fi-gone .fi-band { max-height: 0; padding-top: 0; padding-bottom: 0; opacity: 0; }
+
 
 .fi-white { position: absolute; inset: 0; z-index: 4; background: var(--fi-bg); pointer-events: none; opacity: 1; transition: opacity .9s ease; display: flex; align-items: center; justify-content: center; }
 .fi-white.fi-clear { opacity: 0; }
@@ -34,7 +44,11 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
   line-height: 1.05; letter-spacing: -.04em; color: var(--fi-ink); top: var(--fi-big-top, 22%); font-size: var(--fi-big-fs, 3rem); text-wrap: balance;
   transition: top .7s cubic-bezier(.65,0,.25,1), font-size .7s cubic-bezier(.65,0,.25,1), letter-spacing .7s ease, font-weight .7s ease; }
 .fi-big.fi-up { top: var(--fi-small-top, -40px); font-size: var(--fi-small-fs, 1.2rem); letter-spacing: -.015em; font-weight: 700; line-height: 1.25; }
-.fi-big.fi-hide { visibility: hidden; }
+.fi-big2 { position: absolute; left: 0; right: 0; z-index: 5; box-sizing: border-box; padding: 0 clamp(14px, 4vw, 48px); text-align: center; pointer-events: none; font-weight: 600;
+  line-height: 1.2; letter-spacing: -.02em; color: var(--fi-ink); top: var(--fi-big2-top, 45%); font-size: clamp(1.1rem, 3.4vw, 3.2rem); text-wrap: balance; max-width: 1500px; margin: 0 auto; transition: opacity .4s ease; }
+.fi-big2.fi-hide2 { opacity: 0; }
+.fi-big { transition: opacity .5s ease; }
+.fi-big.fi-hide { opacity: 0; }
 .fi-w { display: inline-block; white-space: nowrap; }
 .fi-c { opacity: 0; }
 .fi-c.fi-on { opacity: 1; }
@@ -43,7 +57,7 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 @keyframes fi-blink { 50% { opacity: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
-  .fi-band, .fi-h1, .fi-white, .fi-big { transition: none !important; }
+  .fi-band, .fi-h1, .fi-white, .fi-big, .fi-big2 { transition: none !important; }
 }
 
 /* The floating chat button stays off the film while the film is on screen (JS sets .fi-film-on on the page). */

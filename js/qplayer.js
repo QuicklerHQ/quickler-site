@@ -43,10 +43,10 @@
             var capOn = false;
             var saved = null;
             try { saved = localStorage.getItem("qp-captions"); } catch (e) {}
-            var wantOn = saved !== "off"; // on by default (Philip 5 Dec 2026: subtitles automatically on); a viewer's CC off is remembered
+            var wantOn = wrap.hasAttribute("data-qp-muted") || saved !== "off"; // the home film (data-qp-muted) has no CC button, so its captions are always on // on by default (Philip 5 Dec 2026: subtitles automatically on); a viewer's CC off is remembered
             var paintCue = function () {
                 var c = tt && tt.activeCues && tt.activeCues[0], s = "";
-                if (c) { var a = tt.activeCues; for (var i = 0; i < a.length; i++) s += (s ? " " : "") + a[i].text.replace(/<[^>]+>/g, ""); }
+                if (c) { var a = tt.activeCues; var skip = parseFloat(wrap.getAttribute("data-qp-nocap")) || 0; for (var i = 0; i < a.length; i++) if (a[i].startTime >= skip) s += (s ? " " : "") + a[i].text.replace(/<[^>]+>/g, ""); }   // data-qp-nocap (home film): cues starting before that second are already on screen as text, so no caption for them
                 line.textContent = s;
             };
             var setCap = function (on, remember) {
