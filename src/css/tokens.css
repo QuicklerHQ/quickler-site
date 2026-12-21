@@ -35,7 +35,7 @@
   --grey-100: #eef0f4; /* tinted band / hover */
   --grey-200: #e2e5ec; /* hairlines, dividers */
   --grey-300: #cbd0db; /* stronger border */
-  --grey-500: #6b7280; /* secondary text */
+  --grey-500: #4A4552; /* secondary text */
   --grey-700: #374151; /* strong secondary */
   --grey-900: #111318; /* near-black ink */
 
@@ -45,18 +45,18 @@
   --pink: #f43f8c; /* highlight accent, sparing */
 
   /* ---- INK (text) - always paired with a surface below ---- */
-  --ink-strong: #0c1734; /* headings */
-  --ink: #213055; /* body */
-  --ink-soft: #67789e; /* secondary / labels */
+  --ink-strong: #141018; /* headings */
+  --ink: #2A2530; /* body */
+  --ink-soft: #4A4552; /* secondary / labels */
   --on-blue: #ffffff; /* text that sits ON --blue */
   --on-dark: #ffffff; /* text on dark hero / gradient */
   --on-dark-soft: rgba(255, 255, 255, 0.72);
 
   /* ---- SURFACES (backgrounds) ----------------------------- */
-  --surface: #f6f9ff; /* page background */
+  --surface: #F7F6F4; /* page background */
   --surface-alt: #edf2ff; /* tinted band */
   --surface-card: #ffffff; /* card background (opaque - readable) */
-  --surface-dark: #0c1734; /* dark hero band */
+  --surface-dark: #141018; /* dark hero band */
 
   /* ---- LINES / BORDERS ------------------------------------ */
   --line: rgba(24, 52, 132, 0.1);

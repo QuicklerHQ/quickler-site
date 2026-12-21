@@ -67,7 +67,7 @@ body {
    accent; the gradient/pink is a rare flourish. */
 :root {
     /* ink: defer to tokens.css (--ink-strong/--ink/--ink-soft defined there) */
-    --ink-soft: var(--grey-500); /* neutralise the old blue-grey secondary */
+    --ink-soft: #4A4552; /* neutralise the old blue-grey secondary */
 
     /* surfaces -> true monochrome, opaque (no frosted blue tint) */
     --surface: #ffffff;
@@ -5505,7 +5505,7 @@ nav {
 .story-feature .story-article-body h3,
 .story-photo .story-article-body h3 { color: #ffffff; }
 /* Lede panel: bigger intro, always plain white panel (set in template). */
-.story-article-lede .story-article-body { font-size: clamp(1.2rem, 1.8vw, 1.5rem); color: var(--ink-soft, #44506b); line-height: 1.5; }
+.story-article-lede .story-article-body { font-size: clamp(1.2rem, 1.8vw, 1.5rem); color: var(--ink-soft, #4A4552); line-height: 1.5; }
 /* Takeaways: ticked points. */
 .story-article-takeaways .story-article-body ul { list-style: none; padding-left: 0; }
 .story-article-takeaways .story-article-body li { position: relative; padding-left: 1.6em; margin: 0.6em 0; }
@@ -5629,7 +5629,7 @@ nav {
 /* The intro paragraph (first p, before the first H2) reads as a lede. */
 .story-seo-inner > p:first-child {
     font-size: clamp(1.1rem, 1.5vw, 1.25rem);
-    color: var(--ink-soft, #44506b);
+    color: var(--ink-soft, #4A4552);
     line-height: 1.6;
     margin-bottom: 1.6em;
 }
