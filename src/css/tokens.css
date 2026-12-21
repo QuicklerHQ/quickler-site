@@ -1,118 +1,161 @@
 /* ============================================================
    QUICKLER DESIGN TOKENS - THE SINGLE SOURCE OF TRUTH
    ------------------------------------------------------------
-   Every colour, space, radius, shadow, and font on the site
-   comes from here. Modules reference var(--token) ONLY. No
-   module hardcodes a hex, px, or font name.
+   Philip 21 Dec 2026 (the "Colours already taken" board): calm
+   warm off-white, near-black purple-tinted type, one spacing
+   scale, Space Grotesk. Change one value here and it changes on
+   every page. Loaded FIRST on every layout (partials/head.njk).
 
-   Change a value here -> it changes everywhere, on every page.
-   This is the rule that makes the site consistent and stops
-   the "change one thing, break another" drift.
-
-   Shared with the dashboard app: the app converges onto the
-   same names/values so site + product feel like one product.
+   Rules: stylesheets use var(--token) for colour, space, radius
+   and type. Importance is shown by weight and colour, never by
+   many sizes. The brand gradient is for the logo and the one
+   main button only. See plans/design-tokens.md "Where it lives".
    ============================================================ */
 
 :root {
-  /* ---- BRAND ------------------------------------------------
-     Decisions locked with Philip 2026-06-22:
-       blue  = #1a52d0 (the deeper one; app + site agree)
-       font  = Space Grotesk on everything
-       gradient kept, used SPARINGLY as accent only
-  */
-  --font: "Space Grotesk", "Space Grotesk Fallback", "Segoe UI", system-ui, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* ---- COLOUR ------------------------------------------------ */
+  --bg: #f7f6f4; /* page background, calm warm off-white */
+  --text-strong: #141018; /* headings, bold names (17.4 to 1 on --bg) */
+  --text: #2a2530; /* body copy (13.8 to 1) */
+  --text-muted: #4a4552; /* labels, captions, meta (8.6 to 1) */
+  --surface: #ffffff; /* cards and panels sitting on --bg */
+  --surface-alt: #efede9; /* a quiet tinted band or hover on --bg */
+  --line: rgba(20, 16, 24, 0.14); /* hairline */
+  --line-strong: rgba(20, 16, 24, 0.24); /* a firmer border */
 
-  --blue: #2d69fb; /* THE Quickler blue -- straight from the logo. Fills/buttons. */
-  --blue-text: #1f54e0; /* deeper blue for SMALL text/links (comfortably AA). */
-  --blue-strong: #1f54e0; /* hover/active */
-  --blue-soft: rgba(47, 107, 255, 0.09); /* faint blue wash, sparing */
-
-  /* ---- GREY SCALE - the monochrome backbone (Vanta/Touchmark look).
-     Near-black to white. The site is built from THESE, with --blue as
-     the only chromatic accent and --pink as a rare flourish. -------- */
-  --grey-50: #f7f8fa; /* faintest panel tint */
-  --grey-100: #eef0f4; /* tinted band / hover */
-  --grey-200: #e2e5ec; /* hairlines, dividers */
-  --grey-300: #cbd0db; /* stronger border */
-  --grey-500: #4A4552; /* secondary text */
-  --grey-700: #374151; /* strong secondary */
-  --grey-900: #111318; /* near-black ink */
-
-  /* Gradient - accent use ONLY (hero flourish, key highlight).
-     Not for text backgrounds that carry copy. */
-  --gradient: linear-gradient(90deg, #2f6bff 0%, #5a4fcf 35%, #7c3aed 65%, #f43f8c 100%);
-  --pink: #f43f8c; /* highlight accent, sparing */
-
-  /* ---- INK (text) - always paired with a surface below ---- */
-  --ink-strong: #141018; /* headings */
-  --ink: #2A2530; /* body */
-  --ink-soft: #4A4552; /* secondary / labels */
-  --on-blue: #ffffff; /* text that sits ON --blue */
-  --on-dark: #ffffff; /* text on dark hero / gradient */
+  --on-dark: #ffffff; /* text on a dark band or on a filled button */
   --on-dark-soft: rgba(255, 255, 255, 0.72);
+  --surface-dark: #141018; /* a dark band */
 
-  /* ---- SURFACES (backgrounds) ----------------------------- */
-  --surface: #F7F6F4; /* page background */
-  --surface-alt: #edf2ff; /* tinted band */
-  --surface-card: #ffffff; /* card background (opaque - readable) */
-  --surface-dark: #141018; /* dark hero band */
+  /* Links and the one blue. --accent is AA on white and on --bg. */
+  --blue: #2d69fb; /* the logo blue, for fills */
+  --accent: #1a52d0; /* links, small blue text, focus rings */
+  --accent-hover: #1a57f0;
+  --accent-soft: rgba(47, 107, 255, 0.1);
+  --blue-text: #1f54e0;
+  --blue-strong: #1f54e0;
+  --blue-soft: rgba(47, 107, 255, 0.09);
+  --pink: #f43f8c;
 
-  /* ---- LINES / BORDERS ------------------------------------ */
-  --line: rgba(24, 52, 132, 0.1);
-  --line-strong: rgba(24, 52, 132, 0.18);
+  /* Brand gradient: ONLY the logo and the one main button. */
+  --brand-gradient: linear-gradient(90deg, #2f6bff 0%, #5a4fcf 35%, #7c3aed 65%, #f43f8c 100%);
+  --gradient: var(--brand-gradient);
+  --brand-gradient-soft: linear-gradient(90deg, rgba(47, 107, 255, 0.1) 0%, rgba(124, 58, 237, 0.08) 60%, rgba(244, 63, 140, 0.08) 100%);
 
-  /* ---- SEMANTIC STATES (single values, no per-page drift) -- */
+  /* States */
   --success: #16a34a;
-  --success-text: #157f3c; /* darker green for text on --success-soft (AA pass) */
+  --success-text: #157f3c;
   --success-soft: rgba(22, 163, 74, 0.08);
   --warning: #b45309;
   --warning-soft: rgba(180, 83, 9, 0.08);
   --danger: #c0392b;
   --danger-soft: rgba(192, 57, 43, 0.08);
 
-  /* ---- SPACING - ONE discrete scale. Every gap/pad/margin is
-     a multiple of these. No ad-hoc clamp soup. ------------- */
+  /* ---- SPACING: one scale, 4 8 16 24 32 40 64 ---------------- */
   --space-1: 4px;
-  --space-2: 8px;
-  --space-3: 12px;
-  --space-4: 16px;
-  --space-5: 24px;
-  --space-6: 32px;
-  --space-7: 48px;
-  --space-8: 64px;
-  --space-9: 96px;
+  --space-2: 8px; /* inside a group */
+  --space-3: 16px; /* between groups */
+  --space-4: 24px; /* between groups */
+  --space-5: 32px;
+  --space-6: 40px; /* at the edges */
+  --space-7: 64px; /* at the edges */
+  --section-space: clamp(var(--space-6), 8vw, var(--space-7));
+  --section-space-tight: clamp(var(--space-4), 4vw, var(--space-6));
+  --card-padding: var(--space-4);
 
-  /* Section vertical rhythm - symmetric top AND bottom. */
-  --section-space: clamp(56px, 8vw, 88px);
-  --section-space-tight: clamp(28px, 4vw, 40px);
+  /* ---- LAYOUT ------------------------------------------------ */
+  --width-page: 1200px;
+  --width-prose: 760px;
+  --width-form: 640px;
+  --gutter: clamp(var(--space-3), 4vw, var(--space-4));
 
-  /* ---- LAYOUT WIDTHS - a SMALL named set, not 11 of them.
-     Stacked sections share an edge -> no ragged side margins. */
-  --width-page: 1200px; /* standard section content width */
-  --width-prose: 760px; /* text-heavy / single column */
-  --width-form: 640px; /* forms */
-  --gutter: clamp(16px, 4vw, 28px);
-
-  /* ---- RADIUS - one scale, used by tokens only ------------ */
-  --radius-sm: 10px; /* inputs, small chips */
-  --radius-md: 16px; /* cards */
-  --radius-lg: 22px; /* large panels */
+  /* ---- RADIUS: scales with size ------------------------------ */
+  --radius-sm: 6px; /* chips, swatches, inputs */
+  --radius-md: 12px; /* cards */
+  --radius-lg: 18px; /* large panels */
   --radius-pill: 999px; /* buttons, pills */
 
-  /* ---- SHADOW - one scale ---------------------------------- */
-  --shadow-sm: 0 2px 8px rgba(18, 41, 111, 0.06);
-  --shadow-md: 0 4px 24px rgba(18, 41, 111, 0.08);
-  --shadow-lg: 0 18px 40px rgba(18, 41, 111, 0.1);
+  /* ---- SHADOW ------------------------------------------------ */
+  --shadow-sm: 0 2px 8px rgba(20, 16, 24, 0.06);
+  --shadow-md: 0 4px 24px rgba(20, 16, 24, 0.08);
+  --shadow-lg: 0 18px 40px rgba(20, 16, 24, 0.1);
+  --shadow-soft: 0 6px 24px rgba(20, 16, 24, 0.06);
+  --shadow-card: 0 2px 12px rgba(20, 16, 24, 0.05);
+  --shadow-hover: 0 10px 32px rgba(20, 16, 24, 0.09);
 
-  /* ---- MOTION --------------------------------------------- */
+  /* ---- TYPE: Space Grotesk everywhere ------------------------ */
+  --font: "Space Grotesk", "Space Grotesk Fallback", "Segoe UI", system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --fs-label: 12px; /* small capitals label, Medium, 0.12em */
+  --fs-card: 13px; /* card text, name Bold, rest Regular */
+  --fs-intro: 14px; /* intro line */
+  --fs-body: 17px; /* running text */
+  --fs-title: 28px; /* a card or section title, Bold */
+  --fs-h3: 18px;
+  --fs-h2: clamp(28px, 2.6vw, 36px); /* section heading */
+  --fs-h1: clamp(34px, 3.4vw, 52px); /* page heading */
+  --fs-display: clamp(40px, 5.2vw, 78px); /* hero heading */
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-bold: 700;
+
+  --lh-tight: 1.1; /* big headings 1.0 to 1.1 */
+  --lh-card: 1.35;
+  --lh-intro: 1.45;
+  --lh-body: 1.4;
+  --lh-prose: 1.7; /* long reading text */
+
+  --tracking-label: 0.12em;
+  --tracking-title: -0.02em;
+
+  --note-size: 0.82rem;
+  --note-line: 1.5;
+
+  /* ---- MOTION ------------------------------------------------ */
   --transition: 0.2s ease;
+
+  /* ---- LEGACY NAMES: aliases only, point at the tokens above - */
+  --ink-strong: var(--text-strong);
+  --heading: var(--text-strong);
+  --ink: var(--text);
+  --ink-soft: var(--text-muted);
+  --surface-card: var(--surface);
+  --surface-card-strong: var(--surface);
+  --surface-2: var(--surface-alt);
+  --app-ink-strong: var(--text-strong);
+  --app-heading: var(--text-strong);
+  --app-ink: var(--text);
+  --app-ink-soft: var(--text-muted);
+  --app-line: var(--line);
+  --app-line-row: var(--line-strong);
+  --app-line-strong: var(--line-strong);
+  --app-accent: var(--accent);
+  --app-accent-hover: var(--accent-hover);
+  --app-tint: var(--accent-soft);
+  --accent-mid: var(--blue);
+  --brand-blue: var(--blue);
+  --brand-indigo: #5a4fcf;
+  --brand-violet: #7c3aed;
+  --brand-pink: var(--pink);
+  --highlight: var(--pink);
+  --highlight-soft: rgba(244, 63, 140, 0.1);
+  --on-blue: #ffffff;
+  --grey-50: var(--surface-alt);
+  --grey-100: var(--surface-alt);
+  --grey-200: var(--line);
+  --grey-300: var(--line-strong);
+  --grey-500: var(--text-muted);
+  --grey-700: var(--text);
+  --grey-900: var(--text-strong);
+  --content-width: var(--width-page);
+  --page-gutter: var(--gutter);
 }
 
-/* Consolidated breakpoints (use these, not 11 ad-hoc ones):
-     --bp-sm: 480px   small phone
-     --bp-md: 768px   tablet
-     --bp-lg: 1024px  laptop
-     --bp-xl: 1280px  desktop
-   (CSS custom properties can't be used in @media queries, so
-    these live as a documented convention the modules follow.) */
+/* ---- ONE FONT, NO ITALICS (Philip 21 Dec 2026 16:59) ----------
+   Emphasis is weight and colour, never slanted or serif type. */
+em, i:not([class]), cite, address, dfn, var { font-style: normal; font-weight: var(--fw-bold); }
+
+/* Consolidated breakpoints (custom properties cannot be used in @media):
+     480px small phone, 768px tablet, 1024px laptop, 1280px desktop. */

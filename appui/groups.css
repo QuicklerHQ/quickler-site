@@ -8,7 +8,7 @@
    over when open, the body opening inside the same card. The values are
    the home tile's (style.css .wf-card, .wf-name, .wf-expand-chevron). */
 .wfo-group {
-  border:1px solid var(--line,#e4e8f2); border-radius:18px; padding:20px 22px;
+  border:1px solid var(--line,var(--line)); border-radius:18px; padding:20px 22px;
   background:var(--surface-card,#fff);
   box-shadow:0 2px 8px rgba(18,41,111,0.06);
   transition:box-shadow 0.15s;
@@ -30,10 +30,10 @@
 .wfo-group-body { display:grid; grid-template-columns:1fr; gap:14px; margin-top:14px; padding-top:14px; }
 /* The tiles inside open in the group's own card, not a card within a card. */
 .wfo-group-body > .wfo-tile { border:0; padding:0; border-radius:0; background:none; aspect-ratio:auto; overflow:visible; }
-.wfo-group-body > .wfo-tile + .wfo-tile { border-top:1px solid var(--line,#e4e8f2); padding-top:14px; }
+.wfo-group-body > .wfo-tile + .wfo-tile { border-top:1px solid var(--line,var(--line)); padding-top:14px; }
 /* Your sentences and Written report share one group: each keeps its own small
    heading, switch and words (Philip 2 Nov 2026), a rule between the two. */
-.wfo-group-body > .wfo-it + .wfo-it { border-top:1px solid var(--line,#e4e8f2); padding-top:14px; margin-top:4px; }
+.wfo-group-body > .wfo-it + .wfo-it { border-top:1px solid var(--line,var(--line)); padding-top:14px; margin-top:4px; }
 @media (max-width: 600px) { .wfo-group { padding:16px 14px; } .wfo-group-title { font-size:1.05rem; } }
 .wfo-group-body[hidden] { display:none; }
 /* A group whose body is a plain list (Settings: Contacts), not a grid. */

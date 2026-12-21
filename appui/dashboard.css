@@ -1,17 +1,3 @@
-  :root {
-    --surface-2:    #f0f2f8;
-    --surface-card: #ffffff;
-    --line:         rgba(24,52,132,0.25);
-    --ink-soft:     #5c6b90;
-    --ink:          #213055;
-    --heading:      #0c1734;
-    --accent:       #1a52d0;
-    --accent-soft:  rgba(47,107,255,0.1);
-    --danger:       #c0392b;
-    --danger-soft:  rgba(192,57,43,0.08);
-    --success:      #16a34a;
-    --warning:      #b45309;
-  }
 
   .dash-header {
     display: flex; align-items: center; justify-content: space-between;
@@ -22,8 +8,8 @@
   /* Semantic brand badges — intentional hardcoded colours, do not invert */
   .badge-tier     { background: rgba(244,63,140,0.06); color: #b04060; font-weight: 700; }
   .badge-paused   { background: rgba(240,165,0,0.12);  color: #a06a00; font-weight: 700; }
-  .badge-inactive { background: rgba(156,163,175,0.18); color: #4b5563; font-weight: 700; }
-  .badge-unsubscribed { background: rgba(156,163,175,0.18); color: #4b5563; font-weight: 700; }
+  .badge-inactive { background: rgba(156,163,175,0.18); color: var(--text-muted); font-weight: 700; }
+  .badge-unsubscribed { background: rgba(156,163,175,0.18); color: var(--text-muted); font-weight: 700; }
   .badge-free     { background: rgba(16,185,129,0.12);  color: #065f46; font-weight: 700; }
   .badge-runs     { background: rgba(47,107,255,0.08);  color: #1a4bcc; font-weight: 600; }
   .badge-voucher  { background: rgba(168,85,247,0.12);  color: #6d28d9; font-weight: 700; }
@@ -33,7 +19,7 @@
   .mgr-identity-badge { font-size: 0.82rem; color: var(--ink-soft); display: flex; align-items: center; gap: 5px; }
   .mgr-role-chip { font-size: 0.72rem; font-weight: 700; padding: 1px 7px; border-radius: 8px; text-transform: lowercase; }
   .mgr-role-admin { background: rgba(47,107,255,0.1); color: #1a4bcc; }
-  .mgr-role-user  { background: rgba(156,163,175,0.18); color: #4b5563; }
+  .mgr-role-user  { background: rgba(156,163,175,0.18); color: var(--text-muted); }
   .dash-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 
   /* ── WhatsApp banner ──────────────────────────────────────────────────── */
@@ -95,7 +81,7 @@
   .settings-firm-title input.wf-name-input { width: min(100%, 320px); }
   /* Sign out: a quiet text link at the bottom right, not a button (Philip 23 Nov 2026: "we should fix that"; restyle only, same control and click-twice behaviour). */
   .settings-signout { display: flex; justify-content: flex-end; margin: 28px 0 0; }   /* lower down (Philip 2 Nov 2026: "move this lower down") */
-  .settings-signout .signout-quiet { font-size: 0.85rem; font-weight: 400; color: var(--text-muted, #6b7280); text-decoration: none; background: none; border: 0; padding: 4px 2px; cursor: pointer; }
+  .settings-signout .signout-quiet { font-size: 0.85rem; font-weight: 400; color: var(--text-muted, var(--text-muted)); text-decoration: none; background: none; border: 0; padding: 4px 2px; cursor: pointer; }
   .settings-signout .signout-quiet:hover { color: var(--heading); text-decoration: underline; }
   .settings-signout .signout-quiet.signout-armed { color: #1d4ed8; text-decoration: underline; }
   .settings-tile { padding: 18px 22px; margin-bottom: 14px; box-sizing: border-box; width: 100%; }
@@ -135,7 +121,7 @@
   .rec-tile .row-title { font-weight: 700; font-size: 1.2rem; color: var(--heading); line-height: 1.3; }
   .rec-tile .row-meta { font-size: 0.78rem; }
   .rec-tile .row-when, .rec-tile .rc-cb-day { flex: 0 0 auto; white-space: nowrap; text-align: right;
-    font-size: 0.78rem; font-weight: 500; color: var(--ink-soft, #5c6b90); }
+    font-size: 0.78rem; font-weight: 500; color: var(--ink-soft, var(--text-muted)); }
   /* The number sits where the Check logo sits on Home, the logo's size. */
   .rec-tile .row-count { width: auto; min-width: 36px; height: 30px; padding: 0 8px; font-size: 0.82rem; }
   .wf-title-row { display: flex; align-items: center; gap: 10px; cursor: pointer; user-select: none; }
@@ -159,7 +145,7 @@
   .wf-card.wf-expanded .wf-title-pen { display: inline-block; }
   .wf-title-pen:hover, .wf-title-pen:focus { opacity: 1; }
   .wf-title-row:focus { outline: none; }
-  .wf-title-row:focus-visible { outline: 2px solid var(--ink, #0d1a3a); outline-offset: 2px; border-radius: 6px; }
+  .wf-title-row:focus-visible { outline: 2px solid var(--ink, var(--text-strong)); outline-offset: 2px; border-radius: 6px; }
   input.wf-name-input[type="text"], input.wf-name-input[type="text"]:focus {
     font: inherit; font-weight: 700; font-size: 1.2rem; color: var(--heading);
     width: 100%; min-width: 0; box-sizing: border-box; height: auto; margin: 0; user-select: text;
@@ -203,7 +189,7 @@
      (the name block shrinks) and never runs under it; the row keeps its
      height, so nothing moves when the tile opens. */
   .wf-activity { flex: 0 0 auto; white-space: nowrap; text-align: right;
-    font-size: 0.78rem; font-weight: 500; color: var(--ink-soft, #5c6b90); }
+    font-size: 0.78rem; font-weight: 500; color: var(--ink-soft, var(--text-muted)); }
   /* The title at its own size (Philip 31 Oct 22:08: "make these the font
      size they were before but centred vertically in the tiles"), centred in
      the 45px the name + line under it used to take (42px on a phone), so the
@@ -307,7 +293,7 @@
     width: 100%; box-sizing: border-box; margin: 0 0 12px;
     padding: 8px 12px; font-size: 0.88rem;
     border: 1.5px solid var(--line); border-radius: 10px;
-    background: #fff; color: inherit;
+    background: var(--surface); color: inherit;
   }
   .people-search::placeholder { color: var(--ink-soft); }
   .people-search:focus { outline: none; border-color: var(--accent); }
@@ -318,7 +304,7 @@
   .wf-sched-pills,
   .dispatch-toggle {
     display: inline-flex; align-items: center; gap: 2px; flex-shrink: 0;
-    background: var(--surface-2, #f4f7fb);
+    background: var(--surface-2, var(--surface-alt));
     border-radius: 999px; padding: 2px;
     box-shadow: inset 0 0 0 1px var(--line);
   }
@@ -421,7 +407,7 @@
   .eng-channel-pill { flex: 1 1 0; min-width: 0; display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 3px 6px; white-space: nowrap; overflow: hidden; }
   .eng-channel-pill svg { flex-shrink: 0; }
   @container (max-width: 190px) { .eng-channel-word { display: none; } }
-  .eng-channel-help { margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2, #f4f7fb); }
+  .eng-channel-help { margin-top: 8px; padding: 10px 12px; border-radius: 10px; background: var(--surface-2, var(--surface-alt)); }
   .eng-channel-help p { margin: 0 0 4px; }
   .eng-channel-help ol { margin: 4px 0; padding-left: 18px; }
   .eng-channel-help li { margin: 2px 0; }
@@ -469,7 +455,7 @@
   /* Contact names are shortened to fit by contact_names.js, never an ellipsis (Philip 31 Oct 2026); an open contact shows the full name, wrapping. */
   .eng-row.eng-expanded .eng-name { white-space: normal; overflow: visible; overflow-wrap: anywhere; }
   .mgr-you-badge { font-size: inherit; font-weight: 600; color: var(--ink-soft); }
-  .eng-phone { font-size: 0.8rem; color: var(--ink-soft); font-family: 'Space Grotesk', monospace; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .eng-phone { font-size: 0.8rem; color: var(--ink-soft); font-family: var(--font); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   /* Semantic role badge colours — intentional, do not invert */
   .badge-admin  { background: rgba(47,107,255,0.1);  color: #1a52d0; }
   .badge-member { background: var(--surface-alt);    color: var(--ink-soft); }
@@ -660,7 +646,7 @@
   }
   .modal-dialog::backdrop { background: rgba(0,0,0,0.36); }
   .modal-dialog select, .modal-dialog input[type="time"], .modal-dialog input[type="number"] {
-    font-family: 'Space Grotesk', sans-serif; font-size: 0.9rem;
+    font-family: var(--font); font-size: 0.9rem;
   }
   /* ROOM TO BREATHE (Philip 2026-09-10: "can you make them all 20% bigger
      please to give them more space"). Width is set per modal; the inner
@@ -842,10 +828,10 @@
   .eng-edit-form .field label span { font-size: 0.78rem; }
   .eng-edit-form input[type="text"], .eng-edit-form input[type="email"], .eng-edit-form input[type="tel"] {
     height: 40px; padding: 0 12px; font-size: 0.88rem;
-    border: 1.5px solid var(--line); border-radius: 10px; background: #fff;
+    border: 1.5px solid var(--line); border-radius: 10px; background: var(--surface);
   }
   .eng-edit-form .pp-row { gap: 8px; }
-  .eng-edit-form .pp-combo { height: 40px; border-radius: 10px; background: #fff; width: 118px; }
+  .eng-edit-form .pp-combo { height: 40px; border-radius: 10px; background: var(--surface); width: 118px; }
   /* Switch above Delete and Save, bigger to tap (Philip 2 Nov 2026: "swap the
      order height of these and make the whatsapp telegram bigger while delete
      done smaller"). */
@@ -885,8 +871,8 @@
   #people-card.eng-adding .eng-edit-form .eng-form-right { justify-content: space-between; padding-top: 22px; box-sizing: border-box; }
   #people-card.eng-adding .eng-edit-form .eng-form-right .eng-channel { margin: 0; }
   #people-card.eng-adding .eng-edit-form .eng-channel-add .ql-pills { flex-direction: column; gap: 34px; padding: 0; background: none; border: none; box-shadow: none; }
-  #people-card.eng-adding .eng-edit-form .eng-channel-add .eng-channel-pill { flex: 0 0 auto; height: 40px; min-height: 40px; width: 100%; box-sizing: border-box; border: 1.5px solid var(--line, #d7deeb); border-radius: 10px; background: #fff; }
-  #people-card.eng-adding .eng-edit-form .eng-channel-add .eng-channel-pill.ql-pill-active { border-color: var(--accent, #2f6bff); background: var(--accent-soft, #eef3ff); }
+  #people-card.eng-adding .eng-edit-form .eng-channel-add .eng-channel-pill { flex: 0 0 auto; height: 40px; min-height: 40px; width: 100%; box-sizing: border-box; border: 1.5px solid var(--line, var(--line)); border-radius: 10px; background: var(--surface); }
+  #people-card.eng-adding .eng-edit-form .eng-channel-add .eng-channel-pill.ql-pill-active { border-color: var(--accent, #2f6bff); background: var(--accent-soft, var(--surface-alt)); }
   #people-card.eng-adding .eng-edit-form .eng-form-right .add-eng-footer { margin-top: 0; }
   #people-card.eng-adding .eng-edit-form .eng-form-right .add-eng-footer .btn.btn-primary { width: 100%; height: 40px; }
   .eng-edit-form .eng-form-left, .eng-edit-form .eng-form-right { min-width: 0; }
@@ -1312,7 +1298,7 @@
       display: block; width: 100%; max-width: 100%; box-sizing: border-box;
     }
     .logs-table tr {
-      border: 1px solid var(--line, #dde3f0) !important;
+      border: 1px solid var(--line, var(--line)) !important;
       border-radius: 12px; margin-bottom: 12px; padding: 8px 12px;
       background: var(--surface-card, #fff);
     }
@@ -1406,7 +1392,7 @@
       grid-area: question;
       padding: 0 !important;
       font-weight: 600;
-      color: var(--ink, #0d1a3a) !important;
+      color: var(--ink, var(--text-strong)) !important;
     }
     .sm-answer-row > .sm-answer-v {
       grid-area: value;
@@ -1563,7 +1549,7 @@
 /* A client account's tile on Home (Philip 23 Nov 2026: "white writing on a
    black background", inverted from the Check tiles). Same tile, same opening;
    only the colours turn over. dashboard/_client_tiles.html. */
-.wf-card.wf-client-card { background: #111318; border-color: #111318; color: #fff; }
+.wf-card.wf-client-card { background: var(--text-strong); border-color: var(--text-strong); color: #fff; }
 .wf-card.wf-client-card:hover { box-shadow: 0 4px 18px rgba(13,26,58,0.22); }
 .wf-card.wf-client-card .wf-name,
 .wf-card.wf-client-card .q-label { color: #fff; }
@@ -1579,7 +1565,7 @@
 .wf-card.wf-client-card .wf-bottom-bar .wf-action-group { background: rgba(255,255,255,0.14); }
 .wf-card.wf-client-card .wf-bottom-bar .wf-action-btn { color: #fff; text-decoration: none; }
 .wf-card.wf-client-card .wf-bottom-bar .wf-action-btn:hover,
-.wf-card.wf-client-card .wf-bottom-bar .wf-action-btn:focus-visible { color: #111318; background: #fff; }
+.wf-card.wf-client-card .wf-bottom-bar .wf-action-btn:focus-visible { color: var(--text-strong); background: var(--surface); }
 .wf-client-list .wf-card:last-child { margin-bottom: 0; }
 [data-theme="dark"] .wf-card.wf-client-card { border-color: rgba(255,255,255,0.3); }
 
@@ -1594,7 +1580,7 @@
 .wf-client-list > .wf-card > .wf-title-row { display: grid; grid-template-columns: subgrid; gap: 0; align-items: center; }
 .wf-client-list > .wf-card > .wf-title-row:not(:has(.wf-tile-logo)) > .wf-tile-logo-slot { display: none; }
 .wf-client-list > .wf-card > .wf-title-row:not(:has(.wf-tile-logo)) > .wf-title-rest { grid-column: 1 / -1; }
-.wf-tile-logo.wf-client-logo { background: #fff; border-radius: 6px; padding: 3px; opacity: 1; box-sizing: border-box; }
+.wf-tile-logo.wf-client-logo { background: var(--surface); border-radius: 6px; padding: 3px; opacity: 1; box-sizing: border-box; }
 @media (max-width: 600px) { .wf-client-list { grid-template-columns: fit-content(96px) minmax(0, 1fr); } }
 
 /* Phone width (25 Nov 2026): a Check title beside a logo wraps between words only.

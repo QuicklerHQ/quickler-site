@@ -5,18 +5,10 @@
    cards with a thin blue-grey line, blue pill for the main action. */
 
 :root {
-    --app-ink-strong: #141018;
-    --app-ink: #2A2530;
-    --app-ink-soft: #4A4552;
-    --app-line: rgba(24, 52, 132, 0.18);
-    --app-line-strong: rgba(24, 52, 132, 0.25);
-    --app-accent: #1a52d0;
-    --app-accent-hover: #1a57f0;
-    --app-tint: rgba(47, 107, 255, 0.08);
     --app-col: 960px;
 }
 
-html, body { background: #F7F6F4 !important; color: var(--app-ink); }
+html, body { background: var(--bg) !important; color: var(--app-ink); }
 
 /* Top bar: the app's white pill. */
 body nav:is([aria-label="Primary"],.nav-primary) {
@@ -70,69 +62,69 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
 /* Sections: no bands, no photos. Each panel is one white card in one column. */
 .story, .story.story-alt, .story.story-feature, .story.story-photo,
 .story.story-hero, .story.story-cta, .story.story-article {
-    background: #ffffff !important; background-image: none !important;
+    background: var(--bg) !important; background-image: none !important;
     color: var(--app-ink) !important;
-    padding: 14px 16px !important; min-height: 0 !important;
+    padding: var(--space-3) var(--space-3) !important; min-height: 0 !important;
 }
 .story .story-inner, .story .story-article-inner {
     max-width: var(--app-col) !important; margin: 0 auto !important;
-    background: #ffffff;
+    background: var(--surface);
     border: 1px solid var(--app-line-strong);
-    border-radius: 20px;
+    border-radius: var(--radius-lg);
     box-shadow: 0 8px 32px rgba(18, 41, 111, 0.05);
     padding: clamp(22px, 4vw, 40px) !important;
 }
-.story.story-hero { padding-top: 40px !important; }
-.story.story-hero .story-inner { border: 0; box-shadow: none; padding-top: 8px !important; }
+.story.story-hero { padding-top: var(--space-6) !important; }
+.story.story-hero .story-inner { border: 0; box-shadow: none; padding-top: var(--space-2) !important; }
 .story-footer .story-inner, .story-seo .story-seo-inner { border: 0; box-shadow: none; }
 
 /* Type: the app's sizes, not poster sizes. */
 .story .story-h1 {
     color: var(--app-ink-strong) !important;
-    font-size: clamp(1.9rem, 4.2vw, 2.7rem) !important;
-    line-height: 1.12; letter-spacing: -0.02em; text-shadow: none !important;
+    font-size: var(--fs-h1) !important;
+    line-height: var(--lh-tight); letter-spacing: var(--tracking-title); text-shadow: none !important;
 }
 .story .story-h2 {
     color: var(--app-ink-strong) !important;
-    font-size: clamp(1.35rem, 2.6vw, 1.75rem) !important;
-    line-height: 1.2; letter-spacing: -0.02em; text-shadow: none !important;
+    font-size: var(--fs-h3) !important;
+    line-height: var(--lh-card); letter-spacing: var(--tracking-title); text-shadow: none !important;
 }
 .story .story-h2::after { display: none !important; }
 .story .story-eyebrow {
     color: var(--app-accent) !important; text-shadow: none !important;
-    font-size: 0.78rem; letter-spacing: 0.08em;
+    font-size: 0.78rem; letter-spacing: var(--tracking-label);
 }
 .story .story-text, .story .story-lede, .story .story-article-body,
 .story .story-article-body p, .story .story-article-body li {
     color: var(--app-ink) !important; text-shadow: none !important;
-    font-size: 1.04rem; line-height: 1.6;
+    font-size: var(--fs-body); line-height: var(--lh-body);
 }
 .story .story-lede { color: var(--app-ink-soft) !important; font-size: 1.12rem; }
 .story a:not(.btn):not(.story-card):not(.story-tag) { color: var(--app-accent); }
 
 /* Cards, steps and tags: the rows of the app's Checks list. */
 .story .story-card, .story .story-step {
-    background: #ffffff !important; color: var(--app-ink) !important;
+    background: var(--surface) !important; color: var(--app-ink) !important;
     border: 1px solid var(--app-line-strong) !important;
-    border-radius: 16px !important; box-shadow: none !important;
+    border-radius: var(--radius-lg) !important; box-shadow: none !important;
     transition: border-color 0.15s ease, background 0.15s ease;
 }
-.story a.story-card:hover { border-color: rgba(47, 107, 255, 0.45) !important; background: #fbfcff !important; transform: none !important; }
+.story a.story-card:hover { border-color: rgba(47, 107, 255, 0.45) !important; background: var(--surface-alt) !important; transform: none !important; }
 .story .story-card h3, .story .story-step h3 { color: var(--app-ink-strong) !important; }
 .story .story-card p, .story .story-step p { color: var(--app-ink) !important; }
 .story .story-card-kicker { color: var(--app-accent) !important; }
 .story .story-step-n { background: var(--app-accent) !important; color: #ffffff !important; }
 .story .story-tag {
-    background: #ffffff !important; color: var(--app-ink-soft) !important;
-    border: 1.5px solid var(--app-line-strong) !important; border-radius: 8px !important;
+    background: var(--surface) !important; color: var(--app-ink-soft) !important;
+    border: 1.5px solid var(--app-line-strong) !important; border-radius: var(--radius-sm) !important;
 }
 .story .story-tag:hover { color: var(--app-accent) !important; border-color: rgba(47, 107, 255, 0.35) !important; background: rgba(47, 107, 255, 0.05) !important; }
 
 /* Buttons: the app's. Main action a blue pill; others an outline. */
 .btn {
-    border-radius: 8px !important; box-shadow: none !important;
+    border-radius: var(--radius-sm) !important; box-shadow: none !important;
     border: 1.5px solid var(--app-line-strong) !important;
-    background: #ffffff !important; color: var(--app-ink-soft) !important;
+    background: var(--surface) !important; color: var(--app-ink-soft) !important;
     font-weight: 600; text-decoration: none !important;
 }
 .btn:hover { background: rgba(47, 107, 255, 0.05) !important; border-color: rgba(47, 107, 255, 0.3) !important; color: var(--app-accent) !important; }
@@ -143,21 +135,21 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
 .btn.btn-primary:hover { background: var(--app-accent-hover) !important; border-color: var(--app-accent-hover) !important; color: #ffffff !important; }
 
 /* Tables inside article cards. */
-.story-article-body table { border: 1px solid var(--app-line-strong); border-radius: 12px; overflow: hidden; }
-.story-article-body th { background: #f6f9ff; color: var(--app-ink-strong); }
+.story-article-body table { border: 1px solid var(--app-line-strong); border-radius: var(--radius-md); overflow: hidden; }
+.story-article-body th { background: var(--surface-alt); color: var(--app-ink-strong); }
 .story-article-body td, .story-article-body th { border-color: var(--app-line) !important; }
 
-footer, .site-footer { background: #ffffff !important; color: var(--app-ink-soft) !important; border-top: 1px solid var(--app-line); }
+footer, .site-footer { background: var(--bg) !important; color: var(--app-ink-soft) !important; border-top: 1px solid var(--app-line); }
 footer a, .site-footer a { color: var(--app-ink-soft) !important; }
 footer a:hover, .site-footer a:hover { color: var(--app-accent) !important; }
 
 /* The web app scrolls like a normal page. No full-screen panels, no snap,
    no down-arrow. */
-body.page-story { height: auto !important; min-height: 100vh; overflow: visible !important; overflow-x: hidden !important; background: #F7F6F4 !important; }
+body.page-story { height: auto !important; min-height: 100vh; overflow: visible !important; overflow-x: hidden !important; background: var(--bg) !important; }
 .story-scroll {
     height: auto !important; overflow: visible !important;
     scroll-snap-type: none !important; scroll-behavior: auto;
-    padding-bottom: 32px;
+    padding-bottom: var(--space-5);
 }
 .story { height: auto !important; scroll-snap-align: none !important; scroll-snap-stop: normal !important; justify-content: flex-start !important; }
 .story .story-inner { max-height: none !important; overflow: visible !important; }
@@ -168,12 +160,12 @@ body nav:is([aria-label="Primary"],.nav-primary) { position: sticky !important; 
    so the words have room. */
 .story .story-split {
     max-width: var(--app-col) !important; margin: 0 auto !important;
-    background: #ffffff; border: 1px solid var(--app-line-strong); border-radius: 20px;
+    background: var(--surface); border: 1px solid var(--app-line-strong); border-radius: var(--radius-lg);
     box-shadow: 0 8px 32px rgba(18, 41, 111, 0.05); padding: clamp(22px, 4vw, 40px) !important;
 }
 .story .story-split .story-inner { border: 0 !important; box-shadow: none !important; padding: 0 !important; }
-.story .story-cards { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)) !important; gap: 14px !important; max-width: none !important; }
-.story .story-steps { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)) !important; gap: 14px !important; max-width: none !important; }
+.story .story-cards { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)) !important; gap: var(--space-3) !important; max-width: none !important; }
+.story .story-steps { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)) !important; gap: var(--space-3) !important; max-width: none !important; }
 .story .story-article-body h3 { color: var(--app-ink-strong); margin-top: 1.2em; }
 
 /* LITERALLY THE APP (Philip 4 Nov 2026 23:06: "literally redesign everything to
@@ -183,54 +175,54 @@ body nav:is([aria-label="Primary"],.nav-primary) { position: sticky !important; 
    titles in the app's bold row size, the label above a row in the app's plain
    panel-label style. */
 .story-scroll {
-    max-width: 960px !important; margin: 48px auto 40px !important;
-    border: 1px solid var(--app-line-strong); border-radius: 20px;
-    background: #ffffff; box-shadow: 0 8px 32px rgba(18, 41, 111, 0.05);
-    padding: 26px 28px 12px !important;
+    max-width: 960px !important; margin: var(--space-6) auto var(--space-6) !important;
+    border: 1px solid var(--app-line-strong); border-radius: var(--radius-lg);
+    background: var(--surface); box-shadow: 0 8px 32px rgba(18, 41, 111, 0.05);
+    padding: var(--space-4) var(--space-5) var(--space-3) !important;
 }
-.story-scroll > .story, .story-scroll .story { padding: 0 0 14px !important; }
+.story-scroll > .story, .story-scroll .story { padding: 0 0 var(--space-3) !important; }
 .story .story-inner, .story .story-article-inner, .story .story-split {
-    max-width: none !important; border-radius: 16px !important;
+    max-width: none !important; border-radius: var(--radius-lg) !important;
     border: 1px solid var(--app-line-strong) !important; box-shadow: none !important;
-    padding: 22px 24px !important; text-align: left !important;
+    padding: var(--space-4) var(--space-4) !important; text-align: left !important;
 }
 .story .story-text-centre, .story .story-inner, .story .story-actions, .story .story-h1, .story .story-h2,
 .story .story-eyebrow, .story .story-lede, .story .story-action-note { text-align: left !important; justify-content: flex-start !important; margin-left: 0 !important; margin-right: 0 !important; }
 .story .story-eyebrow {
     color: var(--app-ink) !important; text-transform: none !important; letter-spacing: 0 !important;
-    font-weight: 500 !important; font-size: 0.98rem !important; margin: 0 0 10px !important;
+    font-weight: var(--fw-medium) !important; font-size: 0.98rem !important; margin: 0 0 var(--space-2) !important;
 }
-.story .story-h2 { font-size: clamp(1.15rem, 2vw, 1.3rem) !important; font-weight: 700 !important; margin: 0 0 8px !important; }
-.story .story-h1 { font-size: clamp(1.6rem, 3.4vw, 2.1rem) !important; margin: 0 0 12px !important; }
+.story .story-h2 { font-size: var(--fs-h3) !important; font-weight: var(--fw-bold) !important; margin: 0 0 var(--space-2) !important; }
+.story .story-h1 { font-size: var(--fs-title) !important; margin: 0 0 var(--space-3) !important; }
 .story.story-hero { padding-top: 0 !important; }
-.story.story-hero .story-inner { border: 1px solid var(--app-line-strong) !important; padding-top: 22px !important; }
-.story .story-text, .story .story-article-body p, .story .story-article-body li { font-size: 0.98rem !important; }
-.story .story-lede { font-size: 1.02rem !important; max-width: none !important; }
-.story .story-card, .story .story-step { border-radius: 14px !important; padding: 16px 18px !important; }
-.btn { padding: 7px 16px !important; font-size: 0.9rem !important; }
+.story.story-hero .story-inner { border: 1px solid var(--app-line-strong) !important; padding-top: var(--space-4) !important; }
+.story .story-text, .story .story-article-body p, .story .story-article-body li { font-size: var(--fs-body) !important; line-height: var(--lh-body) !important; }
+.story .story-lede { font-size: var(--fs-intro) !important; line-height: var(--lh-intro) !important; max-width: none !important; }
+.story .story-card, .story .story-step { border-radius: var(--radius-md) !important; padding: var(--space-3) var(--space-3) !important; }
+.btn { padding: var(--space-2) var(--space-3) !important; font-size: 0.9rem !important; }
 @media (max-width: 640px) {
-    .story-scroll { margin: 20px 10px 24px !important; padding: 16px 10px 4px !important; }
-    .story .story-inner, .story .story-article-inner, .story .story-split { padding: 16px 16px !important; }
+    .story-scroll { margin: var(--space-4) var(--space-2) var(--space-4) !important; padding: var(--space-3) var(--space-2) var(--space-1) !important; }
+    .story .story-inner, .story .story-article-inner, .story .story-split { padding: var(--space-3) var(--space-3) !important; }
 }
 
 /* Simpler, clearer, whiter (Philip 4 Nov 2026 23:07). No shadows anywhere,
    lighter lines, every line of text left-aligned. */
 .story-scroll, .story .story-inner, .story .story-article-inner, .story .story-split,
 .story .story-card, .story .story-step, body nav:is([aria-label="Primary"],.nav-primary) { box-shadow: none !important; }
-.story-scroll { border-color: rgba(24, 52, 132, 0.14) !important; }
+.story-scroll { border-color: var(--line) !important; }
 .story .story-inner, .story .story-article-inner, .story .story-split,
-.story .story-card, .story .story-step { border-color: rgba(24, 52, 132, 0.14) !important; }
+.story .story-card, .story .story-step { border-color: var(--line) !important; }
 .story *, .story-scroll * { text-align: left !important; }
 .story .story-lede, .story .story-text { color: var(--app-ink) !important; }
 .story .story-inner, .story .story-copy, .story .story-split, .story .story-actions { align-items: flex-start !important; }
 .story .story-eyebrow, .story .story-action-note { align-self: flex-start !important; width: auto !important; }
 .story .story-h1, .story .story-h2, .story .story-text, .story .story-lede { margin-left: 0 !important; margin-right: auto !important; max-width: none !important; }
-.story .story-card-kicker { text-transform: none !important; letter-spacing: 0 !important; color: var(--app-ink-soft) !important; font-weight: 500 !important; font-size: 0.85rem !important; }
-.story .story-card h3, .story .story-step h3 { font-weight: 700 !important; font-size: 1.05rem !important; }
+.story .story-card-kicker { text-transform: none !important; letter-spacing: 0 !important; color: var(--app-ink-soft) !important; font-weight: var(--fw-medium) !important; font-size: 0.85rem !important; }
+.story .story-card h3, .story .story-step h3 { font-weight: var(--fw-bold) !important; font-size: 1.05rem !important; }
 .story .story-tags { justify-content: flex-start !important; }
 .story .story-inner .story-inner, .story .story-inner [class*="pricing-"][class*="card"], .story .story-inner .story-inner-raw { border: 0 !important; padding: 0 !important; box-shadow: none !important; }
-.story-seo, .story-seo .story-seo-inner { background: #ffffff !important; }
-.story-seo .story-seo-inner { border: 1px solid rgba(24, 52, 132, 0.14); border-radius: 16px; max-width: 904px !important; margin: 0 auto 14px !important; }
+.story-seo, .story-seo .story-seo-inner { background: var(--bg) !important; }
+.story-seo .story-seo-inner { border: 1px solid var(--line); border-radius: var(--radius-lg); max-width: 904px !important; margin: 0 auto var(--space-3) !important; }
 .story-article-body table { margin-left: 0 !important; }
 .story pre, .story-article-body pre { max-width: 100%; overflow-x: auto; white-space: pre; }
 .story code { overflow-wrap: anywhere; }
@@ -246,8 +238,6 @@ pre code, code { display: inline-block; box-sizing: border-box; }
    is shown open, so a visitor already knows the app when they sign up. */
 :root {
     --app-chev-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6b90' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 15l6-6 6 6'/%3E%3C/svg%3E");
-    --app-heading: #0d1a3a;
-    --app-line-row: rgba(24, 52, 132, 0.25);
 }
 
 /* ── Home: the Checks list. The page is the "All Checks" panel; each
@@ -255,18 +245,18 @@ pre code, code { display: inline-block; box-sizing: border-box; }
    small and grey at the right like the "when" word, the up chevron after. */
 .app-checks .story:not(.story-hero) .story-inner,
 .app-checks .story:not(.story-hero) .story-split {
-    position: relative; border-radius: 18px !important; padding: 20px 22px !important;
+    position: relative; border-radius: var(--radius-lg) !important; padding: var(--space-4) var(--space-4) !important;
     border-color: var(--app-line-row) !important;
 }
 .app-checks .story:not(.story-hero) .story-h2 {
-    font-size: 1.2rem !important; font-weight: 700 !important; color: var(--app-heading) !important;
+    font-size: 1.2rem !important; font-weight: var(--fw-bold) !important; color: var(--app-heading) !important;
     padding-right: 150px; min-height: 45px; display: flex !important; align-items: center;
-    margin: 0 !important; padding-bottom: 14px; border-bottom: 1px solid rgba(24, 52, 132, 0.10);
-    margin-bottom: 14px !important;
+    margin: 0 !important; padding-bottom: var(--space-3); border-bottom: 1px solid var(--line);
+    margin-bottom: var(--space-3) !important;
 }
 .app-checks .story:not(.story-hero) .story-eyebrow {
     position: absolute; top: 34px; right: 52px; margin: 0 !important;
-    font-size: 0.78rem !important; font-weight: 500 !important; color: var(--app-ink-soft) !important;
+    font-size: 0.78rem !important; font-weight: var(--fw-medium) !important; color: var(--app-ink-soft) !important;
     white-space: nowrap; max-width: 34%; overflow: hidden; text-overflow: ellipsis;
 }
 .app-checks .story:not(.story-hero) .story-inner::after,
@@ -281,17 +271,17 @@ pre code, code { display: inline-block; box-sizing: border-box; }
 
 /* ── Settings: tiles two to a row, the first full width (the app's Contacts
    tile), each title at 1.2rem bold with an open chevron. */
-.app-settings { display: grid !important; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
+.app-settings { display: grid !important; grid-template-columns: 1fr 1fr; gap: var(--space-3); align-items: start; }
 .app-settings > * { min-width: 0; }
 .app-settings > .story { padding: 0 !important; }
 .app-settings > .story-hero, .app-settings > .story-seo, .app-settings > .story-footer,
 .app-settings > .story:has(table), .app-settings > .story:has(.story-cards),
 .app-settings > .story:has(.story-steps), .app-settings > .story-cta { grid-column: 1 / -1; }
 .app-settings .story:not(.story-hero) .story-inner, .app-settings .story:not(.story-hero) .story-split {
-    position: relative; border-radius: 18px !important; padding: 20px 22px !important; border-color: var(--app-line-row) !important;
+    position: relative; border-radius: var(--radius-lg) !important; padding: var(--space-4) var(--space-4) !important; border-color: var(--app-line-row) !important;
 }
 .app-settings .story:not(.story-hero) .story-h2 {
-    font-size: 1.2rem !important; font-weight: 700 !important; padding-right: 34px; margin-bottom: 12px !important;
+    font-size: 1.2rem !important; font-weight: var(--fw-bold) !important; padding-right: var(--space-5); margin-bottom: var(--space-3) !important;
 }
 .app-settings .story:not(.story-hero) .story-inner::after {
     content: ""; position: absolute; top: 24px; right: 22px; width: 20px; height: 20px;
@@ -308,73 +298,73 @@ pre code, code { display: inline-block; box-sizing: border-box; }
 .rec-toc { display: none; }
 @media (min-width: 1280px) {
     .app-record .rec-toc {
-        display: flex; flex-direction: column; gap: 6px;
+        display: flex; flex-direction: column; gap: var(--space-2);
         position: fixed; top: 120px; left: 16px; width: 180px; max-height: calc(100vh - 140px); overflow: auto;
-        font-size: 0.72rem; line-height: 1.3; border-left: 2px solid rgba(24, 52, 132, 0.10); padding-left: 10px;
+        font-size: 0.72rem; line-height: 1.3; border-left: 2px solid var(--line); padding-left: var(--space-2);
     }
     .app-record .rec-toc a { color: rgba(92, 107, 144, 0.55) !important; text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .app-record .rec-toc a:hover { color: var(--app-accent) !important; }
-    .app-record .rec-toc .rec-toc-title { font-weight: 700; color: rgba(92, 107, 144, 0.75) !important; }
+    .app-record .rec-toc .rec-toc-title { font-weight: var(--fw-bold); color: rgba(92, 107, 144, 0.75) !important; }
 }
-.app-record .story-hero .story-inner { border: 0 !important; padding: 8px 6px 4px !important; }
+.app-record .story-hero .story-inner { border: 0 !important; padding: var(--space-2) var(--space-2) var(--space-1) !important; }
 .app-record .story-hero .story-eyebrow { color: var(--app-ink) !important; font-size: 0.95rem !important; }
 .app-record .story-hero .story-h1 { font-size: clamp(1.4rem, 2.6vw, 1.7rem) !important; }
-.app-record .story-article .story-article-inner { border-radius: 18px !important; padding: 18px !important; border-color: var(--app-line-row) !important; }
+.app-record .story-article .story-article-inner { border-radius: var(--radius-lg) !important; padding: var(--space-3) !important; border-color: var(--app-line-row) !important; }
 .app-record .story-article .story-h2 {
     font-size: 1.02rem !important; font-weight: 600 !important; color: var(--app-heading) !important;
-    margin: 0 0 10px !important; padding: 8px 10px; border: 1px solid rgba(24, 52, 132, 0.14); border-bottom: 0;
-    border-radius: 8px 8px 0 0; background: #ffffff;
+    margin: 0 0 var(--space-2) !important; padding: var(--space-2) var(--space-2); border: 1px solid var(--line); border-bottom: 0;
+    border-radius: var(--radius-sm) var(--radius-sm) 0 0; background: var(--surface);
 }
-.app-record .story-article .story-eyebrow { font-size: 0.78rem !important; color: var(--app-ink-soft) !important; margin: 0 0 6px 4px !important; }
+.app-record .story-article .story-eyebrow { font-size: 0.78rem !important; color: var(--app-ink-soft) !important; margin: 0 0 var(--space-2) var(--space-1) !important; }
 .app-record .story-article .story-article-body {
-    border: 1px solid rgba(24, 52, 132, 0.14); border-top: 0; border-radius: 0 0 8px 8px;
+    border: 1px solid var(--line); border-top: 0; border-radius: 0 0 var(--radius-sm) var(--radius-sm);
     margin-top: -10px; padding: 6px 18px 14px clamp(18px, 12vw, 150px);
 }
-.app-record .story-article .story-article-body p, .app-record .story-article .story-article-body li { font-size: 0.92rem !important; color: #3f4d73 !important; }
+.app-record .story-article .story-article-body p, .app-record .story-article .story-article-body li { font-size: 0.92rem !important; color: var(--text) !important; }
 .app-record .story-article .story-article-body h3 { font-size: 0.9rem; font-weight: 600; color: var(--app-heading); margin: 14px 0 4px -clamp(0px, 9vw, 130px); }
 /* The short version sits where the Record's To do list sits: a list with a
    line between each thing. */
 .app-record .story-article-takeaways .story-article-body ul { list-style: none; padding: 0; margin: 0; }
-.app-record .story-article-takeaways .story-article-body li { padding: 8px 0; border-bottom: 1px solid rgba(24, 52, 132, 0.08); }
+.app-record .story-article-takeaways .story-article-body li { padding: var(--space-2) 0; border-bottom: 1px solid var(--line); }
 .app-record .story-article-takeaways .story-article-body li:last-child { border-bottom: 0; }
-.app-record .story-article-takeaways .story-article-body { padding-left: 18px; }
+.app-record .story-article-takeaways .story-article-body { padding-left: var(--space-3); }
 @media (max-width: 640px) {
-    .app-record .story-article .story-article-body { padding-left: 14px; }
+    .app-record .story-article .story-article-body { padding-left: var(--space-3); }
     .app-checks .story:not(.story-hero) .story-eyebrow { display: none; }
-    .app-checks .story:not(.story-hero) .story-h2 { padding-right: 34px; }
+    .app-checks .story:not(.story-hero) .story-h2 { padding-right: var(--space-5); }
 }
 .app-checks .story:not(.story-hero) .story-h2, .app-record .story-article .story-h2 { width: 100% !important; box-sizing: border-box; }
 .app-settings .story-inner .story-inner::after, .app-checks .story-inner .story-inner::after { display: none !important; }
 .app-settings > .story:has(.story-tags) { grid-column: 1 / -1; }
 .app-record .story-article-takeaways .story-article-body li::before { display: none !important; }
 .app-record .story-article-body { max-width: none !important; width: auto !important; }
-.app-record .story-article-lede .story-article-body { border-top: 1px solid rgba(24, 52, 132, 0.14); border-radius: 8px; margin-top: 0; padding-left: 18px; }
+.app-record .story-article-lede .story-article-body { border-top: 1px solid var(--line); border-radius: var(--radius-sm); margin-top: 0; padding-left: var(--space-3); }
 .app-record .story-article .story-article-body { display: block !important; width: 100% !important; box-sizing: border-box; }
 
 /* Footer: the link columns on pages that use this older stylesheet (legal, regions,
    positioning pages). Without this the links ran together in one line. Phones first (10 Nov 2026 review),
    then desktop so it matches the newer pages: four columns (Philip 10 Nov 2026). */
-footer .site-foot-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; max-width: 960px; margin: 0 auto; padding: 24px 0 0; border-top: 1px solid var(--app-line); text-align: left; }
+footer .site-foot-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-4); max-width: 960px; margin: 0 auto; padding: var(--space-4) 0 0; border-top: 1px solid var(--app-line); text-align: left; }
 footer .site-foot-col { display: flex; flex-direction: column; min-width: 0; }
-footer .site-foot-head { font-weight: 700; font-size: 0.9rem; margin-bottom: 2px; color: var(--app-heading, #0d1a3a); }
+footer .site-foot-head { font-weight: var(--fw-bold); font-size: 0.9rem; margin-bottom: 2px; color: var(--app-heading, var(--text-strong)); }
 footer .site-foot-col a { display: flex; align-items: center; min-height: 28px; font-size: 0.88rem; text-decoration: none; overflow-wrap: anywhere; }
-footer .site-foot-small { margin-top: 26px; font-size: 0.78rem; text-align: center; padding: 0 16px; }
+footer .site-foot-small { margin-top: var(--space-4); font-size: 0.78rem; text-align: center; padding: 0 var(--space-3); }
 @media (max-width: 760px) {
-  footer .site-foot-cols { grid-template-columns: 1fr 1fr; gap: 20px 16px; padding: 24px 16px 0; }
+  footer .site-foot-cols { grid-template-columns: 1fr 1fr; gap: var(--space-4) var(--space-3); padding: var(--space-4) var(--space-3) 0; }
   footer .site-foot-col a { min-height: 40px; }
 }
 
 /* Social logo row in the footer (Philip 25 Nov 2026): one row, footer text colour, 40px tap targets. */
-footer .site-foot-social { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px; margin: 22px auto 0; background: none; border: 0; box-shadow: none; border-radius: 0; width: auto; max-width: none; padding: 0 16px; }
+footer .site-foot-social { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-1) var(--space-3); margin: var(--space-4) auto 0; background: none; border: 0; box-shadow: none; border-radius: 0; width: auto; max-width: none; padding: 0 var(--space-3); }
 footer .site-foot-social a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; min-height: 40px; border-radius: 50%; opacity: .8; transition: opacity .15s; }
 footer .site-foot-social a:hover, footer .site-foot-social a:focus-visible { opacity: 1; }
 footer .site-foot-social svg { display: block; }
 
 /* Footer language picker (Philip 4 Dec 2026): one small native select with a globe. */
-footer .site-foot-lang { display: flex; justify-content: center; margin: 18px auto 0; padding: 0 16px; }
-footer .site-lang { display: inline-flex; align-items: center; gap: 8px; color: var(--app-ink-soft); }
+footer .site-foot-lang { display: flex; justify-content: center; margin: var(--space-3) auto 0; padding: 0 var(--space-3); }
+footer .site-lang { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--app-ink-soft); }
 footer .site-lang-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-footer .site-lang select { font: inherit; font-size: 0.88rem; color: var(--app-ink-soft); background: #fff; border: 1px solid var(--app-line); border-radius: 8px; min-height: 40px; padding: 0 10px; cursor: pointer; }
+footer .site-lang select { font: inherit; font-size: 0.88rem; color: var(--app-ink-soft); background: var(--surface); border: 1px solid var(--app-line); border-radius: var(--radius-sm); min-height: 40px; padding: 0 var(--space-2); cursor: pointer; }
 footer .site-lang select:focus-visible { outline: 2px solid var(--app-accent); outline-offset: 2px; }
 
 /* ---- Header never overlaps in any language (Philip 5 Dec 2026): same fix as css/appsite.css, for the pages

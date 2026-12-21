@@ -1,12 +1,12 @@
 /* Live demo banner (Philip 30 Nov 2026): one static line, height reserved so nothing shifts. */
-.qb { display: flex; align-items: center; justify-content: center; text-align: center; width: fit-content; max-width: calc(100% - 32px); min-height: 0; margin: 0 auto 14px; padding: 5px 14px; border-radius: 999px;
-  background: transparent; border: 1px solid #dcd9d4; color: #141018; font-size: 0.8rem; line-height: 1.3; }
-.qb-line { margin: 0; color: #141018; }
-.qb a { color: #141018; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.qb { display: flex; align-items: center; justify-content: center; text-align: center; width: fit-content; max-width: calc(100% - 32px); min-height: 0; margin: 0 auto var(--space-3); padding: var(--space-1) var(--space-3); border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--line); color: var(--text-strong); font-size: 0.8rem; line-height: 1.3; }
+.qb-line { margin: 0; color: var(--text-strong); }
+.qb a { color: var(--text-strong); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 .qb a:hover, .qb a:focus-visible { color: #5A4FCF; }
-.qb-alt { color: #4A4552; white-space: nowrap; }
-@media (max-width: 899px) { .qb { border-radius: 16px; } }
+.qb-alt { color: var(--text-muted); white-space: nowrap; }
+@media (max-width: 899px) { .qb { border-radius: var(--radius-lg); } }
 @media (max-width: 560px) { .qb-alt { display: block; white-space: normal; } }
 .nav-phone { font-size: 0.85rem !important; font-weight: 500 !important; }
 @media (max-width: 1040px) { .nav-phone { font-size: clamp(1.1rem, 4.5vw, 1.6rem) !important; } }
-body.app-home main:has(.qb) { padding-top: 28px; } /* bar sits evenly between menu and hero (Philip 1 Dec 2026 15:37) */
+body.app-home main:has(.qb) { padding-top: var(--space-5); } /* bar sits evenly between menu and hero (Philip 1 Dec 2026 15:37) */

@@ -64,56 +64,7 @@
     descent-override: 31%;
     line-gap-override: 0%;
 }
-:root {
-  /* ink / text */
-  --ink-strong:   #0c1734;
-  --ink:          #213055;
-  --ink-soft:     #5c6b90;
-  --heading:      #0c1734;
-  /* ONE SIZE FOR A NOTE, WHEREVER IT LANDS (Philip 2026-09-10: "why are
-     somethings big notes and others small notes"). The same sentence renders
-     through three paths here -- beneath its own row, as a bulleted loose note,
-     and on a record row -- and each had grown its own size (0.72 / 0.8 /
-     0.82rem). Matches --note-size in the engine's house renderer, so a note
-     reads the same in the report and on the review page. */
-  --note-size:    0.82rem;
-  --note-line:    1.5;
-  /* surfaces */
-  --surface:      #f6f9ff;
-  --surface-alt:  #edf2ff;
-  --surface-2:    #f0f2f8;
-  --surface-card: #ffffff;
-  --surface-card-strong: rgba(255,255,255,0.86);
-  /* lines */
-  --line:         rgba(24,52,132,0.25);
-  --line-strong:  rgba(24,52,132,0.35);
-  /* accent + brand */
-  --accent:       #1a52d0;
-  --accent-soft:  rgba(47,107,255,0.1);
-  --accent-mid:   #6070d8;
-  --highlight:    #F43F8C;
-  --highlight-soft: rgba(244,63,140,0.12);
-  --brand-blue:   #2F6BFF;
-  --brand-indigo: #5A4FCF;
-  --brand-violet: #7C3AED;
-  --brand-pink:   #F43F8C;
-  --brand-gradient: linear-gradient(90deg, #2F6BFF 0%, #5A4FCF 35%, #7C3AED 65%, #F43F8C 100%);
-  --brand-gradient-soft: linear-gradient(90deg, rgba(47,107,255,0.14) 0%, rgba(90,79,207,0.12) 35%, rgba(124,58,237,0.12) 65%, rgba(244,63,140,0.12) 100%);
-  /* status */
-  --danger:       #c0392b;  --danger-soft:  rgba(192,57,43,0.08);
-  --success:      #16a34a;  --success-soft: rgba(22,163,74,0.08);
-  --warning:      #b45309;  --warning-soft: rgba(180,83,9,0.08);
-  /* shadows + radii + spacing */
-  --shadow-soft:  0 8px 32px rgba(18,41,111,0.07);
-  --shadow-card:  0 4px 24px rgba(18,41,111,0.07);
-  --shadow-hover: 0 8px 32px rgba(18,41,111,0.11);
-  --radius-lg:    18px;
-  --radius-md:    22px;
-  --radius-sm:    14px;
-  --card-padding: clamp(20px, calc(2.5 * var(--vw, 1vw)), 28px);
-  /* font */
-  --font: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-}
+/* Colour, type, radius, shadow and spacing values: tokens.css (loaded first). */
 /* Question-state colour tokens — needed on both /inputs and /questions pages. */
 :root {
   --q-gate:        #16a34a;   --q-gate-soft:   rgba(22,163,74,0.08);
@@ -127,7 +78,7 @@
        don't fall back to the browser serif default. */
     body {
       min-height: calc(100 * var(--vh, 1vh));
-      background: #fff !important;
+      background: var(--bg) !important;
       font-family: var(--font);
       color: var(--ink);
       -webkit-font-smoothing: antialiased;
@@ -303,7 +254,7 @@
     .shell-wide.rec-shell { max-width: 780px; }
     .app-header h1,
     .dash-header h1 {
-      color: var(--heading, #0d1a3a);
+      color: var(--heading, var(--text-strong));
     }
     .steps {
       display: flex;
@@ -340,7 +291,7 @@
     .card {
       border: 1px solid #C2C2C2;
       border-radius: var(--radius-lg);
-      background: #fff;
+      background: var(--surface);
       backdrop-filter: none;
       box-shadow: var(--shadow-card);
       padding: var(--card-padding, 32px);
@@ -348,7 +299,7 @@
     }
     .card h1,
     .card h2 {
-      color: var(--heading, #0d1a3a);
+      color: var(--heading, var(--text-strong));
       letter-spacing: -0.02em;
     }
     .card h1 {
@@ -396,7 +347,7 @@
       border-radius: 6px;
       font-family: inherit;
       font-weight: 600;
-      color: var(--heading, #0d1a3a);
+      color: var(--heading, var(--text-strong));
     }
     .btn-row {
       display: flex;
@@ -427,9 +378,9 @@
   font-size: 0.82rem !important;
   font-weight: 600 !important;
   line-height: 1.4 !important;
-  border: 1.5px solid var(--line, #dde3f0) !important;
+  border: 1.5px solid var(--line, var(--line)) !important;
   background: transparent !important;
-  color: var(--ink-soft, #67789e) !important;
+  color: var(--ink-soft, var(--text-muted)) !important;
   box-shadow: none !important;
   /* Buttons are often <a> tags - never underline them. */
   text-decoration: none !important;
@@ -447,7 +398,7 @@
   font-size: 0.92rem !important;
   border: 2px solid var(--accent, #2f6bff) !important;
   color: var(--accent, #2f6bff) !important;
-  background: #fff !important;
+  background: var(--surface) !important;
 }
 .btn.pk-btn:hover {
   background: rgba(47,107,255,0.08) !important;
@@ -498,7 +449,7 @@
       color: #14663a;
     }
     .flash.info {
-      border-color: rgba(24, 52, 132, 0.16);
+      border-color: var(--line);
       background: rgba(24, 52, 132, 0.06);
       color: var(--ink);
     }
@@ -513,7 +464,7 @@
     .eng-name {
       flex: 1;
       font-weight: 600;
-      color: var(--heading, #0d1a3a);
+      color: var(--heading, var(--text-strong));
     }
     .eng-phone {
       color: var(--ink-soft);
@@ -539,7 +490,7 @@
     }
     .badge-paid { background: rgba(47,107,255,0.07); color: #5070b0; }
     .badge-free { background: var(--surface-alt); color: var(--ink-soft); }
-    .badge-unsubscribed { background: rgba(156,163,175,0.18); color: #4b5563; }
+    .badge-unsubscribed { background: rgba(156,163,175,0.18); color: var(--text-muted); }
     .badge-voucher { background: rgba(168,85,247,0.07); color: #8555b0; }
     .or-divider {
       display: flex;
@@ -567,7 +518,7 @@
     .tier-price {
       font-size: clamp(2rem, calc(4 * var(--vw, 1vw)), 2.35rem);
       font-weight: 700;
-      color: var(--heading, #0d1a3a);
+      color: var(--heading, var(--text-strong));
       line-height: 1.1;
     }
     .tier-price span,
@@ -589,9 +540,9 @@
       font-family: inherit;
       font-size: 0.97rem;
       font-weight: 400;
-      color: var(--ink, #0d1a3a);
+      color: var(--ink, var(--text-strong));
       background: rgba(255, 255, 255, 0.86);
-      border: 1.5px solid var(--line, #dde3f0);
+      border: 1.5px solid var(--line, var(--line));
       border-radius: 12px;
       padding: 11px 14px;
       line-height: 1.5;
@@ -641,9 +592,9 @@
       font-family: inherit;
       font-size: 0.8em;
       font-weight: 600;
-      color: var(--ink, #0d1a3a);
+      color: var(--ink, var(--text-strong));
       background: rgba(255,255,255,0.9);
-      border: 1.5px solid var(--line, #dde3f0);
+      border: 1.5px solid var(--line, var(--line));
       border-radius: 5px;
       box-shadow: 0 1px 2px rgba(0,0,0,0.07);
     }
@@ -657,7 +608,7 @@
       display: flex; align-items: center; gap: 5px;
       width: 130px; padding: 0 8px 0 10px;
       background: rgba(255,255,255,0.86);
-      border: 1.5px solid var(--line, #dde3f0);
+      border: 1.5px solid var(--line, var(--line));
       border-radius: 12px;
       transition: border-color 0.17s, box-shadow 0.17s;
       cursor: text; box-sizing: border-box; height: 46px;
@@ -673,22 +624,22 @@
       box-shadow: none !important; padding: 0 !important; margin: 0 !important;
       font-family: inherit !important;
       font-size: 0.93rem !important; font-weight: 500 !important;
-      color: var(--ink, #0d1a3a) !important; width: 100% !important;
+      color: var(--ink, var(--text-strong)) !important; width: 100% !important;
       outline: none !important;
     }
     .pp-chevron { opacity: 0.4; flex-shrink: 0; transition: transform 0.18s; }
     .pp-combo.open .pp-chevron { transform: rotate(180deg); }
     .pp-panel {
       display: none; position: absolute; top: calc(100% + 6px); left: 0;
-      z-index: 2000; width: 260px; background: #fff;
-      border: 1.5px solid var(--line, #dde3f0); border-radius: 14px;
+      z-index: 2000; width: 260px; background: var(--surface);
+      border: 1.5px solid var(--line, var(--line)); border-radius: 14px;
       box-shadow: 0 8px 32px rgba(13,26,58,0.18); overflow: hidden;
     }
     .pp-panel.open { display: block; }
     .pp-list { max-height: 240px; overflow-y: auto; overscroll-behavior: contain; }
     .pp-opt {
       display: flex; align-items: center; gap: 9px; padding: 9px 14px;
-      font-size: 0.9rem; color: var(--ink, #0d1a3a);
+      font-size: 0.9rem; color: var(--ink, var(--text-strong));
       cursor: pointer; transition: background 0.1s;
     }
     .pp-opt:hover, .pp-opt.focused { background: rgba(47,107,255,0.07); }
@@ -826,9 +777,9 @@
        over this rule anyway -- kept only for the pre-wrap behaviour. */
     .sm-answer-v .sm-longval { white-space: pre-wrap; }
     .sm-notes-list { margin: 0; padding: 0 14px 12px 30px; }
-    .sm-notes-list li { margin: 0 0 7px 0; font-size: var(--note-size); line-height: var(--note-line); color: var(--ink-soft, #6b7280); overflow-wrap: anywhere; }
+    .sm-notes-list li { margin: 0 0 7px 0; font-size: var(--note-size); line-height: var(--note-line); color: var(--ink-soft, var(--text-muted)); overflow-wrap: anywhere; }
     .sm-notes-list li:last-child { margin-bottom: 0; }
-    .sm-notes-prose { padding: 0 12px 12px 12px; font-size: var(--note-size); line-height: var(--note-line); color: var(--ink-soft, #6b7280); overflow-wrap: anywhere; white-space: pre-line; }
+    .sm-notes-prose { padding: 0 12px 12px 12px; font-size: var(--note-size); line-height: var(--note-line); color: var(--ink-soft, var(--text-muted)); overflow-wrap: anywhere; white-space: pre-line; }
 
     /* Collapse the nav into the hamburger BEFORE the desktop menu starts to wrap
        (Philip 2026-07-06). At ~760-900px the row wrapped and the 999px pill
@@ -893,7 +844,7 @@
       .inputs-table tr {
         display: block;
         margin-bottom: 18px;
-        border-bottom: 1.5px solid var(--line, #dde3f0);
+        border-bottom: 1.5px solid var(--line, var(--line));
         padding-bottom: 18px;
       }
       .inputs-table td {
@@ -1045,13 +996,13 @@ nav:hover { border-color: rgba(0,0,0,0.22) !important; }
    its question (templates/workflow/_linked_mini.html); a click opens it full
    screen (static/linked_mini.js). */
 .sm-linked-mini { display: flex; gap: 12px; align-items: stretch; margin: 10px 0 4px; padding: 10px 12px;
-  border: 1px solid var(--line, #dde3f0); border-radius: 10px; background: var(--surface, #fff);
+  border: 1px solid var(--line, var(--line)); border-radius: 10px; background: var(--surface, #fff);
   cursor: zoom-in; text-align: left; }
 .sm-linked-mini:hover, .sm-linked-mini:focus { border-color: var(--accent, #2f6bff); outline: none;
   box-shadow: 0 0 0 3px rgba(47, 107, 255, .12); }
-.sm-lm-text { flex: 1 1 auto; min-width: 0; font-size: .85rem; line-height: 1.45; color: var(--ink, #0d1a3a); }
+.sm-lm-text { flex: 1 1 auto; min-width: 0; font-size: .85rem; line-height: 1.45; color: var(--ink, var(--text-strong)); }
 .sm-lm-name { font-weight: 600; margin-bottom: 4px; overflow-wrap: anywhere; }
-.sm-lm-line { color: var(--ink-soft, #6b7280); overflow-wrap: anywhere; }
+.sm-lm-line { color: var(--ink-soft, var(--text-muted)); overflow-wrap: anywhere; }
 .sm-linked-parent { margin: 0 0 12px; font-size: .88rem; }
 .sm-linked-parent a { color: var(--accent, #2f6bff); }
 /* Linked-report chips above the back arrow (Philip 7 Dec 2026): the Record's own pill look (.sm-qa-b,
@@ -1060,25 +1011,25 @@ nav:hover { border-color: rgba(0,0,0,0.22) !important; }
 /* Philip 7 Dec 2026 13:43 (aye DR90): the chip is exactly as wide as the main content boxes, one line, a long
    name is cut with an ellipsis (full name in the title), never taller; a click opens that Record in a new tab. */
 a.sm-linked-chip { display: flex; align-items: baseline; gap: 12px; width: 100%; max-width: 100%; box-sizing: border-box; overflow: hidden;
-  text-decoration: none; text-align: left; color: var(--ink, #0d1a3a); padding: 3px 12px; font-weight: 400 !important; }
+  text-decoration: none; text-align: left; color: var(--ink, var(--text-strong)); padding: 3px 12px; font-weight: 400 !important; }
 /* Philip 7 Dec 2026 14:56 (DR112): name on the left, cut with an ellipsis; the time at the far right, never wrapped or cut; normal weight */
 a.sm-linked-chip .sm-lc-name { flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 400 !important; }
 a.sm-linked-chip .sm-lc-when { flex: 0 0 auto; white-space: nowrap; margin-left: auto; font-weight: 400 !important; }
 a.sm-linked-chip:hover, a.sm-linked-chip:focus-visible { color: var(--accent, #2f6bff); border-color: rgba(47, 107, 255, 0.35);
-  background: var(--accent-soft, #eef3ff); }
+  background: var(--accent-soft, var(--surface-alt)); }
 @media print { .sm-linked-mini { cursor: default; } }
 /* A linked Record whose table has a summary (lib/table_view, 14 Nov 2026):
    the day's figures first and large, the status in its colour, a line a row. */
-.sm-lm-head { color: var(--ink, #0d1a3a); font-weight: 600; font-size: .9rem; margin: 2px 0 6px; }
+.sm-lm-head { color: var(--ink, var(--text-strong)); font-weight: 600; font-size: .9rem; margin: 2px 0 6px; }
 .sm-lm-status { display: inline-block; padding: 3px 10px; border-radius: 10px; font-weight: 600;
-  font-size: .8rem; margin: 0 0 6px; border: 1px solid var(--line, #dde3f0); color: var(--ink, #0d1a3a); }
+  font-size: .8rem; margin: 0 0 6px; border: 1px solid var(--line, var(--line)); color: var(--ink, var(--text-strong)); }
 .sm-lm-status.sm-lm-ok { background: #e9f7ef; border-color: #9bd3b0; color: #17663a; }
 .sm-lm-status.sm-lm-warn { background: #fff4e0; border-color: #f1c27a; color: #8a5200; }
 .sm-lm-status.sm-lm-stop { background: #fdecec; border-color: #efa3a3; color: #a12020; }
 .sm-lm-note { color: #8a5200; font-size: .8rem; margin: 0 0 6px; }
 .sm-lm-row { padding-left: 14px; position: relative; font-size: .82rem; }
 .sm-lm-row::before { content: ''; position: absolute; left: 2px; top: .55em; width: 7px; height: 7px;
-  border-radius: 50%; background: var(--line, #c9cfdc); }
+  border-radius: 50%; background: var(--line, var(--line-strong)); }
 .sm-lm-row.sm-lm-ok::before { background: #2f9e5b; }
 .sm-lm-row.sm-lm-warn::before { background: #e39b25; }
 .sm-lm-row.sm-lm-stop::before { background: #d33b3b; }
@@ -1131,14 +1082,14 @@ a.sm-linked-chip:hover, a.sm-linked-chip:focus-visible { color: var(--accent, #2
 .sm-lm-thumb .sm-lm-scale .card:has(> .sm-answers-scroll) { padding-top: 0 !important; }   /* the gap under the reference line was this card's own 28px top padding plus the first section's 10px margin, where the Location box and the To dos bar sit on the real page (both left out of a picture) (DR93) */
 .sm-lm-thumb .sm-lm-scale .sm-answers-scroll details.sm-section-group:first-of-type { margin-top: 0 !important; }
 .sm-lm-thumb .sm-lm-scale details.sm-section-group[open] { box-shadow: inset 0 0 0 1.5px rgba(0,0,0,0.10) !important; border-radius: 8px !important; }   /* Philip 7 Dec 2026 13:43 (DR93): the inner box keeps its full outline and round corners; drawn inside so the clip never cuts its sides */
-.sm-lm-thumb .sm-lm-fallback { padding: 4px 0; font-size: .78rem; line-height: 1.4; color: var(--ink, #0d1a3a); }
+.sm-lm-thumb .sm-lm-fallback { padding: 4px 0; font-size: .78rem; line-height: 1.4; color: var(--ink, var(--text-strong)); }
 .sm-lm-thumb.sm-lm-drawn .sm-lm-fallback { display: none; }
 /* the pop-up in edit mode: the format bubbles, Edit linked workflow, Done */
 #lm-modal { width: min(440px, calc(100 * var(--vw, 1vw) - 32px)); max-width: none; padding: 0; }
 .lm-box { box-sizing: border-box; width: 100%; padding: 22px 20px 20px; }
 .lm-bubbles { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; }
 .lm-bub { font: inherit; font-size: .86rem; font-weight: 600; padding: 4px 14px; border-radius: 999px; cursor: pointer;
-  border: 1.5px solid var(--line, #c7cede); background: #fff; color: var(--ink-soft, #5c6b90); }
+  border: 1.5px solid var(--line, var(--line-strong)); background: var(--surface); color: var(--ink-soft, var(--text-muted)); }
 .lm-bub:hover { border-color: var(--accent, #2f6bff); }
 .lm-bub[aria-checked="true"] { border-color: var(--accent, #2f6bff); color: var(--accent, #2f6bff); background: color-mix(in srgb, #2f6bff 7%, #fff); }
 @media print { .sm-linked-mini.sm-lm-thumb::after { display: none; } .sm-lm-thumb .sm-lm-clip { display: none; } .sm-lm-thumb .sm-lm-fallback { display: block !important; } .sm-linked-mini.sm-lm-thumb { width: 100%; } }
@@ -1182,7 +1133,7 @@ a.sm-linked-chip:hover, a.sm-linked-chip:focus-visible { color: var(--accent, #2
    borders and fills are inline styles and show on top. */
 .tm .tm-tab { border: 1px solid #ccc; border-collapse: collapse; }
 .tm .tm-tab th, .tm .tm-tab td { border: 1px solid #ccc; }
-.tm .tm-tab th { background: #fff; color: var(--ink, #213055); font-weight: 700; }
+.tm .tm-tab th { background: var(--surface); color: var(--ink, var(--text)); font-weight: 700; }
 /* the closed table sits 1px inside its clip so the outer line (a collapsed border is half outside the table) is never cut, top, left, right or bottom (Firefox) */
 .tm:not(.tm-grown) .tm-clip { padding: 1px; box-sizing: border-box; }
 /* while the editor is open the page's own table behind it is hidden (the panel is the table then) */
@@ -1193,10 +1144,10 @@ a.sm-linked-chip:hover, a.sm-linked-chip:focus-visible { color: var(--accent, #2
 .tm.tm-grown .tm-tab { transform: none !important; zoom: 1 !important; }
 .tm.tm-grown .tm-clip { box-shadow: 0 6px 18px rgba(13,26,58,.10); background: var(--card-bg, #fff); }
 /* the view-only window a table grows into on the Link (static/table_mini.js float()): fixed, from the table's own middle */
-.tm .tm-clip.tm-float { position: fixed; z-index: 60; margin: 0 !important; box-sizing: border-box; overflow: auto !important; height: auto; background: #fff; border-radius: 6px;
+.tm .tm-clip.tm-float { position: fixed; z-index: 60; margin: 0 !important; box-sizing: border-box; overflow: auto !important; height: auto; background: var(--surface); border-radius: 6px;
   box-shadow: 0 14px 44px rgba(13,26,58,.28); outline: 1px solid #b9c1d3; cursor: default; animation: tm-grow .16s ease-out; }
 /* the close cross of that window: the photo viewer's (templates/workflow/_submission_module_assets.html, #sm-photo-modal) */
-.tm .tm-close { position: fixed; z-index: 61; width: 36px; height: 36px; box-sizing: border-box; border-radius: 50%; background: #fff; border: 2px solid #0d1a3a; box-shadow: 0 2px 10px rgba(0,0,0,0.45); color: #0d1a3a; font-size: 1rem; font-weight: 700; line-height: 1; padding: 0; cursor: pointer; }
+.tm .tm-close { position: fixed; z-index: 61; width: 36px; height: 36px; box-sizing: border-box; border-radius: 50%; background: var(--surface); border: 2px solid var(--text-strong); box-shadow: 0 2px 10px rgba(0,0,0,0.45); color: var(--text-strong); font-size: 1rem; font-weight: 700; line-height: 1; padding: 0; cursor: pointer; }
 @keyframes tm-grow { from { transform: scale(.55); opacity: .4; } to { transform: scale(1); opacity: 1; } }
 .tm-foot { text-align: right; line-height: 0; margin-top: 4px; }
 .tm-dl { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; width: 24px; height: 24px; background: none; border: none; cursor: pointer; color: var(--accent, #2f6bff); padding: 0; margin: 0; line-height: 0; flex: 0 0 auto; }
