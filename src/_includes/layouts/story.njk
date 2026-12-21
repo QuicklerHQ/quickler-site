@@ -173,6 +173,20 @@
   {%- endif %}
 
   {%- for f in homeFeatures or [] %}
+  {%- set _isClip = f.window in ['chat', 'done', 'photos', 'edit', 'todo'] %}
+  {%- if _isClip %}
+  {#- A film section uses the site's one 60/40 split (Philip 21 Dec 2026 19:36): text left, film right, sides alternating; stacked text first on a phone. -#}
+  <section class="hey-sec aw-sec hey-split">
+    <div class="split split-center{% if loop.index0 % 2 == 1 %} split-flip{% endif %}"><div class="split-body">
+      <div class="split-main">
+        <h2 class="hey-h2">{{ f.title }}</h2>
+        <p class="hey-p">{{ f.text | safe }}</p>
+        {%- if f.href %}<p class="hey-p"><a href="{{ f.href }}">{{ f.more or 'More about this' }}</a></p>{% endif %}
+      </div>
+      <div class="split-side">{{ appWin(f.window, f.title) }}</div>
+    </div></div>
+  </section>
+  {%- else %}
   <section class="hey-sec{% if f.window %} aw-sec{% endif %}">
     <h2 class="hey-h2">{{ f.title }}</h2>
     <p class="hey-p">{{ f.text | safe }}</p>
@@ -180,6 +194,7 @@
     {%- elif f.image %}<div class="hey-shot hey-shot-phone"><picture><source srcset="{{ f.image }}.webp" type="image/webp"><img src="{{ f.image }}.jpg" alt="{{ f.title }} in Quickler" loading="lazy"></picture></div>{% endif %}
     {%- if f.href %}<p class="hey-p"><a href="{{ f.href }}">{{ f.more or 'More about this' }}</a></p>{% endif %}
   </section>
+  {%- endif %}
   {%- endfor %}
 
   <section class="hey-sec">

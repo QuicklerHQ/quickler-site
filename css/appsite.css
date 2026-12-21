@@ -1097,3 +1097,11 @@ body.app-home footer, body.app-heypage footer { background: var(--bg) !important
 @media (max-width: 600px) {
   .fc { margin-top: var(--space-3); }
 }
+
+/* Film sections on the home page sit in the one 60/40 split: text left-aligned, film beside it.
+   Text sizes step down a little inside the 60% column so long German or Finnish words still fit. */
+.hey-split .split-main { text-align: left; }
+.hey-split .hey-h2, .hey-split .hey-p { margin-left: 0; margin-right: 0; max-width: none; overflow-wrap: anywhere; hyphens: auto; }
+.hey .hey-split .hey-h2 { font-size: clamp(1.6rem, 2.8vw, 2.4rem) !important; }
+.hey .hey-split .hey-p { font-size: clamp(1.05rem, 1.5vw, 1.35rem) !important; }
+.hey-split .fc { margin: 0 auto; }
