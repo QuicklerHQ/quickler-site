@@ -1,0 +1,62 @@
+{#- THE ARTICLE TEMPLATE (Philip 21 Dec 2026, aye W-D-S-1: "i wonder if the articles might be done in a better way, copy these sites"):
+    guides, comparisons and other share-mode articles drawn as a calm reading page, not a Record table. Title block (kicker, big title, one-line
+    standfirst), a contents list built from the section headings (side on wide screens, folded at the top on a phone), the page's own To do list
+    as the key-facts box, sections as plain headings and words, the related guides as cards. Every word, link and id the Record version
+    carried is still here; only the markup is new. Styles: css/article.css (tokens only). Held pages never use this. -#}
+{%- set _artToc = { bg: 'На тази страница', cs: 'Na této stránce', da: 'På denne side', de: 'Auf dieser Seite', el: 'Σε αυτή τη σελίδα', es: 'En esta página', et: 'Sellel lehel', fi: 'Tällä sivulla', fr: 'Sur cette page', ga: 'Ar an leathanach seo', hr: 'Na ovoj stranici', hu: 'Ezen az oldalon', it: 'In questa pagina', lt: 'Šiame puslapyje', lv: 'Šajā lapā', mt: "F'din il-paġna", nl: 'Op deze pagina', pl: 'Na tej stronie', pt: 'Nesta página', ro: 'Pe această pagină', sk: 'Na tejto stránke', sl: 'Na tej strani', sv: 'På den här sidan' } %}
+
+{#- head: kicker parts and title. groups: [{label,id,rows:[{q,a,note,id}]}]. todo: [{html}]. related: [{href,label,blurb}]. try: HTML of the sign-up line or ''. -#}
+{% macro article(check, day, time, who, title, sub, todo, todoHeading, groups, related, relatedLabel, lang, tryTop, tryBottom) -%}
+{%- set tocLabel = _artToc[lang] or 'On this page' %}
+{#- Every section gets an id no row already uses, so a contents link always lands on its own heading. -#}
+{%- set _used = ['top'] %}{% for g in groups %}{% for r in g.rows %}{% if r.id %}{% set _used = (_used.push(r.id), _used) %}{% endif %}{% endfor %}{% endfor %}
+{%- set _rid = 'related-guides' %}{% if _rid in _used %}{% set _rid = 'related-guides-cards' %}{% endif %}{% set _used = (_used.push(_rid), _used) %}
+{%- set _gids = [] %}{% for g in groups %}{% set _g = g.id or ('sec-' + loop.index) %}{% if _g in _used %}{% set _g = _g + '-part' %}{% endif %}{% if _g in _used %}{% set _g = _g + '-' + loop.index %}{% endif %}{% set _used = (_used.push(_g), _used) %}{% set _gids = (_gids.push(_g), _gids) %}{% endfor %}
+<article class="art">
+  <header class="art-head">
+    <p class="art-kicker"><span class="art-cat">{{ check }}</span><span class="art-dot" aria-hidden="true"></span><span class="art-day">{{ day }}{% if time %}, {{ time }}{% endif %}</span>{% if who %}<span class="art-dot" aria-hidden="true"></span><span class="art-who">{{ who }}</span>{% endif %}</p>
+    <h1 class="art-title">{{ title | safe }}</h1>
+    {%- if sub %}<p class="art-sub">{{ sub | safe }}</p>{% endif %}
+    {%- if tryTop %}{{ tryTop | safe }}{% endif %}
+  </header>
+  <div class="art-toc" role="navigation" aria-label="{{ tocLabel }}">
+    <details>
+      <summary>{{ tocLabel }}</summary>
+      <ol>
+      {%- for g in groups %}{% if g.label %}<li><a href="#{{ _gids[loop.index0] }}">{{ g.label | striptags | safe }}</a></li>{% endif %}{% endfor %}
+      {%- if related | length %}<li><a href="#{{ _rid }}">{{ relatedLabel }}</a></li>{% endif %}
+      </ol>
+    </details>
+  </div>
+  <div class="art-main">
+    {%- if todo | length %}
+    <aside class="art-facts">
+      <h2 class="art-facts-h">{{ todoHeading }}</h2>
+      <ul>{% for it in todo %}<li>{{ it.html | safe }}</li>{% endfor %}</ul>
+    </aside>
+    {%- endif %}
+    {%- for g in groups %}
+    <section class="art-sec" id="{{ _gids[loop.index0] }}">
+      <h2 class="art-h2">{{ g.label | safe }}</h2>
+      {%- for r in g.rows %}
+      <div class="art-row"{% if r.id %} id="{{ r.id }}"{% endif %}>
+        {%- if r.q %}<h3 class="art-h3">{{ r.q | safe }}</h3>{% endif %}
+        <div class="art-body">{{ r.a | safe }}</div>
+        {%- if r.note %}<div class="art-body art-note">{{ r.note | safe }}</div>{% endif %}
+      </div>
+      {%- endfor %}
+    </section>
+    {%- endfor %}
+    {%- if tryBottom %}{{ tryBottom | safe }}{% endif %}
+    {%- if related | length %}
+    <section class="art-sec art-related" id="{{ _rid }}">
+      <h2 class="art-h2">{{ relatedLabel }}</h2>
+      <div class="art-cards">
+        {%- for r in related %}<a class="art-card" href="{{ r.href }}"><span class="art-card-t">{{ r.label }}</span>{% if r.blurb %}<span class="art-card-b">{{ r.blurb }}</span>{% endif %}</a>{% endfor %}
+      </div>
+    </section>
+    {%- endif %}
+  </div>
+</article>
+<script>(function(){try{var d=document.querySelector('.art-toc details');if(d&&window.matchMedia('(min-width:1100px)').matches)d.open=true}catch(e){}})()</script>
+{%- endmacro %}

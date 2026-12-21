@@ -7,6 +7,7 @@ layout: layouts/believe.njk
 permalink: "/news/{{ item.id }}/index.html"
 eleventyExcludeFromCollections: false
 eleventyComputed:
+  headExtra: '<link rel="stylesheet" href="/css/article.css?v={{ site.version }}">'
   seo:
     title: "{{ item.title }} | Quickler news"
     description: "{{ item.summary }}"
@@ -16,17 +17,21 @@ eleventyComputed:
     lang: "en"
     jsonld: "{{ item | newsJsonLd | safe }}"
 ---
-<div class="card">
-  <p class="site-words" style="margin:0"><time datetime="{{ item.date }}">{{ item.dateText }}</time></p>
-  <h1 class="site-home-h2" style="font-size:2rem">{{ item.title }}</h1>
+<article class="art art-solo">
+  <header class="art-head">
+    <p class="art-kicker"><span class="art-cat">{{ "News" }}</span><span class="art-dot" aria-hidden="true"></span><time datetime="{{ item.date }}">{{ item.dateText }}</time></p>
+    <h1 class="art-title">{{ item.title }}</h1>
+  </header>
+  <div class="art-main art-body">
   {%- for p in item.body %}
   {%- if p.startsWith('<h2') %}
-  {{ p | replace('<h2>', '<h2 class="site-h" style="margin:18px 0 6px">') | safe }}
-  {%- elif p.startsWith('<ol') %}
-  {{ p | replace('<ol>', '<ol class="site-words" style="margin:0 0 12px;padding-left:1.4em">') | safe }}
+  {{ p | replace('<h2>', '<h2 class="art-h2">') | safe }}
+  {%- elif p.startsWith('<ol') or p.startsWith('<ul') %}
+  {{ p | safe }}
   {%- else %}
-  <p class="site-words">{{ p | safe }}</p>
+  <p>{{ p | safe }}</p>
   {%- endif %}
   {%- endfor %}
-  <p class="site-words">Quickler. More in the <a href="/news/">news archive</a>.</p>
-</div>
+  <p class="art-note">Quickler. More in the <a href="/news/">news archive</a>.</p>
+  </div>
+</article>

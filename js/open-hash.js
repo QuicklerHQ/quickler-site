@@ -9,7 +9,7 @@
     if (!el) return;
     for (var p = el; p; p = p.parentElement) { if (p.tagName === "DETAILS") p.open = true; }
     setTimeout(function () {
-      el.scrollIntoView({ block: "center", behavior: "smooth" });
+      el.scrollIntoView({ block: el.closest(".art") ? "start" : "center", behavior: "smooth" });
       el.classList.add("hash-lit");
       setTimeout(function () { el.classList.remove("hash-lit"); }, 2400);
     }, 60);
