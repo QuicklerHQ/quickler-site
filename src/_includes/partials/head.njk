@@ -17,13 +17,13 @@ preload are identical on every page -> defined ONCE here. -#}
   {%- if appMode == 'home' %}<script src="/js/home-film.js?v={{ site.version }}" defer></script>{% endif %}
 
   <meta charset="UTF-8">
-  <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
-  <link rel="icon" href="/favicon.ico?v=4" sizes="any">
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48.png?v=4">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png?v=4">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png?v=4">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?v=4">
-  <link rel="manifest" href="/site.webmanifest?v=4">
+  <link rel="icon" href="/favicon.svg?v=5" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=5" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48.png?v=5">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png?v=5">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png?v=5">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?v=5">
+  <link rel="manifest" href="/site.webmanifest?v=5">
   <meta name="theme-color" content="#F7F6F4">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -53,7 +53,11 @@ preload are identical on every page -> defined ONCE here. -#}
       raster format (PNG/JPG -- SVG is not rendered by WhatsApp/LinkedIn/X).
       A relative seo.ogImage ("/assets/og/og-gas.jpg") is prefixed with the
       domain here so pages can stay path-relative. -#}
-  {%- set ogImg = seo.ogImage or (site.domain + "/assets/og/default-v2.png") %}
+  {%- set ogImg = seo.ogImage or (site.domain + "/assets/og/default-v3-2026-12-21.png") %}
+  {#- Brand kit 21 Dec 2026: the cards made before it (retyped or old-slash wordmark) are swapped here for their redrawn twins, so no page file needs touching. -#}
+  {%- set _ogRetired = { "/assets/og/default-v2.png": "/assets/og/default-v3-2026-12-21.png", "/assets/ad-images/logo-gradient-1x1.png": "/assets/og/og-square-2026-12-21.png" } %}
+  {%- if _ogRetired[ogImg] %}{% set ogImg = _ogRetired[ogImg] %}{% endif %}
+  {%- if ogImg.startsWith("/assets/og/og-") and ogImg.endsWith(".jpg") %}{% set ogImg = ogImg.replace(".jpg", "-2026-12-21.jpg") %}{% endif %}
   {%- if ogImg and (ogImg | first) == "/" %}{% set ogImg = site.domain + ogImg %}{% endif %}
   {#- Cache-buster: WhatsApp/LinkedIn/X cache OG images hard by URL. Appending
       the site version forces a refetch whenever the card art changes, without
