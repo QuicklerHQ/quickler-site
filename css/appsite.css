@@ -511,10 +511,10 @@ body.app-heypage .app-section { overflow-x: hidden; }
 /* TOP BAR AS HEY'S (Philip 5 Nov 2026 12:13): dark bold links, a NEW badge,
    a grey "SIGN IN" pill and a gradient "TRY" pill. */
 nav:is([aria-label="Primary"],.nav-primary) { box-shadow: 0 8px 24px rgba(12,23,52,0.08) !important; border: 0 !important; }
-nav:is([aria-label="Primary"],.nav-primary) .nav-menu a { color: #0c1734 !important; font-weight: 700 !important; font-size: 1rem !important; position: relative; }
+nav:is([aria-label="Primary"],.nav-primary) .nav-menu a { color: #0c1734 !important; font-weight: 500 !important; font-size: 0.95rem !important; text-transform: none !important; letter-spacing: 0 !important; position: relative; }
 nav:is([aria-label="Primary"],.nav-primary) .nav-menu a:hover { background: transparent !important; color: #5A4FCF !important; }
-nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-login { background: #ece8e2 !important; text-transform: uppercase; letter-spacing: 0.04em; font-weight: 800 !important; padding: 10px 18px !important; margin-left: 10px; }
-nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-cta-pill { background: linear-gradient(90deg, #5A4FCF, #2F6BFF) !important; text-transform: uppercase; letter-spacing: 0.04em; font-weight: 800 !important; padding: 10px 20px !important; color: #fff !important; }
+nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-login { background: none !important; border: 0 !important; box-shadow: none !important; text-transform: none !important; letter-spacing: 0 !important; font-weight: 500 !important; padding: 10px 12px !important; margin-left: 6px; }
+nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-cta-pill { background: linear-gradient(90deg, #5A4FCF, #2F6BFF) !important; text-transform: none !important; letter-spacing: 0 !important; font-weight: 600 !important; font-size: 0.92rem !important; padding: 8px 16px !important; color: #fff !important; }
 nav:is([aria-label="Primary"],.nav-primary) .nav-new { position: absolute; top: -10px; left: 50%; transform: translateX(-50%) rotate(-6deg); background: #ff6f61; color: #fff; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.06em; padding: 2px 7px; border-radius: 999px; line-height: 1.3; }
 /* The app's Checks panel under every HEY hero (Philip 5 Nov 2026 12:17). */
 .hey-panel { max-width: 900px; margin: 0 auto 40px !important; padding: 26px 28px 20px !important; background: #fff !important; }

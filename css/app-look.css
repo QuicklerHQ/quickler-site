@@ -459,8 +459,8 @@ footer .site-lang select:focus-visible { outline: 2px solid var(--app-accent); o
 :where(html:not(:lang(en))) nav:is([aria-label="Primary"],.nav-primary):not(.nav-scrolled) { width: min(calc(100% - 32px), 1260px) !important; max-width: 1260px !important; }
 @media (min-width: 1041px) {
   :where(html:not(:lang(en))) nav:is([aria-label="Primary"],.nav-primary) .nav-menu a { font-size: 0.9rem !important; padding: 10px 8px !important; }
-  :where(html:not(:lang(en))) nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-login { padding: 10px 14px !important; margin-left: 6px !important; }
-  :where(html:not(:lang(en))) nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-cta-pill { padding: 10px 14px !important; }
+  :where(html:not(:lang(en))) nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-login { padding: 10px 10px !important; margin-left: 4px !important; }
+  :where(html:not(:lang(en))) nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-cta-pill { padding: 8px 14px !important; }
 }
 /* The Menu word sizes to its label ('Nabidka', 'Roghchlar') instead of spilling out of a 46px circle. */
 nav:is([aria-label="Primary"],.nav-primary) .nav-toggle { flex: 0 0 auto; white-space: nowrap; box-sizing: border-box; width: auto; min-width: 46px; padding-left: 16px !important; padding-right: 16px !important; }
