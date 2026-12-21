@@ -138,7 +138,16 @@
 
 {%- endmacro %}
 
-{%- macro appWin(kind) -%}
+{#- FEATURE CLIPS (Philip 21 Dec 2026 19:26): five of the windows are now short silent recordings of the
+    real demo page, /assets/clips/. Dimensions are the 2x file size halved, so nothing shifts as it loads.
+    Behaviour: /js/feature-clips.js (plays on screen only). Styles: css/appsite.css ("fc-"). "place" and
+    "snap" have no clip and keep their own windows. -#}
+{%- set _clips = {'chat': [480, 680], 'done': [480, 680], 'photos': [600, 640], 'edit': [600, 640], 'todo': [600, 480]} %}
+
+{%- macro appWin(kind, label) -%}
+{%- if _clips[kind] %}
+<div class="fc fc-{{ kind }}" style="max-width:{{ _clips[kind][0] }}px"><video class="fc-video" muted loop playsinline preload="none" width="{{ _clips[kind][0] }}" height="{{ _clips[kind][1] }}" poster="/assets/clips/{{ kind }}.jpg?v={{ site.version }}" data-src="/assets/clips/{{ kind }}.mp4?v={{ site.version }}" aria-label="{{ label }}" style="aspect-ratio:{{ _clips[kind][0] }}/{{ _clips[kind][1] }}"></video></div>
+{%- else %}
 <div class="aw aw-{{ kind }}" data-aw="{{ kind }}">
   {{ winBar() }}
   <div class="aw-body">
@@ -178,6 +187,7 @@ Apply a unique identification number to the stepladder in the store." style="lef
   {%- endif %}
   </div>
 </div>
+{%- endif %}
 {%- endmacro %}
 
 {%- macro photoData() -%}

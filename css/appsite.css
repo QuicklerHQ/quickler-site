@@ -1087,3 +1087,11 @@ body.app-home footer, body.app-heypage footer { background: var(--bg) !important
 
 
 /* Site text colours and surfaces: tokens.css (Philip 21 Dec 2026). */
+
+/* Feature clips (Philip 21 Dec 2026): silent recordings of the real demo page, in place of the live windows.
+   Size comes from the video's own width and height, so nothing shifts as it loads. */
+.fc { width: 100%; margin: var(--space-4) auto 0; border-radius: var(--radius-md); overflow: hidden; background: var(--surface); border: 1px solid var(--line); }
+.fc-video { display: block; width: 100%; height: auto; object-fit: cover; background: var(--surface); }
+@media (max-width: 600px) {
+  .fc { margin-top: var(--space-3); }
+}
