@@ -148,7 +148,7 @@
     // stretched from a pill into a lozenge as it got shorter.
     "nav.nav-holiday .nav-name{border-radius:999px;align-self:center;" +
     "margin:0;transition:padding 0.25s ease;" +
-    "background:rgba(255,255,255,.95);box-shadow:0 4px 14px rgba(26,82,208,.24)}";
+    "background:rgba(255,255,255,.95);box-shadow:none}";
   document.head.appendChild(css);
   nav.classList.add("nav-holiday");
   function fit() {

@@ -10,7 +10,7 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-band { box-sizing: border-box; text-align: center; padding: 12px clamp(14px, 4vw, 48px) 12px; overflow: hidden; max-height: 14rem; opacity: 1;
   transition: max-height .9s ease, padding .9s ease, opacity .6s ease; }
 .fi-h1 { margin: 0 auto; max-width: 1100px; font-size: clamp(1.05rem, 2.3vw, 1.55rem); line-height: 1.25; font-weight: 700; letter-spacing: -.015em; color: var(--fi-ink); text-wrap: balance; }
-.fi-p { margin: 6px auto 0; max-width: 760px; font-size: clamp(.95rem, 1.8vw, 1.15rem); line-height: 1.4; color: var(--ink, #2A2530); text-wrap: balance; }
+.fi-p { margin: var(--q-space-2) auto 0; max-width: 760px; font-size: clamp(.95rem, 1.8vw, 1.15rem); line-height: 1.4; color: var(--ink, #2A2530); text-wrap: balance; }
 
 /* The film: as wide as the screen at every width (Philip 21 Dec 2026). */
 .fi-stage.qp-wrap { width: 100%; max-width: none; margin: 0; border-radius: 0; background: #000; aspect-ratio: auto; height: var(--fi-h, calc(100svh - 64px)); }
@@ -24,7 +24,7 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-cap-t { font-weight: 600; }
 .fi-cap { padding: 0 12%; }
 @media (max-width: 700px) { .fi-cap { padding: 0 4%; } }
-.fi-cap-t { background: rgba(0,0,0,.8); padding: 3px 10px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.fi-cap-t { background: rgba(0,0,0,.8); padding: 3px var(--q-space-3); border-radius: var(--radius-sm); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .fi-cap-on { color: #D01678; font-weight: 700; }
 
 /* Animated intro (JS adds .fi-anim; without it, or with reduced motion, both lines stay as plain text). */
@@ -40,7 +40,7 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-stage.qp-idle .qp-bar { opacity: 1; }
 .fi-stage .qp-bar { padding: 0; }
 /* The heading is visible only while he is on camera, 8 s to 15.37 s (JS adds .fi-show; it fades in and out, and goes on a seek back or the loop). */
-.fi-anim .fi-band .fi-h1 { opacity: 0; transition: opacity .4s ease; }
+.fi-anim .fi-band .fi-h1 { opacity: 0; transition: opacity var(--motion-slow) ease; }
 .fi-anim .fi-band .fi-h1.fi-show { opacity: 1; }
 
 
@@ -53,7 +53,7 @@ html.fi-film-on .lc-chat { opacity: 0 !important; visibility: hidden !important;
 
 /* Sound button (Philip 21 Dec 2026, 20:17). Muted: big speaker-with-a-cross in the middle on hover or keyboard focus; on touch screens a 44px one in the corner. Unmuted: a small plain speaker top right on hover. */
 .fi-snd { position: absolute; z-index: 6; top: calc(var(--pic-y, 0px) + 12px); left: calc(var(--pic-x, 0px) + var(--pic-w, 100%) - 40px - 12px); right: auto; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; display: flex; align-items: center; justify-content: center;
-  background: rgba(20,16,24,.5); color: #fff; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s ease, background .2s ease; }
+  background: rgba(20,16,24,.5); color: #fff; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity var(--motion-base) ease, background var(--motion-base) ease; }
 .fi-snd svg { width: 52%; height: 52%; display: block; }
 .fi-stage:hover .fi-snd { opacity: .75; pointer-events: auto; }
 .fi-stage .fi-snd:hover, .fi-stage .fi-snd:focus-visible { opacity: 1; pointer-events: auto; }

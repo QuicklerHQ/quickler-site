@@ -47,6 +47,23 @@
   --q-focus: 0 0 0 3px var(--q-fuchsia-100), 0 0 0 1px var(--q-fuchsia-600);
   --q-report-max: 960px; --q-app-max: 1200px; --q-touch: 44px;
 
+  /* ---- TINTS: the only see-through colours (focus halos, pulses, hairlines on
+     dark, scrims). Never a shadow colour. ---- */
+  --q-fuchsia-a5: color-mix(in srgb, var(--q-fuchsia-600) 5%, transparent);
+  --q-fuchsia-a8: color-mix(in srgb, var(--q-fuchsia-600) 8%, transparent);
+  --q-fuchsia-a15: color-mix(in srgb, var(--q-fuchsia-600) 15%, transparent);
+  --q-fuchsia-a35: color-mix(in srgb, var(--q-fuchsia-600) 35%, transparent);
+  --q-fuchsia-a45: color-mix(in srgb, var(--q-fuchsia-600) 45%, transparent);
+  --q-fuchsia-a75: color-mix(in srgb, var(--q-fuchsia-600) 75%, transparent);
+  --q-ink-a6: color-mix(in srgb, var(--q-ink-900) 6%, transparent);
+  --q-ink-a12: color-mix(in srgb, var(--q-ink-900) 12%, transparent);
+  --q-ink-a24: color-mix(in srgb, var(--q-ink-900) 24%, transparent);
+  --q-ink-a48: color-mix(in srgb, var(--q-ink-900) 48%, transparent);
+  --white-a14: rgba(255, 255, 255, 0.14);
+  --white-a50: rgba(255, 255, 255, 0.5);
+  --white-a72: rgba(255, 255, 255, 0.72);
+  --white-a90: rgba(255, 255, 255, 0.9);
+
   /* ---- COLOUR: the site's names, pointed at the kit ---------- */
   --bg: var(--q-page);
   --text-strong: var(--q-ink-900);
@@ -140,12 +157,23 @@
   --font: "Space Grotesk", "Space Grotesk Fallback", system-ui, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --fs-label: 12px; /* small capitals label, Medium, 0.12em */
-  --fs-card: 13px; /* card text, name Bold, rest Regular */
-  --fs-intro: 14px; /* intro line */
-  --fs-body: 17px; /* running text */
-  --fs-title: 28px; /* a card or section title, Bold */
-  --fs-h3: 18px;
+  /* Type scale (rem, so browser text size still works). Every font-size on the
+     site is one of these steps; the CSS files hold no literal sizes. */
+  --fs-label: 0.75rem; /* 12 small capitals label, Medium, 0.12em */
+  --fs-card: 0.8125rem; /* 13 card text, name Bold, rest Regular */
+  --fs-intro: 0.875rem; /* 14 intro line, small print */
+  --fs-ui: 0.9375rem; /* 15 interface text (the kit body size) */
+  --fs-base: 1rem; /* 16 */
+  --fs-body: 1.0625rem; /* 17 running text */
+  --fs-h3: 1.125rem; /* 18 */
+  --fs-lead: 1.25rem; /* 20 lead paragraph, small heading */
+  --fs-h4: 1.375rem; /* 22 kit h2 */
+  --fs-sub: 1.5rem; /* 24 */
+  --fs-title: 1.75rem; /* 28 a card or section title, Bold */
+  --fs-stat: 2rem; /* 32 big figures */
+  --fs-xl: 2.5rem; /* 40 */
+  --fs-2xl: 3rem; /* 48 */
+  --fs-3xl: 4rem; /* 64 */
   --fs-h2: clamp(28px, 2.6vw, 36px); /* section heading */
   --fs-h1: clamp(34px, 3.4vw, 52px); /* page heading */
   --fs-display: clamp(40px, 5.2vw, 78px); /* hero heading */

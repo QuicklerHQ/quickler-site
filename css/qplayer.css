@@ -7,7 +7,7 @@
 :root { --qp-gradient: var(--q-ink-900); }
 .qp-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--q-radius-lg); background: #000; }
 .qp-wrap video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; border-radius: var(--q-radius-lg); background: #000; object-fit: contain; }
-.qp-wrap .qp-bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; align-items: center; gap: 4px; padding: 0 8px 8px;
+.qp-wrap .qp-bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; align-items: center; gap: var(--q-space-1); padding: 0 var(--q-space-2) var(--q-space-2);
   background: transparent; color: #fff; border-radius: 0 0 var(--q-radius-lg) var(--q-radius-lg); }
 .qp-btn { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; opacity: .9; filter: drop-shadow(0 1px 3px rgba(0,0,0,.7)); padding: 0; border: 0; border-radius: var(--q-radius-md); background: transparent; color: #fff; cursor: pointer; }
 .qp-btn svg { width: 18px; height: 18px; }
@@ -26,31 +26,31 @@
 .qp-wrap:fullscreen video { border-radius: 0 !important; object-fit: contain; }
 .qp-wrap:fullscreen .qp-bar { border-radius: 0; }
 .qp-wrap:-webkit-full-screen { width: 100%; height: 100%; aspect-ratio: auto; background: #000; }
-@media (max-width: 520px) { .qp-wrap .qp-bar { padding: 0 4px 6px; } }
+@media (max-width: 520px) { .qp-wrap .qp-bar { padding: 0 var(--q-space-1) var(--q-space-2); } }
 
 /* Feature and watch pages: the player sits under the intro. */
-.fx-video { max-width: 960px; margin: 22px 0 8px; }
-.fx-page .fx-h2 { font-size: 1.2rem; margin-top: 28px; }
-.fx-q { padding: 14px 0; border-top: 1px solid var(--line, #e5e5e5); margin-top: 18px; }
-.fx-q h2 { font-size: 1.05rem; margin: 0 0 4px; }
+.fx-video { max-width: 960px; margin: var(--q-space-5) 0 var(--q-space-2); }
+.fx-page .fx-h2 { font-size: var(--fs-lead); margin-top: var(--q-space-6); }
+.fx-q { padding: var(--q-space-4) 0; border-top: var(--border); margin-top: var(--q-space-4); }
+.fx-q h2 { font-size: var(--fs-body); margin: 0 0 var(--q-space-1); }
 
 /* Bar hides while playing after 3 s without a move, tap or key, or when the pointer leaves (Philip 11 Nov and 21 Dec 2026). */
-.qp-wrap .qp-bar { transition: opacity .3s ease; }
-.qp-wrap .qp-cap { transition: bottom .3s ease; }
+.qp-wrap .qp-bar { transition: opacity var(--motion-base) ease; }
+.qp-wrap .qp-cap { transition: bottom var(--motion-base) ease; }
 @media (prefers-reduced-motion: reduce) { .qp-wrap .qp-bar, .qp-wrap .qp-cap { transition: none; } }
 .qp-wrap.qp-idle .qp-bar { opacity: 0; pointer-events: none; }
 .qp-wrap.qp-idle, .qp-wrap.qp-idle video { cursor: none; }
 
 /* Captions (Philip 23 Nov 2026): CC button in the bar. Text sits over the foot of the picture, above the
    bar, in the pane and in fullscreen alike (Philip 5 Dec 2026: subtitles must show in the video panes). */
-.qp-btn.qp-cc { width: auto; min-width: 34px; padding: 0 6px; margin-left: auto; text-shadow: 0 1px 3px rgba(0,0,0,.7); font-size: 12px; font-weight: 700; line-height: 1; font-family: inherit; letter-spacing: .04em; }
+.qp-btn.qp-cc { width: auto; min-width: 34px; padding: 0 var(--q-space-2); margin-left: auto; text-shadow: 0 1px 3px rgba(0,0,0,.7); font-size: var(--fs-label); font-weight: 700; line-height: 1; font-family: inherit; letter-spacing: .04em; }
 .qp-btn.qp-cc[aria-pressed="true"] { background: rgba(255,255,255,0.28); box-shadow: none; }
 .qp-wrap .qp-cap { display: none; position: absolute; left: 0; right: 0; bottom: 5%; z-index: 2; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(.95rem, 2vw, 1.35rem); line-height: 1.35; color: #fff; white-space: pre-line; }
-.qp-wrap .qp-cap-text { background: rgba(0,0,0,.72); padding: 2px 8px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.qp-wrap .qp-cap-text { background: rgba(0,0,0,.72); padding: 2px var(--q-space-2); border-radius: var(--radius-sm); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
 .qp-wrap:fullscreen .qp-cap { font-size: clamp(1rem, 2.4vw, 1.6rem); }
 .qp-wrap.qp-cc-on .qp-cap { display: block; }
-@media (max-width: 520px) { .qp-wrap .qp-cap { font-size: .9rem; } }
+@media (max-width: 520px) { .qp-wrap .qp-cap { font-size: var(--fs-intro); } }
 /* The home video sits in a gradient frame: captions there are white. */
 
 
