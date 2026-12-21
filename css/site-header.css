@@ -68,3 +68,13 @@ html body.nav-page-open main:not(#nx), html body.nav-page-open footer:not(#nx), 
 html body nav.nav-primary[aria-label] .nav-actions a.nav-cta-pill:not(#nx), html body nav.nav-primary[aria-label] .nav-actions a.nav-cta-pill:hover:not(#nx) { text-decoration: none !important; }
 /* The page body keeps the browser's 8px margin above 600px, which stopped the bar short of the screen edges. */
 html body:not(#nx) { margin: 0 !important; }
+
+/* Live demo line inside the bar: plain text, no box (Philip 21 Dec 2026 17:17). */
+html body nav.nav-primary[aria-label] a.nav-demo:not(#nx) {
+  flex: 1 1 auto; text-align: center; color: #4A4552 !important; font-family: "Space Grotesk", system-ui, sans-serif; font-size: 1rem; font-weight: 400 !important; text-decoration: none; padding: 0 16px;
+}
+html body nav.nav-primary[aria-label] a.nav-demo:hover:not(#nx) { color: #5A4FCF !important; text-decoration: underline; }
+@media (max-width: 899px) {
+  html body nav.nav-primary[aria-label]:not(#nx) { flex-wrap: wrap !important; }
+  html body nav.nav-primary[aria-label] a.nav-demo:not(#nx) { order: 3; flex: 0 0 100%; padding: 0 0 4px; }
+}
