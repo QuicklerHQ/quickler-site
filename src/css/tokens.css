@@ -1,64 +1,96 @@
 /* ============================================================
    QUICKLER DESIGN TOKENS - THE SINGLE SOURCE OF TRUTH
    ------------------------------------------------------------
-   Philip 21 Dec 2026 (the "Colours already taken" board): calm
-   warm off-white, near-black purple-tinted type, one spacing
-   scale, Space Grotesk. Change one value here and it changes on
-   every page. Loaded FIRST on every layout (partials/head.njk).
-
-   Rules: stylesheets use var(--token) for colour, space, radius
-   and type. Importance is shown by weight and colour, never by
-   many sizes. The brand gradient is for the logo and the one
-   main button only. See plans/design-tokens.md "Where it lives".
+   Brand kit, Philip 21 Dec 2026 17:41 ("apply to web and dash in
+   full be 100% consistent"): /home/claude/shared/brand/
+   quickler-brand/ BRAND.md and tokens.css. Light mode only.
+   Fuchsia ONLY for the logo i-mark, links and ONE primary
+   button per screen; status colours ONLY for status; no
+   gradients anywhere. Loaded FIRST on every layout
+   (partials/head.njk). See plans/design-tokens.md.
    ============================================================ */
 
 :root {
-  /* ---- COLOUR ------------------------------------------------ */
-  --bg: #f7f6f4; /* page background, calm warm off-white */
-  --text-strong: #141018; /* headings, bold names (17.4 to 1 on --bg) */
-  --text: #2a2530; /* body copy (13.8 to 1) */
-  --text-muted: #4a4552; /* labels, captions, meta (8.6 to 1) */
-  --surface: #ffffff; /* cards and panels sitting on --bg */
-  --surface-alt: #efede9; /* a quiet tinted band or hover on --bg */
-  --line: rgba(20, 16, 24, 0.14); /* hairline */
-  --line-strong: rgba(20, 16, 24, 0.24); /* a firmer border */
+  /* ---- BRAND KIT (--q-*), copied as is from quickler-brand/tokens.css ---- */
+  --q-fuchsia-600: #D01678; /* logo, primary button, links. 5.2:1 on white */
+  --q-fuchsia-700: #AE1163; /* hover/pressed, fuchsia text on tints */
+  --q-fuchsia-100: #F9D0E4; /* focus halo, selected outline (decoration only) */
+  --q-fuchsia-50:  #FCE8F2; /* selected rows, highlights (background only) */
+  --q-ink-900: #141018; /* headings */
+  --q-ink-700: #2A2530; /* body and table text */
+  --q-ink-500: #5C5664; /* labels, dates, helper text */
+  --q-ink-400: #8A8491; /* placeholders and disabled ONLY */
+  --q-border:  #E6E2E8; /* card and input edges */
+  --q-divider: #EFECF1; /* table row lines, progress track */
+  --q-sunken:  #F1EFEC; /* section headers, wells, N/A pills */
+  --q-page:    #F7F6F4; /* page background */
+  --q-surface: #FFFFFF; /* cards */
+  --q-ok:     #0E7349; --q-ok-bg:     #E3F4EC;
+  --q-action: #8F5300; --q-action-bg: #FFF1D6;
+  --q-fail:   #B8360F; --q-fail-bg:   #FDE8E1;
+  --q-na:     #5C5664; --q-na-bg:     #F1EFEC;
+  --q-font: 'Space Grotesk', system-ui, sans-serif;
+  --q-text-eyebrow: 12px; --q-text-meta: 13px; --q-text-small: 14px; --q-text-body: 15px;
+  --q-text-h3: 16px; --q-text-h2: 22px; --q-text-stat: 32px; --q-text-h1: 40px;
+  --q-leading-body: 1.45; --q-leading-tight: 1.1;
+  --q-space-1: 4px; --q-space-2: 8px; --q-space-3: 12px; --q-space-4: 16px;
+  --q-space-5: 24px; --q-space-6: 32px; --q-space-7: 48px; --q-space-8: 64px;
+  --q-radius-sm: 6px; --q-radius-md: 12px; --q-radius-lg: 16px; --q-radius-xl: 20px; --q-radius-pill: 999px;
+  --q-line: 1px solid var(--q-border);
+  --q-row-line: 1px solid var(--q-divider);
+  --q-focus: 0 0 0 3px var(--q-fuchsia-100), 0 0 0 1px var(--q-fuchsia-600);
+  --q-report-max: 960px; --q-app-max: 1200px; --q-touch: 44px;
 
-  --on-dark: #ffffff; /* text on a dark band or on a filled button */
+  /* ---- COLOUR: the site's names, pointed at the kit ---------- */
+  --bg: var(--q-page);
+  --text-strong: var(--q-ink-900);
+  --text: var(--q-ink-700);
+  --text-muted: var(--q-ink-500);
+  --surface: var(--q-surface);
+  --surface-alt: var(--q-sunken);
+  --line: var(--q-border);
+  --line-strong: #D6D1D9; /* a firmer edge (inputs); still a neutral, never a colour */
+
+  --on-dark: #ffffff;
   --on-dark-soft: rgba(255, 255, 255, 0.72);
-  --surface-dark: #141018; /* a dark band */
+  --surface-dark: var(--q-ink-900);
 
-  /* Links and the one blue. --accent is AA on white and on --bg. */
-  --blue: #2d69fb; /* the logo blue, for fills */
-  --accent: #1a52d0; /* links, small blue text, focus rings */
-  --accent-hover: #1a57f0;
-  --accent-soft: rgba(47, 107, 255, 0.1);
-  --blue-text: #1f54e0;
-  --blue-strong: #1f54e0;
-  --blue-soft: rgba(47, 107, 255, 0.09);
-  --pink: #f43f8c;
+  /* Links, the one primary button, focus. Was the logo blue. */
+  --blue: var(--q-fuchsia-600);
+  --accent: var(--q-fuchsia-600);
+  --accent-hover: var(--q-fuchsia-700);
+  --accent-soft: var(--q-fuchsia-50);
+  --blue-text: var(--q-fuchsia-700);
+  --blue-strong: var(--q-fuchsia-700);
+  --blue-soft: var(--q-fuchsia-50);
+  --pink: var(--q-fuchsia-600);
 
-  /* Brand gradient: ONLY the logo and the one main button. */
-  --brand-gradient: linear-gradient(90deg, #2f6bff 0%, #5a4fcf 35%, #7c3aed 65%, #f43f8c 100%);
+  /* No gradient any more: these names are kept so old rules still
+     resolve, and they now paint flat fuchsia. Use them only for the
+     one primary button. Text never uses them. */
+  --brand-gradient: linear-gradient(var(--q-fuchsia-600), var(--q-fuchsia-600));
   --gradient: var(--brand-gradient);
-  --brand-gradient-soft: linear-gradient(90deg, rgba(47, 107, 255, 0.1) 0%, rgba(124, 58, 237, 0.08) 60%, rgba(244, 63, 140, 0.08) 100%);
+  --brand-gradient-soft: linear-gradient(var(--q-fuchsia-50), var(--q-fuchsia-50));
 
-  /* States */
-  --success: #16a34a;
-  --success-text: #157f3c;
-  --success-soft: rgba(22, 163, 74, 0.08);
-  --warning: #b45309;
-  --warning-soft: rgba(180, 83, 9, 0.08);
-  --danger: #c0392b;
-  --danger-soft: rgba(192, 57, 43, 0.08);
+  /* States: status only */
+  --success: var(--q-ok);
+  --success-text: var(--q-ok);
+  --success-soft: var(--q-ok-bg);
+  --warning: var(--q-action);
+  --warning-soft: var(--q-action-bg);
+  --danger: var(--q-fail);
+  --danger-soft: var(--q-fail-bg);
 
-  /* ---- SPACING: one scale, 4 8 16 24 32 40 64 ---------------- */
-  --space-1: 4px;
-  --space-2: 8px; /* inside a group */
-  --space-3: 16px; /* between groups */
-  --space-4: 24px; /* between groups */
-  --space-5: 32px;
-  --space-6: 40px; /* at the edges */
-  --space-7: 64px; /* at the edges */
+  /* ---- SPACING: 4 8 12 16 24 32 48 64 only ------------------
+     The site's --space-1..7 keep their order (4 8 16 24 32 48 64);
+     12 is --q-space-3. 40 is gone (now 48). */
+  --space-1: var(--q-space-1); /* 4 */
+  --space-2: var(--q-space-2); /* 8, inside a group */
+  --space-3: var(--q-space-4); /* 16, between items */
+  --space-4: var(--q-space-5); /* 24, card padding, between groups */
+  --space-5: var(--q-space-6); /* 32, between sections */
+  --space-6: var(--q-space-7); /* 48, page padding desktop */
+  --space-7: var(--q-space-8); /* 64 */
   --section-space: clamp(var(--space-6), 8vw, var(--space-7));
   --section-space-tight: clamp(var(--space-4), 4vw, var(--space-6));
   --card-padding: var(--space-4);
@@ -67,24 +99,26 @@
   --width-page: 1200px;
   --width-prose: 760px;
   --width-form: 640px;
-  --gutter: clamp(var(--space-3), 4vw, var(--space-4));
+  --gutter: clamp(var(--space-3), 4vw, var(--space-6));
 
-  /* ---- RADIUS: scales with size ------------------------------ */
-  --radius-sm: 6px; /* chips, swatches, inputs */
-  --radius-md: 12px; /* cards */
-  --radius-lg: 18px; /* large panels */
-  --radius-pill: 999px; /* buttons, pills */
+  /* ---- RADIUS: 6 12 16 20 pill -------------------------------- */
+  --radius-sm: var(--q-radius-sm); /* chips */
+  --radius-md: var(--q-radius-md); /* buttons, inputs, toasts */
+  --radius-lg: var(--q-radius-lg); /* cards, sections */
+  --radius-xl: var(--q-radius-xl); /* large panels */
+  --radius-pill: var(--q-radius-pill);
 
-  /* ---- SHADOW ------------------------------------------------ */
-  --shadow-sm: 0 2px 8px rgba(20, 16, 24, 0.06);
-  --shadow-md: 0 4px 24px rgba(20, 16, 24, 0.08);
-  --shadow-lg: 0 18px 40px rgba(20, 16, 24, 0.1);
-  --shadow-soft: 0 6px 24px rgba(20, 16, 24, 0.06);
-  --shadow-card: 0 2px 12px rgba(20, 16, 24, 0.05);
-  --shadow-hover: 0 10px 32px rgba(20, 16, 24, 0.09);
+  /* ---- SHADOW: the kit has none; cards get a 1px Border edge -- */
+  --shadow-sm: inset 0 0 0 1px var(--q-border);
+  --shadow-md: inset 0 0 0 1px var(--q-border);
+  --shadow-lg: inset 0 0 0 1px var(--q-border);
+  --shadow-soft: inset 0 0 0 1px var(--q-border);
+  --shadow-card: inset 0 0 0 1px var(--q-border);
+  --shadow-hover: inset 0 0 0 1px var(--line-strong);
+  --focus-ring: var(--q-focus);
 
   /* ---- TYPE: Space Grotesk everywhere ------------------------ */
-  --font: "Space Grotesk", "Space Grotesk Fallback", "Segoe UI", system-ui, sans-serif;
+  --font: "Space Grotesk", "Space Grotesk Fallback", system-ui, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --fs-label: 12px; /* small capitals label, Medium, 0.12em */
@@ -136,11 +170,11 @@
   --app-tint: var(--accent-soft);
   --accent-mid: var(--blue);
   --brand-blue: var(--blue);
-  --brand-indigo: #5a4fcf;
-  --brand-violet: #7c3aed;
+  --brand-indigo: var(--q-fuchsia-600);
+  --brand-violet: var(--q-fuchsia-600);
   --brand-pink: var(--pink);
   --highlight: var(--pink);
-  --highlight-soft: rgba(244, 63, 140, 0.1);
+  --highlight-soft: var(--q-fuchsia-50);
   --on-blue: #ffffff;
   --grey-50: var(--surface-alt);
   --grey-100: var(--surface-alt);

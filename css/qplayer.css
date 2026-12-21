@@ -1,20 +1,21 @@
 /* One video player for the whole site (Philip 11 Nov 2026): the home video,
    the feature videos and the /videos/ pages all use this. Markup comes from
    src/_includes/partials/video-player.njk, behaviour from /js/qplayer.js.
-   The bar is play/pause, seek and fullscreen only (Philip 9 Nov 2026), and
-   fades left to right through the Quickler logo's colours. */
-:root { --qp-gradient: linear-gradient(90deg, #3B5BDB 0%, #5A4FCF 35%, #7C3AED 65%, #EC4899 100%); }
-.qp-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; background: #000; }
-.qp-wrap video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; border-radius: 14px; background: #000; object-fit: contain; }
+   The bar is play/pause, seek and fullscreen only (Philip 9 Nov 2026).
+   Brand kit 21 Dec 2026: an Ink 900 bar (no big fuchsia fill); the progress
+   is fuchsia, as the kit's progress bar is. */
+:root { --qp-gradient: var(--q-ink-900); }
+.qp-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--q-radius-lg); background: #000; }
+.qp-wrap video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; border-radius: var(--q-radius-lg); background: #000; object-fit: contain; }
 .qp-wrap .qp-bar { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; align-items: center; gap: 12px; padding: 8px 14px;
-  background: #2F6BFF; background: var(--qp-gradient); color: #fff; border-radius: 0 0 14px 14px; }
-.qp-btn { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 8px; background: transparent; color: #fff; cursor: pointer; }
+  background: var(--qp-gradient); color: #fff; border-radius: 0 0 var(--q-radius-lg) var(--q-radius-lg); }
+.qp-btn { flex: none; display: inline-flex; align-items: center; justify-content: center; width: var(--q-touch); height: var(--q-touch); padding: 0; border: 0; border-radius: var(--q-radius-md); background: transparent; color: #fff; cursor: pointer; }
 .qp-btn:hover, .qp-btn:focus-visible { background: rgba(255,255,255,0.22); outline: none; }
 .qp-seek { flex: 1; min-width: 0; height: 24px; margin: 0; background: transparent; cursor: pointer; -webkit-appearance: none; appearance: none; touch-action: none; --p: 0%; }
 .qp-seek:focus-visible { outline: 2px solid #fff; outline-offset: 2px; border-radius: 4px; }
-.qp-seek::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(to right, #fff var(--p), rgba(255,255,255,0.35) var(--p)); }
+.qp-seek::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: linear-gradient(to right, var(--q-fuchsia-600) var(--p), rgba(255,255,255,0.35) var(--p)); }
 .qp-seek::-moz-range-track { height: 6px; border-radius: 3px; background: rgba(255,255,255,0.35); }
-.qp-seek::-moz-range-progress { height: 6px; border-radius: 3px; background: #fff; }
+.qp-seek::-moz-range-progress { height: 6px; border-radius: 3px; background: var(--q-fuchsia-600); }
 .qp-seek::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 14px; margin-top: -4px; border-radius: 50%; background: #fff; border: 0; }
 .qp-seek::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 0; }
 .qp-wrap:fullscreen { width: 100%; height: 100%; aspect-ratio: auto; border-radius: 0; background: #000; }
@@ -38,7 +39,7 @@
 
 /* Captions (Philip 23 Nov 2026): CC button in the bar. Text sits over the foot of the picture, above the
    bar, in the pane and in fullscreen alike (Philip 5 Dec 2026: subtitles must show in the video panes). */
-.qp-btn.qp-cc { width: auto; min-width: 36px; padding: 0 8px; font-size: 13px; font-weight: 700; line-height: 1; font-family: inherit; letter-spacing: .04em; }
+.qp-btn.qp-cc { width: auto; min-width: var(--q-touch); padding: 0 8px; font-size: 13px; font-weight: 700; line-height: 1; font-family: inherit; letter-spacing: .04em; }
 .qp-btn.qp-cc[aria-pressed="true"] { background: rgba(255,255,255,0.28); box-shadow: inset 0 -2px 0 #fff; }
 .qp-wrap .qp-cap { display: none; position: absolute; left: 0; right: 0; bottom: 60px; z-index: 2; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(.95rem, 2vw, 1.35rem); line-height: 1.35; color: #fff; white-space: pre-line; }
 .qp-wrap .qp-cap-text { background: rgba(0,0,0,.72); padding: 2px 8px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }

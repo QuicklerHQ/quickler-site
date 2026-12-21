@@ -471,8 +471,8 @@ section#top {
 .router-button-featured {
     background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(250, 252, 255, 0.82)),
-        linear-gradient(135deg, rgba(47, 107, 255, 0.16), rgba(244, 63, 140, 0.12));
-    border-color: rgba(47, 107, 255, 0.18);
+        linear-gradient(135deg, rgba(208, 22, 120, 0.16), rgba(208, 22, 120, 0.12));
+    border-color: rgba(208, 22, 120, 0.18);
 }
 
 .router-footer {
@@ -1269,8 +1269,8 @@ section#top {
 .fork-card-featured {
     background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(250, 252, 255, 0.84)),
-        linear-gradient(135deg, rgba(47, 107, 255, 0.14), rgba(244, 63, 140, 0.12));
-    border-color: rgba(47, 107, 255, 0.18);
+        linear-gradient(135deg, rgba(208, 22, 120, 0.14), rgba(208, 22, 120, 0.12));
+    border-color: rgba(208, 22, 120, 0.18);
 }
 
 .benefit-card,
@@ -1399,7 +1399,7 @@ section#top {
 #tab-current:checked ~ .tab-labels label[for="tab-current"] {
     background: var(--accent);
     color: #ffffff;
-    box-shadow: 0 14px 30px rgba(47, 107, 255, 0.24);
+    box-shadow: 0 14px 30px rgba(208, 22, 120, 0.24);
 }
 
 .tab-content {
@@ -1647,7 +1647,7 @@ section#top {
     border-bottom: 1px solid currentColor;
 }
 .cookie-banner-copy a:hover,
-.cookie-banner-copy a:focus-visible { color: var(--accent, #2f6bff); }
+.cookie-banner-copy a:focus-visible { color: var(--accent); }
 .cookie-banner-actions {
     flex: 0 0 auto;
     display: flex;
@@ -1672,7 +1672,7 @@ section#top {
     transition: background-color 0.2s ease, box-shadow 0.2s ease;
 }
 .cookie-button:hover { background: #2a2e38; }
-.cookie-button:focus-visible { outline: 3px solid var(--accent, #2f6bff); outline-offset: 2px; }
+.cookie-button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 @media (max-width: 640px) {
     .cookie-banner {
         flex-direction: column;
@@ -1688,33 +1688,8 @@ section#top {
     .cookie-banner-actions { flex-direction: row; gap: var(--space-2); }
     .cookie-button { flex: 1 1 0; min-width: 0; width: auto; min-height: 40px; padding: var(--space-2) var(--space-3); font-size: 0.9rem; }
 }
-@media (prefers-color-scheme: dark) {
-    .cookie-banner {
-        background: rgba(30, 33, 41, 0.92);
-        border-color: rgba(255, 255, 255, 0.12);
-        box-shadow: 0 10px 36px rgba(0, 0, 0, 0.5);
-    }
-    .cookie-banner-title { color: #f4f5f7; }
-    .cookie-banner-copy { color: #b4b9c6; }
-    .cookie-banner-copy a { color: #f4f5f7; }
-    .cookie-button { background: var(--surface-alt); border-color: #f4f5f7; color: var(--text-strong); }
-    .cookie-button:hover { background: var(--surface); }
-}
-@media (max-width: 640px) and (prefers-color-scheme: dark) {
-    .cookie-banner {
-        flex-direction: column;
-        align-items: stretch;
-        width: calc(100vw - 32px);
-        bottom: 16px;
-        padding: var(--space-3) var(--space-3);
-        gap: var(--space-2);
-        border-radius: var(--radius-lg);
-    }
-    .cookie-banner-title { font-size: 0.9rem; margin-bottom: 1px; line-height: 1.25; }
-    .cookie-banner-copy { font-size: 0.8125rem; line-height: 1.35; }
-    .cookie-banner-actions { flex-direction: row; gap: var(--space-2); }
-    .cookie-button { flex: 1 1 0; min-width: 0; width: auto; min-height: 40px; padding: var(--space-2) var(--space-3); font-size: 0.9rem; }
-}
+
+
 @media print { .cookie-banner { display: none !important; } }
 
 .cta-section {
@@ -2032,8 +2007,8 @@ a.callout-btn {
 }
 
 .detail-chip-accent {
-    background: rgba(244, 63, 140, 0.1);
-    border-color: rgba(244, 63, 140, 0.18);
+    background: rgba(208, 22, 120, 0.1);
+    border-color: rgba(208, 22, 120, 0.18);
     color: #c4206a;
 }
 
@@ -2062,7 +2037,7 @@ a.callout-btn {
 .detail-note {
     padding: var(--space-3) var(--space-4);
     border-left: 3px solid var(--highlight);
-    background: rgba(244, 63, 140, 0.08);
+    background: rgba(208, 22, 120, 0.08);
     border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
 }
 
@@ -2434,7 +2409,7 @@ a.callout-btn {
 .fit-card-featured {
     background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(247, 250, 255, 0.82)),
-        linear-gradient(135deg, rgba(47, 107, 255, 0.12), rgba(244, 63, 140, 0.08));
+        linear-gradient(135deg, rgba(208, 22, 120, 0.12), rgba(208, 22, 120, 0.08));
 }
 
 .home-use-case-grid {
@@ -2445,7 +2420,7 @@ a.callout-btn {
     border: 1px solid var(--line);
     border-radius: var(--radius-lg);
     background:
-        linear-gradient(160deg, rgba(12, 23, 52, 0.98), rgba(24, 44, 113, 0.94) 40%, rgba(90, 79, 207, 0.9) 70%, rgba(124, 58, 237, 0.88) 100%);
+        linear-gradient(160deg, rgba(12, 23, 52, 0.98), rgba(24, 44, 113, 0.94) 40%, rgba(208, 22, 120, 0.9) 70%, rgba(208, 22, 120, 0.88) 100%);
     color: #ffffff;
     box-shadow: var(--shadow-card);
     padding: clamp(24px, 3vw, 34px);
@@ -2552,7 +2527,7 @@ a.callout-btn {
     font-size: 0.88rem;
     font-weight: var(--fw-bold);
     letter-spacing: 0.05em;
-    box-shadow: 0 14px 30px rgba(47, 107, 255, 0.2);
+    box-shadow: 0 14px 30px rgba(208, 22, 120, 0.2);
 }
 
 @media (max-width: 1040px) {
@@ -3365,27 +3340,27 @@ a.callout-btn {
 
 /* Any h2 with class gradient-h2 gets the full gradient */
 .gradient-h2 {
-    background: var(--brand-gradient);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+    color: var(--q-ink-900);
 }
 
 /* B. Funnel step numbers - gradient fill instead of flat accent. */
 .home-funnel-number {
     background: var(--brand-gradient);
-    box-shadow: 0 8px 20px rgba(124, 58, 237, 0.22);
+    box-shadow: 0 8px 20px rgba(208, 22, 120, 0.22);
 }
 
 /* C. H1 gradient text - first run of text in an h1 gets the gradient.
       Applies only where the .gradient-h1 class is added to the h1. */
 .gradient-h1 {
-    background: var(--brand-gradient);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+    color: var(--q-ink-900);
 }
 
 /* D. Body background - default is clean white. On the homepage the body
@@ -3440,14 +3415,14 @@ body.page-dark-hero {
     border-color: var(--blue);
     color: #ffffff;
     transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-    box-shadow: 0 6px 20px rgba(26, 82, 208, 0.26);
+    box-shadow: 0 6px 20px rgba(208, 22, 120, 0.26);
 }
 
 .home-hero-copy .hero-actions .btn-primary:hover {
     background: var(--blue-strong);
     border-color: var(--blue-strong);
     transform: translateY(-1px);
-    box-shadow: 0 10px 26px rgba(26, 82, 208, 0.3);
+    box-shadow: 0 10px 26px rgba(208, 22, 120, 0.3);
 }
 
 /* 2. Scroll reveal: elements ease in when they enter view. Once shown they
@@ -3538,9 +3513,9 @@ body.page-dark-hero {
    width-constrained but this wrapper is 100vw, giving true full-bleed dark. */
 .dark-band {
     background:
-        radial-gradient(ellipse 80% 60% at 75% 15%, rgba(124,58,237,0.22) 0%, transparent 65%),
-        radial-gradient(ellipse 50% 50% at 90% 70%, rgba(244,63,140,0.14) 0%, transparent 55%),
-        radial-gradient(ellipse 40% 30% at 10% 80%, rgba(47,107,255,0.1) 0%, transparent 60%),
+        radial-gradient(ellipse 80% 60% at 75% 15%, rgba(208, 22, 120, 0.22) 0%, transparent 65%),
+        radial-gradient(ellipse 50% 50% at 90% 70%, rgba(208, 22, 120, 0.14) 0%, transparent 55%),
+        radial-gradient(ellipse 40% 30% at 10% 80%, rgba(208, 22, 120, 0.1) 0%, transparent 60%),
         var(--text-strong);
     padding-bottom: clamp(40px, 6vw, 80px);
     position: relative;
@@ -3819,7 +3794,7 @@ nav {
     font-size: 0.86rem !important;
     letter-spacing: 0.01em;
     white-space: nowrap;
-    box-shadow: 0 4px 14px rgba(26, 82, 208, 0.24);
+    box-shadow: 0 4px 14px rgba(208, 22, 120, 0.24);
     transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease !important;
 }
 
@@ -3827,7 +3802,7 @@ nav {
 .nav-cta-pill:focus-visible {
     background: var(--blue-strong) !important;
     transform: translateY(-1px) !important;
-    box-shadow: 0 6px 18px rgba(26, 82, 208, 0.3) !important;
+    box-shadow: 0 6px 18px rgba(208, 22, 120, 0.3) !important;
     color: #ffffff !important;
 }
 
@@ -3868,13 +3843,13 @@ nav {
     font-weight: var(--fw-bold);
     line-height: 1;
     letter-spacing: -0.05em;
-    background: linear-gradient(90deg, #2F6BFF 0%, #7C3AED 50%, #F43F8C 100%);
+    background: none;
     background-size: 300% 100%;
     background-attachment: fixed;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+    color: var(--q-ink-900);
 }
 
 .home-number-unit {
@@ -3963,7 +3938,7 @@ nav {
     background: var(--blue);
     border-color: var(--blue);
     color: #ffffff;
-    box-shadow: 0 6px 20px rgba(26, 82, 208, 0.26);
+    box-shadow: 0 6px 20px rgba(208, 22, 120, 0.26);
 }
 .footer-cta-actions .btn-primary:hover {
     background: var(--blue-strong);
@@ -3993,22 +3968,22 @@ nav {
 /* Stat numbers: full brand gradient on dark background - bold and colourful */
 /* Each stat gets a different slice of the brand gradient - together they read blue→violet→pink */
 .dark-band .home-number-item:nth-child(1) .home-number-stat {
-    background: linear-gradient(90deg, #2F6BFF 0%, #5A4FCF 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
 }
 .dark-band .home-number-item:nth-child(3) .home-number-stat {
-    background: linear-gradient(90deg, #5A4FCF 0%, #7C3AED 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
 }
 .dark-band .home-number-item:nth-child(5) .home-number-stat {
-    background: linear-gradient(90deg, #7C3AED 0%, #F43F8C 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
 }
 
 .dark-band .home-number-unit {
@@ -4036,9 +4011,9 @@ nav {
     flex-direction: column;
     justify-content: center;
     background:
-        radial-gradient(ellipse 80% 60% at 75% 15%, rgba(124,58,237,0.22) 0%, transparent 65%),
-        radial-gradient(ellipse 50% 50% at 90% 70%, rgba(244,63,140,0.14) 0%, transparent 55%),
-        radial-gradient(ellipse 40% 30% at 10% 80%, rgba(47,107,255,0.1) 0%, transparent 60%),
+        radial-gradient(ellipse 80% 60% at 75% 15%, rgba(208, 22, 120, 0.22) 0%, transparent 65%),
+        radial-gradient(ellipse 50% 50% at 90% 70%, rgba(208, 22, 120, 0.14) 0%, transparent 55%),
+        radial-gradient(ellipse 40% 30% at 10% 80%, rgba(208, 22, 120, 0.1) 0%, transparent 60%),
         var(--text-strong);
     padding: clamp(100px, 14vw, 160px) var(--page-gutter) clamp(80px, 12vw, 140px);
     text-align: center;
@@ -4078,7 +4053,7 @@ nav {
 }
 
 .inner-hero .eyebrow::before {
-    background: linear-gradient(90deg, rgba(47,107,255,0.6), rgba(244,63,140,0.6));
+    background: linear-gradient(90deg, rgba(208, 22, 120, 0.6), rgba(208, 22, 120, 0.6));
 }
 
 .inner-hero h1 {
@@ -4110,11 +4085,11 @@ nav {
 
 /* Proof card headings: gradient instead of flat accent blue */
 .section-proof .proof-card strong {
-    background: var(--brand-gradient);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent;
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: currentColor;
+    color: var(--q-ink-900);
     font-size: 1.25rem;
 }
 
@@ -4127,7 +4102,7 @@ nav {
 /* On dark band, funnel number circles stay as circles - just brighter border glow */
 .dark-band .home-funnel-number {
     background: var(--brand-gradient);
-    box-shadow: 0 6px 18px rgba(124, 58, 237, 0.35);
+    box-shadow: 0 6px 18px rgba(208, 22, 120, 0.35);
     color: #ffffff;
 }
 
@@ -4221,7 +4196,7 @@ nav {
     inset: 0;
     border-radius: 999px;
     padding: 1.5px;
-    background: linear-gradient(90deg, #2F6BFF 0%, #5A4FCF 35%, #7C3AED 65%, #F43F8C 100%);
+    background: var(--q-fuchsia-600);
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
@@ -4333,7 +4308,7 @@ nav {
     font-size: 1rem !important;
     font-weight: var(--fw-bold) !important;
     letter-spacing: var(--tracking-title);
-    box-shadow: 0 6px 20px rgba(26, 82, 208, 0.28) !important;
+    box-shadow: 0 6px 20px rgba(208, 22, 120, 0.28) !important;
     transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease !important;
 }
 .btn-hero-primary:hover {
@@ -4342,7 +4317,7 @@ nav {
 
 .btn-hero-primary:hover {
     transform: translateY(-2px) !important;
-    box-shadow: 0 14px 36px rgba(124, 58, 237, 0.45) !important;
+    box-shadow: 0 14px 36px rgba(208, 22, 120, 0.45) !important;
     opacity: 1 !important;
 }
 
@@ -4423,8 +4398,8 @@ nav {
 
 /* Gradient number circles */
 .home-funnel-number {
-    background: linear-gradient(135deg, #2F6BFF 0%, #7C3AED 60%, #F43F8C 100%) !important;
-    box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4) !important;
+    background: var(--q-fuchsia-600) !important;
+    box-shadow: 0 6px 20px rgba(208, 22, 120, 0.4) !important;
     color: #ffffff !important;
     font-size: 0.82rem !important;
     font-weight: var(--fw-bold) !important;
@@ -4455,7 +4430,7 @@ nav {
    --------------------------------------------------------------------------- */
 .section-proof .proof-card,
 .proof-card {
-    border: 1px solid rgba(47, 107, 255, 0.15) !important;
+    border: 1px solid rgba(208, 22, 120, 0.15) !important;
     border-radius: var(--radius-lg) !important;
     box-shadow: 0 4px 20px rgba(20, 16, 24, 0.08), 0 1px 4px rgba(20, 16, 24, 0.06) !important;
     padding: var(--card-padding) !important;
@@ -4467,7 +4442,7 @@ nav {
 .proof-card:hover {
     transform: translateY(-4px) !important;
     box-shadow: 0 12px 40px rgba(20, 16, 24, 0.13), 0 2px 8px rgba(20, 16, 24, 0.08) !important;
-    border-color: rgba(124, 58, 237, 0.3) !important;
+    border-color: rgba(208, 22, 120, 0.3) !important;
 }
 
 .section-proof .proof-card strong,
@@ -4478,18 +4453,18 @@ nav {
     font-size: 1.15rem !important;
     font-weight: var(--fw-bold);
     line-height: 1.15;
-    background: linear-gradient(90deg, #2F6BFF 0%, #5A4FCF 35%, #7C3AED 65%, #F43F8C 100%) !important;
-    -webkit-background-clip: text !important;
-    background-clip: text !important;
-    -webkit-text-fill-color: transparent !important;
-    color: transparent !important;
+    background: none;
+    -webkit-background-clip: border-box !important;
+    background-clip: border-box !important;
+    -webkit-text-fill-color: currentColor !important;
+    color: var(--q-ink-900) !important;
 }
 
 .fit-card-featured {
     background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(247, 250, 255, 0.9)),
-        linear-gradient(135deg, rgba(47, 107, 255, 0.14), rgba(244, 63, 140, 0.09)) !important;
-    border-color: rgba(47, 107, 255, 0.2) !important;
+        linear-gradient(135deg, rgba(208, 22, 120, 0.14), rgba(208, 22, 120, 0.09)) !important;
+    border-color: rgba(208, 22, 120, 0.2) !important;
 }
 
 /* ---------------------------------------------------------------------------
@@ -4782,7 +4757,7 @@ nav {
     box-shadow: var(--shadow-lg);
     background:
         radial-gradient(120% 120% at 20% 20%, rgba(255, 255, 255, 0.16), transparent 55%),
-        radial-gradient(120% 120% at 85% 85%, rgba(244, 63, 140, 0.38), transparent 55%),
+        radial-gradient(120% 120% at 85% 85%, rgba(208, 22, 120, 0.38), transparent 55%),
         var(--gradient);
 }
 /* Caption tags retired now that slots are branded gradient panels.
@@ -5297,7 +5272,7 @@ nav {
        background-clip keeps it inside the rounded edge without clipping
        descendants. */
     background-clip: padding-box;
-    box-shadow: 0 6px 20px rgba(47, 107, 255, 0.18) !important;
+    box-shadow: 0 6px 20px rgba(208, 22, 120, 0.18) !important;
     backdrop-filter: none !important;
     -webkit-backdrop-filter: none !important;
 }
@@ -5597,7 +5572,7 @@ nav {
     margin: 0.4em 0 1.6em;
     background: var(--surface);
     border: 1px solid var(--line, rgba(20,30,70,0.1));
-    border-left: 4px solid var(--blue, #2f6bff);
+    border-left: 4px solid var(--blue, var(--q-fuchsia-600));
     border-radius: var(--radius-md, 12px);
     box-shadow: 0 4px 18px rgba(20, 16, 24, 0.06);
 }
@@ -5608,7 +5583,7 @@ nav {
     left: 0; top: 0.62em;
     width: 7px; height: 7px;
     border-radius: 2px;
-    background: var(--blue, #2f6bff);
+    background: var(--blue, var(--q-fuchsia-600));
 }
 
 /* Region / article index lists (continent -> country -> article drill-down and
@@ -5661,7 +5636,7 @@ nav {
 .contact-clean-form textarea:focus {
     outline: none;
     border-color: var(--blue);
-    box-shadow: 0 0 0 3px rgba(47, 107, 255, 0.15);
+    box-shadow: 0 0 0 3px rgba(208, 22, 120, 0.15);
 }
 .contact-clean-form .btn { width: 100%; margin-top: var(--space-1); }
 .contact-clean-alt { margin-top: var(--space-3); font-size: 0.9rem; color: var(--ink-soft); }

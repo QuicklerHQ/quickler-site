@@ -44,7 +44,7 @@ body.app-home footer, body.app-heypage footer { background: var(--bg) !important
 .aw-ba2-chat .wa-time { align-self: flex-end; }
 /* The big scroll bar in each window. */
 .aw-sb { position: absolute; right: 8px; width: 14px; border-radius: 999px; background: rgba(12,23,52,.10); z-index: 6; cursor: pointer; }
-.aw-sb-thumb { width: 100%; border-radius: 999px; background: linear-gradient(180deg, #2F6BFF, #7C3AED 55%, #F43F8C); box-shadow: 0 2px 8px rgba(124,58,237,.35); cursor: grab; touch-action: none; }
+.aw-sb-thumb { width: 100%; border-radius: 999px; background: var(--q-fuchsia-600); box-shadow: 0 2px 8px rgba(208, 22, 120, .35); cursor: grab; touch-action: none; }
 .aw-sb-thumb:active { cursor: grabbing; }
 @media (max-width: 600px) { .aw-sb { width: 10px; right: 4px; } }
 /* Before and after as two separate windows side by side, joined by an arrow
@@ -64,7 +64,7 @@ body.app-home footer, body.app-heypage footer { background: var(--bg) !important
 .aw-report > img { display: block; }
 .aw-hs-layer { position: absolute; left: 50%; top: 0; transform: translateX(-50%); width: 100%; max-width: 780px; aspect-ratio: 1170 / 12168; pointer-events: none; }
 .aw-hs { position: absolute; display: block; padding: 0; border: 0; background: transparent; cursor: pointer; pointer-events: auto; border-radius: var(--radius-sm); }
-.aw-hs:hover, .aw-hs:focus-visible { outline: 2px solid rgba(124,58,237,.55); outline-offset: 2px; background: rgba(124,58,237,.06); }
+.aw-hs:hover, .aw-hs:focus-visible { outline: 2px solid rgba(208, 22, 120, .55); outline-offset: 2px; background: rgba(208, 22, 120, .06); }
 .aw-hs-done { background: rgba(17,121,90,.18) !important; outline: 2px solid #11795a !important; }
 /* No grey behind the before/after pair; the arrow sits on a white bar (Philip 5 Nov 2026 15:54). */
 .aw.aw-place, .aw.aw-place > *, .aw-ba2 { background: transparent !important; }
@@ -128,7 +128,7 @@ body.app-home footer, body.app-heypage footer { background: var(--bg) !important
 /* Photos say they open on hover, as on prod: a blue edge and a magnifier
    (dashboard _submission_module_assets.html, Philip 20 Oct 2026). */
 .aw [data-aw-photo] img, .aw .aw-hs-photo { cursor: zoom-in; transition: box-shadow .15s ease, filter .15s ease; }
-.aw [data-aw-photo]:hover img, .aw .aw-hs-photo:hover { box-shadow: 0 0 0 3px #2F6BFF, 0 8px 20px rgba(13,26,58,0.22); filter: brightness(0.97); outline: 0 !important; background: transparent !important; }
+.aw [data-aw-photo]:hover img, .aw .aw-hs-photo:hover { box-shadow: 0 0 0 3px var(--q-fuchsia-600), 0 8px 20px rgba(13,26,58,0.22); filter: brightness(0.97); outline: 0 !important; background: transparent !important; }
 /* Phone: the before/after arrow sits centred between the two (Philip 5 Nov 2026 16:24). */
 @media (max-width: 760px) { .aw-ba2-arrow { justify-self: center !important; align-self: center !important; margin: 0 auto !important; } }
 /* The live prod demo page inside a window (Philip 5 Nov 2026 16:43). */
@@ -152,14 +152,14 @@ html.aw-ctrl .aw-live-wrap .aw-hover-hint, .aw-live-wrap.is-on .aw-hover-hint { 
 /* The "how to use this window" hint flashes up, big and centred, when a window
    comes into view and whenever someone scrolls over it without using it
    (user feedback via Philip 5 Nov 2026 17:42: the old small hint was missed). */
-.aw-hover-hint { top: 50% !important; bottom: auto !important; transform: translate(-50%, -50%) !important; font-size: 1.2rem !important; font-weight: var(--fw-bold); letter-spacing: .01em; padding: var(--space-3) var(--space-4) !important; background: linear-gradient(90deg, #2F6BFF, #7C3AED 55%, #F43F8C) !important; box-shadow: 0 10px 34px rgba(124,58,237,.45), 0 0 0 0 rgba(124,58,237,.5); }
+.aw-hover-hint { top: 50% !important; bottom: auto !important; transform: translate(-50%, -50%) !important; font-size: 1.2rem !important; font-weight: var(--fw-bold); letter-spacing: .01em; padding: var(--space-3) var(--space-4) !important; background: var(--q-fuchsia-600) !important; box-shadow: 0 10px 34px rgba(208, 22, 120, .45), 0 0 0 0 rgba(208, 22, 120, .5); }
 .aw-hover-hint.is-flash { animation: awHintPop 2.8s cubic-bezier(.2,.9,.3,1.2) both; }
 @keyframes awHintPop {
-  0% { opacity: 0; transform: translate(-50%, -50%) scale(.55); box-shadow: 0 10px 34px rgba(124,58,237,.45), 0 0 0 0 rgba(124,58,237,.55); }
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(.55); box-shadow: 0 10px 34px rgba(208, 22, 120, .45), 0 0 0 0 rgba(208, 22, 120, .55); }
   12% { opacity: 1; transform: translate(-50%, -50%) scale(1.12); }
-  22% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 10px 34px rgba(124,58,237,.45), 0 0 0 18px rgba(124,58,237,0); }
-  40% { transform: translate(-50%, -50%) scale(1.06); box-shadow: 0 10px 34px rgba(124,58,237,.45), 0 0 0 0 rgba(244,63,140,.5); }
-  52% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 10px 34px rgba(124,58,237,.45), 0 0 0 18px rgba(244,63,140,0); }
+  22% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 10px 34px rgba(208, 22, 120, .45), 0 0 0 18px rgba(208, 22, 120, 0); }
+  40% { transform: translate(-50%, -50%) scale(1.06); box-shadow: 0 10px 34px rgba(208, 22, 120, .45), 0 0 0 0 rgba(208, 22, 120, .5); }
+  52% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 10px 34px rgba(208, 22, 120, .45), 0 0 0 18px rgba(208, 22, 120, 0); }
   85% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
   100% { opacity: 0; transform: translate(-50%, -50%) scale(.96); }
 }
@@ -169,9 +169,9 @@ html.aw-ctrl .aw-live-wrap .aw-hover-hint, .aw-live-wrap.is-on .aw-hover-hint { 
 @keyframes awHintPop {
   0% { opacity: 0; transform: translate(-50%, -50%) scale(.55); }
   14% { opacity: 1; transform: translate(-50%, -50%) scale(1.12); }
-  26% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 10px 34px rgba(124,58,237,.45), 0 0 0 18px rgba(124,58,237,0); }
-  45% { transform: translate(-50%, -50%) scale(1.06); box-shadow: 0 10px 34px rgba(124,58,237,.45), 0 0 0 0 rgba(244,63,140,.5); }
-  60%, 100% { opacity: 1; transform: translate(-50%, -50%) scale(1); box-shadow: 0 10px 34px rgba(124,58,237,.45), 0 0 0 18px rgba(244,63,140,0); }
+  26% { transform: translate(-50%, -50%) scale(1); box-shadow: 0 10px 34px rgba(208, 22, 120, .45), 0 0 0 18px rgba(208, 22, 120, 0); }
+  45% { transform: translate(-50%, -50%) scale(1.06); box-shadow: 0 10px 34px rgba(208, 22, 120, .45), 0 0 0 0 rgba(208, 22, 120, .5); }
+  60%, 100% { opacity: 1; transform: translate(-50%, -50%) scale(1); box-shadow: 0 10px 34px rgba(208, 22, 120, .45), 0 0 0 18px rgba(208, 22, 120, 0); }
 }
 .aw-hover-hint.is-flash { animation-duration: 1.6s; }
 html.aw-ctrl .aw-hover-hint, .aw-live-wrap.is-on .aw-hover-hint, .aw-scroll.aw-active ~ .aw-hover-hint { opacity: 0 !important; }
@@ -188,7 +188,7 @@ html.aw-ctrl .aw-hover-hint, .aw-live-wrap.is-on .aw-hover-hint, .aw-scroll.aw-a
 .qs-wait { font-size: .92rem; color: var(--text-muted); }
 .qs { margin: 0 !important; gap: var(--space-3); } .qs-part { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); }
 /* The question a link opened is marked for a moment (Philip 5 Nov 2026 20:42). */
-.hash-lit { box-shadow: 0 0 0 3px #7C3AED, 0 10px 30px rgba(124,58,237,.25) !important; border-radius: var(--radius-lg); transition: box-shadow .4s ease; }
+.hash-lit { box-shadow: 0 0 0 3px var(--q-fuchsia-600), 0 10px 30px rgba(208, 22, 120, .25) !important; border-radius: var(--radius-lg); transition: box-shadow .4s ease; }
 [id] { scroll-margin-top: 110px; }
 
 /* Very wide screens (Philip 6 Nov 2026: "basecamp is much better on a hyper

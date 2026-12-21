@@ -109,7 +109,7 @@
        pill around it please", "make the font the same faded as the bubble was"),
        then 10 points fainter (2026-10-06: "make these 10% less opaque"), then
        too faint to see (2026-10-07: "more detail needs to be more obvious"). */
-    color: rgba(47,107,255,0.7); padding: 3px 0; }
+    color: rgba(208, 22, 120, 0.7); padding: 3px 0; }
   .sm-ifthen-fold > summary::-webkit-details-marker { display: none; }
   /* The arrow starts on the column's left edge, with everything else. */
   .sm-ifthen-fold > summary::before { content: '\25B8'; transition: transform .15s; }
@@ -121,8 +121,8 @@
   .sm-share .sm-ifthen-fold > summary { font-size: calc(var(--note-size, .82rem) * .72); }
   .sm-share .sm-ifthen, .sm-share .sm-ifthen-fold > .sm-ifthen { font-size: calc(var(--note-size, .82rem) * .8); line-height: 1.4; }
   .sm-ifthen-head { width: var(--ans-w, 89.75%); margin: 10px 0 -4px auto; text-align: left;
-    font-size: calc(var(--note-size, .82rem) * .85); font-weight: 600; color: #2F6BFF; cursor: text; }
-  .sm-ifthen-head[contenteditable="true"] { outline: 1.5px solid rgba(47,107,255,0.45); outline-offset: 2px; border-radius: 3px; }
+    font-size: calc(var(--note-size, .82rem) * .85); font-weight: 600; color: var(--q-fuchsia-600); cursor: text; }
+  .sm-ifthen-head[contenteditable="true"] { outline: 1.5px solid rgba(208, 22, 120, 0.45); outline-offset: 2px; border-radius: 3px; }
   /* The cited page, inside the Justification (7 Dec 2026, EP84): in the blue
      box's own column under its words, the same blue line on its left. */
   .sm-ifthen-pics { width: var(--ans-w, 89.75%); margin: 0 0 0 auto; padding: 0 0 2px 12px; box-sizing: border-box;
@@ -130,7 +130,7 @@
   /* The blue line has rounded tips, like the red bar on a To do (Philip 8 Dec 2026 12:00): a bar drawn
      in the margin, not a border. Not while the box is open for typing (it has its own border then). */
   .sm-ifthen:not([contenteditable="true"])::before, .sm-ifthen-pics::before { content: ""; position: absolute;
-    left: 0; top: 0; bottom: 0; width: 2px; border-radius: 999px; background: rgba(47,107,255,0.55); }
+    left: 0; top: 0; bottom: 0; width: 2px; border-radius: 999px; background: rgba(208, 22, 120, 0.55); }
   .sm-ifthen-fold > .sm-ifthen-pics { width: 100%; }
   .sm-photo-grid.sm-just-grid { margin-top: 6px; margin-bottom: 4px; }
   /* A NOTES PHOTO SCALED BY THE FONT RATIO (Philip 9 Dec 2026: "scaled down by however much the font has been scaled down"):
@@ -152,8 +152,8 @@
      whole box with its own border all round (Philip 20 Oct 2026: "why does
      the blue look so weird here": its foot was left open for a search box
      that is no longer under it). */
-  .sm-ifthen[contenteditable="true"] { outline: none; border: 1.5px solid rgba(47,107,255,0.45);
-    border-left: 3px solid rgba(47,107,255,0.75); border-radius: 8px;
+  .sm-ifthen[contenteditable="true"] { outline: none; border: 1.5px solid rgba(208, 22, 120, 0.45);
+    border-left: 3px solid rgba(208, 22, 120, 0.75); border-radius: 8px;
     cursor: text; color: var(--ink, var(--text)); min-height: 1.5em;
     margin-top: 16px; padding: 8px 12px; }
   .sm-ifthen[contenteditable="true"]:empty::before { content: 'Justification for this Fault: the reason behind it'; color: var(--ink-faint, #9aa3b5); }
@@ -161,7 +161,7 @@
      area, as the photos sit inside the pink box. */
   .sm-ifthen[contenteditable="true"]:has(+ .sm-ifthen-pics) { border-bottom: 0; border-radius: 8px 8px 0 0; padding-bottom: 2px; }
   .sm-ifthen[contenteditable="true"] + .sm-ifthen-pics { margin-top: 0; padding: 4px 12px 10px 12px; box-sizing: border-box;
-    border: 1.5px solid rgba(47,107,255,0.45); border-top: 0; border-left: 3px solid rgba(47,107,255,0.75); border-radius: 0 0 8px 8px; }
+    border: 1.5px solid rgba(208, 22, 120, 0.45); border-top: 0; border-left: 3px solid rgba(208, 22, 120, 0.75); border-radius: 0 0 8px 8px; }
   /* The one set of Bold / URL / Table buttons: hidden unless the cursor is in a box; in a row above the blue box
      where there is no room beside it (Philip 8 Dec 2026). */
   .sm-qe-tools[data-off] { display: none !important; }
@@ -175,24 +175,24 @@
   .sm-ifthen-blank[contenteditable="true"]:empty::before { content: 'Justification: the law, page or reason behind this answer. Your own sentences that match show as you type'; }
   /* Under an open blue box: the sentences that match what is being typed, and Remove. */
   .sm-ifthen-pick { width: var(--ans-w, 89.75%); margin: 0 0 10px auto; text-align: left; font-size: calc(var(--note-size, .82rem) * .92); }
-  .sm-ifthen-pick input { width: 100%; box-sizing: border-box; padding: 7px 12px; border: 1.5px solid rgba(47,107,255,0.45);
-    border-left: 3px solid rgba(47,107,255,0.75); border-top: 1px dashed rgba(47,107,255,0.35);
-    border-radius: 0 0 8px 8px; font: inherit; color: var(--ink, var(--text)); background: rgba(47,107,255,0.04); outline: none; }
+  .sm-ifthen-pick input { width: 100%; box-sizing: border-box; padding: 7px 12px; border: 1.5px solid rgba(208, 22, 120, 0.45);
+    border-left: 3px solid rgba(208, 22, 120, 0.75); border-top: 1px dashed rgba(208, 22, 120, 0.35);
+    border-radius: 0 0 8px 8px; font: inherit; color: var(--ink, var(--text)); background: rgba(208, 22, 120, 0.04); outline: none; }
   .sm-ifthen-pick input:focus { background: var(--surface); }
   .sm-ifthen-pick { position: relative; }
   .sm-ifthen-pick input { padding-right: 84px; }
   .sm-ifthen-remove[hidden] { display: none; }
-  .sm-ifthen-remove { display: block; margin: 4px 0 0 auto; padding: 3px 10px; border: 1px solid rgba(47,107,255,0.45);
-    border-radius: 999px; background: var(--surface); color: #2F6BFF; font: inherit; font-size: .9em; cursor: pointer; }
-  .sm-ifthen-remove:hover { background: rgba(47,107,255,0.08); }
+  .sm-ifthen-remove { display: block; margin: 4px 0 0 auto; padding: 3px 10px; border: 1px solid rgba(208, 22, 120, 0.45);
+    border-radius: 999px; background: var(--surface); color: var(--q-fuchsia-600); font: inherit; font-size: .9em; cursor: pointer; }
+  .sm-ifthen-remove:hover { background: rgba(208, 22, 120, 0.08); }
   .sm-ifthen-pick ul { list-style: none; margin: 4px 0 0; padding: 0; max-height: 260px; overflow-y: auto;
     border: 1px solid var(--line, var(--line)); border-radius: 8px; background: var(--surface); }
   .sm-ifthen-pick ul:empty { display: none; }
   .sm-ifthen-pick li { padding: 6px 10px; cursor: pointer; border-bottom: 1px solid var(--line, var(--line)); color: var(--ink-soft, #4b5a7a); }
   .sm-ifthen-pick li:last-child { border-bottom: 0; }
-  .sm-ifthen-pick li:hover, .sm-ifthen-pick li.on { background: rgba(47,107,255,0.08); }
+  .sm-ifthen-pick li:hover, .sm-ifthen-pick li.on { background: rgba(208, 22, 120, 0.08); }
   .sm-ifthen-pick li b { display: block; color: var(--ink, var(--text)); font-weight: 600; }
-  .sm-ifthen-pick li small { display: block; color: #2F6BFF; font-size: .85em; }
+  .sm-ifthen-pick li small { display: block; color: var(--q-fuchsia-600); font-size: .85em; }
   .sm-ifthen-pick li i { display: block; }
   .sm-ifthen-pick .sm-ifthen-pick-none { cursor: default; font-style: normal; }
 
@@ -202,20 +202,20 @@
      a subtle hover so it reads as tappable. */
   .sm-edit-btn {
     background: none; border: none; cursor: pointer;
-    color: var(--accent, #2f6bff);
+    color: var(--accent);
     display: inline-flex; align-items: center; justify-content: center;
     width: 34px; height: 34px; min-width: 34px; padding: 0;
     border-radius: 8px; line-height: 0; vertical-align: middle;
     transition: background 0.12s ease;
   }
-  .sm-edit-btn:hover { background: rgba(47,107,255,0.10); }
+  .sm-edit-btn:hover { background: rgba(208, 22, 120, 0.10); }
   .sm-edit-btn svg { width: 18px; height: 18px; }
   /* Issues list (rolled into the score card): each item is a clickable link that
      jumps to its captured answer. Hover turns it blue like a web link (Philip
      2026-07-20). */
   .sm-issues-list { display: flex; flex-direction: column; }
   /* One To do line: the link to its answer, then its pencil (2026-09-24). */
-  .sm-issue-row { display: flex; align-items: center; gap: 4px; border-bottom: 1px solid rgba(185,28,28,0.12); }
+  .sm-issue-row { display: flex; align-items: center; gap: 4px; border-bottom: 1px solid var(--q-divider); }
   .sm-issue-row:last-child { border-bottom: none; }
   .sm-todo-drag { flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center;
                   width: 22px; min-height: 36px; color: var(--ink-soft, var(--text-muted)); opacity: 0.55;
@@ -224,7 +224,7 @@
   .sm-issue-row.sm-todo-dragging { background: var(--bg-soft, var(--surface-alt)); box-shadow: 0 2px 10px rgba(0,0,0,0.12);
                                    position: relative; z-index: 2; }
   .sm-todo-dim { opacity: 0.9; transition: opacity .15s; }
-  .sm-todo-photos { padding: 8px 0 12px; border-bottom: 1px solid rgba(185,28,28,0.12); }
+  .sm-todo-photos { padding: 8px 0 12px; border-bottom: 1px solid var(--q-divider); }
   /* Four a row in the To do list only (Philip 2026-09-26: "i would show the
      photos in 4 per row just in this todo list", then "3 per row"); the rest of the grid rule
      is the questions' own. Steps down on narrow screens like the others. */
@@ -254,13 +254,13 @@
      2026-10-09: "make the todo list button on the side ... obvious and clear
      and make it say back to todos"). */
   #sm-todo-back.sm-todo-back-side { width: auto; height: auto; bottom: auto; transform: none; border-radius: 999px;
-    padding: 9px 16px 9px 12px; gap: 8px; font: inherit; font-size: .85rem; font-weight: 600; background: #2F6BFF; z-index: 950; }
+    padding: 9px 16px 9px 12px; gap: 8px; font: inherit; font-size: .85rem; font-weight: 600; background: var(--q-fuchsia-600); z-index: 950; }
   #sm-todo-back.sm-todo-back-side.show { transform: none; }
   #sm-todo-back .sm-tb-word { display: none; }
   #sm-todo-back.sm-tb-down svg { transform: rotate(180deg); }
   #sm-todo-back.sm-tb-bottom { top: auto; bottom: 24px; left: 50%; transform: translate(-50%, 8px); width: auto; height: auto;
     border-radius: 999px; padding: 9px 16px 9px 12px; gap: 8px; font: inherit; font-size: .85rem; font-weight: 600;
-    background: #2F6BFF; z-index: 950; }
+    background: var(--q-fuchsia-600); z-index: 950; }
   #sm-todo-back.sm-tb-bottom.show { transform: translate(-50%, 0); }
   #sm-todo-back.sm-tb-bottom .sm-tb-word { display: inline; }
   #sm-todo-back.sm-todo-back-side .sm-tb-word { display: inline; }
@@ -284,7 +284,7 @@
      only as a last resort, once it is already down to its floor width. */
   .sm-issue-label { color: var(--ink, var(--text)); font-size: 0.88rem; flex: 1 1 auto; min-width: 8em; overflow-wrap: anywhere; }
   .sm-photo-flash { animation: sm-photo-flash 2.4s ease-out; }
-  @keyframes sm-photo-flash { 0%, 40% { box-shadow: 0 0 0 4px rgba(244, 63, 140, 0.75); } 100% { box-shadow: 0 0 0 4px rgba(244, 63, 140, 0); } }
+  @keyframes sm-photo-flash { 0%, 40% { box-shadow: 0 0 0 4px rgba(208, 22, 120, 0.75); } 100% { box-shadow: 0 0 0 4px rgba(208, 22, 120, 0); } }
   .sm-todo-writing { flex: 0 0 auto; font-size: 0.78rem; font-style: normal; color: var(--ink-soft, var(--text-muted)); margin-left: 8px; }
   /* The open To do line, bold (Philip 2026-09-26). */
   .sm-issue-row.sm-todo-open .sm-issue-label { font-weight: 700; }
@@ -294,7 +294,7 @@
      .sm-qe-box), at the line's own size, so the list does not jump. */
   .sm-todo-left { font-size: 0.75rem; color: var(--ink-soft, #64748b); white-space: nowrap; margin-left: 6px; }
   .sm-todo-left:empty { display: none; }
-  .sm-issue-label.sm-todo-editing { outline: 1.5px solid rgba(244, 63, 140, 0.45); outline-offset: 2px; border-radius: 3px;
+  .sm-issue-label.sm-todo-editing { outline: 1.5px solid rgba(208, 22, 120, 0.45); outline-offset: 2px; border-radius: 3px;
     cursor: text; text-decoration: none !important; }
   /* Editing on a narrow screen (Philip 7 Dec 2026: "it looks so odd"): the box
      takes the whole width of its line, and the pencil and cross drop under it
@@ -325,7 +325,7 @@
     .sm-issues-list .sm-issue-row:hover::before { left: auto; right: 0; }
     .sm-issue-item:hover { background: #eff6ff; }
     .sm-issue-item:hover .sm-issue-label,
-    .sm-issue-item:hover .sm-issue-val { color: #2563eb; }
+    .sm-issue-item:hover .sm-issue-val { color: var(--q-fuchsia-600); }
     .sm-issue-item:hover .sm-issue-label { text-decoration: underline; }
   }
   /* Brief highlight on the answer row the issue jumps to. */
@@ -499,11 +499,11 @@
 
   /* Full-screen drop overlay: appears while a file is dragged over the page. */
   #sm-drop-overlay { position: fixed; inset: 0; z-index: 9999; display: none;
-    align-items: center; justify-content: center; background: rgba(47,107,255,0.12);
+    align-items: center; justify-content: center; background: rgba(208, 22, 120, 0.12);
     backdrop-filter: blur(1px); pointer-events: none; }
   #sm-drop-overlay.show { display: flex; }
-  #sm-drop-overlay .sm-drop-card { border: 2.5px dashed var(--accent,#2f6bff);
-    border-radius: 16px; padding: 40px 56px; background: var(--surface); color: var(--accent,#2f6bff);
+  #sm-drop-overlay .sm-drop-card { border: 2.5px dashed var(--accent);
+    border-radius: 16px; padding: 40px 56px; background: var(--surface); color: var(--accent);
     font-size: 1.1rem; font-weight: 700; box-shadow: 0 10px 40px rgba(0,0,0,0.15); text-align: center; }
   /* The weather's Hide button: a quiet pill, bold and pressed in when on. */
   .sm-gd-touch { display: none; }
@@ -512,7 +512,7 @@
     padding: 3px 11px; border-radius: 999px; border: 1px solid var(--line,var(--line-strong));
     background: var(--surface); color: var(--ink-soft,var(--text-muted)); font: inherit; font-size: 0.76rem;
     font-weight: 500; cursor: pointer; }
-  .sm-wx-hide:hover { border-color: var(--accent,#2f6bff); color: var(--ink,var(--text-strong)); }
+  .sm-wx-hide:hover { border-color: var(--accent); color: var(--ink,var(--text-strong)); }
   /* The To do list's Hide sits beside its heading, not over a box; hidden,
      the list folds away (Philip 2026-10-06). */
   .sm-wx-hide.sm-todo-hide { position: static; }
@@ -594,9 +594,9 @@
   /* Drag to order; the line below the scored grades (Philip 2026-10-19). */
   .sm-key-drag { align-self: center; display: inline-flex; color: var(--ink-faint,#9aa3b5); cursor: grab;
     touch-action: none; padding: 2px 2px 2px 0; user-select: none; }
-  .sm-key-drag:hover { color: var(--accent,#2f6bff); }
+  .sm-key-drag:hover { color: var(--accent); }
   .sm-key-row.sm-key-moving { opacity: .92; box-shadow: 0 6px 18px rgba(13,26,58,.16); position: relative; z-index: 5;
-    cursor: grabbing; border-color: var(--accent,#2f6bff); }
+    cursor: grabbing; border-color: var(--accent); }
   .sm-key-line { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; margin: 10px 0 2px;
     font-size: .72rem; color: var(--ink-soft,var(--text-muted)); }
   .sm-key-line::before, .sm-key-line::after { content: ''; flex: 1; border-top: 1.5px dashed var(--line,var(--line-strong)); }
@@ -620,15 +620,15 @@
   .sm-key-small { font-size: calc(var(--note-size, .82rem) * .8); }
   .sm-key-small .sm-key-chip { font-size: 0.656rem; }
   .sm-key-small .sm-key-title { font-size: 0.72rem; }
-  .sm-key-tile [contenteditable="true"]:focus { outline: 2px solid var(--accent,#2f6bff); background: var(--surface); }
+  .sm-key-tile [contenteditable="true"]:focus { outline: 2px solid var(--accent); background: var(--surface); }
   .sm-key-tile .sm-saved { background: #ecfdf5; transition: background 1.2s; }
   [data-cover-url] { cursor: text; border-radius: 4px; padding: 0 2px; }
   [data-cover-url]:hover { background: var(--bg-soft,var(--surface-alt)); }
-  [data-cover-url]:focus { outline: 2px solid var(--accent,#2f6bff); background: var(--surface); }
+  [data-cover-url]:focus { outline: 2px solid var(--accent); background: var(--surface); }
   [data-cover-url]:empty::before { content: 'add'; color: var(--ink-faint,#9aa3b5); }
   [data-cover-url].sm-saved { background: #ecfdf5; transition: background 1.2s; }
   .sm-cover-pen { background: none; border: none; padding: 2px; margin-left: 4px; cursor: pointer;
-    color: var(--accent,#2f6bff); line-height: 0; vertical-align: -2px; }
+    color: var(--accent); line-height: 0; vertical-align: -2px; }
   /* The questions page's grade editor opens across its row. */
   .sm-key-row > .q-def-ed { grid-column: 1 / -1; margin: 0; border: 0; box-shadow: none; padding: 2px 0; }
   .sm-key-slot[hidden] { display: none; }
@@ -648,7 +648,7 @@
   /* The editor IS the row while it is open (Philip 2026-10-07: "it is weird
      how you have to click moderate in a different place to edit it"). */
   .sm-key-row:has(> .q-def-ed) > :not(.q-def-ed) { display: none !important; }
-  .q-def-ed-head b[contenteditable="true"]:focus { border-color: var(--accent,#2f6bff); box-shadow: 0 0 0 3px rgba(47,107,255,.15); }
+  .q-def-ed-head b[contenteditable="true"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(208, 22, 120, .15); }
   .q-def-ed-head b[contenteditable="true"]:empty::before { content: attr(data-ph); color: var(--ink-faint,#9aa3b5); font-weight: 500; }
   /* The grade's word is a plain text box, the first thing in the editor. */
   .q-def-ed-head b[contenteditable="true"] { min-width: 6em; display: inline-block; background: var(--surface);
@@ -657,7 +657,7 @@
   .sm-key-add, .sm-key-new { margin-top: 8px; font: inherit; font-size: 0.78rem; }
   .sm-key-add { border: 1px dashed var(--line,var(--line-strong)); background: var(--surface); color: var(--ink-soft,var(--text-muted));
     border-radius: 999px; padding: 3px 12px; cursor: pointer; }
-  .sm-key-new, .sm-key-new-pct { border: 1.5px solid rgba(244,63,140,.45); border-radius: 6px; padding: 4px 8px; width: 16em; font: inherit; font-size: 0.78rem; }
+  .sm-key-new, .sm-key-new-pct { border: 1.5px solid rgba(208, 22, 120, .45); border-radius: 6px; padding: 4px 8px; width: 16em; font: inherit; font-size: 0.78rem; }
   .sm-key-new-pct { width: 5em; margin-left: 6px; }
   .sm-key-newrow { grid-column: 1 / -1; justify-self: start; margin-top: 8px; color: var(--ink-soft,var(--text-muted)); font-size: 0.78rem; }
   /* Room to read (Philip 2026-10-07: "white space is poor"): a clear gap
@@ -676,11 +676,11 @@
   /* an empty cell of a standing table can be clicked and filled (20 Oct 2026) */
   [data-words-url] td p[data-part] { min-height: 1.5em; margin: 0; }
   [data-words-url] p[data-part]:hover { background: var(--bg-soft,var(--surface-alt)); }
-  [data-words-url] p[data-part]:focus { outline: 2px solid var(--accent,#2f6bff); background: var(--surface); }
+  [data-words-url] p[data-part]:focus { outline: 2px solid var(--accent); background: var(--surface); }
   [data-words-url] p.sm-saved { background: #ecfdf5; transition: background 1.2s; }
   .sm-ownpart-fold [data-title-url] { cursor: text; border-radius: 4px; padding: 0 4px; }
   .sm-ownpart-fold [data-title-url]:hover { background: var(--bg-soft,var(--surface-alt)); }
-  [data-title-url]:focus { outline: 2px solid var(--accent,#2f6bff); background: var(--surface); }
+  [data-title-url]:focus { outline: 2px solid var(--accent); background: var(--surface); }
   [data-title-url].sm-saved { background: #ecfdf5; transition: background 1.2s; }
   .sm-ownpart-words table { border-collapse: collapse; margin: 8px 0; max-width: 100%;
     display: block; overflow-x: auto; }
@@ -803,9 +803,9 @@
     padding: 3px 5px; min-width: 0; pointer-events: none; box-sizing: border-box;
     background: rgba(255,255,255,.95); border-top: 1px solid var(--line, var(--line)); border-radius: 0 0 4px 4px;
     color: var(--heading, var(--text-strong)); font-size: .62rem; line-height: 1.2; font-weight: 700; }
-  .sm-doc-name svg { flex: none; width: 12px; height: 12px; color: var(--accent, #2f6bff); }
+  .sm-doc-name svg { flex: none; width: 12px; height: 12px; color: var(--accent); }
   .sm-doc-name span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .sm-doc-name b { flex: none; font-size: .56rem; letter-spacing: .04em; color: var(--accent, #2f6bff); }
+  .sm-doc-name b { flex: none; font-size: .56rem; letter-spacing: .04em; color: var(--accent); }
   /* THE RED AND GREEN MARKS (Philip 28 Oct 2026), on the photos of a
      question the Record shows as a Fault; in each pile the Fault photos come
      first (lib/photo_issue.py). Each photo carries two marks: a tick top left (fine, no
@@ -848,7 +848,7 @@
     transform: scale(1.15); box-shadow: 0 2px 8px rgba(13,26,58,0.35); }
   button.sm-issue-mark[aria-pressed="false"]:active > span { transform: scale(.92); }
   button.sm-issue-mark[aria-pressed="true"] { cursor: default; }
-  button.sm-issue-mark:focus-visible { outline: 2px solid var(--accent, #2f6bff); outline-offset: -2px; border-radius: 50%; }
+  button.sm-issue-mark:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 50%; }
   @media (pointer: coarse), (max-width: 480px) {
     button.sm-issue-mark { width: 44px; height: 44px; top: -12px; }
     button.sm-issue-mark > span { width: 24px; height: 24px; background-size: 15px; }
@@ -858,7 +858,7 @@
      takes a blue edge and shows a magnifier in its middle. */
   .sm-photo-grid img, .sm-gallery-grid img { transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease; }
   .sm-photo-grid img:hover, .sm-gallery-grid img:hover {
-    transform: translateY(-2px) scale(1.03); border-color: #2F6BFF;
+    transform: translateY(-2px) scale(1.03); border-color: var(--q-fuchsia-600);
     box-shadow: 0 8px 20px rgba(13,26,58,0.22); }
   .sm-photo-grid > div, .sm-gallery-grid > div { position: relative; }
   .sm-photo-grid > div:not(.sm-sig-pad):has(> img[data-gallery]):hover::after,
@@ -929,7 +929,7 @@
   body:has(#sm-secnav) .sh-head.sh-rec { background: var(--surface); }
   .sm-ref-wrap[hidden] { display: none !important; }
   /* the part a name was clicked for is lit for a moment, nothing moves */
-  @keyframes sm-secnav-lit { from { box-shadow: 0 0 0 3px rgba(47,107,255,.45); } to { box-shadow: 0 0 0 3px rgba(47,107,255,0); } }
+  @keyframes sm-secnav-lit { from { box-shadow: 0 0 0 3px rgba(208, 22, 120, .45); } to { box-shadow: 0 0 0 3px rgba(208, 22, 120, 0); } }
   .sm-secnav-lit { animation: sm-secnav-lit 1.2s ease-out; border-radius: 6px; }
   /* Faint until hovered, so the eye stays on the Record (Philip 2026-10-09:
      "this should be way dimmer only make it clearer when someone hovers on
@@ -961,8 +961,8 @@
   }
   #sm-secnav a { display: block; padding: 5px 10px; border-left: 2px solid var(--line, var(--line));
     color: var(--ink-soft, var(--text-muted)); text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  #sm-secnav a:hover { color: var(--ink, var(--text-strong)); border-left-color: rgba(47,107,255,0.45); }
-  #sm-secnav a.on { color: var(--ink, var(--text-strong)); font-weight: 600; border-left-color: #2F6BFF; }
+  #sm-secnav a:hover { color: var(--ink, var(--text-strong)); border-left-color: rgba(208, 22, 120, 0.45); }
+  #sm-secnav a.on { color: var(--ink, var(--text-strong)); font-weight: 600; border-left-color: var(--q-fuchsia-600); }
   #sm-secnav a.sm-secnav-top { font-weight: 600; margin-bottom: 6px; }
   #sm-secnav a.sm-secnav-sub { padding-left: 22px; }
   /* To do: hide, add, and the hidden lines (Philip 2026-10-09). */
@@ -979,21 +979,21 @@
     font: inherit; font-size: .88rem; line-height: 1.5; color: var(--ink, var(--text));
     padding: 4px 6px !important; margin: 0; border: none !important; background: transparent !important;
     box-shadow: none !important; border-radius: 3px !important; height: auto; resize: vertical;
-    outline: 1.5px solid rgba(244, 63, 140, 0.30) !important; outline-offset: 2px; }
-  .sm-todo-add .sm-todo-add-text:focus, .sm-todo-add .sm-todo-add-find:focus { outline-color: rgba(244, 63, 140, 0.55) !important; }
+    outline: 1.5px solid rgba(208, 22, 120, 0.30) !important; outline-offset: 2px; }
+  .sm-todo-add .sm-todo-add-text:focus, .sm-todo-add .sm-todo-add-find:focus { outline-color: rgba(208, 22, 120, 0.55) !important; }
   .sm-todo-add-find::-webkit-search-cancel-button { display: none; }
   .sm-todo-add-pick { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
   .sm-todo-add-pick .sm-todo-add-find { flex: 1 1 200px; width: auto; }
   .sm-todo-add-chip { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; box-sizing: border-box;
     padding: 3px 4px 3px 10px; border-radius: 999px; background: var(--accent-soft, var(--surface-alt));
-    border: 1px solid rgba(47,107,255,.35); font-size: .85rem; color: var(--ink, var(--text-strong)); }
+    border: 1px solid rgba(208, 22, 120, .35); font-size: .85rem; color: var(--ink, var(--text-strong)); }
   .sm-todo-add-chip[hidden] { display: none; }
   .sm-todo-add-chip-name { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
   .sm-todo-add-chip-sec { font-size: .75rem; color: var(--ink-soft, var(--text-muted)); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
   .sm-todo-add-chip-sec:empty { display: none; }
   .sm-todo-add-clear { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px;
-    padding: 0; border: none; border-radius: 50%; background: none; color: var(--accent, #2f6bff); cursor: pointer; }
-  .sm-todo-add-clear:hover { background: rgba(47,107,255,.12); }
+    padding: 0; border: none; border-radius: 50%; background: none; color: var(--accent); cursor: pointer; }
+  .sm-todo-add-clear:hover { background: rgba(208, 22, 120, .12); }
   .sm-todo-add-clear svg { width: 13px; height: 13px; }
   .sm-todo-add-qs { display: flex; flex-direction: column; gap: 1px; margin-top: -4px; }
   .sm-todo-add-qs:not(:has(.sm-todo-add-q:not([hidden]))):not(:has(.sm-todo-add-none:not([hidden]))) { display: none; }
@@ -1003,7 +1003,7 @@
   .sm-todo-add-q[hidden] { display: none; }
   .sm-todo-add-q-sec { font-size: .74rem; color: var(--ink-soft, var(--text-muted)); }
   .sm-todo-add-q:hover, .sm-todo-add-q.hot { background: var(--accent-soft, var(--surface-alt)); }
-  .sm-todo-add-q.hot { border-color: rgba(47,107,255,.35); }
+  .sm-todo-add-q.hot { border-color: rgba(208, 22, 120, .35); }
   .sm-todo-add-none { margin: 2px 8px; font-size: .84rem; color: var(--ink-soft, var(--text-muted)); }
   .sm-todo-add-none[hidden] { display: none; }
   .sm-todo-add-foot { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
@@ -1125,17 +1125,17 @@
 /* Own report menu (Output 3, 2026-10-05): opens upwards from the foot pill. */
 .sm-ownreport-menu { position:absolute; right:0; bottom:calc(100% + 6px); background:var(--surface); border:1.5px solid var(--line,var(--line)); border-radius:12px; box-shadow:0 8px 24px rgba(13,26,58,0.12); padding:6px; min-width:200px; z-index:60; display:flex; flex-direction:column; }
 .sm-ownreport-menu a { padding:8px 12px; border-radius:8px; font-size:0.86rem; font-weight:600; color:var(--ink,var(--text-strong)); text-decoration:none; }
-.sm-ownreport-menu a:hover { background:var(--accent-soft, rgba(47,107,255,0.08)); }
+.sm-ownreport-menu a:hover { background:var(--accent-soft, rgba(208, 22, 120, 0.08)); }
 /* the downloads left this menu (21 Oct 2026): its two edits are plain rows, no dividers for a hover to cross */
 .sm-ownreport-menu { gap:2px; }
 .sm-ownreport-menu .sm-ownreport-edit { color:var(--ink,var(--text-strong)); font-weight:500; }
 .sm-foot-ownreport summary::-webkit-details-marker { display:none; }
-.sm-ownreport-busy { padding:8px 12px; font-size:0.84rem; color:var(--accent,#2f6bff); font-weight:600; }
+.sm-ownreport-busy { padding:8px 12px; font-size:0.84rem; color:var(--accent); font-weight:600; }
 .sm-ownreport-menu.busy a, .sm-ownreport-menu.busy summary { opacity:.45; pointer-events:none; }
 /* If -> then opens the same way, with Edit and Run now (Philip 2026-10-14). */
 .sm-foot-menu summary::-webkit-details-marker { display:none; }
 .sm-ifthen-menu button { padding:8px 12px; border-radius:8px; border:0; background:none; font:inherit; font-size:0.86rem; font-weight:600; color:var(--ink,var(--text-strong)); text-align:left; cursor:pointer; }
-.sm-ifthen-menu button:hover { background:var(--accent-soft, rgba(47,107,255,0.08)); }
+.sm-ifthen-menu button:hover { background:var(--accent-soft, rgba(208, 22, 120, 0.08)); }
 /* Greyed out until something is edited (Philip 2026-10-14), the reason under it. */
 .sm-ifthen-menu button:disabled { color:var(--ink-soft,var(--text-muted)); opacity:.55; cursor:not-allowed; background:none; }
 .sm-ifthen-why { padding:0 12px 8px; font-size:0.8rem; color:var(--ink-soft,var(--text-muted)); max-width:240px; }
@@ -1173,9 +1173,9 @@
 .sm-submission .sm-foot-row .sm-edits > .card { position:absolute; left:0; right:0; top:calc(100% + 8px);
   z-index:30; margin-top:0 !important; }
 .sm-submission details[open] > summary .parent-photo-peek { display:none !important; }
-.photo-low-confidence { outline:3px solid #2f6fed; outline-offset:2px; }
-.photo-low-confidence-note { color:#2f6fed; font-size:0.72rem; margin-top:2px; line-height:1.3; }
-.photo-low-confidence-legend { color:#2f6fed; font-size:0.72rem; margin:4px 0 0; font-weight:600; }
+.photo-low-confidence { outline:3px solid var(--q-fuchsia-600); outline-offset:2px; }
+.photo-low-confidence-note { color:var(--q-fuchsia-600); font-size:0.72rem; margin-top:2px; line-height:1.3; }
+.photo-low-confidence-legend { color:var(--q-fuchsia-600); font-size:0.72rem; margin:4px 0 0; font-weight:600; }
 /* Check skin (per-submission tile)
    THE COLOURED RAIL IS GONE (Philip 2026-09-04: "this weird red strip on the
    side of things - remove it", then "dude" with a screenshot of it still
@@ -1408,7 +1408,7 @@ body:has(#sm-photo-modal[open]) .sm-rs { display: none !important; }
    magnifier pointer and a blue edge, as the Record's own photos have. */
 img[data-gallery="1"], img.wa-photo { cursor: zoom-in; transition: box-shadow .15s ease, filter .15s ease; }
 img[data-gallery="1"]:hover, img.wa-photo:hover {
-  box-shadow: 0 0 0 3px #2F6BFF, 0 8px 20px rgba(13,26,58,0.22); filter: brightness(0.97); }
+  box-shadow: 0 0 0 3px var(--q-fuchsia-600), 0 8px 20px rgba(13,26,58,0.22); filter: brightness(0.97); }
 /* A SEE-THROUGH PHOTO SITS ON WHITE (prod Record 521, Philip 16 Oct 2026, "ok"):
    Word's picture of pasted text is black letters on a clear ground, and the
    clear ground showed the dark behind it, so the words vanished. Every Record
@@ -1535,8 +1535,8 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
   /* WCAG 2.2 target size (24 by 24 px at least); the look is unchanged (5 Nov 2026). */
   .sm-qa-b { min-height: 24px; box-sizing: border-box; }
   .sm-answer-edit-btn, .sm-head-note-edit { min-width: 24px; min-height: 24px; box-sizing: border-box; }
-  .sm-qa-b:hover { color: var(--accent, #2f6bff); border-color: rgba(47,107,255,0.35); background: var(--accent-soft, var(--surface-alt)); }
-  .sm-qa-b.on { --sm-qa: var(--accent, #2f6bff); color: var(--sm-qa); border-color: var(--sm-qa); font-weight: 700;
+  .sm-qa-b:hover { color: var(--accent); border-color: rgba(208, 22, 120, 0.35); background: var(--accent-soft, var(--surface-alt)); }
+  .sm-qa-b.on { --sm-qa: var(--accent); color: var(--sm-qa); border-color: var(--sm-qa); font-weight: 700;
     background: color-mix(in srgb, var(--sm-qa) 9%, #fff); }
   .sm-qa-b.on[data-v="Yes"], .sm-qa-b.on[data-v="none"] { --sm-qa: var(--sm-yes, #047857); }
   .sm-qa-b.on[data-v="No"], .sm-qa-b.on[data-v="issue"], .sm-qa-b.on[data-v="issues"] { --sm-qa: var(--sm-no, #b91c1c); }
@@ -1561,7 +1561,7 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
      "the pink line is clashing with the yes no n/a"). */
   .sm-qe-box[contenteditable="true"] { margin-top: 9px !important; }
   /* A softer pink (Philip 2026-10-01: "make the pink less aggressive"). */
-  .sm-qe-box[contenteditable="true"]:focus { outline-color: rgba(244, 63, 140, 0.45); }
+  .sm-qe-box[contenteditable="true"]:focus { outline-color: rgba(208, 22, 120, 0.45); }
   /* Normal weight, whatever it sits in (Philip 2026-10-02, a box on an empty
      answer came up bold: "how is that in bold?"). Only words made bold are. */
   .sm-qe-box { font-weight: 400; }
@@ -1574,7 +1574,7 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
   .sm-rating-in { display: inline-block !important; width: 4.2em !important; min-width: 0 !important;
     height: auto !important; font: inherit !important; color: var(--ink, var(--text)) !important;
     text-align: right; border: 0 !important; box-shadow: none !important;
-    outline: 1.5px solid rgba(244, 63, 140, 0.45) !important; outline-offset: 2px;
+    outline: 1.5px solid rgba(208, 22, 120, 0.45) !important; outline-offset: 2px;
     border-radius: 3px !important; background: transparent !important;
     padding: 0 2px !important; margin: 0 4px 0 0 !important; vertical-align: baseline;
     -moz-appearance: textfield; appearance: textfield; }
@@ -1598,14 +1598,14 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
   .sm-val-in { display: inline-block !important; width: 7em !important; min-width: 0 !important;
     height: auto !important; font: inherit !important; font-size: .82rem !important; color: var(--ink, var(--text)) !important;
     text-align: right; border: 0 !important; box-shadow: none !important;
-    outline: 1.5px solid rgba(244, 63, 140, 0.45) !important; outline-offset: 2px;
+    outline: 1.5px solid rgba(208, 22, 120, 0.45) !important; outline-offset: 2px;
     border-radius: 3px !important; background: transparent !important; padding: 0 3px !important; margin: 0 !important;
     -moz-appearance: textfield; appearance: textfield; }
   .sm-val-in::-webkit-inner-spin-button, .sm-val-in::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
   .sm-val-in.sm-val-date { width: 10.5em !important; font-family: inherit !important; }
   .sm-val-in[type=number], .sm-rating-in[type=number] { -moz-appearance: textfield !important; appearance: textfield !important; }   /* Firefox: no arrows */
   .sm-rating-in::-webkit-inner-spin-button, .sm-rating-in::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
-  @keyframes smQeIn { from { outline-color: transparent; } to { outline-color: rgba(244, 63, 140, 0.45); } }
+  @keyframes smQeIn { from { outline-color: transparent; } to { outline-color: rgba(208, 22, 120, 0.45); } }
   /* Indent and Bold, on the left of the box while it is open, one above
      the other (Philip 2026-10-02: "bold and indent should be stacked
      vertically and put the whole word bold"), in the same pill as Search,
@@ -1619,7 +1619,7 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
     cursor: pointer; transition: color .1s ease, border-color .1s ease, background .1s ease; }
   .sm-qe-tools button[hidden] { display: none; }
   @media (pointer: coarse) { .sm-qe-tools button { min-height: 36px; padding: 6px 14px; touch-action: manipulation; } }
-  .sm-qe-tools button:hover { color: var(--accent, #2f6bff); border-color: rgba(47,107,255,0.35); background: var(--accent-soft, var(--surface-alt)); }
+  .sm-qe-tools button:hover { color: var(--accent); border-color: rgba(208, 22, 120, 0.35); background: var(--accent-soft, var(--surface-alt)); }
   /* Lit while the cursor's line is indented: press again to undo it. */
   /* A TO DO LINE AND ITS PENCIL ARE ONE CLICK (Philip 2026-10-02: "make
      these part of the same click"). The whole line lights, pencil included,
@@ -1630,7 +1630,7 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
   .sm-issue-row:has(.sm-todo-edit-btn):hover { background: #eff6ff; }
   .sm-issue-row:has(.sm-todo-edit-btn) .sm-issue-item:hover { background: transparent; }
   .sm-issue-row:has(.sm-todo-edit-btn):hover .sm-issue-label,
-  .sm-issue-row:has(.sm-todo-edit-btn):hover .sm-issue-val { color: #2563eb; }
+  .sm-issue-row:has(.sm-todo-edit-btn):hover .sm-issue-val { color: var(--q-fuchsia-600); }
   .sm-issue-row:has(.sm-todo-edit-btn) .sm-issue-item:hover .sm-issue-label { text-decoration: none; }
   }
   .sm-zone { cursor: pointer; border-radius: 8px; transition: background .12s ease; }
@@ -1647,14 +1647,14 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
      focus ring) otherwise wins over a class. */
   input.sm-pink-input[type="text"], input.sm-pink-input[type="text"]:focus {
     font-family: inherit; padding: 0 !important; margin: 0; border: none !important; background: transparent !important;
-    box-shadow: none !important; outline: 1.5px solid rgba(244, 63, 140, 0.45) !important; outline-offset: 2px;
+    box-shadow: none !important; outline: 1.5px solid rgba(208, 22, 120, 0.45) !important; outline-offset: 2px;
     border-radius: 3px !important; box-sizing: border-box; height: auto; }
   .sm-rt-wrap.sm-zone:hover { background: transparent; }
   /* No hover tint behind a box being typed in. */
   .sm-zone:has(input:focus):hover, .sm-rt-wrap.sm-zone .sm-rt-view:has(~ .sm-rt-editor input:focus) { background: transparent; }
   .sm-rt-wrap.sm-zone .sm-rt-view { border-radius: 8px; transition: background .12s ease; }
   .sm-rt-wrap.sm-zone .sm-rt-view:hover { background: var(--accent-soft, var(--surface-alt)); }
-  .sm-qe-tools button.on { color: var(--accent, #2f6bff); border-color: var(--accent, #2f6bff); background: var(--accent-soft, var(--surface-alt)); }
+  .sm-qe-tools button.on { color: var(--accent); border-color: var(--accent); background: var(--accent-soft, var(--surface-alt)); }
   /* A HEADING'S BUTTONS, WORD AND PENCIL END AT ITS RIGHT MARGIN (Philip
      2026-09-30: "move the parents pencil and words and button all the way
      over to the right margin"). The empty slot after the pencil stood in for
@@ -1668,12 +1668,12 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
   .sm-qe-on tr.sm-answer-row > td,
   .sm-qe-on summary[id^="row-"] { cursor: pointer; transition: background .12s ease; }
   .sm-qe-on tr.sm-answer-row > td:hover,
-  .sm-qe-on summary[id^="row-"]:hover { background: rgba(47, 107, 255, 0.05); }
+  .sm-qe-on summary[id^="row-"]:hover { background: rgba(208, 22, 120, 0.05); }
 
 
   .sm-qe-in { outline: none; cursor: text; }
   .sm-qe-ring { position: absolute; pointer-events: none; z-index: 2; border-radius: 3px;
-    box-shadow: 0 0 0 1.5px rgba(244, 63, 140, 0.45); animation: smQeRing .12s ease-out; }
+    box-shadow: 0 0 0 1.5px rgba(208, 22, 120, 0.45); animation: smQeRing .12s ease-out; }
   @keyframes smQeRing { from { opacity: 0; } to { opacity: 1; } }
   .sm-qe-in .sm-pit, .sm-qe-in .sm-pit * { user-select: none; -webkit-user-select: none; }
 
@@ -1696,22 +1696,22 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
     border-radius: 5px; border: 1px solid var(--line, var(--line-strong)); background: var(--surface);
   }
   #sm-pt .sm-pt-empty { grid-column: 1 / -1; color: var(--text); font-size: 0.8rem; line-height: 1.4; padding: 8px 2px; }
-  #sm-pt.sm-pt-over .sm-pt-grid { background: rgba(47, 107, 255, 0.07); box-shadow: inset 0 0 0 2px var(--accent, #2f6bff); }
+  #sm-pt.sm-pt-over .sm-pt-grid { background: rgba(208, 22, 120, 0.07); box-shadow: inset 0 0 0 2px var(--accent); }
   #sm-pt .sm-pt-up {
     align-self: stretch; padding: 8px 10px; border-radius: 999px; cursor: pointer;
-    border: 1px solid var(--line, var(--line-strong)); background: var(--surface); color: var(--accent, #2f6bff);
+    border: 1px solid var(--line, var(--line-strong)); background: var(--surface); color: var(--accent);
     font: inherit; font-size: 0.84rem; font-weight: 600;
   }
-  #sm-pt .sm-pt-up:hover { border-color: var(--accent, #2f6bff); }
+  #sm-pt .sm-pt-up:hover { border-color: var(--accent); }
   #sm-pt .sm-pt-tip { font-size: 0.74rem; color: var(--text); line-height: 1.35; text-align: center; }
   #sm-pt .sm-pt-status { font-size: 0.74rem; color: var(--text); min-height: 1em; text-align: center; }
   tr.sm-answer-row.sm-pt-target > td,
-  summary.sm-pt-target { background: rgba(47, 107, 255, 0.07); box-shadow: inset 0 0 0 2px var(--accent, #2f6bff); }
+  summary.sm-pt-target { background: rgba(208, 22, 120, 0.07); box-shadow: inset 0 0 0 2px var(--accent); }
   img[data-fig].sm-pt-moving { opacity: 0.35; }
   .sm-sig-name[contenteditable="true"] { cursor: text; border-radius: 3px; outline: none; display: inline-block; min-width: 3em; }
   .sm-sig-name[contenteditable="true"]:empty::before { content: 'name'; color: var(--ink-soft, #9aa3b5); font-weight: 400; }
   /* The same pink box as every other edit, only while editing. */
-  .sm-sig-name[contenteditable="true"]:focus { outline: 1.5px solid rgba(244, 63, 140, 0.45); outline-offset: 2px; }
+  .sm-sig-name[contenteditable="true"]:focus { outline: 1.5px solid rgba(208, 22, 120, 0.45); outline-offset: 2px; }
   .sm-field-photos img.sm-paste-wait { opacity: 0.55; animation: sm-pt-pulse 1.1s ease-in-out infinite; }
   .sm-field-photos img.sm-sig-wait { opacity: 0.35; filter: grayscale(1); animation: sm-pt-pulse 1.1s ease-in-out infinite; }
   #sm-pt .sm-pt-grid img.sm-pt-pending { opacity: 0.5; cursor: progress; animation: sm-pt-pulse 1.1s ease-in-out infinite; }
@@ -1721,9 +1721,9 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
     margin: 6px 0 2px auto; font-size: 0.78rem; color: var(--ink-soft, var(--text-muted)); }
   .sm-paste-choice button {
     font: inherit; font-size: 0.78rem; font-weight: 600; padding: 2px 10px; border-radius: 999px; cursor: pointer;
-    border: 1.5px solid var(--line, var(--line-strong)); background: var(--surface); color: var(--accent, #2f6bff);
+    border: 1.5px solid var(--line, var(--line-strong)); background: var(--surface); color: var(--accent);
   }
-  .sm-paste-choice button:hover { border-color: var(--accent, #2f6bff); }
+  .sm-paste-choice button:hover { border-color: var(--accent); }
 
 
 /* ONE WIDTH FOR EVERY VOICE NOTE (Philip 30 Oct 2026, 12:28: "The width of
@@ -1746,9 +1746,9 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
    .eng-avatar.avatar-*), laid over white as the Contacts card is, so the
    bubble's green never tints them. Blue with a phone only, pink with an
    email only, the purple between them with both; white letters. */
-.wa-vav-phone { background:linear-gradient(rgba(47,107,255,0.35), rgba(47,107,255,0.35)), #fff; color:#fff; }
-.wa-vav-email { background:linear-gradient(rgba(244,63,140,0.9), rgba(244,63,140,0.9)), #fff; color:#fff; }
-.wa-vav-both  { background:linear-gradient(rgba(146,85,198,0.62), rgba(146,85,198,0.62)), #fff; color:#fff; }
+.wa-vav-phone { background:linear-gradient(rgba(208, 22, 120, 0.35), rgba(208, 22, 120, 0.35)), #fff; color:#fff; }
+.wa-vav-email { background:linear-gradient(rgba(208, 22, 120, 0.9), rgba(208, 22, 120, 0.9)), #fff; color:#fff; }
+.wa-vav-both  { background:linear-gradient(rgba(208, 22, 120, 0.62), rgba(208, 22, 120, 0.62)), #fff; color:#fff; }
 .wa-vav-icon { color:#fff; margin-top:6px; }
 .wa-vmic { position:absolute; right:-4px; bottom:-2px; width:20px; height:20px; border-radius:50%;
   display:flex; align-items:center; justify-content:center; color:#00a884; background:var(--surface); }
@@ -1761,12 +1761,12 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
 .wa-vspeed-pill { display:inline-flex; align-items:center; justify-content:center; min-width:44px; height:26px;
   padding:0 7px; box-sizing:border-box; border-radius:13px; background:#5e6b72; color:#fff;
   font-size:13px; font-weight:600; font-variant-numeric:tabular-nums; }
-.wa-vspeed:focus-visible { outline:2px solid #2f6bff; outline-offset:-2px; }
+.wa-vspeed:focus-visible { outline:2px solid var(--q-fuchsia-600); outline-offset:-2px; }
 .wa-voice.is-started .wa-vav { display:none; }
 .wa-voice.is-started .wa-vspeed { display:flex; }
 .wa-vplay { flex:0 0 auto; width:34px; height:44px; padding:0; border:none; background:none;
   color:#3b4a54; cursor:pointer; display:flex; align-items:center; justify-content:center; border-radius:8px; }
-.wa-vplay:focus-visible, .wa-vwave:focus-visible { outline:2px solid #2f6bff; outline-offset:2px; }
+.wa-vplay:focus-visible, .wa-vwave:focus-visible { outline:2px solid var(--q-fuchsia-600); outline-offset:2px; }
 .wa-vplay-off { display:none; }
 .wa-voice.is-playing .wa-vplay-on { display:none; }
 .wa-voice.is-playing .wa-vplay-off { display:block; }
@@ -1818,15 +1818,15 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
   }
   .sm-pit-slot::before {
     content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 2px; margin-top: -1px; border-radius: 2px;
-    background: rgba(47, 107, 255, 0.35); transition: background .1s ease, transform .1s ease;
+    background: rgba(208, 22, 120, 0.35); transition: background .1s ease, transform .1s ease;
   }
   .sm-pit-slot.sm-pit-over::before {
-    background: var(--accent, #2f6bff); transform: scaleY(1.6);
+    background: var(--accent); transform: scaleY(1.6);
   }
   .sm-pit-lab {
     position: absolute; right: 0; top: 50%; transform: translateY(-50%); padding: 1px 9px; border-radius: 999px;
     font-size: 0.72rem; font-weight: 600; line-height: 1.5; white-space: nowrap; pointer-events: none;
-    color: #fff; background: var(--accent, #2f6bff); box-shadow: 0 2px 6px rgba(13, 26, 58, 0.25);
+    color: #fff; background: var(--accent); box-shadow: 0 2px 6px rgba(13, 26, 58, 0.25);
   }
   .sm-pit-slot .sm-pit-lab { opacity: 0; transition: opacity .1s ease; }
   .sm-pit-slot.sm-pit-over .sm-pit-lab { opacity: 1; }
@@ -1836,10 +1836,10 @@ a.wa-file:hover .wa-file-name { text-decoration:underline; }
      others are drawn but not seen. */
   .sm-pit-slot:not(.sm-pit-over)::before { background: transparent; }
   .sm-pit-slot.sm-pit-sq:not(.sm-pit-over) { border-color: transparent; background: transparent; }
-  .sm-pit-sq { border-radius: 5px; border: 1.5px dashed rgba(47, 107, 255, 0.55); background: rgba(47, 107, 255, 0.04); box-sizing: border-box; }
+  .sm-pit-sq { border-radius: 5px; border: 1.5px dashed rgba(208, 22, 120, 0.55); background: rgba(208, 22, 120, 0.04); box-sizing: border-box; }
   .sm-pit-sq::before { display: none; }
   .sm-pit-sq .sm-pit-lab { right: 50%; transform: translate(50%, -50%); }
-  .sm-pit-slot.sm-pit-sq.sm-pit-over { border-style: solid; border-color: var(--accent, #2f6bff); background: rgba(47, 107, 255, 0.14); }
+  .sm-pit-slot.sm-pit-sq.sm-pit-over { border-style: solid; border-color: var(--accent); background: rgba(208, 22, 120, 0.14); }
   /* The pink box's photos (editing around the photos, 26 Oct 2026): fixed
      blocks among the words, the size the page draws them, snapped right. */
   .sm-qe-photos { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px; margin: 8px 0 12px;

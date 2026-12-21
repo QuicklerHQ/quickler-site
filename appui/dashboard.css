@@ -6,19 +6,19 @@
   .dash-header-left { flex: 1 1 auto; min-width: 0; }
   .dash-header-left .meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; width: 100%; }
   /* Semantic brand badges — intentional hardcoded colours, do not invert */
-  .badge-tier     { background: rgba(244,63,140,0.06); color: #b04060; font-weight: 700; }
+  .badge-tier     { background: rgba(208, 22, 120, 0.06); color: #b04060; font-weight: 700; }
   .badge-paused   { background: rgba(240,165,0,0.12);  color: #a06a00; font-weight: 700; }
   .badge-inactive { background: rgba(156,163,175,0.18); color: var(--text-muted); font-weight: 700; }
   .badge-unsubscribed { background: rgba(156,163,175,0.18); color: var(--text-muted); font-weight: 700; }
   .badge-free     { background: rgba(16,185,129,0.12);  color: #065f46; font-weight: 700; }
-  .badge-runs     { background: rgba(47,107,255,0.08);  color: #1a4bcc; font-weight: 600; }
-  .badge-voucher  { background: rgba(168,85,247,0.12);  color: #6d28d9; font-weight: 700; }
+  .badge-runs     { background: rgba(208, 22, 120, 0.08);  color: #1a4bcc; font-weight: 600; }
+  .badge-voucher  { background: rgba(168,85,247,0.12);  color: var(--q-fuchsia-600); font-weight: 700; }
   .badge-paid     { background: rgba(16,185,129,0.12);  color: #065f46; font-weight: 700; }
   /* A voucher in use is green, as Paid is (Philip 2026-10-02). */
   .badge-voucher-on { background: rgba(16,185,129,0.12); color: #065f46; font-weight: 700; }
   .mgr-identity-badge { font-size: 0.82rem; color: var(--ink-soft); display: flex; align-items: center; gap: 5px; }
   .mgr-role-chip { font-size: 0.72rem; font-weight: 700; padding: 1px 7px; border-radius: 8px; text-transform: lowercase; }
-  .mgr-role-admin { background: rgba(47,107,255,0.1); color: #1a4bcc; }
+  .mgr-role-admin { background: rgba(208, 22, 120, 0.1); color: #1a4bcc; }
   .mgr-role-user  { background: rgba(156,163,175,0.18); color: var(--text-muted); }
   .dash-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 
@@ -77,20 +77,20 @@
   /* Open, the name is the pink box on a click: the pink cue on hover, as the
      Record page's editable words (record_look.css .q-label:hover). */
   .wfo-group-head[data-open="true"] .settings-firm-name { cursor: text; outline: 1.5px solid transparent; outline-offset: 3px; border-radius: 3px; }
-  .wfo-group-head[data-open="true"] .settings-firm-name:hover { outline-color: rgba(244, 63, 140, 0.45); }
+  .wfo-group-head[data-open="true"] .settings-firm-name:hover { outline-color: rgba(208, 22, 120, 0.45); }
   .settings-firm-title input.wf-name-input { width: min(100%, 320px); }
   /* Sign out: a quiet text link at the bottom right, not a button (Philip 23 Nov 2026: "we should fix that"; restyle only, same control and click-twice behaviour). */
   .settings-signout { display: flex; justify-content: flex-end; margin: 28px 0 0; }   /* lower down (Philip 2 Nov 2026: "move this lower down") */
   .settings-signout .signout-quiet { font-size: 0.85rem; font-weight: 400; color: var(--text-muted, var(--text-muted)); text-decoration: none; background: none; border: 0; padding: 4px 2px; cursor: pointer; }
   .settings-signout .signout-quiet:hover { color: var(--heading); text-decoration: underline; }
-  .settings-signout .signout-quiet.signout-armed { color: #1d4ed8; text-decoration: underline; }
+  .settings-signout .signout-quiet.signout-armed { color: var(--q-fuchsia-700); text-decoration: underline; }
   .settings-tile { padding: 18px 22px; margin-bottom: 14px; box-sizing: border-box; width: 100%; }
   .settings-tile-label { font-size: 1rem; font-weight: 700; color: var(--heading); margin: 0 0 8px; }
   .settings-tile-link {
     display: block; text-align: left; font: inherit; font-size: 1rem; font-weight: 700;
     color: var(--heading); text-decoration: none; cursor: pointer; transition: border-color 0.15s, box-shadow 0.15s;
   }
-  .settings-tile-link:hover { border-color: var(--accent, #2f6bff); color: var(--heading); }
+  .settings-tile-link:hover { border-color: var(--accent); color: var(--heading); }
   /* History and Support look like the drop-down tiles beside them: the same
      title size, height and corners (Philip 2 Nov 2026: "why are they all
      different font sizes?"); values from groups.css .wfo-group / -head / -title. */
@@ -99,7 +99,7 @@
     border-radius: 18px; font-size: 1.2rem; font-weight: 700; line-height: 1.3;
   }
   @media (max-width: 600px) { .card.settings-tile.settings-tile-link { min-height: 79px; padding: 16px 14px; font-size: 1.05rem; } }
-  .settings-tile-link.signout-armed { color: #1d4ed8; background: rgba(29,78,216,0.10); }
+  .settings-tile-link.signout-armed { color: var(--q-fuchsia-700); background: rgba(29,78,216,0.10); }
 
   /* ── Workflow cards ───────────────────────────────────────────────────── */
   /* A Records row and a combined card's Record are the same tile as a Home Check
@@ -139,9 +139,9 @@
      the row. The pencil after the last word is the questions page's
      (record_look.css .rl-pen), shown on an open tile only. */
   .wf-card.wf-expanded .wf-name[data-rename-url] { cursor: text; }
-  .wf-card.wf-expanded .wf-name[data-rename-url]:hover { background: rgba(47, 107, 255, 0.05); }
+  .wf-card.wf-expanded .wf-name[data-rename-url]:hover { background: rgba(208, 22, 120, 0.05); }
   .wf-title-pen { display: none; border: 0; background: none; padding: 2px; margin: 0 0 0 4px; line-height: 0;
-    vertical-align: middle; cursor: pointer; color: var(--accent, #2f6bff); opacity: 0.55; }
+    vertical-align: middle; cursor: pointer; color: var(--accent); opacity: 0.55; }
   .wf-card.wf-expanded .wf-title-pen { display: inline-block; }
   .wf-title-pen:hover, .wf-title-pen:focus { opacity: 1; }
   .wf-title-row:focus { outline: none; }
@@ -150,7 +150,7 @@
     font: inherit; font-weight: 700; font-size: 1.2rem; color: var(--heading);
     width: 100%; min-width: 0; box-sizing: border-box; height: auto; margin: 0; user-select: text;
     padding: 0 !important; border: none !important; background: transparent !important; box-shadow: none !important;
-    outline: 1.5px solid rgba(244, 63, 140, 0.45) !important; outline-offset: 2px; border-radius: 3px !important; }
+    outline: 1.5px solid rgba(208, 22, 120, 0.45) !important; outline-offset: 2px; border-radius: 3px !important; }
   /* The name and its activity line stack, and together take the space the
      name alone used to (Philip 2026-09-24). */
   .wf-name-block { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
@@ -281,7 +281,7 @@
     vertical-align: middle; margin-left: 4px;
     font-family: inherit;
   }
-  .wf-tag-hint:hover { opacity: 1; color: var(--accent, #2f6bff); }
+  .wf-tag-hint:hover { opacity: 1; color: var(--accent); }
   .wf-settings-value { font-size: 0.82rem; color: var(--ink-soft); }
   .wf-bottom-bar {
     display: flex; align-items: center; justify-content: space-between;
@@ -374,22 +374,22 @@
   .eng-list:has(> .eng-row.eng-expanded) > .eng-row:not(.eng-expanded):hover { opacity: 1; }
   /* Your own contact: the tile gets a very faint pink tint (house pink, 244,63,140),
      no left edge (Philip 31 Oct 2026, 22:20). A see-through tint, so dark mode keeps it. */
-  .eng-row.eng-you { background: linear-gradient(rgba(244,63,140,0.05), rgba(244,63,140,0.05)), var(--surface-card); }
-  .eng-row:hover .eng-avatar { background: rgba(47,107,255,0.35); color: #fff; }
+  .eng-row.eng-you { background: linear-gradient(rgba(208, 22, 120, 0.05), rgba(208, 22, 120, 0.05)), var(--surface-card); }
+  .eng-row:hover .eng-avatar { background: rgba(208, 22, 120, 0.35); color: #fff; }
   /* Active-this-month indicator (Philip 2026-07-10): a fielder who ran a
      workflow more than once this month -- or a manager who logged in -- shows a
      PINK avatar on hover instead of the default blue. For fielders this is the
      billable-seat signal; for managers it is purely "who has been on". Rest
      state is unchanged (the plain circle); the colour only reveals on hover so
      the list stays calm until you look. */
-  .eng-row:hover .eng-avatar.is-active { background: rgba(244,63,140,0.9); color: #fff; }
+  .eng-row:hover .eng-avatar.is-active { background: rgba(208, 22, 120, 0.9); color: #fff; }
   /* Avatar colour encodes what contact(s) a person has (Philip 2026-08-25):
      phone only -> blue, email only -> pink, both -> the exact midpoint of the
-     two (#2f6bff + #f43f8c averaged = #9255c6). Colour reveals on HOVER only;
+     two (var(--q-fuchsia-600) + var(--q-fuchsia-600) averaged = #9255c6). Colour reveals on HOVER only;
      the rest state stays the plain circle so the list reads calm. */
-  .eng-row:hover .eng-avatar.avatar-phone { background: rgba(47,107,255,0.35); color: #fff; }
-  .eng-row:hover .eng-avatar.avatar-email { background: rgba(244,63,140,0.9); color: #fff; }
-  .eng-row:hover .eng-avatar.avatar-both  { background: rgba(146,85,198,0.62); color: #fff; }
+  .eng-row:hover .eng-avatar.avatar-phone { background: rgba(208, 22, 120, 0.35); color: #fff; }
+  .eng-row:hover .eng-avatar.avatar-email { background: rgba(208, 22, 120, 0.9); color: #fff; }
+  .eng-row:hover .eng-avatar.avatar-both  { background: rgba(208, 22, 120, 0.62); color: #fff; }
   /* Group chips sit to the LEFT of the Groups button. The wrapper gap is 0 so
      an EMPTY chips span adds no width -- that kept the Search/Groups/Add gaps
      uneven (an extra 8px on Groups' left). Only when chips are actually present
@@ -436,7 +436,7 @@
   /* Quickler pink for the phone, Quickler blue for the email, whichever app
      the phone uses (Philip 2 Nov 2026: "rather than green and blue use the
      quickler pink and blue"). */
-  .eng-phone.eng-phone-num { color: var(--brand-pink, #F43F8C); }   /* beats .eng-phone grey below */
+  .eng-phone.eng-phone-num { color: var(--brand-pink, var(--q-fuchsia-600)); }   /* beats .eng-phone grey below */
   .eng-phone.eng-email { color: var(--accent); font-family: inherit; }
   .eng-lastrec { color: var(--ink-soft); font-size: 0.75rem; margin-top: 2px; opacity: 0.9; }
   .eng-nb { white-space: nowrap; }
@@ -457,7 +457,7 @@
   .mgr-you-badge { font-size: inherit; font-weight: 600; color: var(--ink-soft); }
   .eng-phone { font-size: 0.8rem; color: var(--ink-soft); font-family: var(--font); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   /* Semantic role badge colours — intentional, do not invert */
-  .badge-admin  { background: rgba(47,107,255,0.1);  color: #1a52d0; }
+  .badge-admin  { background: rgba(208, 22, 120, 0.1);  color: var(--q-fuchsia-700); }
   .badge-member { background: var(--surface-alt);    color: var(--ink-soft); }
   .badge-owner  { background: rgba(16,185,129,0.1);  color: #065f46; }
   .badge-role { background: transparent; color: var(--ink-soft); font-weight: 500; font-size: 0.68rem; border: 1px solid var(--line); opacity: 0.75; }
@@ -512,15 +512,15 @@
     transition: background 0.15s, border-color 0.15s, color 0.15s;
   }
   .ql-ghost-btn:hover,
-  .btn-round-add:hover { color: var(--accent); border-color: rgba(47,107,255,0.35); background: var(--accent-soft); text-decoration: none; }
+  .btn-round-add:hover { color: var(--accent); border-color: rgba(208, 22, 120, 0.35); background: var(--accent-soft); text-decoration: none; }
   /* ADD IS THE ONE THAT MATTERS (Philip 2026-09-24). Search, Folder and Add were
      three identical faint pills, so the main action on the page was the
      palest thing on it. Add is filled; the other two stay quiet. */
   .btn-round-add.btn-round-add-primary {
-    background: var(--accent, #2f6bff); border-color: var(--accent, #2f6bff); color: #fff;
+    background: var(--accent); border-color: var(--accent); color: #fff;
   }
   .btn-round-add.btn-round-add-primary:hover {
-    background: var(--accent-strong, #1d4fd8); border-color: var(--accent-strong, #1d4fd8); color: #fff;
+    background: var(--accent-strong, var(--q-fuchsia-700)); border-color: var(--accent-strong, var(--q-fuchsia-700)); color: #fff;
   }
   /* While the mouse is on Search or New folder, Add steps back to the quiet
      look they have, so only the one under the mouse is coloured (Philip
@@ -585,12 +585,12 @@
   /* Save button */
   .wf-save-btn {
     color: var(--accent);
-    border-color: rgba(47,107,255,0.22);
+    border-color: rgba(208, 22, 120, 0.22);
   }
   .wf-save-btn:hover {
     color: var(--accent);
     background: var(--accent-soft);
-    border-color: rgba(47,107,255,0.35);
+    border-color: rgba(208, 22, 120, 0.35);
     box-shadow: 0 1px 3px rgba(13,26,58,0.06);
   }
   .wf-save-btn:active {
@@ -872,7 +872,7 @@
   #people-card.eng-adding .eng-edit-form .eng-form-right .eng-channel { margin: 0; }
   #people-card.eng-adding .eng-edit-form .eng-channel-add .ql-pills { flex-direction: column; gap: 34px; padding: 0; background: none; border: none; box-shadow: none; }
   #people-card.eng-adding .eng-edit-form .eng-channel-add .eng-channel-pill { flex: 0 0 auto; height: 40px; min-height: 40px; width: 100%; box-sizing: border-box; border: 1.5px solid var(--line, var(--line)); border-radius: 10px; background: var(--surface); }
-  #people-card.eng-adding .eng-edit-form .eng-channel-add .eng-channel-pill.ql-pill-active { border-color: var(--accent, #2f6bff); background: var(--accent-soft, var(--surface-alt)); }
+  #people-card.eng-adding .eng-edit-form .eng-channel-add .eng-channel-pill.ql-pill-active { border-color: var(--accent); background: var(--accent-soft, var(--surface-alt)); }
   #people-card.eng-adding .eng-edit-form .eng-form-right .add-eng-footer { margin-top: 0; }
   #people-card.eng-adding .eng-edit-form .eng-form-right .add-eng-footer .btn.btn-primary { width: 100%; height: 40px; }
   .eng-edit-form .eng-form-left, .eng-edit-form .eng-form-right { min-width: 0; }
@@ -992,8 +992,8 @@
     background: var(--accent-soft);
   }
   /* Card border reflects active tab */
-  .people-card-eng { border-color: rgba(47,107,255,0.35) !important; border-width: 2px !important; }
-  .people-card-mgr { border-color: rgba(244,63,140,0.45) !important; border-width: 2px !important; }
+  .people-card-eng { border-color: rgba(208, 22, 120, 0.35) !important; border-width: 2px !important; }
+  .people-card-mgr { border-color: rgba(208, 22, 120, 0.45) !important; border-width: 2px !important; }
 
   /* ── Page sub-headings ────────────────────────────────────────────────── */
   .dash-header h1 {
@@ -1011,7 +1011,7 @@
     text-decoration: none;
     transition: background 0.15s, color 0.15s, border-color 0.15s;
   }
-  .btn-dl:hover { background: var(--surface-alt); border-color: rgba(47,107,255,0.2); text-decoration: none; color: var(--ink); }
+  .btn-dl:hover { background: var(--surface-alt); border-color: rgba(208, 22, 120, 0.2); text-decoration: none; color: var(--ink); }
   .btn-dl.btn-dl-done { background: var(--success-soft) !important; border-color: var(--success) !important; color: var(--success) !important; }
   .btn-dl.btn-dl-done:hover { background: var(--success-soft) !important; }
 
@@ -1520,7 +1520,6 @@
    17px glyph, hover to confirm they are buttons. */
 .row-icon-btn { transition: background 0.12s ease, color 0.12s ease; }
 .row-icon-btn:hover { background: var(--surface-2); }
-[data-theme="dark"] .row-icon-btn:hover { background: rgba(255,255,255,0.08); }
 
 /* THE CHECK TILE: PHONE ACCESS QUIET, EDIT AND OUTPUTS MAIN (Philip 29 Oct
    2026: "make that smaller for phone access and make the Edit and Outputs
@@ -1567,7 +1566,6 @@
 .wf-card.wf-client-card .wf-bottom-bar .wf-action-btn:hover,
 .wf-card.wf-client-card .wf-bottom-bar .wf-action-btn:focus-visible { color: var(--text-strong); background: var(--surface); }
 .wf-client-list .wf-card:last-child { margin-bottom: 0; }
-[data-theme="dark"] .wf-card.wf-client-card { border-color: rgba(255,255,255,0.3); }
 
 /* Client logos on the black tiles (Philip 25 Nov 2026): the Check tiles' logo
    slot, on a small white backing so dark logos show. Inside .wf-list the block

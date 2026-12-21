@@ -17,11 +17,14 @@ preload are identical on every page -> defined ONCE here. -#}
   {%- if appMode == 'home' %}<script src="/js/home-film.js?v={{ site.version }}" defer></script>{% endif %}
 
   <meta charset="UTF-8">
-  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
-  <link rel="icon" href="/favicon.ico?v=3" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png?v=3">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png?v=3">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?v=3">
+  <link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=4" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48.png?v=4">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png?v=4">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png?v=4">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?v=4">
+  <link rel="manifest" href="/site.webmanifest?v=4">
+  <meta name="theme-color" content="#F7F6F4">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   {%- if site.googleVerification %}
@@ -123,6 +126,8 @@ preload are identical on every page -> defined ONCE here. -#}
   <link rel="stylesheet" href="/css/app-look.css?v={{ site.version }}">
   {%- endif %}
   <link rel="stylesheet" href="/css/site-header.css?v={{ site.version }}">
+  {#- Brand kit rules that hold on every page: focus, tap targets, print (Philip 21 Dec 2026). -#}
+  <link rel="stylesheet" href="/css/brand-rules.css?v={{ site.version }}">
   {%- if headStyle %}
   <style>{{ headStyle | safe }}</style>
   {%- endif %}

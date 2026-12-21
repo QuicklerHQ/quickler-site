@@ -20,7 +20,7 @@
       dt = new Date(dt.getTime() + 864e5);
     }
     var d = dt.getUTCDate(), m = dt.getUTCMonth();
-    return { y: dt.getUTCFullYear(), m: m, d: d, short: "Thu " + d + " " + MONTHS[m].slice(0, 3), long: "Thursday " + d + " " + MONTHS[m] + " " + dt.getUTCFullYear() };
+    return { y: dt.getUTCFullYear(), m: m, d: d, short: "Thu " + d + " " + MONTHS[m].slice(0, 3), day: d + " " + MONTHS[m].slice(0, 3), long: "Thursday " + d + " " + MONTHS[m] + " " + dt.getUTCFullYear() };
   }
   if (typeof module !== "undefined" && module.exports) module.exports = { nextDemo: nextDemo };
   root.quicklerNextDemo = nextDemo;
@@ -41,6 +41,7 @@
     [].forEach.call(document.querySelectorAll("[data-demo-yours]"), function (e) { e.textContent = yourTime(n); });
     [].forEach.call(document.querySelectorAll("[data-demo-short]"), function (e) { e.textContent = n.short; });
     [].forEach.call(document.querySelectorAll("[data-demo-long]"), function (e) { e.textContent = n.long; });
+    [].forEach.call(document.querySelectorAll("[data-demo-day]"), function (e) { e.textContent = n.day; });
   }
   function go() { paint(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();

@@ -109,7 +109,7 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
     border-radius: var(--radius-lg) !important; box-shadow: none !important;
     transition: border-color 0.15s ease, background 0.15s ease;
 }
-.story a.story-card:hover { border-color: rgba(47, 107, 255, 0.45) !important; background: var(--surface-alt) !important; transform: none !important; }
+.story a.story-card:hover { border-color: rgba(208, 22, 120, 0.45) !important; background: var(--surface-alt) !important; transform: none !important; }
 .story .story-card h3, .story .story-step h3 { color: var(--app-ink-strong) !important; }
 .story .story-card p, .story .story-step p { color: var(--app-ink) !important; }
 .story .story-card-kicker { color: var(--app-accent) !important; }
@@ -118,7 +118,7 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
     background: var(--surface) !important; color: var(--app-ink-soft) !important;
     border: 1.5px solid var(--app-line-strong) !important; border-radius: var(--radius-sm) !important;
 }
-.story .story-tag:hover { color: var(--app-accent) !important; border-color: rgba(47, 107, 255, 0.35) !important; background: rgba(47, 107, 255, 0.05) !important; }
+.story .story-tag:hover { color: var(--app-accent) !important; border-color: rgba(208, 22, 120, 0.35) !important; background: rgba(208, 22, 120, 0.05) !important; }
 
 /* Buttons: the app's. Main action a blue pill; others an outline. */
 .btn {
@@ -127,7 +127,7 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
     background: var(--surface) !important; color: var(--app-ink-soft) !important;
     font-weight: 600; text-decoration: none !important;
 }
-.btn:hover { background: rgba(47, 107, 255, 0.05) !important; border-color: rgba(47, 107, 255, 0.3) !important; color: var(--app-accent) !important; }
+.btn:hover { background: rgba(208, 22, 120, 0.05) !important; border-color: rgba(208, 22, 120, 0.3) !important; color: var(--app-accent) !important; }
 .btn.btn-primary {
     border-radius: 999px !important;
     background: var(--app-accent) !important; border-color: var(--app-accent) !important; color: #ffffff !important;

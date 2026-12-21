@@ -15,7 +15,7 @@ nav/header rules, the film player or home hero):
   * font-style italic -> normal (Space Grotesk only, no italics)
   * font-weight 400/500/700/800 -> --fw-*, tight and wide letter-spacing -> --tracking-title|label,
     small uppercase font sizes -> --fs-label
-  * padding / margin / gap px values -> the 4 8 16 24 32 40 64 scale (--space-1..7)
+  * padding / margin / gap px values -> the 4 8 12 16 24 32 48 64 scale (--space-1..7, 12 = --q-space-3)
 Spacing and radius are snapped only in SPACE_FILES (the site's own css); the
 app's Record css in appui/ keeps its geometry so it still matches the real app.
 """
@@ -50,22 +50,26 @@ RADIUS_PROPS = re.compile(r"^border(?:-(?:top|bottom|start|end)-(?:left|right|st
 
 
 def snap_space(n):
+    # Brand kit scale 4 8 12 16 24 32 48 64 (Philip 21 Dec 2026). 40 is gone.
     if n <= 3: return None
     if n <= 5: return 1
-    if n <= 11: return 2
+    if n <= 9: return 2
+    if n <= 13: return "q3"
     if n <= 19: return 3
     if n <= 27: return 4
-    if n <= 35: return 5
-    if n <= 51: return 6
+    if n <= 39: return 5
+    if n <= 55: return 6
     if n <= 80: return 7
     return None
 
 
 def snap_radius(n):
-    if n <= 5: return None
+    # 6 chips, 12 buttons and inputs, 16 cards, 20 large panels
+    if n <= 4: return None
     if n <= 8: return "sm"
-    if n <= 14: return "md"
-    if n <= 28: return "lg"
+    if n <= 13: return "md"
+    if n <= 17: return "lg"
+    if n <= 28: return "xl"
     return None
 
 
@@ -122,7 +126,7 @@ def fix_space(prop, val):
         m = re.fullmatch(r"(\d+(?:\.\d+)?)px", tok)
         if m:
             k = snap_space(float(m.group(1)))
-            tok = f"var(--space-{k})" if k else tok
+            tok = ("var(--q-space-3)" if k == "q3" else f"var(--space-{k})") if k else tok
         out.append(tok)
     return " ".join(out) + imp
 

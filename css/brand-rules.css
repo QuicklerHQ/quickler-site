@@ -1,0 +1,174 @@
+/* BRAND KIT RULES on every page (Philip 21 Dec 2026 17:41, quickler-brand/BRAND.md).
+   Loaded LAST in partials/head.njk. Tokens live in css/tokens.css. */
+
+/* Links are fuchsia; hover is Fuchsia 700. */
+main a:not([class]), .site-words a:not([class]), .sm-share a:not([class]), footer .site-foot-small a { color: var(--q-fuchsia-600); }
+main a:not([class]):hover, .site-words a:not([class]):hover, .sm-share a:not([class]):hover { color: var(--q-fuchsia-700); }
+
+/* Visible focus with the kit ring on every interactive element. */
+a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible,
+textarea:focus-visible, [tabindex]:focus-visible, [role="button"]:focus-visible {
+  outline: none !important; box-shadow: var(--q-focus) !important; border-radius: var(--q-radius-md);
+}
+
+/* Tap targets at least 44px: social icons, Play, burger, cookie buttons. */
+footer .site-foot-social a { min-width: var(--q-touch); min-height: var(--q-touch); display: inline-flex; align-items: center; justify-content: center; }
+.qp-play, .qp-big, .yt-lite-play, .cookie-button { min-width: var(--q-touch); min-height: var(--q-touch); }
+
+/* Inputs: placeholders are the only Ink 400 text. */
+::placeholder { color: var(--q-ink-400); opacity: 1; }
+
+/* Print / PDF: white page, sections whole, no big fuchsia fills, logo top-left. */
+@media print {
+  html, body { background: #fff !important; color: var(--q-ink-700) !important; }
+  nav.nav-primary, .hey-float, .lc-chat, .cookie-banner, .skip-link, .site-foot-social, .site-foot-lang,
+  .site-foot-cols, .qp-wrap, video, .yt-lite, .site-actions, .nav-menu { display: none !important; }
+  nav.nav-primary { display: flex !important; position: static !important; background: #fff !important; padding: 0 0 16px !important; }
+  nav.nav-primary > :not(.nav-name) { display: none !important; }
+  .card, .sm-section, section, .site-record > *, .sm-submission > *, details, figure, tr { break-inside: avoid; }
+  h1, h2, h3 { break-after: avoid; }
+  a { color: var(--q-ink-900) !important; text-decoration: underline; }
+  * { box-shadow: none !important; }
+  .card, .sm-section { box-shadow: inset 0 0 0 1px var(--q-border) !important; }
+  .nav-cta-pill, .btn-primary, .site-action-main { background: #fff !important; color: var(--q-ink-900) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important; }
+  details > *:not(summary) { display: block !important; }
+}
+
+/* ---- RECORD-STYLE PAGES (guides, share pages, app windows) ----------------
+   Restyled to quickler-brand/report-example.html; the markup is the app's and
+   stays as it is. One card per section (no card inside a card), a Sunken
+   header strip, 1px Divider rows, no zebra, one left edge. */
+.sm-submission .card:has(> .sm-answers-scroll),
+.site-record .card:has(> .sm-answers-scroll) {
+  background: none !important; box-shadow: none !important; border: 0 !important; padding: 0 !important; border-radius: 0 !important;
+}
+.sm-answers-scroll > table.sm-answers, .sm-answers-scroll > table.sm-answers > tbody,
+.sm-answers-scroll > table.sm-answers > tbody > tr, .sm-answers-scroll > table.sm-answers > tbody > tr > td {
+  display: block !important; width: 100% !important; border: 0 !important; padding: 0 !important; background: none !important;
+}
+.sm-answers-scroll > table.sm-answers > colgroup { display: none !important; }
+.sm-answers-scroll > table.sm-answers > tbody { display: flex !important; flex-direction: column; gap: var(--q-space-4); }
+details.sm-section-group {
+  background: var(--q-surface) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important; border: 0 !important;
+  border-radius: var(--q-radius-lg) !important; overflow: hidden; break-inside: avoid;
+}
+details.sm-section-group > summary {
+  background: var(--q-sunken) !important; padding: var(--q-space-4) var(--q-space-5) !important; margin: 0 !important; border: 0 !important;
+}
+details.sm-section-group > summary .sm-group-label, details.sm-section-group > summary h2 {
+  color: var(--q-ink-900) !important; font-size: var(--q-text-h3) !important; font-weight: 700 !important; padding: 0 !important;
+}
+details.sm-section-group table.sm-normal-tab, details.sm-section-group table.sm-normal-tab > tbody,
+details.sm-section-group table.sm-normal-tab tr, details.sm-section-group table.sm-normal-tab td { display: block !important; width: 100% !important; }
+details.sm-section-group table.sm-normal-tab colgroup { display: none !important; }
+details.sm-section-group tr.sm-answer-row { border: 0 !important; border-top: var(--q-row-line) !important; background: none !important; }
+details.sm-section-group tr.sm-answer-row:first-child { border-top: 0 !important; }
+details.sm-section-group td.sm-d1 { padding: var(--q-space-4) var(--q-space-5) !important; box-sizing: border-box; background: none !important; }
+details.sm-section-group .sm-answer-q, details.sm-section-group .sm-answer-q h3 {
+  color: var(--q-ink-900) !important; font-size: var(--q-text-body) !important; font-weight: 700 !important; opacity: 1 !important;
+}
+details.sm-section-group .sm-answer-v { max-width: none !important; margin: var(--q-space-2) 0 0 !important; text-align: left !important; color: var(--q-ink-700) !important; font-size: var(--q-text-body) !important; }
+details.sm-section-group .sm-longval {
+  width: auto !important; margin: 0 !important; color: var(--q-ink-700) !important;
+  font-size: var(--q-text-body) !important; line-height: var(--q-leading-body) !important;
+}
+details.sm-section-group .sm-longval + .sm-longval { margin-top: var(--q-space-2) !important; }
+details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol { padding-left: var(--q-space-5) !important; margin: var(--q-space-2) 0 !important; }
+.sm-submission .card, .site-record .card {
+  background: var(--q-surface); box-shadow: inset 0 0 0 1px var(--q-border) !important; border: 0 !important; border-radius: var(--q-radius-lg) !important;
+}
+/* Title block: h1 then the Ink 500 meta line, 8px apart. */
+.sm-submission .sm-rt-text { color: var(--q-ink-900) !important; }
+.sh-head .sh-meta, .sh-head .sh-line { color: var(--q-ink-500) !important; font-size: var(--q-text-meta) !important; }
+
+/* To do list: not a status, so no status red and no warning sign. Neutral card, count in a grey pill, Divider rows. */
+.sm-score-card h2 { color: var(--q-ink-900) !important; font-size: var(--q-text-h3) !important; }
+.sm-score-card .sm-score-tile { border: 0 !important; background: var(--q-na-bg) !important; border-radius: var(--q-radius-pill) !important; height: 28px; box-sizing: border-box; padding: 0 var(--q-space-3) !important; }
+.sm-score-card .sm-score-tile > div { color: var(--q-na) !important; font-size: var(--q-text-meta) !important; }
+.sm-score-card .sm-todo-body { border-top: var(--q-row-line) !important; margin-top: var(--q-space-4) !important; padding-top: 0 !important; }
+.sm-score-card .sm-issue-row { border-top: var(--q-row-line); }
+.sm-score-card .sm-issue-row:first-child { border-top: 0; }
+.sm-score-card .sm-issue-item { border: 0 !important; border-left: 0 !important; box-shadow: none !important; background: none !important; padding: var(--q-space-3) 0 !important; color: var(--q-ink-700) !important; }
+.sm-score-card .sm-issue-item::before, .sm-score-card .sm-issue-row::before { display: none !important; }
+.sm-score-card a.sm-issue-item .sm-issue-label { color: var(--q-fuchsia-600); }
+
+/* Status pills: always words, the kit's four tints. */
+.sm-pill-ok, .pill-ok { color: var(--q-ok) !important; background: var(--q-ok-bg) !important; }
+.sm-pill-action, .pill-action { color: var(--q-action) !important; background: var(--q-action-bg) !important; }
+.sm-pill-fail, .pill-fail { color: var(--q-fail) !important; background: var(--q-fail-bg) !important; }
+.sm-pill-na, .pill-na { color: var(--q-na) !important; background: var(--q-na-bg) !important; }
+
+/* Cookie card: white card with a Border edge, kit buttons. */
+.cookie-banner { background: var(--q-surface) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important; border: 0 !important; border-radius: var(--q-radius-lg) !important; color: var(--q-ink-700) !important; }
+.cookie-banner .cookie-button { background: var(--q-surface) !important; color: var(--q-ink-900) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important; border: 0 !important; border-radius: var(--q-radius-md) !important; }
+.cookie-banner .cookie-button:hover { background: var(--q-sunken) !important; }
+
+/* ---- ONE PRIMARY PER SCREEN ---------------------------------------------
+   The sticky top bar's "14 days free" is the one fuchsia button on every
+   screen, so every other button on the page is the kit's secondary:
+   white, Border edge, Ink 900 text, 12px corners, at least 44px tall. */
+.hey-btn, .hey-btn-light, .hey-float, .hey-body .site-actions .wf-action-btn,
+.hey-body .site-actions .wf-action-btn + .wf-action-btn, .hey-body .site-pills .btn-round-add {
+  display: inline-flex; align-items: center; justify-content: center; min-height: var(--q-touch); box-sizing: border-box;
+  background: var(--q-surface) !important; color: var(--q-ink-900) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important;
+  border: 0 !important; border-radius: var(--q-radius-md) !important; filter: none !important;
+  text-transform: none !important; letter-spacing: 0 !important; font-weight: 700 !important; padding: 0 var(--q-space-5) !important;
+}
+.hey-btn:hover, .hey-btn-light:hover, .hey-float:hover, .hey-body .site-actions .wf-action-btn:hover, .hey-body .site-pills .btn-round-add:hover {
+  background: var(--q-sunken) !important; color: var(--q-ink-900) !important; text-decoration: none !important;
+}
+/* No big fuchsia fills: the film frame, the old coloured band, the mock tint. */
+.hey-frame { background: var(--q-sunken) !important; }
+.hey-frame-mock::after { display: none !important; }
+.hey-band { background: var(--q-surface) !important; color: var(--q-ink-700) !important; box-shadow: inset 0 1px 0 var(--q-border), inset 0 -1px 0 var(--q-border); }
+.hey-band-h, .hey-band-sub { color: var(--q-ink-900) !important; }
+.hey-note-light { color: var(--q-ink-500) !important; }
+/* The "NEW!" tag in the menu is not a status and not a link: Sunken chip, Ink 900. */
+nav .nav-new { background: var(--q-sunken) !important; color: var(--q-ink-900) !important; border-radius: var(--q-radius-sm) !important; }
+/* App-window hint reads as the kit toast; scrollbar thumb is neutral. */
+.aw-hover-hint { background: var(--q-ink-900) !important; color: #fff !important; border-radius: var(--q-radius-md) !important; box-shadow: none !important; }
+.aw-sb-thumb { background: var(--line-strong) !important; box-shadow: none !important; }
+/* Cards: a 1px Border edge, no drop shadows. */
+.hey-shot, .hey-long, .hey-body .site-raw, .hey-paper, .hey-paper::before, .hey-paper::after { box-shadow: inset 0 0 0 1px var(--q-border) !important; }
+.hey-faq-row { border-bottom-color: var(--q-divider) !important; }
+/* The page cloud: white chips with a Border edge, Ink 900 words; the tick is Ink 500 (green means OK, and these are not statuses). */
+html body .hey-cloud a:is(*, :nth-child(n)) { background: var(--q-surface) !important; color: var(--q-ink-900) !important; border: 1px solid var(--q-border) !important; box-shadow: none !important; }
+html body .hey-cloud a:is(*, :nth-child(n)):hover { background: var(--q-sunken) !important; color: var(--q-ink-900) !important; }
+html body .hey-cloud a::before, html body .hey-cloud a:hover::before { color: var(--q-ink-500) !important; }
+/* In-page "Contact"-style round buttons on site pages are secondary; the top bar holds the one primary. */
+main .btn-round-add.btn-round-add-primary { background: var(--q-surface) !important; color: var(--q-ink-900) !important; border-color: var(--q-border) !important; box-shadow: none !important; }
+main .btn-round-add.btn-round-add-primary:hover { background: var(--q-sunken) !important; }
+/* One left edge in Record cards: 24px card padding (16 on phones), rows start on the card's edge. */
+.sm-submission .card:not(:has(> .sm-answers-scroll)), .site-record .card:not(:has(> .sm-answers-scroll)) { padding: var(--q-space-5) !important; }
+.sm-score-card .sm-issue-item, .sm-score-card .sm-issue-label { padding-left: 0 !important; margin-left: 0 !important; }
+@media (max-width: 640px) {
+  .sm-submission .card:not(:has(> .sm-answers-scroll)), .site-record .card:not(:has(> .sm-answers-scroll)) { padding: var(--q-space-4) !important; }
+  details.sm-section-group > summary, details.sm-section-group td.sm-d1 { padding-left: var(--q-space-4) !important; padding-right: var(--q-space-4) !important; }
+}
+
+/* ---- No drop shadows: cards, windows, phones, quotes get a 1px Border edge. */
+.story-video-embed, .hey-body .rec-tile.site-tile, .hey-body .wf-q-read, .hey-watch, .hey-shot-phone, .aw,
+.aw-ba2-col, .aw-ba2-arrow, .aw-phone, .aw-snap-arrow, .aw-dl-menu, .aw-phone2 img, .hey-bubble, .hey-bubble-who,
+.lc-chat, .lc-panel, .aw-lb-btn, .skip-link {
+  box-shadow: inset 0 0 0 1px var(--q-border) !important;
+}
+nav:is([aria-label="Primary"],.nav-primary) { box-shadow: none !important; }
+/* Quote name chips are labels, not links: Ink 500 on white. The linked quote is a plain card, Sunken on hover. */
+.hey-bubble-who, .hey-bubble-who b { color: var(--q-ink-500) !important; border-color: var(--q-border) !important; }
+a.hey-bubble-link { border-color: var(--q-border) !important; }
+a.hey-bubble-link:hover, a.hey-bubble-link:focus-visible { border-color: var(--line-strong) !important; background: var(--q-sunken) !important; box-shadow: inset 0 0 0 1px var(--line-strong) !important; transform: none !important; }
+a.hey-bubble-link:hover .hey-bubble-who, a.hey-bubble-link:focus-visible .hey-bubble-who { background: var(--q-surface) !important; color: var(--q-ink-900) !important; border-color: var(--line-strong) !important; }
+/* "TAP" marks on the phone pictures: status red is only for status, so Ink 900. */
+.snap-tap-label { background: var(--q-ink-900) !important; box-shadow: none !important; border-radius: var(--q-radius-pill) !important; }
+.snap-tap-ring { border-color: var(--q-ink-900) !important; box-shadow: 0 0 0 4px rgba(255,255,255,.85) !important; }
+.aw-ph-hot { box-shadow: 0 0 0 3px var(--q-ink-900) !important; }
+.aw-ph-shutter.aw-ph-hot { box-shadow: 0 0 0 4px #000, 0 0 0 7px #fff, 0 0 0 10px var(--q-ink-900) !important; }
+.skip-link { color: var(--q-ink-900) !important; background: var(--q-surface) !important; }
+.site-version { color: var(--q-ink-500) !important; }
+.lc-chat { background: var(--q-surface) !important; color: var(--q-ink-900) !important; }
+html body nav.nav-primary[aria-label] .nav-toggle { color: var(--q-ink-900) !important; }
+@media print {
+  html body nav.nav-primary[aria-label]:not(#nx) { position: static !important; background: #fff !important; padding: 0 0 16px !important; }
+  html body nav.nav-primary[aria-label] > :not(.nav-name):not(#nx) { display: none !important; }
+}
+.hey-hero { box-shadow: none !important; }
