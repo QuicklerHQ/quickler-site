@@ -1173,3 +1173,16 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
   .hc-p { font-size: 1rem; }
   .hc-js .hc-fig:nth-child(n) { transition-delay: 0s; }
 }
+
+/* The join action after each group (Philip 21 Dec 2026 22:38): a soft card, one line about what was just shown, the one pink button. */
+.hc-cta { max-width: 760px; margin: 0 auto var(--space-7); padding: var(--space-5) var(--space-4); text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-xl); }
+.hc-cta-t { margin: 0 auto var(--space-3); max-width: 560px; font-size: clamp(1.1rem, 2.2vw, 1.4rem); line-height: 1.3; font-weight: var(--fw-bold); letter-spacing: var(--tracking-title); color: var(--text-strong); text-wrap: balance; }
+.hc-btn { display: inline-flex; align-items: center; justify-content: center; min-height: var(--q-touch, 44px); padding: 11px 24px; border-radius: var(--q-radius-md, 12px); background: var(--q-fuchsia-600); color: #fff !important; font-size: 1rem; font-weight: 700; line-height: 1.2; text-decoration: none; }
+.hc-btn:hover { background: var(--q-fuchsia-700); }
+.hc-btn:focus-visible, .hc-pill:focus-visible { outline: 3px solid #F9D0E4; outline-offset: 2px; }
+/* One small link on two films only. */
+.hc-film { position: relative; }
+.hc-pill { position: absolute; left: 12px; bottom: 12px; z-index: 3; display: inline-flex; align-items: center; min-height: 36px; padding: 0 16px; border-radius: 999px; background: var(--surface); color: var(--text-strong); font-size: 0.82rem; font-weight: 700; text-decoration: none; box-shadow: 0 0 0 1px var(--line); }
+.hc-pill:hover { background: var(--bg); }
+.hc-photos .hc-pill { left: auto; right: 12px; }
+@media (max-width: 900px) { .hc-cta { margin: var(--space-3) var(--space-3) var(--space-5); padding: var(--space-4) var(--space-3); } .hc-cta, .hc-group + .hc-cta { margin-bottom: var(--space-6); } }

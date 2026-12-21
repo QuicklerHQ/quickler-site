@@ -166,10 +166,20 @@
     {%- for w in g %}{% for f in homeFeatures or [] %}{% if f.window == w %}
     <figure class="hc-fig hc-{{ w }}{% if w in ['place', 'done', 'edit'] %} hc-top{% endif %}">
       <figcaption class="hc-cap"><h2 class="hc-h">{{ f.title }}</h2><p class="hc-p">{{ (f.short or (f.text | striptags | sentences(1))) | safe }}</p></figcaption>
-      <div class="hc-film">{{ appWin(w, f.title) }}</div>
+      <div class="hc-film">{{ appWin(w, f.title) }}
+        {%- if (seo.lang or 'en') == 'en' and w == 'photos' %}<a class="hc-pill" href="/features/photos-on-the-right-question/">Photos on the right question</a>{% elif (seo.lang or 'en') == 'en' and w == 'edit' %}<a class="hc-pill" href="/features/edit-any-word/">Edit any word</a>{% endif %}</div>
     </figure>
     {%- endif %}{% endfor %}{% endfor %}
   </section>
+  {#- The same join action after each group, each time with a line about what was just shown (Philip 21 Dec 2026 22:38). English lines: homeCtas. Other languages: the sentences of that language's own end card (heading; first two sentences of its sub; the last). Same button and destination as the header. -#}
+  {%- if homeEnd %}
+  {%- set _hs = (homeEnd.sub | sentenceList) %}
+  {%- if homeCtas %}{% set _cl = homeCtas[_gi] %}
+  {%- elif _gi == 0 %}{% set _cl = homeEnd.heading %}
+  {%- elif _gi == 1 %}{% set _cl = (_hs[0] + ' ' + _hs[1]) if _hs | length > 2 else homeEnd.sub %}
+  {%- else %}{% set _cl = _hs[2] if _hs | length > 2 else homeEnd.sub %}{% endif %}
+  <div class="hc-cta"><p class="hc-cta-t">{{ _cl }}</p><a class="hc-btn" href="{{ nav.cta.href }}">{{ nav.cta.label | tr(seo.lang) | safe }}</a></div>
+  {%- endif %}
   {%- for qi in _hcQuotes[_gi] %}
   {%- if wall and wall.items and wall.items[qi] %}
   {%- set q = wall.items[qi] %}

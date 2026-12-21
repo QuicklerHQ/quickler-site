@@ -1,16 +1,18 @@
 {%- set _lg = seo.lang or 'en' %}
 <a class="skip-link" href="#main-content">{{ "Skip to main content" | tr(_lg) | safe }}</a>
 <nav class="nav-primary" aria-label="{{ "Primary" | tr(_lg) | safe }}">
+  {#- HEADER (Philip 21 Dec 2026 22:38, from the approved sample): menu on the left, the wordmark in the middle, a quiet Sign in and ONE pink button on the right. Every link that was in the bar is still reachable: the live demo line and (on a phone) Sign in sit in the menu with Features, Pricing, FAQs, Templates and the phone number. -#}
+  <div class="nav-left">
+    <button class="nav-toggle" type="button" aria-label="{{ "Open menu" | tr(_lg) | safe }}" data-label-open="{{ "Open menu" | tr(_lg) | safe }}" data-label-close="{{ "Close menu" | tr(_lg) | safe }}" aria-expanded="false" onclick="var o=document.querySelector('nav').classList.toggle('nav-open');document.body.classList.toggle('nav-page-open',o);this.setAttribute('aria-expanded',o)"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
+  </div>
   <a href="{{ _lg | homeOf }}" class="nav-name">
     <img src="/assets/brand-v2-2026-12-21/quickler-wordmark.svg" alt="Quickler" width="101" height="24">
   </a>
-  <a class="nav-demo" href="/live-demo/" data-nosnippet><span class="nav-demo-long">Live demo Thursdays <span data-demo-time>12:30</span>. Next: <span data-demo-short>{{ liveDemo.short }}</span></span><span class="nav-demo-phone">{% if _lg == 'en' %}Live demo Thu <span data-demo-time>12:30</span> · Next {% else %}{{ "Live demo" | tr(_lg) | safe }} <span data-demo-time>12:30</span> · {% endif %}<span data-demo-day>{{ liveDemo.day }}</span></span></a>
   <script src="/js/live-demo.js?v={{ site.version }}" defer></script>
   <div class="nav-actions">
     <a href="{{ nav.login.href }}" class="nav-login">{{ nav.login.label | tr(_lg) | safe }}</a>
     {%- set _ctaSlug = '' %}{% for g in guideChecks %}{% if g.slug == page.fileSlug %}{% set _ctaSlug = g.slug %}{% endif %}{% endfor %}
     <a href="{{ nav.cta.href }}{% if _ctaSlug %}?check={{ _ctaSlug }}{% endif %}" class="nav-cta-pill"><span>{{ nav.cta.label | tr(_lg) | safe }}</span></a>
-    <button class="nav-toggle" type="button" aria-label="{{ "Open menu" | tr(_lg) | safe }}" data-label-open="{{ "Open menu" | tr(_lg) | safe }}" data-label-close="{{ "Close menu" | tr(_lg) | safe }}" aria-expanded="false" onclick="var o=document.querySelector('nav').classList.toggle('nav-open');document.body.classList.toggle('nav-page-open',o);this.setAttribute('aria-expanded',o)"><span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span></button>
   </div>
   <div class="nav-menu">
     {%- for link in nav.links %}
@@ -19,6 +21,8 @@
     {%- for ix in templateLib.indexes %}{% if ix.lang == _lg %}
     <a href="{{ ix.url }}">{{ "Templates" | tr(_lg) | safe }}</a>
     {%- endif %}{% endfor %}
+    <a class="nav-demo" href="/live-demo/" data-nosnippet><span class="nav-demo-long">Live demo Thursdays <span data-demo-time>12:30</span>. Next: <span data-demo-short>{{ liveDemo.short }}</span></span><span class="nav-demo-phone">{% if _lg == 'en' %}Live demo Thu <span data-demo-time>12:30</span> · Next {% else %}{{ "Live demo" | tr(_lg) | safe }} <span data-demo-time>12:30</span> · {% endif %}<span data-demo-day>{{ liveDemo.day }}</span></span></a>
+    <a href="{{ nav.login.href }}" class="nav-login-menu">{{ nav.login.label | tr(_lg) | safe }}</a>
     <a href="{{ nav.phone.href }}" class="nav-phone">{{ nav.phone.label }}</a>
   </div>
 </nav>

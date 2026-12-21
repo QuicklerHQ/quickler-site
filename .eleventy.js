@@ -28,6 +28,8 @@ module.exports = function (eleventyConfig) {
   // Every distinct video gets its own watch page at /videos/<slug>/ (9 Dec 2026, Search Console "Video isn't on a watch page").
   eleventyConfig.addGlobalData("watchVideos", () => _videos());
   // First n sentences of a text, for a 2 to 3 sentence watch page description.
+  // A text as its list of sentences (the home page call to action blocks reuse a language's own end-card sentences).
+  eleventyConfig.addFilter("sentenceList", (t) => (String(t).match(/[^.!?]+[.!?]+(\s|$)/g) || [String(t)]).map((x) => x.trim()));
   eleventyConfig.addFilter("sentences", (t, n) => (String(t).match(/[^.!?]+[.!?]+(\s|$)/g) || [String(t)]).slice(0, n).join("").trim());
   // Complete index of every content page (reel pages under /pages/), so the
   // guides/all-articles page can list ALL articles and none get orphaned.
