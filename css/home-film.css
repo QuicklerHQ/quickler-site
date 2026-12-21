@@ -71,7 +71,8 @@ html.fi-film-on .lc-chat { opacity: 0 !important; visibility: hidden !important;
 .fi-stage:hover .fi-snd { opacity: .75; pointer-events: auto; }
 .fi-stage .fi-snd:hover, .fi-stage .fi-snd:focus-visible { opacity: 1; pointer-events: auto; }
 .fi-stage .fi-snd:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
-.fi-stage.fi-muted .fi-snd { top: 50%; right: auto; left: 50%; width: 96px; height: 96px; transform: translate(-50%, -50%); }
+/* Off his face and the words (Philip 21 Dec 2026 21:05): big, top right corner. */
+.fi-stage.fi-muted .fi-snd { top: clamp(14px, 4%, 40px); right: clamp(14px, 2.5%, 40px); left: auto; width: 80px; height: 80px; transform: none; }
 .fi-stage.fi-muted:hover .fi-snd, .fi-stage.fi-muted .fi-snd:focus-visible { opacity: 1; }
 .fi-stage.fi-muted .fi-snd:hover { background: rgba(208,22,120,.85); }
 @media (hover: none) {
