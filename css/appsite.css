@@ -1090,3 +1090,15 @@ body.app-share .sh-head { margin: 14px 0 8px; }
 body.app-share .sh-head .sh-line { font-size: 0.85rem; color: var(--ink-soft, #6b7280); padding: 0 6px; }
 body.app-share .sh-head .sh-l-row, body.app-share .sh-head .sh-l-when, body.app-share .sh-head .sh-l-who { font-size: 0.85rem; }
 body.app-share .sh-head .sh-l-name { font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.78rem; }
+
+/* Plain white pages (Philip 21 Dec 2026): no colour wash behind pages, no colour panel under the hero,
+   no shadow card; the hero reads as text on white. Brand colour stays in the headline, the one Try button and the logo. */
+body.app-home, body.app-heypage { background: #fff !important; }
+body.app-home main, body.app-heypage main { background: #fff !important; }
+body.app-home footer, body.app-heypage footer { background: #fff !important; }
+.hey-hero { box-shadow: none !important; border-radius: 0; }
+.hey-frame, .hey-frame-mock, .hey-frame.hey-frame-playing { background: none !important; padding: 0 !important; border-radius: 0 !important; }
+.hey-frame-mock::after { display: none !important; }
+.hey-watch-still, .hey-frame-playing .hey-watch-video iframe, .hey-frame-playing .hey-watch-video video { border-radius: 14px !important; }
+.hey-watch { box-shadow: 0 6px 20px rgba(12,23,52,0.18); }
+
