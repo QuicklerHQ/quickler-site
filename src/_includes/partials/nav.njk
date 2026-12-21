@@ -2,7 +2,7 @@
 <a class="skip-link" href="#main-content">{{ "Skip to main content" | tr(_lg) | safe }}</a>
 <nav class="nav-primary" aria-label="{{ "Primary" | tr(_lg) | safe }}">
   <a href="{{ _lg | homeOf }}" class="nav-name">
-    <img src="/assets/logos/quickler-wordmark.svg?v=4" alt="Quickler" width="101" height="24">
+    <img src="/assets/logos/quickler-wordmark-fuchsia.svg?v=1" alt="Quickler" width="101" height="24">
   </a>
   <a class="nav-demo" href="/live-demo/" data-nosnippet><span class="nav-demo-long">Live demo Thursdays <span data-demo-time>12:30</span>. Next: <span data-demo-short>{{ liveDemo.short }}</span></span><span class="nav-demo-phone">{% if _lg == 'en' %}Live demo Thu <span data-demo-time>12:30</span> · Next {% else %}{{ "Live demo" | tr(_lg) | safe }} <span data-demo-time>12:30</span> · {% endif %}<span data-demo-day>{{ liveDemo.day }}</span></span></a>
   <script src="/js/live-demo.js?v={{ site.version }}" defer></script>
