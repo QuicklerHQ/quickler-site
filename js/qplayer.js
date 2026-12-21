@@ -117,7 +117,10 @@
         });
         seek.addEventListener("change", function () { seeking = false; });
         pp.addEventListener("click", toggle);
-        v.addEventListener("click", toggle);
+        v.addEventListener("click", function () {
+            if (revealTap) { revealTap = false; return; } // this tap only brought the bar back
+            toggle();
+        });
         fs.addEventListener("click", function () {
             var d = document;
             if (d.fullscreenElement || d.webkitFullscreenElement) {
@@ -130,21 +133,32 @@
         wrap.addEventListener("keydown", function (e) {
             if (e.target === wrap && (e.key === " " || e.key === "k")) { e.preventDefault(); toggle(); }
         });
-        // The bar hides while playing when the pointer leaves the video, or has not moved
-        // for 5 seconds; any move, tap or key brings it back, and it always shows when paused
-        // (Philip 11 Nov 2026 22:42).
-        var idleT = null;
-        function hide() { if (!v.paused && !seeking) wrap.classList.add("qp-idle"); }
+        // The bar hides while playing after 3 seconds without a mouse move, tap or key press
+        // (Philip 21 Dec 2026, W-V-W-1; was 5 s), like YouTube. It stays while paused, while the
+        // pointer is over the bar, while the seek handle is held or a bar control has keyboard
+        // focus, and at the end. Any move, tap, key or focus brings it back. A tap that only
+        // reveals the hidden bar does not also pause.
+        var idleT = null, overBar = false, revealTap = false, lastTouch = 0;
+        function kbdFocus() { try { return !!bar.querySelector(":focus-visible"); } catch (e) { return false; } }
+        function hide() { if (!v.paused && !seeking && !overBar && !kbdFocus()) wrap.classList.add("qp-idle"); }
         function show() {
             wrap.classList.remove("qp-idle");
             clearTimeout(idleT);
-            if (!v.paused) idleT = setTimeout(hide, 5000);
+            if (!v.paused) idleT = setTimeout(hide, 3000);
         }
+        wrap.addEventListener("touchstart", function () { revealTap = wrap.classList.contains("qp-idle"); }, { passive: true, capture: true });
         wrap.addEventListener("mousemove", show);
-        wrap.addEventListener("touchstart", show, { passive: true });
+        wrap.addEventListener("touchstart", function () { lastTouch = Date.now(); show(); }, { passive: true });
         wrap.addEventListener("focusin", show);
         wrap.addEventListener("keydown", show);
-        wrap.addEventListener("mouseleave", function () { clearTimeout(idleT); hide(); });
+        bar.addEventListener("mouseenter", function () { overBar = true; show(); });
+        bar.addEventListener("mouseleave", function () { overBar = false; show(); });
+        wrap.addEventListener("mouseleave", function () {
+            overBar = false;
+            if (Date.now() - lastTouch < 1000) return; // the mouseleave a tap emulates is not the pointer leaving
+            clearTimeout(idleT); hide();
+        });
+        seek.addEventListener("change", show);
         v.addEventListener("play", show);
         v.addEventListener("pause", function () { clearTimeout(idleT); wrap.classList.remove("qp-idle"); });
         v.addEventListener("ended", function () { clearTimeout(idleT); wrap.classList.remove("qp-idle"); });
