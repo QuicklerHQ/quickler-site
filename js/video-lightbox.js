@@ -12,7 +12,7 @@
         lastFocus = document.activeElement;
         frame.innerHTML =
             '<iframe src="https://www.youtube-nocookie.com/embed/' + VIDEO_ID +
-            '?rel=0&autoplay=1" title="Quickler walkthrough" ' +
+            '?rel=0&autoplay=1&enablejsapi=1" title="Quickler walkthrough" ' +
             'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ' +
             'allowfullscreen></iframe>';
         box.hidden = false;
