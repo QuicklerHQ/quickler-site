@@ -7,7 +7,7 @@ html body nav.nav-primary[aria-label]:not(#nx) {
   display: flex !important; flex-wrap: nowrap !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important;
   border-radius: 0 !important; border: 0 !important; outline: 0 !important;
   background: var(--surface, #F7F6F4) !important; box-shadow: none !important;
-  padding: 10px max(16px, calc((100% - 1240px) / 2)) !important;
+  padding: 10px 32px !important;
   z-index: 1000 !important;
 }
 html body nav.nav-primary[aria-label].nav-scrolled:not(#nx) { box-shadow: none !important; padding-top: 7px !important; padding-bottom: 7px !important; }
@@ -58,7 +58,7 @@ html body nav.nav-primary[aria-label] .nav-menu a:hover:not(#nx), html body nav.
 html body nav.nav-primary[aria-label] .nav-menu a.nav-phone:not(#nx) { display: block !important; margin-top: 8px !important; color: #4A4552 !important; font-size: 1rem !important; }
 html body.nav-page-open main:not(#nx), html body.nav-page-open footer:not(#nx), html body.nav-page-open .hey-float:not(#nx) { filter: none !important; }
 @media (max-width: 420px) {
-  html body nav.nav-primary[aria-label]:not(#nx) { padding-left: 12px !important; padding-right: 8px !important; gap: 6px !important; }
+  html body nav.nav-primary[aria-label]:not(#nx) { padding-left: 16px !important; padding-right: 16px !important; gap: 6px !important; }
   html body nav.nav-primary[aria-label] .nav-name img { height: 24px !important; width: auto !important; }
   html body nav.nav-primary[aria-label] .nav-actions a.nav-login:not(#nx) { padding: 8px 2px !important; font-size: 0.72rem !important; }
   html body nav.nav-primary[aria-label] .nav-actions a.nav-cta-pill:not(#nx) { padding: 9px 10px !important; font-size: 0.85rem !important; }
