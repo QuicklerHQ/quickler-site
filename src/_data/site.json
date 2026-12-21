@@ -14,8 +14,8 @@
   "whatsapp": "447455741203",
   "whatsappLink": "https://wa.me/447455741203?text=Hello",
   "googleVerification": "",
-  "version": 635,
+  "version": 636,
   "demoBase": "https://app.quickler.co",
-  "liveChat": true,
+  "liveChat": false,
   "liveChatApi": "https://chat.quickler.co/chat"
 }
