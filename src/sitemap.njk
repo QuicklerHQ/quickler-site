@@ -10,7 +10,9 @@ eleventyExcludeFromCollections: true
 {%- for alt in (p.loc | altsFor) %}
     <xhtml:link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.href }}"/>
 {%- endfor %}
-    <lastmod>{{ (p.date or page.date) | isoDate }}</lastmod>
+{%- if p.lastmod %}
+    <lastmod>{{ p.lastmod }}</lastmod>
+{%- endif %}
     <changefreq>weekly</changefreq>
     <priority>{{ p.priority }}</priority>
   </url>
@@ -21,7 +23,7 @@ eleventyExcludeFromCollections: true
 {%- for h in ['/guides/', '/learn/'] %}
   <url>
     <loc>https://quickler.co{{ h }}</loc>
-    <lastmod>{{ page.date | isoDate }}</lastmod>
+    <lastmod>{{ (['src' + h + 'index.njk', 'src/_data/guideIndex.js', 'src/_data/guideHubExtras.json']) | lastmodOf }}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -30,7 +32,7 @@ eleventyExcludeFromCollections: true
 {%- for u in templateLib.sitemap %}
   <url>
     <loc>https://quickler.co{{ u }}</loc>
-    <lastmod>{{ page.date | isoDate }}</lastmod>
+    <lastmod>{{ (['src/_data/templateLib.js', 'src/templates/index.njk', 'src/templates/template.njk', 'src/_data/templateSpecs/' + (u | templateSlug) + '.json']) | lastmodOf }}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -41,7 +43,7 @@ eleventyExcludeFromCollections: true
 {%- for c in countries %}
   <url>
     <loc>https://quickler.co/pages/country-hub-{{ c.slug }}.html</loc>
-    <lastmod>{{ page.date | isoDate }}</lastmod>
+    <lastmod>{{ ['src/country-hub.njk', 'src/_data/countries.json'] | lastmodOf }}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -123,7 +125,7 @@ eleventyExcludeFromCollections: true
 {%- for cont in continentList %}
   <url>
     <loc>https://quickler.co/pages/continent-{{ cont.slug }}.html</loc>
-    <lastmod>{{ page.date | isoDate }}</lastmod>
+    <lastmod>{{ ['src/continents.njk', 'src/_data/continentList.js', 'src/_data/countries.json'] | lastmodOf }}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

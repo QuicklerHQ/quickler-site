@@ -99,8 +99,8 @@ module.exports = function (eleventyConfig) {
         else if (/-uk$|^eicr|^cp12|^van|^dvsa|^fire|^near-miss|^risk|^coshh|^lone|^site-safety|^construction|^plumbing|^hvac|^facilities|^property|^inspection|^field-/.test(slug)) priority = "0.8";
         // Guide pages carry their git last-modified date (src/pages/pages.11tydata.json),
         // so IndexNow sees a lastmod change when a page is edited (18 Nov 2026).
-        const date = p.url.startsWith("/pages/") ? p.date : null;
-        return { loc: url, priority, date, indexHidden: !!p.data.indexHidden, lang: /^\/[a-z]{2}\//.test(p.url) };
+        const lastmod = _gitDate(p.inputPath, false);
+        return { loc: url, priority, lastmod, indexHidden: !!p.data.indexHidden, lang: /^\/[a-z]{2}\//.test(p.url) };
       })
       .sort((a, b) => a.loc.localeCompare(b.loc));
   });
@@ -354,6 +354,16 @@ module.exports = function (eleventyConfig) {
     const e = _gitMap.get(inputPath.replace(/^\.\//, ""));
     return e ? (first ? e[0] : e[1]) : "";
   };
+
+  // Sitemap lastmod: newest last-commit date among the source files a URL is built from
+  // (same single git log pass as articleSchema). "" when git knows none.
+  eleventyConfig.addFilter("lastmodOf", (paths) => {
+    let best = "";
+    for (const p of [].concat(paths)) { const d = _gitDate(p, false); if (d > best) best = d; }
+    return best;
+  });
+
+  eleventyConfig.addFilter("templateSlug", (u) => String(u).replace(/\/$/, "").split("/").pop());
 
   eleventyConfig.addFilter("articleSchema", (seo, inputPath) => {
     if (!seo || !seo.canonical || !seo.title) return "";
