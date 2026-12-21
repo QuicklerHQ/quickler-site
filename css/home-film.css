@@ -30,7 +30,7 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 /* Animated intro (JS adds .fi-anim; without it, or with reduced motion, both lines stay as plain text). */
 .fi-anim .fi-p { display: none; }
 /* Home film only: no heading band above it (the h1 stays for search and screen readers), no player bar (so no CC or full screen button), loops. */
-.fi-anim .fi-band { position: absolute; z-index: 3; inset: 0; box-sizing: border-box; max-height: none; overflow: visible; padding: 0; pointer-events: none; opacity: 1; transition: none; }
+.fi-anim .fi-band { position: absolute; z-index: 3; inset: auto; left: var(--pic-x, 0px); top: var(--pic-y, 0px); width: var(--pic-w, 100%); height: var(--pic-h, 100%); box-sizing: border-box; max-height: none; overflow: visible; padding: 0; pointer-events: none; opacity: 1; transition: none; }
 /* The heading sits in the dark space on the right of the frame (the pink light strip is on the left, he is in the middle), over his head and shoulders
    level, only while he is on camera (JS adds .fi-show from 8 s to 15.37 s). Under 600px wide it would meet his face, so it is hidden. */
 .fi-anim .fi-band .fi-h1 { position: absolute; left: 70%; width: 26%; max-width: none; top: 42%; transform: translateY(-50%); margin: 0; text-align: left; font-size: clamp(1.1rem, 2.5vw, 3.2rem); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.6); text-wrap: balance; }
@@ -52,18 +52,18 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 html.fi-film-on .lc-chat { opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }
 
 /* Sound button (Philip 21 Dec 2026, 20:17). Muted: big speaker-with-a-cross in the middle on hover or keyboard focus; on touch screens a 44px one in the corner. Unmuted: a small plain speaker top right on hover. */
-.fi-snd { position: absolute; z-index: 6; top: 12px; right: 12px; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+.fi-snd { position: absolute; z-index: 6; top: calc(var(--pic-y, 0px) + 12px); left: calc(var(--pic-x, 0px) + var(--pic-w, 100%) - 40px - 12px); right: auto; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; display: flex; align-items: center; justify-content: center;
   background: rgba(20,16,24,.5); color: #fff; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s ease, background .2s ease; }
 .fi-snd svg { width: 52%; height: 52%; display: block; }
 .fi-stage:hover .fi-snd { opacity: .75; pointer-events: auto; }
 .fi-stage .fi-snd:hover, .fi-stage .fi-snd:focus-visible { opacity: 1; pointer-events: auto; }
 .fi-stage .fi-snd:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 /* Off his face and the words (Philip 21 Dec 2026 21:05): big, top right corner. */
-.fi-stage.fi-muted .fi-snd { top: clamp(14px, 4%, 40px); right: clamp(14px, 2.5%, 40px); left: auto; width: 80px; height: 80px; transform: none; }
+.fi-stage.fi-muted .fi-snd { top: calc(var(--pic-y, 0px) + clamp(14px, var(--pic-h, 100%) * .04, 40px)); right: auto; left: calc(var(--pic-x, 0px) + var(--pic-w, 100%) - 80px - clamp(14px, var(--pic-w, 100%) * .025, 40px)); width: 80px; height: 80px; transform: none; }
 .fi-stage.fi-muted:hover .fi-snd, .fi-stage.fi-muted .fi-snd:focus-visible { opacity: 1; }
 .fi-stage.fi-muted .fi-snd:hover { background: rgba(208,22,120,.85); }
 @media (hover: none) {
-  .fi-stage.fi-muted .fi-snd { top: 12px; left: auto; right: 12px; width: 44px; height: 44px; transform: none; opacity: 1; pointer-events: auto; }
+  .fi-stage.fi-muted .fi-snd { top: calc(var(--pic-y, 0px) + 12px); left: calc(var(--pic-x, 0px) + var(--pic-w, 100%) - 44px - 12px); right: auto; width: 44px; height: 44px; transform: none; opacity: 1; pointer-events: auto; }
   .fi-stage:not(.fi-muted) .fi-snd { opacity: 0; pointer-events: none; }
 }
 @media (prefers-reduced-motion: reduce) { .fi-snd { transition: none; } }

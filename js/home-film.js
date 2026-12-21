@@ -29,8 +29,31 @@
     // On a tall screen section the film is taller than the window under the header (full width, 16:9). Keep the captions and
     // the player bar inside what is on screen: they ride up by however much of the film is below the fold.
     var rafO = 0;
+    // The heading and the sound button sit against the picture the viewer really sees, not the stage box: the video's intrinsic size, the stage size
+    // and object-fit (cover fills and crops, contain letterboxes) give the picture rectangle; --pic-* (px, stage coordinates) feed home-film.css.
+    function pic() {
+        var W = stage.clientWidth, H = stage.clientHeight; if (!W || !H) return;
+        var iw = v.videoWidth || 16, ih = v.videoHeight || 9, fit = "cover";
+        try { fit = getComputedStyle(v).objectFit || "cover"; } catch (e) {}
+        var s = fit === "contain" ? Math.min(W / iw, H / ih) : fit === "fill" ? 0 : Math.max(W / iw, H / ih);
+        var w = s ? iw * s : W, h = s ? ih * s : H;
+        // the picture rectangle clipped to the stage: cover crops, so only the visible part counts
+        var pw = Math.min(W, w), ph = Math.min(H, h), px = (W - pw) / 2, py = (H - ph) / 2;
+        // and clipped to what the window shows (a page wider than the window, or a zoomed page, must never push the corner button off the edge)
+        var r = stage.getBoundingClientRect(), k = r.width / W; if (!(k > 0.2 && k < 5)) k = 1;
+        var vw = document.documentElement.clientWidth || window.innerWidth;
+        var visR = Math.min(W, (vw - r.left) / k), visL = Math.max(0, -r.left / k);
+        var x0 = Math.max(px, visL), x1 = Math.min(px + pw, visR);
+        if (x1 - x0 > 120) { px = x0; pw = x1 - x0; }
+        var st = stage.style;
+        st.setProperty("--pic-x", px.toFixed(1) + "px"); st.setProperty("--pic-y", py.toFixed(1) + "px");
+        st.setProperty("--pic-w", pw.toFixed(1) + "px"); st.setProperty("--pic-h", ph.toFixed(1) + "px");
+    }
+    ["loadedmetadata", "loadeddata", "resize"].forEach(function (ev) { v.addEventListener(ev, pic); });
+    window.addEventListener("resize", pic); pic();
+    if (window.ResizeObserver) { try { new ResizeObserver(pic).observe(stage); } catch (e) {} }
     function over() {
-        rafO = 0;
+        rafO = 0; pic();
         var r = stage.getBoundingClientRect(), vh = window.innerHeight || document.documentElement.clientHeight;
         var o = Math.max(0, Math.min(r.bottom - vh, r.height * 0.6));
         var c = Math.min(r.height * 0.7, Math.max(64, r.bottom - (vh - 150)));   // captions stay clear of the bottom 150px (cookie card)
