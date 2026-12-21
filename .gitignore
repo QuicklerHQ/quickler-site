@@ -19,3 +19,4 @@ node_modules/
 !/pages/dpa.html
 !/pages/help/contact.html
 __pycache__/
+node_modules
