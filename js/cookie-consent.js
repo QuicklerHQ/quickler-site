@@ -230,9 +230,10 @@
         banner.setAttribute("role", "region");
         banner.setAttribute("aria-label", bw[0]);
         banner.innerHTML = `
-            <p class="cookie-banner-copy">
-                ${bw[1]} <a href="/pages/privacy.html">${bw[2]}</a>.
-            </p>
+            <div class="cookie-banner-text">
+                <strong class="cookie-banner-title">${bw[0]}</strong>
+                <p class="cookie-banner-copy">${bw[1]} <a href="/pages/privacy.html">${bw[2]}</a>.</p>
+            </div>
             <div class="cookie-banner-actions">
                 <button type="button" class="cookie-button cookie-button-accept" data-cookie-action="accept">${bw[3]}</button>
                 <button type="button" class="cookie-button cookie-button-decline" data-cookie-action="decline">${bw[4]}</button>
