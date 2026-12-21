@@ -384,7 +384,7 @@ footer { text-align: left; max-width: 960px; margin: 0 auto; padding: var(--spac
 .site-foot-cols { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--space-4) var(--space-3); padding: var(--space-4) 0; border-top: 1px solid var(--line); }
 .site-foot-col { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .site-foot-head { font-weight: var(--fw-bold); color: var(--heading); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-1); padding-bottom: var(--space-1); border-bottom: 1px solid var(--line); }
-.site-foot-col a { color: var(--ink-soft); font-size: 0.8rem; line-height: 1.3; text-decoration: none; overflow-wrap: anywhere; }
+.site-foot-col a { color: var(--ink-soft); font-size: 0.8rem; line-height: 1.3; text-decoration: none; overflow-wrap: break-word; hyphens: auto; }
 .site-foot-col a:hover { color: var(--accent); }
 .site-foot-small { margin-top: var(--space-4) !important; font-size: 0.78rem; color: var(--ink-soft); text-align: center; }
 .site-foot-small a { color: var(--ink-soft); }
