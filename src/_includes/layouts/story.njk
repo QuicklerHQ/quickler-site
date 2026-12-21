@@ -466,24 +466,40 @@
 {{ recHead(sh.check or hero.eyebrow or 'Quickler guide', sh.day or 'Quickler guide', sh.time or '', sh.who or 'Quickler', 'div') }}
 
 <div class="sm-submission sm-share sd-skin sd-red" id="top" style="margin-bottom:20px;">
+{#- 60/40 split (Philip 21 Dec 2026, "unify the 60 40 everywhere"): the title card runs full width, then the article (sections) is .split-main and
+    the short version (the To do list card, short enough to stay in view while sticky) is .split-side and "In short" opens the article, sticky. The side comes FIRST in the markup so a phone reads title, short version,
+    article; wide screens place the columns by class. Held pages (help, faq, privacy, terms, cookies, security, passkey, support, people) keep the old single column. -#}
+{%- set _held = ('help' in _pl) or ('faq' in _pl) or ('privacy' in _pl) or ('terms' in _pl) or ('cookies' in _pl) or ('security' in _pl) or ('passkey' in _pl) or ('support' in _pl) or ('personen-in-quickler' in _pl) %}
+{%- set _split = not _held %}
 {{ recTitle(hero.heading, sh.sub or '', sh.locationHtml or '', 'h1') }}
 {%- if _tcShow %}
 {{ tryCheck(_tcSlug) }}
 {%- endif %}
+{%- set _rest = [] %}{% set _relG = [] %}
+{%- for g in groups %}{% if _tcShow and g.id == 'related-guides' %}{% set _relG = (_relG.push(g), _relG) %}{% else %}{% set _rest = (_rest.push(g), _rest) %}{% endif %}{% endfor %}
+{%- if _split %}
+<div class="split"><div class="split-body">
+<div class="split-side">
+{%- endif %}
 {%- if _todoItems | length %}
-
 {{ recTodo(_todoItems, 'To do list' | tr(seo.lang)) }}
 {%- endif %}
-
+{%- if _split %}
+</div>
+<div class="split-main">
+{%- endif %}
+{%- if _rest | length %}
+{{ recSections(_rest | tightRows) }}
+{%- endif %}
 {%- if _tcShow %}
-{%- set _main = [] %}{% set _relG = [] %}{% for g in groups %}{% if g.id == 'related-guides' %}{% set _relG = (_relG.push(g), _relG) %}{% else %}{% set _main = (_main.push(g), _main) %}{% endif %}{% endfor %}
-{{ recSections(_main | tightRows) }}
 {{ tryCheck(_tcSlug) }}
 {%- if _relG | length %}
 {{ recSections(_relG | tightRows) }}
 {%- endif %}
-{%- else %}
-{{ recSections(groups | tightRows) }}
+{%- endif %}
+{%- if _split %}
+</div>
+</div></div>
 {%- endif %}
 </div>
 {%- else %}
