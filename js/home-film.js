@@ -1,7 +1,7 @@
 // The home page film (Philip 21 Dec 2026, aye W-H-W-1; words baked into the video 21 Dec 2026 20:19, aye W-V-3). Markup: story.njk (#fi), look:
 // /css/home-film.css, player: qplayer.js. The film (quickler-tour-10.mp4) carries its own opening words in its pictures, so this file draws
 // nothing over it. It starts at once, muted (a tap on the picture turns the sound on), loops, shows a thin progress line, its own captions
-// (not for the opening words) and, from 8 s, the heading in the corner. Reduced motion or no JS: both lines stay as plain text above the
+// (not for the opening words) and, while he is on camera (8 to 15.37 s), the heading on the right. Reduced motion or no JS: both lines stay as plain text above the
 // film and nothing autoplays.
 (function () {
     var fi = document.getElementById("fi"), stage = document.getElementById("fi-stage"), h1 = document.getElementById("fi-h1");
@@ -54,7 +54,11 @@
     // The film's opening words (0 to 7.76 s) are in the picture itself (quickler-tour-10.mp4), so the page draws nothing over the film:
     // no cover, no typed words, no timing that hides it. The page only controls playback: sound, loop, the thin line, captions, and the
     // corner heading, which waits until the baked words have gone (BAKED seconds) so the two never double up.
-    var BAKED = 7.8;
+    var BAKED = 7.8, H1_ON = 8.0, H1_OFF = 15.37;   // the heading shows while he is on camera only
+    (function () {   // the last two words in brand pink (the words stay the same text for search and screen readers)
+        var w = h1.textContent.trim().split(" ");
+        if (w.length > 3) { h1.textContent = w.slice(0, -2).join(" ") + " "; var sp = document.createElement("span"); sp.className = "fi-h1-pink"; sp.textContent = w.slice(-2).join(" "); h1.appendChild(sp); }
+    })();
     fi.classList.add("fi-anim");
     v.muted = true; v.preload = "auto"; v.loop = true; v.setAttribute("loop", "");   // the home film loops
 
@@ -98,7 +102,7 @@
     function apply() {
         var T = clock();
         renderCap(v.currentTime);
-        h1.classList.toggle("fi-show", T >= BAKED + 0.2);   // hidden while the baked words show, on a seek back and on the loop seam
+        h1.classList.toggle("fi-show", T >= H1_ON && T < H1_OFF);   // hidden while the baked words show, in the app scenes, on a seek back and on the loop seam
     }
     var raf = 0;
     function loop() { apply(); raf = (!v.paused || !played) ? requestAnimationFrame(loop) : 0; }
