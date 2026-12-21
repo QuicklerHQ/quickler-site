@@ -196,6 +196,34 @@ function frontMatter(f) {
   try { return JSON.parse(fs.readFileSync(path.join(pagesRoot, "..", f), "utf8").match(/^---json\n([\s\S]*?)\n---\n/)[1]); } catch (e) { return null; }
 }
 
+// Filter controls for the English index (Philip 21 Dec 2026, W-T-W-1): country, industry, job. Every tile stays in the
+// static HTML (crawlers, no-JS); the inline script only hides tiles. Values come from templateTags.json and the specs.
+const tags = JSON.parse(fs.readFileSync(path.join(__dirname, "templateTags.json"), "utf8"));
+const filterJs = fs.readFileSync(path.join(__dirname, "templateExtras", "filter.js.txt"), "utf8");
+function filterPanel(L, items, countries) {
+  const cc = (c) => c.toLowerCase();
+  const tag = (i) => tags.templates[i.slug] || { industry: ["all"], job: "" };
+  const usedInd = Object.keys(tags.industries).filter((k) => items.some((i) => tag(i).industry.includes(k)));
+  const usedJob = Object.keys(tags.jobs).filter((k) => items.some((i) => tag(i).job === k));
+  const opts = (pairs, all) => `<option value="">${esc(all)}</option>` + pairs.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join("");
+  const sel = (key, label, html) => `<label class="tpl-f"><span class="tpl-fl">${esc(label)}</span><select data-f="${key}">${html}</select></label>`;
+  const countryOpts = `<option value="all">All countries</option>` + countries.map((c) => `<option value="${cc(c)}">${esc(L.countries[c] || c)}</option>`).join("");
+  const tiles = items.map((i) => {
+    const t = tag(i);
+    const ind = t.industry.includes("all") ? "all" : t.industry.join(" ");
+    const indLabel = ind === "all" ? "All industries" : t.industry.map((k) => tags.industries[k]).join(", ");
+    const meta = [L.idxCount(i.nQ), indLabel, tags.jobs[t.job]].filter(Boolean).join(" \u00b7 ");
+    return `<a class="rec-tile site-tile" href="${i.url}" data-country="${cc(i.country)}" data-industry="${esc(ind)}" data-job="${esc(t.job)}"><span class="row-main"><span class="row-title">${esc(i.name)}</span><span class="row-meta site-tile-words">${esc(meta)}</span></span><span class="row-when">${esc(L.countries[i.country] || i.country)}</span></a>`;
+  }).join("");
+  const css = ".sm-answer-v:has(#tpl-filter){max-width:none!important;margin-left:0!important}.sm-prose-answer:has(#tpl-filter){width:100%!important;margin-top:0!important}.sm-answer-q:has(+ .sm-answer-v #tpl-filter){display:none!important}#tpl-filter [hidden]{display:none!important}#tpl-filter .tpl-bar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 14px}#tpl-filter .tpl-f{display:block;min-width:0}#tpl-filter .tpl-fl{display:block;font-size:0.78rem;color:var(--ink-soft);margin:0 0 4px}#tpl-filter select{min-width:0;text-overflow:ellipsis}#tpl-filter .site-tiles{min-height:240px;align-content:start}#tpl-filter .rec-tile.site-tile .row-when{align-self:flex-start;font-size:0.78rem;color:var(--ink-soft)}@media(max-width:640px){#tpl-filter .tpl-bar{grid-template-columns:1fr}#tpl-filter .site-tiles{min-height:0}}";
+  const html = `<div id="tpl-filter" style="white-space:normal"><style>${css}</style><div class="tpl-bar">`
+    + sel("country", "Country", countryOpts) + sel("industry", "Industry", opts(usedInd.map((k) => [k, tags.industries[k]]), "All industries"))
+    + sel("job", "Job or check type", opts(usedJob.map((k) => [k, tags.jobs[k]]), "All types")) + `</div>`
+    + `<div class="site-tiles">${tiles}</div><p class="site-tile-words" data-empty aria-live="polite" hidden>No templates match these filters. Choose All countries, All industries or All types to see more.</p>`
+    + `<script>${filterJs}</script></div>`;
+  return { kind: "default", eyebrow: L.idxEyebrow, heading: "Find a template", html };
+}
+
 function build() {
   const out = { templates: [], byGuide: {}, indexes: [], files: [], langs: [] };
   const specs = fs.existsSync(dir) ? fs.readdirSync(dir).filter((n) => n.endsWith(".json")).sort() : [];
@@ -300,7 +328,9 @@ function build() {
     try { idxExtra = JSON.parse(fs.readFileSync(path.join(__dirname, "templateExtras", lang, "_index.json"), "utf8")); } catch (e) { idxExtra = null; }
     const idxPanels = (list) => (list || []).map((x) => ({ kind: "default", eyebrow: x.eyebrow, heading: x.heading, html: x.html }));
     panels.push(...idxPanels(idxExtra && idxExtra.before));
-    for (const c of countries) {
+    const tagged = lang === "en" && countries.length > 1 ? filterPanel(L, items, countries) : null;
+    if (tagged) panels.push(tagged);
+    else for (const c of countries) {
       const list = items.filter((i) => i.country === c);
       panels.push({ kind: "default", eyebrow: L.tCount(list.length), heading: L.countries[c] || c,
         html: `<ul>${list.map((i) => `<li><a href="${i.url}">${esc(i.name)}</a>: ${esc(L.idxCount(i.nQ))}</li>`).join("")}</ul>` });

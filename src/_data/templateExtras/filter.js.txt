@@ -1,0 +1,34 @@
+(function(){
+var root=document.getElementById("tpl-filter");if(!root)return;
+var sel={country:root.querySelector("[data-f=country]"),industry:root.querySelector("[data-f=industry]"),job:root.querySelector("[data-f=job]")};
+var tiles=[].slice.call(root.querySelectorAll("[data-country]")),empty=root.querySelector("[data-empty]");
+var KEY="qk_tpl_country";
+function has(s,v){for(var i=0;i<s.options.length;i++)if(s.options[i].value===v)return true;return false}
+function detect(){
+var langs=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];
+for(var i=0;i<langs.length;i++){var m=/^[a-z]{2,3}[-_]([A-Za-z]{2})\b/.exec(langs[i]||"");if(m){var r=m[1].toLowerCase();if(r==="uk")r="gb";if(has(sel.country,r))return r}}
+var tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
+if(/^Australia\//.test(tz)&&has(sel.country,"au"))return"au";
+if(tz==="Asia/Singapore"&&has(sel.country,"sg"))return"sg";
+if(/^America\//.test(tz)&&has(sel.country,"us"))return"us";
+return has(sel.country,"gb")?"gb":""}
+function fix(k,v){v=(v||"").toLowerCase();if(k==="country"&&v==="uk")v="gb";return has(sel[k],v)?v:""}
+var q={};try{var p=new URLSearchParams(location.search);q.country=p.get("country");q.industry=p.get("industry");q.job=p.get("job")}catch(e){}
+var c=fix("country",q.country);
+if(!c){var s="";try{s=localStorage.getItem(KEY)||""}catch(e){}c=fix("country",s)}
+if(!c)c=detect();
+sel.country.value=c;sel.industry.value=fix("industry",q.industry);sel.job.value=fix("job",q.job);
+function apply(){
+var c=sel.country.value,i=sel.industry.value,j=sel.job.value,n=0;
+tiles.forEach(function(t){
+var ok=(!c||c==="all"||t.getAttribute("data-country")===c)&&(!i||(" "+t.getAttribute("data-industry")+" ").indexOf(" "+i+" ")>-1||t.getAttribute("data-industry")==="all")&&(!j||t.getAttribute("data-job")===j);
+t.hidden=!ok;if(ok)n++});
+empty.hidden=n>0}
+function url(){
+try{var u=new URLSearchParams();u.set("country",sel.country.value||"all");if(sel.industry.value)u.set("industry",sel.industry.value);if(sel.job.value)u.set("job",sel.job.value);
+history.replaceState(null,"",location.pathname+"?"+u.toString()+location.hash)}catch(e){}}
+apply();url();
+root.addEventListener("change",function(e){
+if(e.target===sel.country){try{localStorage.setItem(KEY,sel.country.value)}catch(x){}}
+apply();url()});
+})();
