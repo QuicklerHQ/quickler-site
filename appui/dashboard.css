@@ -108,7 +108,7 @@
   .wf-card, .rec-tile, .rc-cb-card {
     border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px;
     margin-bottom: 14px; background: var(--surface-card);
-    box-shadow: 0 2px 8px rgba(18,41,111,0.06);
+    box-shadow: 0 2px 8px rgba(20, 16, 24,0.06);
     transition: box-shadow 0.15s;
     box-sizing: border-box; max-width: 100%;
   }
@@ -360,7 +360,7 @@
   .eng-row:last-child { border-bottom: 1px solid rgba(13,26,58,0.09); }
   .eng-row:hover, .eng-row:last-child:hover, .eng-row.eng-expanded:last-child { border-color: var(--line); }
   .eng-row .eng-name { font-weight: 500; }
-  .eng-row.eng-expanded { padding: 9px 12px; border-color: var(--line); box-shadow: 0 2px 8px rgba(18,41,111,0.06); }
+  .eng-row.eng-expanded { padding: 9px 12px; border-color: var(--line); box-shadow: 0 2px 8px rgba(20, 16, 24,0.06); }
   .eng-row.eng-expanded .eng-name { font-weight: 600; }
   /* Phone left and email right on one line; the role on the name line, right,
      only while open (Philip 2 Nov 2026). */

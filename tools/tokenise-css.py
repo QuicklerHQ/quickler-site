@@ -69,9 +69,14 @@ def snap_radius(n):
     return None
 
 
+RE_SHADOW = re.compile(r"rgba\(\s*(?:12\s*,\s*23\s*,\s*52|18\s*,\s*41\s*,\s*111|17\s*,\s*19\s*,\s*24|24\s*,\s*52\s*,\s*132)\s*,")
+
+
 def fix_colour(prop, val):
     if prop.startswith("--"):
         return val
+    if prop in ("box-shadow", "text-shadow", "filter"):
+        return RE_SHADOW.sub("rgba(20, 16, 24,", val)
     is_bg = BG_PROPS.match(prop)
     if not (COLOUR_PROPS.match(prop) or is_bg):
         return val

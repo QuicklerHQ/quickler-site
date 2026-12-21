@@ -10,7 +10,7 @@
 .wfo-group {
   border:1px solid var(--line,var(--line)); border-radius:18px; padding:20px 22px;
   background:var(--surface-card,#fff);
-  box-shadow:0 2px 8px rgba(18,41,111,0.06);
+  box-shadow:0 2px 8px rgba(20, 16, 24,0.06);
   transition:box-shadow 0.15s;
   box-sizing:border-box; max-width:100%;
 }
