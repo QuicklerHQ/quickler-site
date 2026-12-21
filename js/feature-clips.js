@@ -7,6 +7,15 @@
     if (!vids.length) return;
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce || !("IntersectionObserver" in window)) return;
+    // Gentle reveal of each film card as its group scrolls in (nothing is hidden without this script, or with reduced motion).
+    var cards = [].slice.call(document.querySelectorAll(".hc-fig"));
+    if (cards.length) {
+        document.documentElement.classList.add("hc-js");
+        var rv = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("hc-in"); rv.unobserve(e.target); } });
+        }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+        cards.forEach(function (c) { rv.observe(c); });
+    }
     var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
             var v = e.target;

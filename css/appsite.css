@@ -1129,3 +1129,47 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
 .hey-pq.qa.qa-out .qw, .hey-pq.qa.qa-out .hey-pq-stat, .hey-pq.qa.qa-out .hey-pq-who { opacity: 0; transition: opacity .8s ease; }
 .hey-pq .hey-pq-who::before { content: ""; display: block; width: 28px; height: 2px; margin: 0 auto var(--space-2); background: var(--q-fuchsia-600); }
 .hey-pq-who { font-weight: var(--fw-bold); color: var(--q-ink-700, var(--q-ink-500)); }
+
+/* THE SEVEN FILMS AS A COLLAGE (Philip 21 Dec 2026 22:37 "1 is good idea", 22:39 "make each film and its words read as one unit").
+   Three groups; each film and its words are ONE card (shared border and radius, no gap). The smaller film of a pair sits on top and
+   overlaps its pair by about 11% of its own width. Widths and offsets are percentages of the group's width, so the whole group scales as one
+   picture between 901px and the 1040px column; at 900px and below it is one column, words above the film, no overlap. */
+.hc-group { display: flex; align-items: flex-start; margin: 0 auto var(--space-7); padding: 0 var(--space-3); max-width: 1040px; }
+.hc-g2 { justify-content: flex-end; }
+.hc-fig { flex: none; position: relative; margin: 0; display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; }
+.hc-cap { order: 2; padding: var(--space-3) var(--space-4) var(--space-4); border-top: 1px solid var(--line); text-align: left; }
+.hc-film { order: 1; background: var(--surface); }
+.hc-film .fc { max-width: none !important; margin: 0; border: 0; border-radius: 0; background: transparent; }
+.hc-film .fc-video { background: transparent; }
+.hc-h { margin: 0 0 var(--space-2); font-size: clamp(1.1rem, 2.1vw, 1.4rem); line-height: 1.15; letter-spacing: var(--tracking-title); font-weight: var(--fw-bold); color: var(--text-strong); overflow-wrap: break-word; }
+.hc-p { margin: 0; font-size: clamp(0.95rem, 1.45vw, 1.05rem); line-height: 1.45; color: var(--text); overflow-wrap: break-word; }
+.hc-top { z-index: 2; box-shadow: 0 0 0 4px var(--bg); }
+/* group 1: chat (left), place (on top, lower), snap */
+.hc-chat { width: 38.5%; }
+.hc-place { width: 28.8%; margin: 10% 0 0 -3.17%; }
+.hc-snap { width: 32.7%; margin: 2.3% 0 0 3%; }
+.hc-chat .hc-cap { padding-right: calc(8.3% + 20px); }
+/* group 2, on the right: done (on top, lower) overlapping photos */
+.hc-done { width: 25.4%; margin: 9.2% -2.8% 0 0; }
+.hc-photos { width: 44.2%; }
+.hc-photos .hc-cap { padding-left: calc(6.4% + 20px); }
+/* group 3: todo, edit (on top, much lower) */
+.hc-todo { width: 50%; }
+.hc-edit { width: 30.8%; margin: 28.5% 0 0 -3.4%; }
+.hc-todo .hc-cap { padding-right: calc(7% + 20px); }
+
+/* A film and its card come in gently as the group scrolls into view (js/feature-clips.js adds .hc-js and .hc-in). */
+.hc-js .hc-fig { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.hc-js .hc-fig.hc-in { opacity: 1; transform: none; }
+.hc-js .hc-fig:nth-child(2) { transition-delay: .12s; }
+.hc-js .hc-fig:nth-child(3) { transition-delay: .24s; }
+@media (prefers-reduced-motion: reduce) { .hc-js .hc-fig { opacity: 1; transform: none; transition: none; } }
+
+@media (max-width: 900px) {
+  .hc-group, .hc-g2 { display: block; margin-bottom: 0; padding: 0 var(--space-3); }
+  .hc-fig, .hc-place, .hc-snap, .hc-done, .hc-photos, .hc-edit, .hc-chat, .hc-todo { width: 100%; max-width: 400px; margin: 0 auto var(--space-5); box-shadow: none; }
+  .hc-cap, .hc-chat .hc-cap, .hc-photos .hc-cap, .hc-todo .hc-cap { order: 0; padding: var(--space-3); border-top: 0; border-bottom: 1px solid var(--line); }
+  .hc-h { font-size: 1.25rem; }
+  .hc-p { font-size: 1rem; }
+  .hc-js .hc-fig:nth-child(n) { transition-delay: 0s; }
+}

@@ -155,20 +155,38 @@
   {%- endif %}
 
 
+  {#- THE SEVEN FILMS AS A COLLAGE (Philip 21 Dec 2026 22:37, "1 is good idea"; 22:39 "make each film and its words read as one unit"): three groups, a film and its words in ONE card, the smaller film overlapping its pair by about 11% of its own width.
+      Groups: chat, place, snap | done, photos | todo, edit. Words under each film: the feature's own heading and ONE line (English: "short"; other languages: the first sentence of that language's own text). The six quotes sit between the groups, two a gap, best first (Graeme, Fiona | COSHH, faster | care home, inspector).
+      One column on a phone, no overlap. Styles: css/appsite.css ("hc-"). Behaviour: js/feature-clips.js (play on screen, gentle reveal). -#}
+  {%- set _hcGroups = [['chat', 'place', 'snap'], ['done', 'photos'], ['todo', 'edit']] %}
+  {%- set _hcQuotes = [[0, 1], [2, 3], [5, 4]] %}
+  {%- for g in _hcGroups %}
+  {%- set _gi = loop.index0 %}
+  <section class="hc-group hc-g{{ _gi + 1 }}">
+    {%- for w in g %}{% for f in homeFeatures or [] %}{% if f.window == w %}
+    <figure class="hc-fig hc-{{ w }}{% if w in ['place', 'done', 'edit'] %} hc-top{% endif %}">
+      <figcaption class="hc-cap"><h2 class="hc-h">{{ f.title }}</h2><p class="hc-p">{{ (f.short or (f.text | striptags | sentences(1))) | safe }}</p></figcaption>
+      <div class="hc-film">{{ appWin(w, f.title) }}</div>
+    </figure>
+    {%- endif %}{% endfor %}{% endfor %}
+  </section>
+  {%- for qi in _hcQuotes[_gi] %}
+  {%- if wall and wall.items and wall.items[qi] %}
+  {%- set q = wall.items[qi] %}
+  <figure class="hey-sec hey-pq">
+    {%- if q.href %}<a class="hey-pq-link" href="{{ q.href }}" title="{{ ui.graemeTitle or "Read Graeme's story" }}">{% endif %}
+    <blockquote class="hey-pq-quote">{% if q.bold %}{% set qp = q.quote.split(q.bold) %}{{ qp[0] }}<b>{{ q.bold }}</b>{{ qp[1] }}{% else %}{{ q.quote }}{% endif %}</blockquote>
+    {%- if q.text %}<p class="hey-pq-stat">{% if q.big %}<b>{{ q.big }}.</b> {% endif %}{{ q.text }}</p>{% endif %}
+    {%- if q.href %}</a>{% endif %}
+    <figcaption class="hey-pq-who">{{ q.who }}</figcaption>
+  </figure>
+  {%- endif %}
+  {%- endfor %}
+  {%- endfor %}
+
   {%- for f in homeFeatures or [] %}
   {%- set _isClip = f.window in ['chat', 'place', 'snap', 'done', 'photos', 'edit', 'todo'] %}
-  {%- if _isClip %}
-  {#- A film section uses the site's one 60/40 split (Philip 21 Dec 2026 19:36): text left, film right, sides alternating; stacked text first on a phone. -#}
-  <section class="hey-sec aw-sec hey-split">
-    <div class="split split-center{% if loop.index0 % 2 == 1 %} split-flip{% endif %}"><div class="split-body">
-      <div class="split-main">
-        <h2 class="hey-h2">{{ f.title }}</h2>
-        <p class="hey-p">{{ f.text | safe }}</p>
-        {%- if f.href %}<p class="hey-p"><a href="{{ f.href }}">{{ f.more or 'More about this' }}</a></p>{% endif %}
-      </div>
-      <div class="split-side">{{ appWin(f.window, f.title) }}</div>
-    </div></div>
-  </section>
+  {%- if _isClip %}{#- drawn in the collage above -#}
   {%- else %}
   <section class="hey-sec{% if f.window %} aw-sec{% endif %}">
     <h2 class="hey-h2">{{ f.title }}</h2>
@@ -177,19 +195,6 @@
     {%- elif f.image %}<div class="hey-shot hey-shot-phone"><picture><source srcset="{{ f.image }}.webp" type="image/webp"><img src="{{ f.image }}.jpg" alt="{{ f.title }} in Quickler" loading="lazy"></picture></div>{% endif %}
     {%- if f.href %}<p class="hey-p"><a href="{{ f.href }}">{{ f.more or 'More about this' }}</a></p>{% endif %}
   </section>
-  {%- endif %}
-  {#- The six quotes sit one at a time between the feature sections (Philip 21 Dec 2026 19:49: "mix them in and amongst the various videos"),
-      each beside the feature it fits. The order of wall.items is fixed in every language: Graeme, Fiona, COSHH, faster, inspector, care home. They are shown by value to a buyer, best first (Philip 21 Dec 2026 21:18): Graeme, Fiona, COSHH, faster, care home, inspector. -#}
-  {%- set _qi = [0, -1, 1, 2, 3, 5, 4][loop.index0] %}
-  {%- if wall and wall.items and _qi is defined and _qi >= 0 and wall.items[_qi] %}
-  {%- set q = wall.items[_qi] %}
-  <figure class="hey-sec hey-pq">
-    {%- if q.href %}<a class="hey-pq-link" href="{{ q.href }}" title="{{ ui.graemeTitle or "Read Graeme's story" }}">{% endif %}
-    <blockquote class="hey-pq-quote">{% if q.bold %}{% set qp = q.quote.split(q.bold) %}{{ qp[0] }}<b>{{ q.bold }}</b>{{ qp[1] }}{% else %}{{ q.quote }}{% endif %}</blockquote>
-    {%- if q.text %}<p class="hey-pq-stat">{% if q.big %}<b>{{ q.big }}.</b> {% endif %}{{ q.text }}</p>{% endif %}
-    {%- if q.href %}</a>{% endif %}
-    <figcaption class="hey-pq-who">{{ q.who }}</figcaption>
-  </figure>
   {%- endif %}
   {%- endfor %}
 
