@@ -71,7 +71,7 @@
 
 {%- macro waPanel(msgs, cls) -%}
 <div class="aw-wa {{ cls }}">
-  <div class="wa-topbar"><div class="wa-avatar"><img src="/assets/icons/whatsapp-avatar.png" alt="" width="40" height="40"></div><div class="wa-title"><div class="wa-name">Quickler</div><div class="wa-status">WhatsApp messages</div></div></div>
+  <div class="wa-topbar"><div class="wa-avatar"><img src="/assets/icons/whatsapp-avatar-2.png" alt="" width="40" height="40"></div><div class="wa-title"><div class="wa-name">Quickler</div><div class="wa-status">WhatsApp messages</div></div></div>
   <div class="wa-scroll aw-scroll" tabindex="0" aria-label="WhatsApp messages">
     <div class="wa-day">Friday 6 November 2026</div>
     {%- for m in msgs %}{{ waMsg(m) }}{% endfor %}
@@ -142,11 +142,11 @@
     real demo page, /assets/clips/. Dimensions are the 2x file size halved, so nothing shifts as it loads.
     Behaviour: /js/feature-clips.js (plays on screen only). Styles: css/appsite.css ("fc-"). All seven home windows are clips (snap added 21 Dec 2026, built from the real phone screenshots); the older
     window markup below stays only as the fallback for other uses. -#}
-{%- set _clips = {'chat': [480, 680], 'place': [480, 680], 'snap': [600, 480], 'done': [480, 680], 'photos': [600, 640], 'edit': [600, 640], 'todo': [600, 480]} %}
+{%- set _clips = {'chat': [480, 680, 'chat-2'], 'place': [480, 680, 'place-2'], 'snap': [600, 480, 'snap-2'], 'done': [480, 680, 'done-2'], 'photos': [600, 640], 'edit': [600, 640], 'todo': [600, 480]} %}
 
 {%- macro appWin(kind, label) -%}
 {%- if _clips[kind] %}
-<div class="fc fc-{{ kind }}" style="max-width:{{ _clips[kind][0] }}px"><video class="fc-video" muted loop playsinline preload="none" width="{{ _clips[kind][0] }}" height="{{ _clips[kind][1] }}" poster="/assets/clips/{{ kind }}.jpg?v={{ site.version }}" data-src="/assets/clips/{{ kind }}.mp4?v={{ site.version }}" aria-label="{{ label }}" style="aspect-ratio:{{ _clips[kind][0] }}/{{ _clips[kind][1] }}"></video></div>
+<div class="fc fc-{{ kind }}" style="max-width:{{ _clips[kind][0] }}px"><video class="fc-video" muted loop playsinline preload="none" width="{{ _clips[kind][0] }}" height="{{ _clips[kind][1] }}" poster="/assets/clips/{{ _clips[kind][2] or kind }}.jpg?v={{ site.version }}" data-src="/assets/clips/{{ _clips[kind][2] or kind }}.mp4?v={{ site.version }}" aria-label="{{ label }}" style="aspect-ratio:{{ _clips[kind][0] }}/{{ _clips[kind][1] }}"></video></div>
 {%- else %}
 <div class="aw aw-{{ kind }}" data-aw="{{ kind }}">
   {{ winBar() }}
