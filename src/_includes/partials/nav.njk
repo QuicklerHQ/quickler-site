@@ -4,7 +4,7 @@
   <a href="{{ _lg | homeOf }}" class="nav-name">
     <img src="/assets/logos/quickler-wordmark.svg?v=4" alt="Quickler" width="101" height="24">
   </a>
-  <a class="nav-demo" href="/live-demo/" data-nosnippet><span class="nav-demo-long">Live demo Thursdays 12:30 UK<span data-demo-yours></span>. Next: <span data-demo-short>{{ liveDemo.short }}</span></span><span class="nav-demo-phone">{% if _lg == 'en' %}Live demo Thu 12:30 UK · Next {% else %}{{ "Live demo" | tr(_lg) | safe }} 12:30 UK · {% endif %}<span data-demo-day>{{ liveDemo.day }}</span></span></a>
+  <a class="nav-demo" href="/live-demo/" data-nosnippet><span class="nav-demo-long">Live demo Thursdays <span data-demo-time>12:30</span>. Next: <span data-demo-short>{{ liveDemo.short }}</span></span><span class="nav-demo-phone">{% if _lg == 'en' %}Live demo Thu <span data-demo-time>12:30</span> · Next {% else %}{{ "Live demo" | tr(_lg) | safe }} <span data-demo-time>12:30</span> · {% endif %}<span data-demo-day>{{ liveDemo.day }}</span></span></a>
   <script src="/js/live-demo.js?v={{ site.version }}" defer></script>
   <div class="nav-actions">
     <a href="{{ nav.login.href }}" class="nav-login">{{ nav.login.label | tr(_lg) | safe }}</a>

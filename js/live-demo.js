@@ -25,20 +25,20 @@
   if (typeof module !== "undefined" && module.exports) module.exports = { nextDemo: nextDemo };
   root.quicklerNextDemo = nextDemo;
   if (typeof document === "undefined") return;
-  // 12:30 UK on that date, shown in the visitor's own time zone (browser Intl, no lookups). Empty when it is also 12:30 for them.
+  // 12:30 UK on that date, shown in the visitor's own time zone (browser Intl, no lookups). Always their local time, in the browser's own format.
   function yourTime(n) {
     try {
       var utc = Date.UTC(n.y, n.m, n.d, 12, 30), p = {};
       new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/London", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric", hourCycle: "h23" })
         .formatToParts(new Date(utc)).forEach(function (x) { p[x.type] = +x.value; });
       var off = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute) - utc;
-      var t = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(utc - off));
-      return t === "12:30" ? "" : " (" + t + " your time)";
+      var t = new Intl.DateTimeFormat(undefined, { hour: "2-digit", minute: "2-digit" }).format(new Date(utc - off));
+      return t;
     } catch (e) { return ""; }
   }
   function paint() {
     var n = nextDemo();
-    [].forEach.call(document.querySelectorAll("[data-demo-yours]"), function (e) { e.textContent = yourTime(n); });
+    [].forEach.call(document.querySelectorAll("[data-demo-time]"), function (e) { var t = yourTime(n); if (t) e.textContent = t; });
     [].forEach.call(document.querySelectorAll("[data-demo-short]"), function (e) { e.textContent = n.short; });
     [].forEach.call(document.querySelectorAll("[data-demo-long]"), function (e) { e.textContent = n.long; });
     [].forEach.call(document.querySelectorAll("[data-demo-day]"), function (e) { e.textContent = n.day; });
