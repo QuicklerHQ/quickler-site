@@ -36,7 +36,9 @@ body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a {
     background: none !important; text-shadow: none !important;
 }
 body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a:hover,
-body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a:focus-visible,
+body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a:focus-visible {
+    background: var(--q-sunken) !important; color: var(--app-accent) !important;
+}
 body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a[aria-current="page"] {
     background: var(--app-tint) !important; color: var(--app-accent) !important;
 }

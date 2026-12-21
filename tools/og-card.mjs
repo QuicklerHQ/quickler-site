@@ -5,7 +5,7 @@
 //  - WhatsApp shows a TINY ~80px thumbnail and centre-crops it. Busy cards with
 //    several lines of small text turn to mush at that size. So keep it SIMPLE:
 //    the real quickler logo, big and centred, one short line, nothing else.
-//  - Use the actual logo artwork (assets/brand-2026-12-21/quickler-wordmark.svg), not a text
+//  - Use the actual logo artwork (assets/brand-v2-2026-12-21/quickler-wordmark.svg), not a text
 //    render, so the wordmark always matches the brand file exactly.
 //  - On-brand: the card must match the SITE, which is light (--surface #f6f9ff)
 //    with #2f6bff as the one accent and the gradient used SPARINGLY. The old
@@ -112,11 +112,11 @@ prepareFont();
 //
 // NOTE: the light card needs the PRIMARY logo (quickler-logo.svg), not the white
 // one. The white wordmark on the old navy card is why this file used to read
-// assets/brand-2026-12-21/quickler-wordmark-white.svg. The primary mark fills its letterforms
+// assets/brand-v2-2026-12-21/quickler-wordmark-white.svg. The primary mark fills its letterforms
 // with gradients declared in its OWN <defs>, so we must carry those defs across
 // too: copying the <path> elements alone would resolve every fill to nothing and
 // render an empty card.
-const logoSrc = readFileSync("assets/brand-2026-12-21/quickler-wordmark.svg", "utf8");
+const logoSrc = readFileSync("assets/brand-v2-2026-12-21/quickler-wordmark.svg", "utf8");
 const logoPaths = (logoSrc.match(/<path[\s\S]*?\/>/g) || []).join("\n    ");
 if (!logoPaths) {
     throw new Error("No <path> found in the logo SVG; the card would render empty.");

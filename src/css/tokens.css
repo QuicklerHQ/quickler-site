@@ -1,7 +1,7 @@
 /* ============================================================
    QUICKLER DESIGN TOKENS - THE SINGLE SOURCE OF TRUTH
    ------------------------------------------------------------
-   Brand kit of 21 Dec 2026 (Philip 20:41): /home/claude/shared/
+   Brand kit v2 of 21 Dec 2026 (Philip 21:10; wordmark at weight 400, deeper green and red, grey hover): /home/claude/shared/
    brand/quickler-brand/ (BRAND.md, tokens.css). Light mode only,
    there is no dark mode. Fuchsia #D01678 is the main colour: the
    wordmark (the only logo, always the SVG file, never retyped in
@@ -17,7 +17,7 @@
   --q-fuchsia-600: #D01678; /* logo, primary button, links. 5.2:1 on white */
   --q-fuchsia-700: #AE1163; /* hover/pressed, fuchsia text on tints */
   --q-fuchsia-100: #F9D0E4; /* focus halo, selected outline (decoration only) */
-  --q-fuchsia-50:  #FCE8F2; /* selected rows, highlights (background only) */
+  --q-fuchsia-50:  #FCE8F2; /* selected nav tab only. Never a row, card or content background */
   --q-ink-900: #141018; /* headings */
   --q-ink-700: #2A2530; /* body and table text */
   --q-ink-500: #5C5664; /* labels, dates, helper text */
@@ -27,9 +27,13 @@
   --q-sunken:  #F1EFEC; /* section headers, wells, N/A pills */
   --q-page:    #F7F6F4; /* page background */
   --q-surface: #FFFFFF; /* cards */
-  --q-ok:     #0E7349; --q-ok-bg:     #E3F4EC;
+  --q-ok-fill:   #16A34A; /* bright green: bars, dots, solid badges. Not for small text */
+  --q-ok:     #15803D; --q-ok-bg:     #DCFCE7;
   --q-action: #8F5300; --q-action-bg: #FFF1D6;
-  --q-fail:   #B8360F; --q-fail-bg:   #FDE8E1;
+  --q-fail-fill: #DC2626; /* bright red: counts, dots, solid badges */
+  --q-fail:   #B91C1C; --q-fail-bg:   #FEE2E2;
+  --q-hover:  #F7F6F4; /* row hover and selected row: grey, never pink */
+  --q-icon:   #8A8491; /* edit, delete, drag icons at rest; delete red only on hover */
   --q-na:     #5C5664; --q-na-bg:     #F1EFEC;
   --q-font: 'Space Grotesk', system-ui, sans-serif;
   --q-text-eyebrow: 12px; --q-text-meta: 13px; --q-text-small: 14px; --q-text-body: 15px;
@@ -61,10 +65,10 @@
   --blue: var(--q-fuchsia-600);
   --accent: var(--q-fuchsia-600);
   --accent-hover: var(--q-fuchsia-700);
-  --accent-soft: var(--q-fuchsia-50);
+  --accent-soft: var(--q-sunken);
   --blue-text: var(--q-fuchsia-700);
   --blue-strong: var(--q-fuchsia-700);
-  --blue-soft: var(--q-fuchsia-50);
+  --blue-soft: var(--q-sunken);
   --pink: var(--q-fuchsia-600);
 
   /* No gradient any more: these names are kept so old rules still
@@ -72,7 +76,7 @@
      one primary button. Text never uses them. */
   --brand-gradient: linear-gradient(var(--q-fuchsia-600), var(--q-fuchsia-600));
   --gradient: var(--brand-gradient);
-  --brand-gradient-soft: linear-gradient(var(--q-fuchsia-50), var(--q-fuchsia-50));
+  --brand-gradient-soft: linear-gradient(var(--q-sunken), var(--q-sunken));
 
   /* States: status only */
   --success: var(--q-ok);
@@ -169,14 +173,14 @@
   --app-line-strong: var(--line-strong);
   --app-accent: var(--accent);
   --app-accent-hover: var(--accent-hover);
-  --app-tint: var(--accent-soft);
+  --app-tint: var(--q-fuchsia-50); /* the selected nav tab */
   --accent-mid: var(--blue);
   --brand-blue: var(--blue);
   --brand-indigo: var(--q-fuchsia-600);
   --brand-violet: var(--q-fuchsia-600);
   --brand-pink: var(--pink);
   --highlight: var(--pink);
-  --highlight-soft: var(--q-fuchsia-50);
+  --highlight-soft: var(--q-sunken);
   --on-blue: #ffffff;
   --grey-50: var(--surface-alt);
   --grey-100: var(--surface-alt);

@@ -53,11 +53,11 @@ preload are identical on every page -> defined ONCE here. -#}
       raster format (PNG/JPG -- SVG is not rendered by WhatsApp/LinkedIn/X).
       A relative seo.ogImage ("/assets/og/og-gas.jpg") is prefixed with the
       domain here so pages can stay path-relative. -#}
-  {%- set ogImg = seo.ogImage or (site.domain + "/assets/og/default-v3-2026-12-21.png") %}
+  {%- set ogImg = seo.ogImage or (site.domain + "/assets/og/default-v3-2026-12-21-v2.png") %}
   {#- Brand kit 21 Dec 2026: the cards made before it (retyped or old-slash wordmark) are swapped here for their redrawn twins, so no page file needs touching. -#}
-  {%- set _ogRetired = { "/assets/og/default-v2.png": "/assets/og/default-v3-2026-12-21.png", "/assets/ad-images/logo-gradient-1x1.png": "/assets/og/og-square-2026-12-21.png" } %}
+  {%- set _ogRetired = { "/assets/og/default-v2.png": "/assets/og/default-v3-2026-12-21-v2.png", "/assets/ad-images/logo-gradient-1x1.png": "/assets/og/og-square-2026-12-21-v2.png" } %}
   {%- if _ogRetired[ogImg] %}{% set ogImg = _ogRetired[ogImg] %}{% endif %}
-  {%- if ogImg.startsWith("/assets/og/og-") and ogImg.endsWith(".jpg") %}{% set ogImg = ogImg.replace(".jpg", "-2026-12-21.jpg") %}{% endif %}
+  {%- if ogImg.startsWith("/assets/og/og-") and ogImg.endsWith(".jpg") %}{% set ogImg = ogImg.replace(".jpg", "-2026-12-21-v2.jpg") %}{% endif %}
   {%- if ogImg and (ogImg | first) == "/" %}{% set ogImg = site.domain + ogImg %}{% endif %}
   {#- Cache-buster: WhatsApp/LinkedIn/X cache OG images hard by URL. Appending
       the site version forces a refetch whenever the card art changes, without
