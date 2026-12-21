@@ -29,8 +29,8 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-anim .fi-p { display: none; }
 /* Home film only: no heading band above it (the h1 stays for search and screen readers), no player bar (so no CC or full screen button), loops. */
 .fi-anim .fi-band { position: absolute; z-index: 3; top: 0; left: 50%; transform: translateX(-50%); width: 100%; box-sizing: border-box; max-height: none; overflow: visible; padding: 10px 14px; text-align: left; pointer-events: none; opacity: 1; transition: none; }
-.fi-anim .fi-band .fi-h1 { opacity: 1; margin: 0; max-width: 80%; font-size: clamp(.9rem, 1.1vw, 1.3rem); font-weight: 600; letter-spacing: 0; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.75), 0 0 10px rgba(0,0,0,.45); text-wrap: balance; }
-@media (min-width: 700px) { .fi-anim .fi-band { padding: 16px 22px; } .fi-anim .fi-band .fi-h1 { font-size: clamp(1.15rem, 1.15vw, 1.4rem); } }
+.fi-anim .fi-band .fi-h1 { opacity: 1; margin: 0; max-width: 80%; font-size: clamp(1.25rem, 2vw, 2.4rem); font-weight: 700; letter-spacing: 0; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.75), 0 0 10px rgba(0,0,0,.45); text-wrap: balance; }
+@media (min-width: 700px) { .fi-anim .fi-band { padding: 20px 28px; } .fi-anim .fi-band .fi-h1 { font-size: clamp(1.6rem, 2.2vw, 2.8rem); } }  /* bigger (Philip 21 Dec 2026 20:40) */
 .fi-stage .qp-btn { display: none !important; }   /* only the thin line along the bottom stays */
 .fi-stage.qp-idle .qp-bar { opacity: 1; }
 .fi-stage .qp-bar { padding: 0; }
