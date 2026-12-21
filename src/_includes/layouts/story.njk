@@ -310,14 +310,14 @@
       <section class="fv" id="see-each-one">
         {%- if b.heading %}<h2 class="fv-head">{{ b.heading }}</h2>{% endif %}
         {%- for v in featureVideos %}
-        <div class="fv-row">
-          <div class="fv-text">
+        <div class="fv-row split split-center{% if loop.index0 % 2 == 0 %} split-flip{% endif %}"><div class="split-body">
+          <div class="fv-text split-side">
             <h3 class="fv-title">{{ v.feature.heading }}</h3>
             <p class="site-words">{{ v.feature.short }}</p>
             <a class="fv-more" href="{{ v.page }}" aria-label="{{ v.feature.name }}: more, with the full transcript">More, with the full transcript</a>
           </div>
-          <div class="fv-media">{{ videoPlayer(v.video, v.poster, v.title, v.slug) }}</div>
-        </div>
+          <div class="fv-media split-main">{{ videoPlayer(v.video, v.poster, v.title, v.slug) }}</div>
+        </div></div>
         {%- endfor %}
       </section>
       {%- elif _rows | length > 1 %}

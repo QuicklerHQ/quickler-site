@@ -404,23 +404,6 @@ section#top {
     padding-top: clamp(22px, 3vw, 34px);
 }
 
-.hero {
-    display: grid;
-    grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.9fr);
-    gap: clamp(18px, 2.8vw, 28px);
-    align-items: stretch;
-    min-height: auto;
-    padding-top: clamp(44px, 7vw, 70px);
-}
-
-.hero-fork {
-    grid-template-columns: minmax(0, 1fr);
-    flex: 0 1 1040px;
-    width: 100%;
-    max-width: 1040px;
-    margin: 0;
-}
-
 .hero-content-wide {
     min-height: 0;
     width: 100%;
@@ -810,16 +793,6 @@ section#top {
     margin: 0 auto;
 }
 
-.content-duo {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-5);
-    align-items: stretch;
-    max-width: 1100px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
 .section-frame {
     padding: var(--card-padding);
     border: 1px solid var(--line);
@@ -932,13 +905,6 @@ section#top {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: var(--space-5);
     margin-top: var(--space-5);
-}
-
-.demo-spotlight {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-5);
-    align-items: stretch;
 }
 
 .video-frame {
@@ -2190,17 +2156,6 @@ a.callout-btn {
     max-width: 100%;
 }
 
-.founder-layout {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: clamp(24px, 4vw, 44px);
-    align-items: start;
-    margin-top: 30px;
-    max-width: 1100px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
 .founder-article {
     min-width: 0;
 }
@@ -2252,13 +2207,6 @@ a.callout-btn {
     letter-spacing: -0.02em;
 }
 
-.founder-aside {
-    display: grid;
-    gap: 18px;
-    position: sticky;
-    top: 108px;
-}
-
 .founder-note-card {
     display: grid;
     gap: 12px;
@@ -2282,13 +2230,6 @@ a.callout-btn {
 .founder-note-card a:hover,
 .founder-note-card a:focus-visible {
     border-bottom-color: var(--accent);
-}
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    gap: var(--space-5);
-    align-items: stretch;
 }
 
 .contact-panel ul {
@@ -2545,13 +2486,6 @@ a.callout-btn {
     grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
-.home-workflow-shell {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: var(--space-5);
-    align-items: stretch;
-}
-
 .home-workflow-intro {
     border: 1px solid var(--line);
     border-radius: var(--radius-lg);
@@ -2581,32 +2515,8 @@ a.callout-btn {
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-.home-pilot-layout {
-    display: grid;
-    grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.8fr);
-    gap: var(--space-5);
-    align-items: start;
-}
-
 .home-pilot-steps {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.home-pilot-aside {
-    position: sticky;
-    top: 108px;
-}
-
-.home-pilot-aside .proof-card {
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    justify-content: space-between;
-}
-
-.home-pilot-aside .btn {
-    width: 100%;
 }
 
 .home-proof-grid {
@@ -2644,20 +2554,6 @@ a.callout-btn {
     margin-top: auto;
     color: var(--accent);
     font-weight: 700;
-}
-
-.home-proof-band {
-    width: min(100%, 980px);
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
-    gap: var(--space-5);
-    align-items: center;
-    padding: clamp(28px, 4vw, 38px);
-    border: 1px solid var(--line);
-    border-radius: clamp(28px, 4vw, 36px);
-    background: var(--surface-card);
-    box-shadow: var(--shadow-card);
 }
 
 .home-proof-copy {
@@ -2812,11 +2708,6 @@ a.callout-btn {
         box-shadow: none !important;
     }
 
-    .hero,
-    .contact-grid {
-        grid-template-columns: 1fr;
-    }
-
     .benefits-grid {
         grid-template-columns: 1fr;
     }
@@ -2825,13 +2716,9 @@ a.callout-btn {
     .home-pilot-fit-grid,
     .home-use-case-grid,
     .home-hero-strip,
-    .demo-spotlight,
     .balanced-grid-3,
     .balanced-grid-2,
-    .content-duo,
-    .home-workflow-shell,
     .home-workflow-grid,
-    .home-pilot-layout,
     .home-pilot-steps,
     .home-proof-grid,
     .home-lane-grid,
@@ -2840,18 +2727,6 @@ a.callout-btn {
     .invoice-showcase-grid,
     .report-photos-grid {
         grid-template-columns: 1fr;
-    }
-
-    .home-pilot-aside {
-        position: static;
-    }
-
-    .founder-layout {
-        grid-template-columns: 1fr;
-    }
-
-    .founder-aside {
-        position: static;
     }
 
     .fit-grid,
@@ -2901,10 +2776,6 @@ a.callout-btn {
     .home-hero-panel h1 {
         max-width: 11ch;
         font-size: clamp(2.15rem, 8.2vw, 3.35rem);
-    }
-
-    .home-proof-band {
-        grid-template-columns: 1fr;
     }
 
     .section-stats {
@@ -3300,10 +3171,6 @@ a.callout-btn {
         padding: 10px 11px;
     }
 
-    .hero {
-        grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
-    }
-
     .home-fit-grid,
     .home-pilot-fit-grid,
     .home-proof-grid,
@@ -3312,21 +3179,9 @@ a.callout-btn {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .home-workflow-shell,
-    .home-pilot-layout,
-    .content-duo,
-    .demo-spotlight,
-    .home-proof-band {
-        grid-template-columns: 1fr;
-    }
-
     .home-workflow-grid,
     .home-pilot-steps {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .home-pilot-aside {
-        position: static;
     }
 
     .card-link-grid {
@@ -3356,11 +3211,6 @@ a.callout-btn {
     .nav-menu a {
         font-size: 0.98rem;
         padding: 12px 16px;
-    }
-
-    .hero {
-        grid-template-columns: minmax(0, 1.92fr) minmax(300px, 0.72fr);
-        align-items: stretch;
     }
 
     .hero-content {
@@ -3410,10 +3260,6 @@ a.callout-btn {
 
     body > section#top:first-of-type {
         padding-top: 20px !important;
-    }
-
-    .hero {
-        padding-top: 28px;
     }
 }
 

@@ -854,26 +854,58 @@ html.aw-lb-on { overflow: hidden; }
   .contact-clean button[type=submit], .contact-clean .btn-primary { margin-top: 18px; }
 }
 
+/* ONE SPLIT LAYOUT, used everywhere a page puts two columns side by side
+   (Philip 21 Dec 2026: "unify the 60 40 everywhere"). Main 60%, side 40% on a
+   wide wrapper; one column when the WRAPPER is narrower than 760px (a container
+   query, so it follows the space the block really has, not the screen).
+   Markup:  <div class="split"><div class="split-body">
+              <div class="split-main">...</div><div class="split-side">...</div>
+            </div></div>
+   Stacked, the DOM order is the reading order, so write the markup in the order it
+   should read on a phone (a proof card or key facts usually reads best right after
+   the first section: write it second, not last). Wide, the columns sit by class,
+   not by DOM order. Modifiers on .split: split-flip puts the side on the left
+   (columns 40/60), split-center centres the two columns vertically and switches the
+   sticky side off. Details: areas/website/plans/layout-rule.md */
+.split { container-type: inline-size; container-name: split; }
+.split-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: start; }
+.split-main, .split-side { min-width: 0; }
+@container split (min-width: 760px) {
+  .split-body { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .split-main { grid-column: 1; grid-row: 1; }
+  .split-side { grid-column: 2; grid-row: 1; position: sticky; top: var(--split-top, 100px); }
+  .split-flip > .split-body { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .split-flip > .split-body > .split-main { grid-column: 2; }
+  .split-flip > .split-body > .split-side { grid-column: 1; }
+  .split-center > .split-body { align-items: center; }
+  .split-center > .split-body > .split-side { position: static; }
+}
+/* Browsers without container queries: the same switch by screen width. */
+@supports not (container-type: inline-size) {
+  @media (min-width: 900px) {
+    .split-body { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+    .split-main { grid-column: 1; grid-row: 1; }
+    .split-side { grid-column: 2; grid-row: 1; position: sticky; top: var(--split-top, 100px); }
+    .split-flip > .split-body { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+    .split-flip > .split-body > .split-main { grid-column: 2; }
+    .split-flip > .split-body > .split-side { grid-column: 1; }
+    .split-center > .split-body { align-items: center; }
+    .split-center > .split-body > .split-side { position: static; }
+  }
+}
+
 /* Features page: one feature per row with its video, sides alternating on a
    wide screen, stacked on a phone (Philip 11 Nov 2026, after hey.com and
    basecamp.com features pages). */
 .fv { padding: 28px 0 8px; border-top: 1px solid var(--line, #e7e9f0); }
 .fv .fv-head { margin: 0 0 4px; font-size: clamp(1.35rem, 2.2vw, 1.75rem) !important; line-height: 1.2; letter-spacing: -0.02em; font-weight: 700; color: #0c1734; }
-.fv-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(20px, 4vw, 48px); align-items: center; padding: clamp(22px, 4vw, 40px) 0; }
+.fv-row { padding: clamp(22px, 4vw, 40px) 0; }
 .fv-row + .fv-row { border-top: 1px solid var(--line, #eef0f5); }
-.fv-row:nth-of-type(even) { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-.fv-row:nth-of-type(even) .fv-text { order: 2; }
-.fv-row:nth-of-type(even) .fv-media { order: 1; }
 .fv .fv-title { margin: 0 0 10px !important; font-size: clamp(1.3rem, 2.1vw, 1.7rem) !important; line-height: 1.2 !important; letter-spacing: -0.015em; font-weight: 700 !important; color: #0c1734; }
 .fv-text .site-words { margin: 0 0 14px; }
 .fv-more { font-weight: 600; color: #3B5BDB; text-decoration: underline; text-underline-offset: 3px; }
 .fv-more:hover { color: #7C3AED; }
 .fv-media { min-width: 0; }
-@media (max-width: 760px) {
-  .fv-row, .fv-row:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: 14px; }
-  .fv-row:nth-of-type(even) .fv-text, .fv-row:nth-of-type(even) .fv-media { order: 0; }
-}
-
 /* Quotes wall (Philip 17 Nov 2026: "our quotes a bit big"): masonry in CSS columns,
    small text, the credit line as a small white pill on the card's top edge. */
 .hey-bubbles { columns: 3 260px; column-gap: 22px; display: block; max-width: 1100px; margin: 0 auto; padding-top: 14px; text-align: left; }
