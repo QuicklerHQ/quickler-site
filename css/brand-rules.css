@@ -229,3 +229,17 @@ body.page-inner section.section-tight:has(> .card-link-grid) { padding-inline: m
   main .shell.sm-shell-720, main .shell-wide.rec-shell:not(:has(.hey)):not(:has(.idx)) { width: calc(100% - 2 * var(--frame-gutter)) !important; margin-inline: auto !important; padding-inline: 0 !important; }
   body.page-inner .page-shell { width: auto; margin-inline: 0; }
 }
+
+/* One card hover everywhere (22 Dec 2026, design consistency): grey --q-hover fill and an Ink 400 edge, never pink, never a shadow.
+   Replaces the separate rules in styles.v2, index, article, app-look and the line above. */
+.wf-card:hover, .rec-tile:hover, .card-link:hover, a.idx-card:hover, .art-card:hover, a.story-card:hover, .story .story-card:hover {
+  border-color: var(--q-ink-400) !important; background: var(--q-hover) !important; box-shadow: none !important; transform: none !important;
+}
+
+/* No shadows on the film player controls (22 Dec 2026): a dark tint behind each control keeps it legible over the film. */
+.qp-btn, .qp-btn.qp-cc, .yt-lite-play { filter: none !important; text-shadow: none !important; }
+.qp-btn { background: var(--q-ink-a48); }
+.qp-btn:hover, .qp-btn:focus-visible { background: var(--q-ink-700); }
+
+/* Legal and guide pages: the old dark navy body behind the article is gone, the page colour shows like everywhere else. */
+body.page-inner { background: var(--bg) !important; }
