@@ -1,7 +1,7 @@
 /* ============================================================
    QUICKLER DESIGN TOKENS - THE SINGLE SOURCE OF TRUTH
    ------------------------------------------------------------
-   Brand kit v2 of 21 Dec 2026 (Philip 21:10; wordmark at weight 400, deeper green and red, grey hover): /home/claude/shared/
+   Brand kit v2 of 21 Dec 2026, greys made pure neutral 22 Dec 2026 (Philip 15:27) (Philip 21:10; wordmark at weight 400, deeper green and red, grey hover): /home/claude/shared/
    brand/quickler-brand/ (BRAND.md, tokens.css). Light mode only,
    there is no dark mode. Fuchsia #D01678 is the main colour: the
    wordmark (the only logo, always the SVG file, never retyped in
@@ -22,19 +22,19 @@
   --q-ink-700: #2A2530; /* body and table text */
   --q-ink-500: #5C5664; /* labels, dates, helper text */
   --q-ink-400: #8A8491; /* placeholders and disabled ONLY */
-  --q-border:  #E6E2E8; /* card and input edges */
-  --q-divider: #EFECF1; /* table row lines, progress track */
-  --q-sunken:  #F1EFEC; /* section headers, wells, N/A pills */
-  --q-page:    #F7F6F4; /* page background */
+  --q-border:  #E4E4E4; /* card and input edges */
+  --q-divider: #EDEDED; /* table row lines, progress track */
+  --q-sunken:  #EFEFEF; /* section headers, wells, N/A pills */
+  --q-page:    #F7F7F7; /* page background */
   --q-surface: #FFFFFF; /* cards */
   --q-ok-fill:   #16A34A; /* bright green: bars, dots, solid badges. Not for small text */
   --q-ok:     #15803D; --q-ok-bg:     #DCFCE7;
   --q-action: #8F5300; --q-action-bg: #FFF1D6;
   --q-fail-fill: #DC2626; /* bright red: counts, dots, solid badges */
   --q-fail:   #B91C1C; --q-fail-bg:   #FEE2E2;
-  --q-hover:  #F7F6F4; /* row hover and selected row: grey, never pink */
+  --q-hover:  #F7F7F7; /* row hover and selected row: grey, never pink */
   --q-icon:   #8A8491; /* edit, delete, drag icons at rest; delete red only on hover */
-  --q-na:     #5C5664; --q-na-bg:     #F1EFEC;
+  --q-na:     #5C5664; --q-na-bg:     #EFEFEF;
   --q-font: 'Space Grotesk', system-ui, sans-serif;
   --q-text-eyebrow: 12px; --q-text-meta: 13px; --q-text-small: 14px; --q-text-body: 15px;
   --q-text-h3: 16px; --q-text-h2: 22px; --q-text-stat: 32px; --q-text-h1: 40px;
@@ -73,7 +73,7 @@
   --surface: var(--q-surface);
   --surface-alt: var(--q-sunken);
   --line: var(--q-border);
-  --line-strong: #D6D1D9; /* a firmer edge (inputs); still a neutral, never a colour */
+  --line-strong: #D6D6D6; /* a firmer edge (inputs); still a neutral, never a colour */
 
   --on-dark: #ffffff;
   --on-dark-soft: rgba(255, 255, 255, 0.72);

@@ -2044,7 +2044,7 @@ nav {
     scroll-snap-align: none;
     /* Soft tinted band so the article reads as a designed section, not a raw
        tail dumped after the reel. */
-    background: linear-gradient(180deg, var(--grey-50, #f6f7fb) 0%, #ffffff 220px);
+    background: linear-gradient(180deg, var(--grey-50, #F7F7F7) 0%, #ffffff 220px);
     color: var(--ink);
     padding: clamp(56px, 9vh, 110px) var(--gutter) clamp(48px, 8vh, 96px);
 }

@@ -273,7 +273,7 @@ input:not([type]), input[type=text], input[type=email], input[type=tel], input[t
 .detail-note { background: var(--q-sunken); }
 /* The app's own files (appui/base.css and dashboard.css, left as they are) load after our tokens and reset --line, --line-strong and --ink-soft to a navy-tinted grey.
    Outside the home page and the app windows, those names read the brand kit: the Border edge, a firmer neutral edge, Ink 500 words. */
-body:not(.app-home) { --ink-soft: var(--q-ink-500); --line: var(--q-border); --line-strong: #D6D1D9; }
+body:not(.app-home) { --ink-soft: var(--q-ink-500); --line: var(--q-border); --line-strong: #D6D6D6; }
 body:not(.app-home) .aw { --ink-soft: #5c6b90; --line: rgba(24, 52, 132, 0.25); --line-strong: rgba(24, 52, 132, 0.35); }
 /* The footer reads the same grey on every page, the home page too. */
 footer { --ink-soft: var(--q-ink-500); }

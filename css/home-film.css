@@ -1,7 +1,7 @@
 /* The home page film intro (Philip 21 Dec 2026, 16:30, aye W-H-W-1). Behaviour: /js/home-film.js.
    Full width right under the header. The film carries its opening words in its own pictures, so nothing
    covers it; the heading is a small corner line from 8 s. White, calm, no new controls: the player's own bar shows on hover or tap. */
-.hey .fi, .fi { --fi-ink: var(--ink-strong, #141018); --fi-bg: var(--bg, #f7f6f4); font-family: var(--font, 'Space Grotesk', system-ui, sans-serif); font-style: normal; position: relative; box-sizing: border-box; width: calc(100vw / var(--fi-z, 1)) !important; max-width: none !important; margin: 0 0 clamp(36px, 6vw, 72px) calc(50% - 50vw / var(--fi-z, 1)) !important; padding: 0 !important; background: var(--fi-bg); color: var(--fi-ink); }
+.hey .fi, .fi { --fi-ink: var(--ink-strong, #141018); --fi-bg: var(--bg, #f7f7f7); font-family: var(--font, 'Space Grotesk', system-ui, sans-serif); font-style: normal; position: relative; box-sizing: border-box; width: calc(100vw / var(--fi-z, 1)) !important; max-width: none !important; margin: 0 0 clamp(36px, 6vw, 72px) calc(50% - 50vw / var(--fi-z, 1)) !important; padding: 0 !important; background: var(--fi-bg); color: var(--fi-ink); }
 body.app-home { margin: 0 !important; }  /* the browser's 8px body margin would clip the full-width film */
 body.app-home main { margin-top: 0 !important; padding-top: 0 !important; }  /* the film sits straight under the sticky bar */
 body.app-home .app-section { padding-top: 0 !important; overflow: visible !important; }  /* the film is full width, so the section must not clip it */

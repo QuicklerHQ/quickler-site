@@ -39,7 +39,7 @@ HEX = lambda lst: re.compile(r"(?<![\w#-])(" + "|".join(re.escape(h) for h in ls
 RE_TS, RE_T, RE_M, RE_L, RE_LS = HEX(TEXT_STRONG), HEX(TEXT), HEX(MUTED), HEX(LINE), HEX(LINE_STRONG)
 TINT = ["#eef3ff", "#eef0f5", "#f3f5fa", "#f4f7fb", "#f6f9ff", "#e9edf6", "#edf2ff", "#eceef3", "#f0f2f8", "#f4f5fa", "#fbfcff", "#f4f5f7", "#f0f2f5", "#f3f4f6", "#f9f7f5", "#f6f4f1", "#f4f5fa"]
 RE_TINT = HEX(TINT)
-RE_BG = HEX(["#f7f6f4"])
+RE_BG = HEX(["#f7f6f4", "#f7f7f7"])
 RE_WHITE = re.compile(r"(?<![\w#-])#(?:ffffff|fff)(?![\w-])", re.I)
 RE_NAVY = re.compile(r"rgba\(\s*24\s*,\s*52\s*,\s*132\s*,\s*(0?\.\d+)\s*\)")
 
