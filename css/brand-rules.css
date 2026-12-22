@@ -14,6 +14,14 @@ textarea:focus-visible, [tabindex]:focus-visible, [role="button"]:focus-visible 
 /* Tap targets at least 44px: social icons, Play, burger, cookie buttons. */
 footer .site-foot-social a { min-width: var(--q-touch); min-height: var(--q-touch); display: inline-flex; align-items: center; justify-content: center; }
 .yt-lite-play, .cookie-button { min-width: var(--q-touch); min-height: var(--q-touch); }
+/* Touch screens (phones, iPad; aye W-T-W-2, 22 Dec 2026): every control is at least 44 px tall, by growing its own box or its hit area, never by moving the layout. Mouse desktops keep the compact look. */
+@media (pointer: coarse), (max-width: 1024px) {
+  footer .site-foot-col a { min-height: var(--q-touch); }
+  footer .site-lang select { min-height: var(--q-touch); }
+  .nav-cta-pill, .hc-pill { min-height: var(--q-touch); box-sizing: border-box; }
+  .art .art-toc a { display: flex; align-items: center; min-height: var(--q-touch); box-sizing: border-box; }
+  .hey-note a, .art-note a { padding-block: 13px; } /* inline: widens the tap area above and below the line, line spacing unchanged */
+}
 
 /* Inputs: placeholders are the only Ink 400 text. */
 ::placeholder { color: var(--q-ink-400); opacity: 1; }
