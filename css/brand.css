@@ -189,7 +189,7 @@ html.aw-ctrl .aw-hover-hint, .aw-live-wrap.is-on .aw-hover-hint, .aw-scroll.aw-a
 .qs { margin: 0 !important; gap: var(--space-3); } .qs-part { background: var(--surface); border: var(--border); border-radius: var(--radius-lg); }
 /* The question a link opened is marked for a moment (Philip 5 Nov 2026 20:42). */
 .hash-lit { box-shadow: 0 0 0 3px var(--q-fuchsia-600) !important; border-radius: var(--radius-lg); transition: box-shadow var(--motion-slow) ease; }
-[id] { scroll-margin-top: 110px; }
+[id] { scroll-margin-top: 16px; }
 
 /* Very wide screens (Philip 6 Nov 2026: "basecamp is much better on a hyper
    screen"): the whole site scales up so it fills the width, as Basecamp's

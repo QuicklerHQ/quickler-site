@@ -65,7 +65,7 @@ body {
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 90px;
+    scroll-padding-top: 16px;
 }
 /* On the reel pages, paint the document root with the brand gradient so a
    sub-pixel / viewport-unit rounding gap at the very top or bottom edge can

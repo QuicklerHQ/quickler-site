@@ -44,13 +44,24 @@
         window.addEventListener("hashchange", check);
         document.addEventListener("visibilitychange", check);
     }
+    // Play, and if the browser says no (Firefox can refuse a play() made before the file has loaded) try again when the file is ready and on the next touch or scroll, while the clip is still on screen.
+    var onScreen = function (v) { var r = v.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight && r.right > 0 && r.left < window.innerWidth; };
+    var start = function (v) {
+        var p = v.play();
+        if (p && p.catch) p.catch(function () {
+            var again = function () { if (v.paused && onScreen(v)) { var q = v.play(); if (q && q.catch) q.catch(function () {}); } };
+            v.addEventListener("canplay", again, { once: true });
+            window.addEventListener("scroll", again, { once: true, passive: true });
+            window.addEventListener("touchstart", again, { once: true, passive: true });
+        });
+    };
     var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
             var v = e.target;
             if (e.isIntersecting) {
                 if (!v.getAttribute("src")) v.setAttribute("src", v.getAttribute("data-src"));
-                var p = v.play();
-                if (p && p.catch) p.catch(function () {});
+                v.muted = true; v.defaultMuted = true;
+                start(v);
             } else {
                 v.pause();
             }

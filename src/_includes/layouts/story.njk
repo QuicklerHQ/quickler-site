@@ -157,11 +157,11 @@
   {%- endif %}
 
 
-  {#- THE SEVEN FILMS AS A COLLAGE (Philip 21 Dec 2026 22:37, "1 is good idea"; 22:39 "make each film and its words read as one unit"): three groups, a film and its words in ONE card, the smaller film overlapping its pair by about 11% of its own width.
-      Groups: chat, place, snap | done, photos | todo, edit. Words under each film: the feature's own heading and ONE line (English: "short"; other languages: the first sentence of that language's own text). The four quotes sit between the groups, two then one then one (Graeme, COSHH | care home | Fiona last; the site inspector quote is not shown, Philip 22 Dec 2026 09:50).
+  {#- THE SEVEN FILMS AS A COLLAGE (Philip 21 Dec 2026 22:37, "1 is good idea"; 22:39 "make each film and its words read as one unit"): three rows of two, a film and its words in ONE card, the smaller film overlapping its pair by about 11% of its own width.
+      Groups: chat, place | snap, photos | todo, edit (the Just say done card is not shown, Philip 22 Dec 2026 10:00; two cards a row, one quote after each row, Philip 11:07). Words under each film: the feature's own heading and ONE line (English: "short"; other languages: the first sentence of that language's own text). ONE quote after each group, then the last one on its own before the closing box (Graeme | COSHH | care home | Fiona last; the site inspector quote is not shown, Philip 22 Dec 2026 09:50; Graeme's stat line is not shown, 10:00).
       One column on a phone, no overlap. Styles: css/appsite.css ("hc-"). Behaviour: js/feature-clips.js (play on screen, gentle reveal). -#}
-  {%- set _hcGroups = [['chat', 'place', 'snap'], ['done', 'photos'], ['todo', 'edit']] %}
-  {%- set _hcQuotes = [[0, 2], [4], [1]] %}
+  {%- set _hcGroups = [['chat', 'place'], ['snap', 'photos'], ['todo', 'edit']] %}
+  {%- set _hcQuotes = [[0], [2], [4]] %}
   {#- Light and dark (Philip 21 Dec 2026 22:59, "more of a mix of dark and light"): the first group sits on a dark band straight under the dark film; the second pair of quotes and the third pair are on dark bands; the rest is light. -#}
   {%- for g in _hcGroups %}
   {%- set _gi = loop.index0 %}
@@ -200,6 +200,14 @@
   {%- endfor %}
   {%- if _gi > 0 %}</div>{% endif %}
   {%- endfor %}
+  {#- The last quote on its own, after the third row's quote and before the closing box (Philip 22 Dec 2026 11:07). -#}
+  {%- if wall and wall.items and wall.items[1] %}
+  {%- set q = wall.items[1] %}
+  <div class="hc-band"><figure class="hey-sec hey-pq">
+    <blockquote class="hey-pq-quote">{% if q.bold %}{% set qp = q.quote.split(q.bold) %}{{ qp[0] }}<b>{{ q.bold }}</b>{{ qp[1] }}{% else %}{{ q.quote }}{% endif %}</blockquote>
+    <figcaption class="hey-pq-who">{{ q.who }}</figcaption>
+  </figure></div>
+  {%- endif %}
 
   {%- for f in homeFeatures or [] %}
   {%- set _isClip = f.window in ['chat', 'place', 'snap', 'done', 'photos', 'edit', 'todo'] %}

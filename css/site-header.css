@@ -1,8 +1,8 @@
-/* HEADER, Philip 21 Dec 2026 (final word, beats every older pill, overlay, scrolled and per-language rule above):
+/* NOT sticky (Philip 22 Dec 2026 10:57): the bar scrolls away with the page; relative so the burger panel still hangs from it. HEADER, Philip 21 Dec 2026 (final word, beats every older pill, overlay, scrolled and per-language rule above):
    full screen width page-colour bar at every size; logo left; quiet Sign in, a small "14 days free" button and a burger
    on the right; the burger slides a panel down from the top with Features, Pricing, FAQs, Templates and the phone number. */
 html body nav.nav-primary[aria-label]:not(#nx) {
-  position: sticky !important; top: 0 !important; left: auto !important; right: auto !important;
+  position: relative !important; top: auto !important; left: auto !important; right: auto !important;
   width: 100% !important; max-width: none !important; margin: 0 !important; box-sizing: border-box !important;
   display: grid !important; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) !important; align-items: center !important; gap: var(--q-space-3) !important;
   border-radius: 0 !important; border: 0 !important; outline: 0 !important;
@@ -10,7 +10,6 @@ html body nav.nav-primary[aria-label]:not(#nx) {
   padding: var(--q-space-3) var(--q-space-6) !important;
   z-index: 1000 !important;
 }
-html body nav.nav-primary[aria-label].nav-scrolled:not(#nx) { box-shadow: none !important; padding-top: var(--q-space-2) !important; padding-bottom: var(--q-space-2) !important; }
 html body nav.nav-primary[aria-label] .nav-name { flex: 0 0 auto !important; }
 html body nav.nav-primary[aria-label] .nav-name img { flex: 0 0 auto; max-width: none !important; }
 html body nav.nav-primary[aria-label] .nav-left { grid-column: 1; justify-self: start; display: flex; align-items: center; }

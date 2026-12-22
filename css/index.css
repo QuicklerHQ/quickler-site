@@ -49,6 +49,8 @@ body.app-heypage .shell-wide.rec-shell:has(.hey), body.app-flat .shell-wide.rec-
 .hey-panel-head { padding: var(--q-space-4) 0 var(--q-space-4); margin: 0 0 var(--q-space-4); border-top: var(--q-line); }
 .hey-panel-head .dash-section-title { color: var(--q-ink-900); font-size: var(--q-text-h2); font-weight: 700; letter-spacing: -.01em; line-height: 1.2; }
 .hey-panel .site-drop.wf-card { margin: 0 0 var(--q-space-3); padding: var(--card-pad-sm) var(--card-pad); }
+/* One width and one box for every block on a page (Philip 22 Dec 2026 11:08, pricing): "More detail" sits outside the panel, so it takes the panel boxes' width, padding and background. */
+.hey .hey-more.site-drop.wf-card { max-width: none; margin: 0 0 var(--q-space-3) !important; padding: var(--card-pad-sm) var(--card-pad); background: var(--card-bg); }
 .hey-panel .site-drop .wf-name.site-h { font-size: 1.125rem; font-weight: 700; color: var(--q-ink-900); }
 .hey-panel .wf-activity { color: var(--q-ink-500); font-size: var(--q-text-meta); }
 .hey-panel .site-drop-body { padding-top: var(--q-space-3); }

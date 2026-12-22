@@ -574,7 +574,7 @@ html.aw-lb-on { overflow: hidden; }
 @container split (min-width: 760px) {
   .split-body { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
   .split-main { grid-column: 1; grid-row: 1; }
-  .split-side { grid-column: 2; grid-row: 1; position: sticky; top: var(--split-top, 100px); }
+  .split-side { grid-column: 2; grid-row: 1; position: sticky; top: var(--split-top, 16px); }
   .split-flip > .split-body { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
   .split-flip > .split-body > .split-main { grid-column: 2; }
   .split-flip > .split-body > .split-side { grid-column: 1; }
@@ -586,7 +586,7 @@ html.aw-lb-on { overflow: hidden; }
   @media (min-width: 900px) {
     .split-body { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
     .split-main { grid-column: 1; grid-row: 1; }
-    .split-side { grid-column: 2; grid-row: 1; position: sticky; top: var(--split-top, 100px); }
+    .split-side { grid-column: 2; grid-row: 1; position: sticky; top: var(--split-top, 16px); }
     .split-flip > .split-body { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
     .split-flip > .split-body > .split-main { grid-column: 2; }
     .split-flip > .split-body > .split-side { grid-column: 1; }
@@ -812,7 +812,7 @@ a.hey-pq-link { display: block; color: inherit; text-decoration: none; }
 a.hey-pq-link:hover .hey-pq-quote, a.hey-pq-link:focus-visible .hey-pq-quote { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 
 /* The letter's paper stack is tilted and pokes a few pixels past the page on a phone; clip it so the page is exactly the screen wide (Philip 21 Dec 2026). */
-body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is full bleed, and a clip on .hey cut it to the 1280px column and sliced the sound button in half (Philip 21 Dec 2026 22:20) */
+body.app-home .hey > :not(.fi):not(.hc-group) { overflow-x: clip; }   /* not the film: it is full bleed, and a clip on .hey cut it to the 1280px column and sliced the sound button in half (Philip 21 Dec 2026 22:20) */ /* .hc-group is left out: it is the phone swipe row and a clip stopped it scrolling (22 Dec 2026) */
 /* Home quotes as silent clips (Philip 21 Dec 2026): words fade in a few at a time, then the name, a hold, a gentle
    fade and a loop. Every word keeps its place, so nothing below moves. Without the script, or with reduced motion,
    the quote just shows (the .qa class is only added by js/quote-clips.js). */
