@@ -2360,5 +2360,3 @@ nav {
 .skip-link:focus { top: 8px; outline: 3px solid var(--q-fuchsia-600); outline-offset: 2px; }
 [tabindex="-1"]:focus { outline: none; }
 .site-version { opacity: 1; color: var(--q-ink-500); }
-/* The floating Try button belongs to the app-style pages (css/appsite.css); on these older pages it stays hidden. brand-rules.css would otherwise show it in the page flow. */
-body .hey-float { display: none !important; }

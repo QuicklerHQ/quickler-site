@@ -59,7 +59,7 @@ html body nav.nav-primary[aria-label] .nav-menu a:not(#nx) {
 }
 html body nav.nav-primary[aria-label] .nav-menu a:hover:not(#nx), html body nav.nav-primary[aria-label] .nav-menu a:focus-visible:not(#nx) { background: var(--q-sunken) !important; color: var(--q-fuchsia-700) !important; }
 html body nav.nav-primary[aria-label] .nav-menu a.nav-phone:not(#nx) { display: block !important; margin-top: var(--q-space-2) !important; color: var(--q-ink-500) !important; font-size: var(--fs-base) !important; }
-html body.nav-page-open main:not(#nx), html body.nav-page-open footer:not(#nx), html body.nav-page-open .hey-float:not(#nx) { filter: none !important; }
+html body.nav-page-open main:not(#nx), html body.nav-page-open footer:not(#nx) { filter: none !important; }
 @media (max-width: 420px) {
   html body nav.nav-primary[aria-label]:not(#nx) { padding-left: var(--q-space-4) !important; padding-right: var(--q-space-4) !important; gap: var(--q-space-2) !important; }
   html body nav.nav-primary[aria-label] .nav-name img { height: 24px !important; width: auto !important; }

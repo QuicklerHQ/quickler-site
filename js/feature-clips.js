@@ -3,6 +3,20 @@
 // With reduced motion switched on, or no IntersectionObserver, the poster picture stays and nothing plays.
 (function () {
     "use strict";
+    // Every clip card the same size (Philip 22 Dec 2026): the words box of every card takes the height of the tallest, whatever the language or screen width.
+    var caps = [].slice.call(document.querySelectorAll(".hc-cap"));
+    if (caps.length) {
+        var even = function () {
+            caps.forEach(function (c) { c.style.minHeight = ""; });
+            var m = 0;
+            caps.forEach(function (c) { m = Math.max(m, c.getBoundingClientRect().height); });
+            if (m) caps.forEach(function (c) { c.style.minHeight = Math.ceil(m) + "px"; });
+        };
+        even();
+        window.addEventListener("resize", even);
+        window.addEventListener("load", even);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(even);
+    }
     var vids = [].slice.call(document.querySelectorAll(".fc-video"));
     if (!vids.length) return;
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;

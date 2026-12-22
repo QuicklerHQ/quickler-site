@@ -55,20 +55,20 @@
     }
     function run(c) {
         clear(c); reset(c);
-        var n = c.words.length, t = 500;
+        var n = c.words.length, t = 0, step = Math.min(60, 600 / n);
         c.fig.classList.add("qa-play");
         c.words.forEach(function (w, i) {
-            at(c, t + Math.floor(i / 3) * 800 + (i % 3) * 150, function () { w.classList.add("qw-on"); });
+            at(c, Math.floor(i * step), function () { w.classList.add("qw-on"); });
         });
-        t += Math.floor((n - 1) / 3) * 800 + 600 + 700;
-        c.later.forEach(function (l, i) { at(c, t + i * 600, function () { l.classList.add("qw-on"); }); });
-        t += c.later.length * 600 + 3200 + n * 70;
+        t = Math.floor(n * step) + 150;
+        c.later.forEach(function (l, i) { at(c, t + i * 250, function () { l.classList.add("qw-on"); }); });
+        t += c.later.length * 250 + 3200 + n * 70;
         at(c, t, function () { c.fig.classList.add("qa-out"); });
-        at(c, t + 900, function () { if (active === c) run(c); });
+        at(c, t + 450, function () { if (active === c) run(c); });
     }
 
     // Only ONE quote animates at a time: the one whose middle is nearest the middle of the screen, and only while
-    // that middle is inside the central band (35% to 65% of the height). Any other quote shows its full text still.
+    // that middle is inside the central band (20% to 80% of the height). Any other quote shows its full text still.
     var cs = [], active = null, queued = false;
     figs.forEach(function (f) { var c = setup(f); if (c) cs.push(c); });
     if (!cs.length) return;
@@ -77,7 +77,7 @@
         var vh = window.innerHeight, mid = vh / 2, best = null, bd = Infinity;
         cs.forEach(function (c) {
             var r = c.fig.getBoundingClientRect(), m = r.top + r.height / 2, d = Math.abs(m - mid);
-            if (m > vh * 0.35 && m < vh * 0.65 && d < bd) { best = c; bd = d; }
+            if (m > vh * 0.2 && m < vh * 0.8 && d < bd) { best = c; bd = d; }
         });
         if (best === active) return;
         if (active && !(best && active.fig === best.fig)) { clear(active); reset(active); }

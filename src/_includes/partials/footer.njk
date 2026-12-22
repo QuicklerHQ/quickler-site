@@ -44,10 +44,5 @@
   <p class="site-foot-small">© {{ site.company }} 2026 · {{ "Call" | tr(_lg) | safe }} <a href="{{ liveDemo.tel }}">{{ nav.phone.label }}</a> · <a href="https://find-and-update.company-information.service.gov.uk/company/{{ site.companyNo }}" target="_blank" rel="noopener noreferrer">{{ site.companyNo }}</a> · {{ site.ico }} · <a href="#top">{{ "Back to top" | tr(_lg) | safe }} ↑</a> · <span class="site-version">v{{ release.shown or site.version }}</span></p>
 </footer>
 <script src="/js/lang-picker.js?v={{ site.version }}" defer></script>
-{#- HEY's floating button, bottom right, once the page has scrolled (Philip 5 Nov 2026).
-    It hides again at the very bottom of the page, so it never covers the footer's small print (Philip 9 Nov 2026). -#}
-{%- set _floatSlug = "" %}{% for g in guideChecks %}{% if g.slug == page.fileSlug %}{% set _floatSlug = g.slug %}{% endif %}{% endfor %}
-<a class="hey-float" href="https://app.quickler.co/signup{% if _floatSlug %}?check={{ _floatSlug }}{% endif %}" aria-hidden="true" tabindex="-1">{{ "Try Quickler free" | tr(_lg) | safe }}</a>
-<script>(function(){var b=document.querySelector('.hey-float');if(!b)return;function f(){var d=document.documentElement,atEnd=window.innerHeight+window.scrollY>=d.scrollHeight-160;b.classList.toggle('hey-float-on',window.scrollY>240&&!atEnd)}addEventListener('scroll',f,{passive:true});addEventListener('resize',f);f();})();</script>
 {#- Live chat button, off until site.liveChat is true (Philip 4 Dec 2026). -#}
 {%- if site.liveChat %}<button type="button" class="lc-chat" data-live-chat data-api="{{ site.liveChatApi }}" aria-hidden="true" tabindex="-1" aria-expanded="false">{{ "Chat with us" | tr(_lg) | safe }}</button><script src="/js/live-chat.js?v={{ site.version }}" defer></script>{% endif %}

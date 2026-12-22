@@ -158,10 +158,10 @@
 
 
   {#- THE SEVEN FILMS AS A COLLAGE (Philip 21 Dec 2026 22:37, "1 is good idea"; 22:39 "make each film and its words read as one unit"): three groups, a film and its words in ONE card, the smaller film overlapping its pair by about 11% of its own width.
-      Groups: chat, place, snap | done, photos | todo, edit. Words under each film: the feature's own heading and ONE line (English: "short"; other languages: the first sentence of that language's own text). The six quotes sit between the groups, two a gap, best first (Graeme, Fiona | COSHH, faster | care home, inspector).
+      Groups: chat, place, snap | done, photos | todo, edit. Words under each film: the feature's own heading and ONE line (English: "short"; other languages: the first sentence of that language's own text). The four quotes sit between the groups, two then one then one (Graeme, COSHH | care home | Fiona last; the site inspector quote is not shown, Philip 22 Dec 2026 09:50).
       One column on a phone, no overlap. Styles: css/appsite.css ("hc-"). Behaviour: js/feature-clips.js (play on screen, gentle reveal). -#}
   {%- set _hcGroups = [['chat', 'place', 'snap'], ['done', 'photos'], ['todo', 'edit']] %}
-  {%- set _hcQuotes = [[0, 1], [2, 3], [4]] %}
+  {%- set _hcQuotes = [[0, 2], [4], [1]] %}
   {#- Light and dark (Philip 21 Dec 2026 22:59, "more of a mix of dark and light"): the first group sits on a dark band straight under the dark film; the second pair of quotes and the third pair are on dark bands; the rest is light. -#}
   {%- for g in _hcGroups %}
   {%- set _gi = loop.index0 %}

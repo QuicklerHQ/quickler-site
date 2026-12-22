@@ -29,7 +29,7 @@ footer .site-foot-social a { min-width: var(--q-touch); min-height: var(--q-touc
 /* Print / PDF: white page, sections whole, no big fuchsia fills, logo top-left. */
 @media print {
   html, body { background: var(--surface) !important; color: var(--q-ink-700) !important; }
-  nav.nav-primary, .hey-float, .lc-chat, .cookie-banner, .skip-link, .site-foot-social, .site-foot-lang,
+  nav.nav-primary, .lc-chat, .cookie-banner, .skip-link, .site-foot-social, .site-foot-lang,
   .site-foot-cols, .qp-wrap, video, .yt-lite, .site-actions, .nav-menu { display: none !important; }
   nav.nav-primary { display: flex !important; position: static !important; background: var(--surface) !important; padding: 0 0 16px !important; }
   nav.nav-primary > :not(.nav-name) { display: none !important; }
@@ -111,7 +111,7 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
    The sticky top bar's "14 days free" is the one primary on every screen; the pages' own
    buttons are secondary, except the one closing card button and the floating button.
    The video player's round icon buttons (.qp-btn) are controls, not part of the family. */
-.btn, .btn-secondary, .btn-round-add, .hey-btn, .hey-float, .wf-action-btn, .hc-btn, .hc-pill, .cookie-button, .footer-cta-actions a, main .btn-round-add.btn-round-add-primary {
+.btn, .btn-secondary, .btn-round-add, .hey-btn, .wf-action-btn, .hc-btn, .hc-pill, .cookie-button, .footer-cta-actions a, main .btn-round-add.btn-round-add-primary {
   display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
   min-height: var(--btn-h); padding: 0 var(--btn-pad-x) !important; border: 0 !important; border-radius: var(--btn-radius) !important;
   font-weight: var(--btn-weight) !important; font-size: var(--fs-ui); line-height: 1.2; text-transform: none !important;
@@ -126,10 +126,10 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
 .btn-round-add, .wf-action-btn { min-height: var(--btn-h-sm); padding: 0 var(--btn-pad-x-sm) !important; }
 .hey-btn { min-height: var(--btn-h); padding: 0 var(--btn-pad-x) !important; }
 /* Primary: the fuchsia one. */
-.btn-primary, .btn.btn-primary, .hc-btn, .hey-float, .hey-band .hey-btn, .footer-cta-actions .btn-primary, .nav-cta-pill {
+.btn-primary, .btn.btn-primary, .hc-btn, .hey-band .hey-btn, .footer-cta-actions .btn-primary, .nav-cta-pill {
   background: var(--btn-primary-bg) !important; color: var(--btn-primary-fg) !important; box-shadow: none !important;
 }
-.btn-primary:hover, .btn.btn-primary:hover, .hc-btn:hover, .hey-float:hover, .hey-band .hey-btn:hover, .footer-cta-actions .btn-primary:hover, .nav-cta-pill:hover {
+.btn-primary:hover, .btn.btn-primary:hover, .hc-btn:hover, .hey-band .hey-btn:hover, .footer-cta-actions .btn-primary:hover, .nav-cta-pill:hover {
   background: var(--btn-primary-bg-hover) !important; color: var(--btn-primary-fg) !important;
 }
 .cookie-button { min-height: var(--btn-h); }
@@ -214,8 +214,6 @@ img[data-gallery="1"]:hover, img.wa-photo:hover { box-shadow: 0 0 0 3px var(--q-
   .cookie-banner-copy { display: inline; font-size: var(--fs-label); line-height: 1.3; }
 }
 
-/* ---- The floating Try button fades and slides in (the button family block above set a background-only transition on it) ---- */
-.hey-float { transition: opacity var(--motion-base) ease, transform var(--motion-base) ease, background var(--motion-fast) ease; }
 
 /* ---- PAGE TITLES (22 Dec 2026, aye W-D-S-1): every single-page title reads --title-page (the same size, weight and tracking as an article),
    every hub or list title reads --title-hub (css/index.css). Change the token and every page follows. ---- */
