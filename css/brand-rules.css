@@ -279,3 +279,7 @@ body:not(.app-home) .aw { --ink-soft: #5c6b90; --line: rgba(24, 52, 132, 0.25); 
 footer { --ink-soft: var(--q-ink-500); }
 /* The status parts fill the page frame like every other block on a hub page. */
 .hey-panel .qs { max-width: none; }
+
+/* A page that is one single card (the feature pages, Yes, the video pages, Principles) sits flat on the page colour like the home page and the hub pages:
+   no outer box, the title and words straight on the page. Cards inside it (Principles' rows, the video) keep their own edge. */
+.site-record > .card:only-of-type:not(:has(> .sm-answers-scroll)) { background: none; border: 0 !important; border-radius: 0 !important; padding: 0 !important; }
