@@ -113,7 +113,7 @@ html body nav.nav-primary[aria-label] .nav-name:not(#nx) { width: 118px !importa
   html body nav.nav-primary[aria-label] .nav-name img { height: 20px !important; width: 84px !important; min-width: 0; }
   html body nav.nav-primary[aria-label] .nav-name:not(#nx) { width: 84px !important; }
   /* A long wording in another language may take two lines here rather than squeeze the wordmark. */
-  html body nav.nav-primary[aria-label] .nav-actions a.nav-cta-pill:not(#nx) { padding: var(--q-space-2) var(--q-space-3) !important; font-size: var(--fs-card) !important; white-space: normal !important; text-align: center; line-height: 1.15 !important; max-width: 46vw; min-height: 40px; }
+  html body nav.nav-primary[aria-label] .nav-actions a.nav-cta-pill:not(#nx) { padding: var(--q-space-2) var(--q-space-3) !important; font-size: var(--fs-card) !important; white-space: normal !important; text-align: center; line-height: 1.15 !important; max-width: 46vw; min-height: var(--q-touch); }
 }
 
 /* The page clips sideways overflow without becoming a scroll box (the synced app base.css says hidden, which made the body its own scroller and the sticky header scrolled away with the page). */
