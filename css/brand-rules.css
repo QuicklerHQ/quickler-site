@@ -83,7 +83,7 @@ details.sm-section-group .sm-longval {
 details.sm-section-group .sm-longval + .sm-longval { margin-top: var(--q-space-2) !important; }
 details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol { padding-left: var(--q-space-5) !important; margin: var(--q-space-2) 0 !important; }
 .sm-submission .card, .site-record .card {
-  background: var(--q-surface); box-shadow: inset 0 0 0 1px var(--q-border) !important; border: 0 !important; border-radius: var(--q-radius-lg) !important;
+  background: var(--card-bg); box-shadow: none !important; border: var(--card-border) !important; border-radius: var(--card-radius) !important;
 }
 /* Title block: h1 then the Ink 500 meta line, 8px apart. */
 .sm-submission .sm-rt-text { color: var(--q-ink-900) !important; }
@@ -261,3 +261,21 @@ body.page-app main, body.page-app footer, body.page-inner main, body.page-inner 
 body.page-inner .detail-shell { width: min(100% - 2 * var(--frame-gutter), var(--frame-max)); max-width: none; margin-inline: auto; }
 body.page-inner .detail-body { max-width: 46rem; }
 @media (max-width: 640px) { body.page-inner .detail-shell { width: auto; margin-inline: 0; } }
+
+/* One corner for every card class (the legal, guide and template cards drew 16px, the hub cards 18px). */
+.page-shell, .detail-shell, .card-link, .art-card, .art-facts, .art-toc details, .qs-part { border-radius: var(--card-radius); }
+.art .art-facts, .art-facts { background: var(--card-bg) !important; }
+.qs-part { background: var(--card-bg); }
+/* Form fields and old navy edges: the same neutral edge as every card (the old blue-grey 25% navy line is gone). */
+input, textarea, select { border-color: var(--line-strong); }
+input:not([type]), input[type=text], input[type=email], input[type=tel], input[type=search], input[type=url], textarea, select { background-color: var(--card-bg); border-color: var(--line-strong); }
+.yes-q { border-color: var(--q-border) !important; }
+.detail-note { background: var(--q-sunken); }
+/* The app's own files (appui/base.css and dashboard.css, left as they are) load after our tokens and reset --line, --line-strong and --ink-soft to a navy-tinted grey.
+   Outside the home page and the app windows, those names read the brand kit: the Border edge, a firmer neutral edge, Ink 500 words. */
+body:not(.app-home) { --ink-soft: var(--q-ink-500); --line: var(--q-border); --line-strong: #D6D1D9; }
+body:not(.app-home) .aw { --ink-soft: #5c6b90; --line: rgba(24, 52, 132, 0.25); --line-strong: rgba(24, 52, 132, 0.35); }
+/* The footer reads the same grey on every page, the home page too. */
+footer { --ink-soft: var(--q-ink-500); }
+/* The status parts fill the page frame like every other block on a hub page. */
+.hey-panel .qs { max-width: none; }
