@@ -221,6 +221,8 @@ body h1.site-home-h2, body .page-shell h1, body .help-body h1, body h1.clip-titl
 
 /* ---- Older pages (legal, cookies, terms, help shell) sit in the same page frame as every other wide page ---- */
 body.page-inner .page-shell { width: min(100% - 2 * var(--frame-gutter), var(--frame-max)); max-width: none; margin-inline: auto; }
+/* The facts cards under the intro card share its left and right edges: the same frame (1160px max, one gutter), whatever the width. */
+body.page-inner section.section-tight:has(> .card-link-grid) { padding-inline: max(var(--frame-gutter), (100% - var(--frame-max)) / 2); }
 
 /* ---- One side gutter on a phone: every page body starts 16px in from the screen edge (--frame-gutter). Cards keep their own inner padding. ---- */
 @media (max-width: 640px) {

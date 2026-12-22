@@ -847,7 +847,6 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
 .hc-h { margin: 0 0 var(--space-2); font-size: clamp(1.1rem, 2.1vw, 1.4rem); line-height: 1.15; letter-spacing: var(--tracking-title); font-weight: var(--fw-bold); color: var(--text-strong); overflow-wrap: break-word; }
 .hc-p { margin: 0; font-size: clamp(0.95rem, 1.45vw, 1.05rem); line-height: 1.45; color: var(--text); overflow-wrap: break-word; }
 .hc-top { z-index: 2; box-shadow: 0 0 0 4px var(--bg); }
-.hc-band-dark .hc-top { box-shadow: 0 0 0 4px var(--hc-dark); }
 /* group 1: chat, place (on top, a little lower), then a column: snap with the join card stretched under it */
 .hc-chat { width: 34.5%; }
 .hc-place { width: 30%; margin: 3.5% 0 0 -3.3%; }
@@ -913,5 +912,11 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
 .hc-band-dark a.hey-pq-link { color: inherit; }
 .hc-band-dark .hc-fig, .hc-band-dark .hc-cta { border-color: transparent; }
 @media (max-width: 900px) { .hc-band { padding-top: var(--space-4); } }
+/* Phones: about 40px between a dark band's words and the light content above or below it (was 72 and 68), the same rhythm as the rest of the site. Desktop is untouched. */
+@media (max-width: 640px) {
+  .hc-cta:has(+ .hc-band) { margin-bottom: var(--space-3); }
+  .hc-band-dark { margin-bottom: var(--space-3); padding-bottom: var(--space-4); }
+  .hc-band-dark > :last-child { margin-bottom: 0; }
+}
 
 .hey-sec.hey-end { margin-bottom: var(--space-4); }
