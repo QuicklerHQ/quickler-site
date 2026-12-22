@@ -161,7 +161,7 @@
       Groups: chat, place, snap | done, photos | todo, edit. Words under each film: the feature's own heading and ONE line (English: "short"; other languages: the first sentence of that language's own text). The six quotes sit between the groups, two a gap, best first (Graeme, Fiona | COSHH, faster | care home, inspector).
       One column on a phone, no overlap. Styles: css/appsite.css ("hc-"). Behaviour: js/feature-clips.js (play on screen, gentle reveal). -#}
   {%- set _hcGroups = [['chat', 'place', 'snap'], ['done', 'photos'], ['todo', 'edit']] %}
-  {%- set _hcQuotes = [[0, 1], [2, 3], [5, 4]] %}
+  {%- set _hcQuotes = [[0, 1], [2, 3], [4]] %}
   {#- Light and dark (Philip 21 Dec 2026 22:59, "more of a mix of dark and light"): the first group sits on a dark band straight under the dark film; the second pair of quotes and the third pair are on dark bands; the rest is light. -#}
   {%- for g in _hcGroups %}
   {%- set _gi = loop.index0 %}
@@ -172,7 +172,7 @@
   {%- else %}{% set _cl = _hs[2] if _hs | length > 2 else homeEnd.sub %}{% endif %}
   {#- The same join action after each group, each time with a line about what was just shown (Philip 21 Dec 2026 22:38). English lines: homeCtas. Other languages: the sentences of that language's own end card (heading; first two sentences of its sub; the last). Same button and destination as the header. The first one sits in the column under the third film so there is no empty space beside it. -#}
   {%- set _cta %}{% if homeEnd %}<div class="hc-cta"><p class="hc-cta-t">{{ _cl }}</p><a class="hc-btn" href="{{ nav.cta.href }}">{{ nav.cta.label | tr(seo.lang) | safe }}</a></div>{% endif %}{% endset %}
-  {%- if _gi == 0 %}<div class="hc-band hc-band-dark">{% endif %}
+  {%- if _gi == 0 %}<div class="hc-band">{% endif %}
   <section class="hc-group hc-g{{ _gi + 1 }}">
     {%- for w in g %}{% for f in homeFeatures or [] %}{% if f.window == w %}
     {%- if _gi == 0 and w == 'snap' %}<div class="hc-col">{% endif %}
@@ -181,11 +181,11 @@
       <div class="hc-film">{{ appWin(w, f.title) }}
         {%- if (seo.lang or 'en') == 'en' and w == 'photos' %}<a class="hc-pill" href="/features/photos-on-the-right-question/">Photos on the right question</a>{% elif (seo.lang or 'en') == 'en' and w == 'edit' %}<a class="hc-pill" href="/features/edit-any-word/">Edit any word</a>{% endif %}</div>
     </figure>
-    {%- if _gi == 0 and w == 'snap' %}{{ _cta | safe }}</div>{% endif %}
+    {%- if _gi == 0 and w == 'snap' %}</div>{% endif %}
     {%- endif %}{% endfor %}{% endfor %}
   </section>
   {%- if _gi == 0 %}</div>{% else %}{{ _cta | safe }}{% endif %}
-  {%- if _gi > 0 %}<div class="hc-band hc-band-dark">{% endif %}
+  {%- if _gi > 0 %}<div class="hc-band">{% endif %}
   {%- for qi in _hcQuotes[_gi] %}
   {%- if wall and wall.items and wall.items[qi] %}
   {%- set q = wall.items[qi] %}

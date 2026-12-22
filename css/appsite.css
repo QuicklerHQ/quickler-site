@@ -844,26 +844,15 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
 .hc-film .fc-video { background: transparent; }
 .hc-h { margin: 0 0 var(--space-2); font-size: clamp(1.1rem, 2.1vw, 1.4rem); line-height: 1.15; letter-spacing: var(--tracking-title); font-weight: var(--fw-bold); color: var(--text-strong); overflow-wrap: break-word; }
 .hc-p { margin: 0; font-size: clamp(0.95rem, 1.45vw, 1.05rem); line-height: 1.45; color: var(--text); overflow-wrap: break-word; }
-.hc-top { z-index: 2; box-shadow: 0 0 0 4px var(--bg); }
-/* group 1: chat, place (on top, a little lower), then a column: snap with the join card stretched under it */
-.hc-chat { width: 34.5%; }
-.hc-place { width: 30%; margin: 3.5% 0 0 -3.3%; }
-.hc-col { flex: none; width: 36.4%; margin-left: 2.4%; align-self: stretch; display: flex; flex-direction: column; gap: var(--q-space-5); }
-.hc-col .hc-fig { width: 100%; }
-.hc-col .hc-cta { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0; max-width: none; }
-.hc-chat .hc-cap { padding-right: calc(9.5% + 20px); }
-.hc-done .hc-cap { padding-right: calc(11% + var(--space-3)); }   /* the Photos card overlaps this one's right edge: keep the words clear of it in every language */
+/* The cards sit side by side with a gutter, never overlapping (Philip 22 Dec 2026 09:29). Each film area is nearly square (1:1), the top of the chat kept in view. */
+.hc-group { gap: var(--space-3); }
+.hc-fig { flex: 1 1 0; min-width: 0; margin: 0; }
+.hc-col { flex: 1 1 0; min-width: 0; align-self: stretch; display: flex; flex-direction: column; gap: var(--q-space-5); }
+.hc-col .hc-fig { width: 100%; flex: none; }
+.hc-film .fc-video { aspect-ratio: 1 / 1 !important; height: auto; object-fit: cover; object-position: top center; }
 .hc-cap { hyphens: auto; }
 .hc-h, .hc-p { text-wrap: pretty; }
 .hc-h { text-wrap: balance; }
-/* group 2: done (on top, a little lower) overlapping photos; together the full row */
-.hc-done { width: 42%; margin: 3.6% 0 0 0; }
-.hc-photos { width: 62.6%; margin-left: -4.6%; }
-.hc-photos .hc-cap { padding-left: calc(8% + 20px); }
-/* group 3: todo, edit (on top); together the full row */
-.hc-todo { width: 55.5%; }
-.hc-edit { width: 44.5%; margin-left: 2%; }   /* a gutter, not an overlap: the To do film's list runs to its right edge, so an overlap would hide words and the Copy button */
-
 /* A film card comes in with a short fade as its group nears the screen (js/feature-clips.js adds .hc-js to the page, and .hc-pre only to a card that is still BELOW the screen when the page opens;
    it takes .hc-pre away as soon as the card is near, passed or the page is scrolled to it). Nothing is ever hidden without the script, with reduced motion, or for a card already on screen. */
 .hc-js .hc-fig { transition: opacity var(--motion-slow) ease; }
@@ -898,23 +887,15 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
 .hc-photos .hc-pill { left: auto; right: 12px; }
 @media (max-width: 900px) { .hc-cta { margin: var(--space-3) var(--space-3) var(--space-6); padding: var(--space-4) var(--space-3); } }
 
-/* LIGHT AND DARK (Philip 21 Dec 2026 22:59, "more of a mix of dark and light"): full-width dark bands in the kit's darkest ink, white words, fuchsia only for the small rule and the button.
-   Band one holds the first film group straight under the (dark) film; bands two and three hold the quotes. The page colour is the other half of the rhythm. */
-.hc-band { --hc-dark: #141018; position: relative; width: 100vw; max-width: none; margin: 0 0 var(--space-5) calc(50% - 50vw); padding: var(--space-5) 0 var(--space-1); box-sizing: border-box; }
-.hc-band-dark { background: var(--hc-dark); color: #fff; }
-.hey .fi + .hc-band { margin-top: calc(-1 * clamp(36px, 6vw, 72px)); }
-.hc-band-dark .hc-group { margin-bottom: var(--space-4); }
-.hc-band-dark .hey-pq { margin-bottom: var(--space-5); }
-.hc-band-dark .hey-pq-quote, .hc-band-dark .hey-pq-stat b { color: #fff; }
-.hc-band-dark .hey-pq-stat, .hc-band-dark .hey-pq-who { color: var(--white-a72); }
-.hc-band-dark a.hey-pq-link { color: inherit; }
-.hc-band-dark .hc-fig, .hc-band-dark .hc-cta { border-color: transparent; }
+/* Bands (Philip 22 Dec 2026 09:26, "remove the dark sections"): the wrapper bands now sit on the normal page colour, with the normal words. The class name stays so no page template changes. */
+.hc-band { position: relative; width: 100%; max-width: none; margin: 0 0 var(--space-5); padding: var(--space-5) 0 var(--space-1); box-sizing: border-box; }
+.hc-band .hc-group { margin-bottom: var(--space-4); }
+.hc-band .hey-pq { margin-bottom: var(--space-5); }
 @media (max-width: 900px) { .hc-band { padding-top: var(--space-4); } }
-/* Phones: about 40px between a dark band's words and the light content above or below it (was 72 and 68), the same rhythm as the rest of the site. Desktop is untouched. */
 @media (max-width: 640px) {
   .hc-cta:has(+ .hc-band) { margin-bottom: var(--space-3); }
-  .hc-band-dark { margin-bottom: var(--space-3); padding-bottom: var(--space-4); }
-  .hc-band-dark > :last-child { margin-bottom: 0; }
+  .hc-band { margin-bottom: var(--space-3); padding-bottom: var(--space-4); }
+  .hc-band > :last-child { margin-bottom: 0; }
 }
 
 .hey-sec.hey-end { margin-bottom: var(--space-4); }
