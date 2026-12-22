@@ -850,6 +850,14 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
 .hc-col { flex: 1 1 0; min-width: 0; align-self: stretch; display: flex; flex-direction: column; gap: var(--q-space-5); }
 .hc-col .hc-fig { width: 100%; flex: none; }
 .hc-film .fc-video { aspect-ratio: 1 / 1 !important; height: auto; object-fit: cover; object-position: top center; }
+/* Crop per clip (Philip 22 Dec 2026): tall clips and the report clips keep their top (heading first); Snap keeps the phone in the middle; the To do clip is wide with words to both edges, so it is shown whole rather than cropped. */
+.hc-film .fc-snap .fc-video { object-position: center center; }
+.hc-film .fc-todo .fc-video { object-fit: contain; object-position: top center; }
+/* Equal heights: the cards in a row stretch to the tallest, the film first and the words under it. */
+.hc-group { align-items: stretch; }
+.hc-fig { align-self: stretch; }
+.hc-fig .hc-cap { flex: 1 1 auto; }
+.hc-col .hc-fig { flex: 1 1 auto; }
 .hc-cap { hyphens: auto; }
 .hc-h, .hc-p { text-wrap: pretty; }
 .hc-h { text-wrap: balance; }
