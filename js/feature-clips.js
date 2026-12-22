@@ -1,6 +1,7 @@
 // Feature clips on the home page (Philip 21 Dec 2026): each .fc-video is a muted loop that plays only
 // while it is on screen and pauses when it is not. Its file loads when it first comes near the screen.
-// With reduced motion switched on, or no IntersectionObserver, the poster picture stays and nothing plays.
+// Reduced motion does NOT stop them (Philip 22 Dec 2026: phones with "remove animations" or battery saver switched it on and the clips never played);
+// they are slow, gentle app demos. A tap on a clip starts it if the browser blocked autoplay. Only the card fade below respects reduced motion.
 (function () {
     "use strict";
     // Every clip card the same size (Philip 22 Dec 2026): the words box of every card takes the height of the tallest, whatever the language or screen width.
@@ -20,12 +21,12 @@
     var vids = [].slice.call(document.querySelectorAll(".fc-video"));
     if (!vids.length) return;
     var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduce || !("IntersectionObserver" in window)) return;
+    var hasIO = "IntersectionObserver" in window;
     // A short fade for each film card as it comes near the screen. Safe by design: only a card still BELOW the screen when the page opens is faded out, and it
     // comes back the moment it is at the bottom edge of the screen, already passed, or the page jumps to it (scroll, resize, anchor links, tab shown again).
     // Nothing is hidden if this script fails.
     var cards = [].slice.call(document.querySelectorAll(".hc-fig"));
-    if (cards.length) {
+    if (cards.length && !reduce && hasIO) {
         document.documentElement.classList.add("hc-js");
         var hidden = cards.filter(function (c) { return c.getBoundingClientRect().top > window.innerHeight; });
         hidden.forEach(function (c) { c.classList.add("hc-pre"); });
@@ -55,6 +56,19 @@
             window.addEventListener("touchstart", again, { once: true, passive: true });
         });
     };
+    // A tap or click on the clip itself starts it if autoplay was blocked.
+    vids.forEach(function (v) {
+        v.addEventListener("click", function () { if (v.paused && v.getAttribute("src")) start(v); });
+    });
+    // Pause everything when the page is hidden; clips still on screen start again when it is shown.
+    document.addEventListener("visibilitychange", function () {
+        vids.forEach(function (v) { if (document.hidden) v.pause(); else if (v.getAttribute("src") && onScreen(v)) start(v); });
+    });
+    // Without IntersectionObserver every clip loads and plays at once.
+    if (!hasIO) {
+        vids.forEach(function (v) { v.setAttribute("src", v.getAttribute("data-src")); v.muted = true; v.defaultMuted = true; start(v); });
+        return;
+    }
     var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
             var v = e.target;

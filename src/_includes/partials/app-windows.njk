@@ -146,7 +146,7 @@
 
 {%- macro appWin(kind, label) -%}
 {%- if _clips[kind] %}
-<div class="fc fc-{{ kind }}" style="max-width:{{ _clips[kind][0] }}px"><video class="fc-video" muted loop playsinline preload="none" width="{{ _clips[kind][0] }}" height="{{ _clips[kind][1] }}" poster="/assets/clips/{{ _clips[kind][2] or kind }}.jpg?v={{ site.version }}" data-src="/assets/clips/{{ _clips[kind][2] or kind }}.mp4?v={{ site.version }}" aria-label="{{ label }}" style="aspect-ratio:{{ _clips[kind][0] }}/{{ _clips[kind][1] }}"></video></div>
+<div class="fc fc-{{ kind }}" style="max-width:{{ _clips[kind][0] }}px"><video class="fc-video" muted autoplay loop playsinline preload="none" width="{{ _clips[kind][0] }}" height="{{ _clips[kind][1] }}" poster="/assets/clips/{{ _clips[kind][2] or kind }}.jpg?v={{ site.version }}" data-src="/assets/clips/{{ _clips[kind][2] or kind }}.mp4?v={{ site.version }}" aria-label="{{ label }}" style="aspect-ratio:{{ _clips[kind][0] }}/{{ _clips[kind][1] }}"></video></div>
 {%- else %}
 <div class="aw aw-{{ kind }}" data-aw="{{ kind }}">
   {{ winBar() }}
