@@ -249,3 +249,15 @@ body.page-inner section.section-tight:has(> .card-link-grid) { padding-inline: m
 
 /* Legal and guide pages: the old dark navy body behind the article is gone, the page colour shows like everywhere else. */
 body.page-inner { background: var(--bg) !important; }
+
+/* ---- ONE PAGE, ONE LOOK (22 Dec 2026, aye W-W-D-1): every page sits on the home page's warm page colour, not white.
+   Guides, news articles, feature pages, about, live demo, reliable, yes and videos were white; cards stay white on it. ---- */
+body.page-app, body.page-inner { background: var(--bg) !important; }
+body.page-app main, body.page-app footer, body.page-inner main, body.page-inner footer { background: transparent; }
+/* The guide's key-points box and the contents box are cards like every other: white, one edge, one corner. */
+.art-facts { background: var(--card-bg); border: var(--card-border); border-radius: var(--card-radius); }
+/* Legal pages: the intro card, the facts cards and the text card share one edge colour, one corner and one width. */
+.page-shell, .detail-shell { border: var(--card-border); border-radius: var(--card-radius); background: var(--card-bg); }
+body.page-inner .detail-shell { width: min(100% - 2 * var(--frame-gutter), var(--frame-max)); max-width: none; margin-inline: auto; }
+body.page-inner .detail-body { max-width: 46rem; }
+@media (max-width: 640px) { body.page-inner .detail-shell { width: auto; margin-inline: 0; } }
