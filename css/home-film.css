@@ -33,8 +33,10 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-anim .fi-band { position: absolute; z-index: 3; inset: auto; left: var(--pic-x, 0px); top: var(--pic-y, 0px); width: var(--pic-w, 100%); height: var(--pic-h, 100%); box-sizing: border-box; max-height: none; overflow: visible; padding: 0; pointer-events: none; opacity: 1; transition: none; }
 /* The heading sits in the dark space on the right of the frame (the pink light strip is on the left, he is in the middle), over his head and shoulders
    level, only while he is on camera (JS adds .fi-show from 8 s to 15.37 s). Under 600px wide it would meet his face, so it is hidden. */
-.fi-anim .fi-band .fi-h1 { position: absolute; left: 70%; width: 26%; max-width: none; top: 42%; transform: translateY(-50%); margin: 0; text-align: left; font-size: clamp(1.1rem, 2.5vw, 3.2rem); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.6); text-wrap: balance; }
-.fi-h1-pink { color: #D01678; text-shadow: none; }
+.fi-anim .fi-band .fi-h1 { position: absolute; left: 70%; width: 26%; max-width: none; top: 42%; transform: translateY(-50%); margin: 0; text-align: left; font-size: clamp(1.1rem, 2.5vw, 3.2rem); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; color: var(--on-dark, #fff); text-wrap: balance; }
+/* Flat scrim behind the words (no shadow): brand ink at 70% over the film. Worst case (pure white frame) gives white words 7.0:1. */
+.fi-anim .fi-band .fi-h1::before { content: ""; position: absolute; inset: -.45em -.6em; z-index: -1; background: var(--q-ink-a70); border-radius: var(--radius-md); }
+.fi-h1-pink { color: var(--q-fuchsia-100); }
 @media (max-width: 600px) { .fi-anim .fi-band .fi-h1 { display: none; } }
 .fi-stage .qp-btn { display: none !important; }   /* only the thin line along the bottom stays */
 .fi-stage.qp-idle .qp-bar { opacity: 1; }

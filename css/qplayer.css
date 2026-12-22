@@ -43,7 +43,7 @@
 
 /* Captions (Philip 23 Nov 2026): CC button in the bar. Text sits over the foot of the picture, above the
    bar, in the pane and in fullscreen alike (Philip 5 Dec 2026: subtitles must show in the video panes). */
-.qp-btn.qp-cc { width: auto; min-width: 34px; padding: 0 var(--q-space-2); margin-left: auto; text-shadow: 0 1px 3px rgba(0,0,0,.7); font-size: var(--fs-label); font-weight: 700; line-height: 1; font-family: inherit; letter-spacing: .04em; }
+.qp-btn.qp-cc { width: auto; min-width: 34px; padding: 0 var(--q-space-2); margin-left: auto; font-size: var(--fs-label); font-weight: 700; line-height: 1; font-family: inherit; letter-spacing: .04em; }
 .qp-btn.qp-cc[aria-pressed="true"] { background: var(--white-a14); box-shadow: none; }
 .qp-wrap .qp-cap { display: none; position: absolute; left: 0; right: 0; bottom: 5%; z-index: 2; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(.95rem, 2vw, 1.35rem); line-height: 1.35; color: var(--on-dark); white-space: pre-line; }
 .qp-wrap .qp-cap-text { background: rgba(0,0,0,.72); padding: 2px var(--q-space-2); border-radius: var(--radius-sm); box-decoration-break: clone; -webkit-box-decoration-break: clone; }

@@ -58,6 +58,7 @@
   --q-ink-a6: color-mix(in srgb, var(--q-ink-900) 6%, transparent);
   --q-ink-a12: color-mix(in srgb, var(--q-ink-900) 12%, transparent);
   --q-ink-a24: color-mix(in srgb, var(--q-ink-900) 24%, transparent);
+  --q-ink-a70: color-mix(in srgb, var(--q-ink-900) 70%, transparent);
   --q-ink-a48: color-mix(in srgb, var(--q-ink-900) 48%, transparent);
   --white-a14: rgba(255, 255, 255, 0.14);
   --white-a50: rgba(255, 255, 255, 0.5);
@@ -135,8 +136,7 @@
      There are no drop shadows on this site. A card, window or chip gets a
      1px edge (--border) or a tonal fill (--surface-alt). --ring is the same
      1px edge drawn inside the box, for places where a real border would move
-     the layout by a pixel. Focus uses --focus-ring. The only text-shadow left
-     is white words over moving video (home film heading, captions). */
+     the layout by a pixel. Focus uses --focus-ring. No text-shadow either: white words over moving video sit on a flat ink scrim (--q-ink-a70). */
   --border: 1px solid var(--q-border);
   --border-strong: 1px solid var(--line-strong);
   --border-accent: 1px solid var(--q-fuchsia-600);

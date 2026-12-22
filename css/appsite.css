@@ -71,7 +71,6 @@ nav:is([aria-label="Primary"],.nav-primary) .nav-cta-pill svg { width: 15px; hei
 footer { text-align: center; font-size: var(--fs-intro); color: var(--ink); padding: var(--space-6) var(--space-3) var(--space-5); }
 footer p { margin: var(--space-2) 0; }
 footer a { color: var(--ink); text-decoration: none; }
-footer a:hover { color: var(--accent); }
 
 /* Carried from the old site: the video player. */
 /* Cookie banner (colours, edge, corner and the phone size: css/brand-rules.css): a floating rounded card, equal Yes and No pills (UK PECR: refusing as easy as accepting). */
@@ -247,7 +246,6 @@ footer { text-align: left; max-width: 960px; margin: 0 auto; padding: var(--spac
 .site-foot-col { display: flex; flex-direction: column; gap: var(--q-space-2); min-width: 0; }
 .site-foot-head { font-weight: var(--fw-bold); color: var(--heading); font-size: var(--fs-label); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-1); padding-bottom: var(--space-1); border-bottom: var(--border); }
 .site-foot-col a { color: var(--ink-soft); font-size: var(--fs-card); line-height: 1.3; text-decoration: none; overflow-wrap: break-word; hyphens: auto; }
-.site-foot-col a:hover { color: var(--accent); }
 .site-foot-small { margin-top: var(--space-4) !important; font-size: var(--fs-label); color: var(--ink-soft); text-align: center; }
 .site-foot-small a { color: var(--ink-soft); }
 .site-version { opacity: 1; color: #5a5f78; }
