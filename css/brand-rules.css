@@ -5,10 +5,10 @@
 main a:not([class]), .site-words a:not([class]), .sm-share a:not([class]), footer .site-foot-small a { color: var(--link-color); }
 main a:not([class]):hover, .site-words a:not([class]):hover, .sm-share a:not([class]):hover { color: var(--link-color-hover); }
 
-/* Visible focus with the kit ring on every interactive element. */
+/* Visible focus: one 2px kit-pink outline on every interactive element (Philip 22 Dec 2026, no shadows). */
 a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible,
 textarea:focus-visible, [tabindex]:focus-visible, [role="button"]:focus-visible {
-  outline: none !important; box-shadow: var(--q-focus) !important; border-radius: var(--q-radius-md);
+  outline: 2px solid var(--q-fuchsia-600) !important; outline-offset: 2px !important; /* a real outline, not a shadow: it follows each control's own radius and survives high-contrast mode */
 }
 
 /* Tap targets at least 44px: social icons, Play, burger, cookie buttons. */

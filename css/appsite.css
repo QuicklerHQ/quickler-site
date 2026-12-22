@@ -906,12 +906,12 @@ body.app-home .hey > :not(.fi) { overflow-x: clip; }   /* not the film: it is fu
 .hc-band { --hc-dark: #141018; position: relative; width: 100vw; max-width: none; margin: 0 0 var(--space-5) calc(50% - 50vw); padding: var(--space-5) 0 var(--space-1); box-sizing: border-box; }
 .hc-band-dark { background: var(--hc-dark); color: #fff; }
 .hey .fi + .hc-band { margin-top: calc(-1 * clamp(36px, 6vw, 72px)); }
-.hc-band-dark .hc-group { margin-bottom: var(--space-5); }
+.hc-band-dark .hc-group { margin-bottom: var(--space-4); }
 .hc-band-dark .hey-pq { margin-bottom: var(--space-5); }
 .hc-band-dark .hey-pq-quote, .hc-band-dark .hey-pq-stat b { color: #fff; }
 .hc-band-dark .hey-pq-stat, .hc-band-dark .hey-pq-who { color: var(--white-a72); }
 .hc-band-dark a.hey-pq-link { color: inherit; }
 .hc-band-dark .hc-fig, .hc-band-dark .hc-cta { border-color: transparent; }
-@media (max-width: 900px) { .hc-band { padding-top: var(--space-5); } }
+@media (max-width: 900px) { .hc-band { padding-top: var(--space-4); } }
 
 .hey-sec.hey-end { margin-bottom: var(--space-4); }

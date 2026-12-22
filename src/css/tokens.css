@@ -114,7 +114,7 @@
   --space-5: var(--q-space-6); /* 32, between sections */
   --space-6: var(--q-space-7); /* 48, page padding desktop */
   --space-7: var(--q-space-8); /* 64 */
-  --section-space: clamp(var(--space-6), 8vw, var(--space-7));
+  --section-space: clamp(20px, 3vw, 32px); /* half of the gap between two sections: 64 at 1366, 40 at 390 */
   --section-space-tight: clamp(var(--space-4), 4vw, var(--space-6));
   --card-padding: var(--space-4);
 

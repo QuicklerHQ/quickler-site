@@ -110,7 +110,7 @@ body {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
-    overflow-x: hidden;
+    overflow-x: clip; /* clip, not hidden: hidden made the body its own scroll box and the sticky header scrolled away with the page */
 }
 
 /* On full-page-scroll pages the .story-scroll container owns the scroll,
@@ -397,6 +397,11 @@ section#top {
 .card-link-grid {
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     margin-top: var(--space-4);
+}
+
+/* A grid that opens its section has nothing above it to space from: the section padding is the gap. */
+section > .card-link-grid:first-child {
+    margin-top: 0;
 }
 
 .card-link {
@@ -803,7 +808,7 @@ footer a {
     }
 
     section {
-        padding: clamp(56px, 10vw, 72px) 0;
+        padding: var(--section-space) 0;
     }
 
     body > section#top:first-of-type {
@@ -898,7 +903,7 @@ footer a {
     }
 
     section {
-        padding: var(--space-7) 0;
+        padding: var(--section-space) 0;
     }
 
     body > section#top:first-of-type {
@@ -1717,8 +1722,8 @@ nav {
 
 /* Section rhythm: generous, symmetric -- match .story sections. */
 .section-tight {
-    padding-top: clamp(48px, 7vw, 88px);
-    padding-bottom: clamp(48px, 7vw, 88px);
+    padding-top: var(--section-space);
+    padding-bottom: var(--section-space);
 }
 
 /* Card grid items: clean white cards, neutral borders, blue on hover.
