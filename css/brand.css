@@ -65,7 +65,7 @@ body.app-home footer, body.app-heypage footer { background: var(--bg) !important
 .aw-hs-layer { position: absolute; left: 50%; top: 0; transform: translateX(-50%); width: 100%; max-width: 780px; aspect-ratio: 1170 / 12168; pointer-events: none; }
 .aw-hs { position: absolute; display: block; padding: 0; border: 0; background: transparent; cursor: pointer; pointer-events: auto; border-radius: var(--radius-sm); }
 .aw-hs:hover, .aw-hs:focus-visible { outline: 2px solid var(--q-fuchsia-a45); outline-offset: 2px; background: var(--q-fuchsia-a5); }
-.aw-hs-done { background: rgba(17,121,90,.18) !important; outline: 2px solid #11795a !important; }
+.aw-hs-done { background: color-mix(in srgb, var(--q-ok) 18%, transparent) !important; outline: 2px solid var(--q-ok) !important; }
 /* No grey behind the before/after pair; the arrow sits on a white bar (Philip 5 Nov 2026 15:54). */
 .aw.aw-place, .aw.aw-place > *, .aw-ba2 { background: transparent !important; }
 .aw-ba2-h { background: var(--surface) !important; }
@@ -182,7 +182,7 @@ html.aw-ctrl .aw-hover-hint, .aw-live-wrap.is-on .aw-hover-hint, .aw-scroll.aw-a
 .qs-name { font-size: var(--fs-h3); color: var(--text-strong); font-weight: 600; }
 .qs-what { font-size: var(--fs-ui); color: var(--text-muted); margin-top: 2px; }
 .qs-now { white-space: nowrap; font-weight: var(--fw-bold); font-size: var(--fs-intro); padding: var(--space-1) var(--space-3); border-radius: var(--radius-pill); background: var(--surface-alt); color: var(--text-muted); }
-.qs-now.is-up { background: var(--q-sunken); color: #11795a; } .qs-now.is-down { background: var(--q-sunken); color: #c62828; }
+.qs-now.is-up { background: var(--q-sunken); color: var(--q-ok); } .qs-now.is-down { background: var(--q-sunken); color: var(--q-fail); }
 .qs-nums { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); margin-top: var(--space-3); }
 .qs-n b { display: block; font-size: var(--fs-sub); font-weight: var(--fw-medium); color: var(--text-strong); } .qs-n span { font-size: var(--fs-intro); color: var(--text-muted); }
 .qs-wait { font-size: var(--fs-ui); color: var(--text-muted); }

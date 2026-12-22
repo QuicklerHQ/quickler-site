@@ -253,3 +253,25 @@ img[data-gallery="1"]:hover, img.wa-photo:hover { box-shadow: 0 0 0 3px var(--q-
   .cookie-banner-title { display: inline; margin: 0 var(--q-space-1) 0 0; font-size: var(--fs-card); line-height: 1.3; }
   .cookie-banner-copy { display: inline; font-size: var(--fs-label); line-height: 1.3; }
 }
+
+/* ---- The floating Try button fades and slides in (the button family block above set a background-only transition on it) ---- */
+.hey-float { transition: opacity var(--motion-base) ease, transform var(--motion-base) ease, background var(--motion-fast) ease; }
+
+/* ---- PAGE TITLES (22 Dec 2026, aye W-D-S-1): every single-page title reads --title-page (the same size, weight and tracking as an article),
+   every hub or list title reads --title-hub (css/index.css). Change the token and every page follows. ---- */
+body h1.site-home-h2, body .page-shell h1, body .help-body h1, body h1.clip-title, body h1.sm-rt-text {
+  color: var(--q-ink-900); font-size: var(--title-page) !important; /* beats the inline 2rem on the feature pages */ font-weight: var(--title-weight); line-height: var(--title-lh);
+  letter-spacing: var(--tracking-title); text-wrap: balance; overflow-wrap: break-word;
+}
+
+/* ---- The "coming soon" slot on the feature pages (each page carried its own copy with old colours) ---- */
+.fx-slot { border: 1px dashed var(--line-strong) !important; border-radius: var(--radius-lg) !important; color: var(--text-muted) !important; }
+
+/* ---- Older pages (legal, cookies, terms, help shell) sit in the same page frame as every other wide page ---- */
+body.page-inner .page-shell { width: min(100% - 2 * var(--frame-gutter), var(--frame-max)); max-width: none; margin-inline: auto; }
+
+/* ---- One side gutter on a phone: every page body starts 16px in from the screen edge (--frame-gutter). Cards keep their own inner padding. ---- */
+@media (max-width: 640px) {
+  main .shell.sm-shell-720, main .shell-wide.rec-shell:not(:has(.hey)):not(:has(.idx)) { width: calc(100% - 2 * var(--frame-gutter)) !important; margin-inline: auto !important; padding-inline: 0 !important; }
+  body.page-inner .page-shell { width: auto; margin-inline: 0; }
+}

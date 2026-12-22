@@ -1348,9 +1348,9 @@ section#top {
 .contact-methods a,
 .detail-body a,
 .contact-copy a {
-    color: #3f50b8;
+    color: var(--q-fuchsia-700);
     text-decoration: none;
-    border-bottom: 1px solid rgba(63, 80, 184, 0.4);
+    border-bottom: 1px solid var(--q-fuchsia-a35);
     transition: border-color var(--motion-base) ease, color var(--motion-base) ease;
 }
 
@@ -1581,9 +1581,9 @@ section#top {
 }
 
 .form-note a {
-    color: #3f50b8;
+    color: var(--q-fuchsia-700);
     text-decoration: none;
-    border-bottom: 1px solid rgba(63, 80, 184, 0.4);
+    border-bottom: 1px solid var(--q-fuchsia-a35);
 }
 
 .form-note a:hover,
@@ -5813,7 +5813,7 @@ nav {
 
 /* Accessibility (5 Nov 2026): skip link (seen only on focus) and darker small grey text. */
 .skip-link { position: absolute; left: 8px; top: -60px; z-index: 10000; background: var(--surface); color: var(--q-ink-700); padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); font-weight: var(--fw-bold); text-decoration: none; box-shadow: var(--ring); }
-.skip-link:focus { top: 8px; outline: 3px solid #3f50b8; outline-offset: 2px; }
+.skip-link:focus { top: 8px; outline: 3px solid var(--q-fuchsia-600); outline-offset: 2px; }
 [tabindex="-1"]:focus { outline: none; }
 .site-version { opacity: 1; color: var(--q-ink-500); }
 /* The floating Try button belongs to the app-style pages (css/appsite.css); on these older pages it stays hidden. brand-rules.css would otherwise show it in the page flow. */

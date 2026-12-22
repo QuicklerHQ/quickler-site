@@ -32,6 +32,8 @@
 {%- set _tcSlug = '' %}{% for g in guideChecks %}{% if g.slug == page.fileSlug %}{% set _tcSlug = g.slug %}{% endif %}{% endfor %}
 {%- set _tcShow = guideSignupLive and _tcSlug %}
 {%- macro tryCheck(slug) %}<div class="site-try-check" style="text-align:center;margin:16px 0;"><a class="btn-round-add btn-round-add-primary" href="https://app.quickler.co/signup?check={{ slug }}">Try this Check now</a></div>{% endmacro %}
+{#- Hub pages (pricing, press, country, FAQ, security, guides...) share one title block and page frame: css/index.css (22 Dec 2026, aye W-D-S-1). -#}
+{%- if (_mode == 'heypage' or _mode == 'flat') and not (headExtra and ('index.css' in headExtra)) %}{% set headExtra = (headExtra or '') + '<link rel="stylesheet" href="/css/index.css">' %}{% endif %}
 {%- if _mode == 'share' %}{% set headExtra = '<link rel="stylesheet" href="/appui/record.css?v=' + site.version + '">' + (altLinks or '') + '<link rel="stylesheet" href="/css/article.css?v=' + site.version + '">' %}{% endif %}
 {#- Template library (4 Dec 2026): a guide with a template lists it with its related guides; src/_data/templateLib.js. -#}
 {%- if templateLib.byGuide[page.fileSlug] %}{% set relatedLinks = (relatedLinks or []).concat([templateLib.byGuide[page.fileSlug]]) %}{% endif %}
@@ -242,17 +244,17 @@
 {#- One Graeme clip, drawn like a streaming watch page (Philip 28 Nov 2026): video first on a dark stage, small title, his name, the words, then the other clips. -#}
 <style>
 .clip-page{max-width:980px;margin:0 auto}
-.clip-stage{background:#0f1115;border-radius:16px;padding:16px;display:flex;justify-content:center}
+.clip-stage{background:var(--q-ink-900);border-radius:var(--radius-lg);padding:var(--q-space-4);display:flex;justify-content:center}
 .clip-stage .qp-wrap{flex:1 1 100%;max-width:960px;margin:0 auto}
 .clip-stage .qp-wrap.qp-upright{flex:0 1 auto;width:auto;height:min(80vh,780px);max-width:100%;margin:0 auto}
 .clip-title{font-size:1.35rem;line-height:1.3;font-weight:400;margin:18px 4px 4px}
-.clip-by{margin:0 4px 6px;color:var(--text-muted,#5b6070)}
+.clip-by{margin:0 4px 6px;color:var(--text-muted)}
 .clip-back{margin:0 4px 20px}
 .clip-words{margin:0 4px 32px}
 .clip-more h2{font-size:1.1rem;margin:0 4px 12px}
 .clip-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:14px}
 .clip-grid a{text-decoration:none;color:inherit;display:block}
-.clip-grid img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:#0f1115;display:block}
+.clip-grid img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:var(--radius-md);background:var(--q-ink-900);display:block}
 .clip-grid img.film{aspect-ratio:16/9}
 .clip-grid span{display:block;font-size:.85rem;line-height:1.3;margin-top:6px}
 </style>

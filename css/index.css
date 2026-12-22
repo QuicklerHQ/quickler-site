@@ -2,12 +2,12 @@
    News, health and safety news, videos: a big bold title, one line of intro, then a grid of equal cards (kicker, bold title, one line).
    Guides, learn, use cases, regions, templates: the same title block and cards, drawn over the existing page parts.
    Tokens only (--q-*, --card-*). No shadows. Loaded only on index pages (headExtra). Markup: src/news/*.njk, src/videos/index.njk. */
-.shell-wide:has(.idx), .shell-wide.rec-shell:has(.idx) { max-width: 1160px; width: 100%; margin-inline: auto; padding-inline: var(--q-space-4); }
+.shell-wide:has(.idx), .shell-wide.rec-shell:has(.idx) { max-width: var(--frame-max); width: 100%; margin-inline: auto; padding-inline: var(--frame-gutter); }
 .site-record:has(> .idx) { max-width: none; background: none; border: 0 !important; padding: 0 !important; border-radius: 0; }
 .idx { color: var(--q-ink-700); font-family: var(--q-font); line-height: 1.5; padding-block: var(--q-space-5) var(--q-space-8); }
 .idx *, .idx *::before, .idx *::after { box-sizing: border-box; }
 .idx-head { max-width: 46rem; margin-bottom: var(--q-space-7); }
-.idx-title { margin: 0; color: var(--q-ink-900); font-size: clamp(34px, 22px + 2.6vw, 52px); line-height: 1.06; letter-spacing: -.025em; font-weight: 700; text-wrap: balance; overflow-wrap: break-word; }
+.idx-title { margin: 0; color: var(--q-ink-900); font-size: var(--title-hub); line-height: var(--title-lh-hub); letter-spacing: var(--title-track-hub); font-weight: var(--title-weight); text-wrap: balance; overflow-wrap: break-word; }
 .idx-sub { margin: var(--q-space-4) 0 0; color: var(--q-ink-500); font-size: 1.1875rem; line-height: 1.5; text-wrap: pretty; max-width: 62ch; }
 .idx-sub a { color: var(--q-fuchsia-700); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .idx-sub a:hover { color: var(--q-fuchsia-600); text-decoration-thickness: 2px; }
@@ -36,11 +36,11 @@ a.idx-card:focus-visible { outline: none; border-color: var(--q-fuchsia-600) !im
 @media (min-width: 1700px) { .shell-wide:has(.idx), .shell-wide.rec-shell:has(.idx) { max-width: 1280px; } }
 
 /* ---- pages drawn from the story parts (guides, learn, use cases, regions, continents): the same title block, cards and rhythm ---- */
-.shell-wide.rec-shell:has(.hey) { max-width: 1160px; width: 100%; margin-inline: auto; padding-inline: var(--q-space-4); }
-@media (min-width: 1700px) { .shell-wide.rec-shell:has(.hey) { max-width: 1280px; } }
+body.app-heypage .shell-wide.rec-shell:has(.hey), body.app-flat .shell-wide.rec-shell:has(.hey) { max-width: var(--frame-max) !important; width: 100% !important; margin-inline: auto; padding-inline: var(--frame-gutter); }
+@media (min-width: 1700px) { body.app-heypage .shell-wide.rec-shell:has(.hey), body.app-flat .shell-wide.rec-shell:has(.hey) { max-width: var(--frame-max-wide) !important; } }
 .hey-panel .site-drop > summary.wf-title-row { align-items: center; }
 .hey-hero.hey-hero-page { text-align: left; background: none; border-radius: 0; max-width: 46rem; margin: var(--q-space-5) 0 var(--q-space-7) 0; padding: 0; overflow: visible; }
-.hey-hero-page .hey-h1.hey-h1-page { margin: 0; text-align: left; color: var(--q-ink-900); font-size: clamp(34px, 22px + 2.6vw, 52px); line-height: 1.06; letter-spacing: -.025em; font-weight: 700; text-wrap: balance; }
+.hey-hero-page .hey-h1.hey-h1-page { margin: 0; text-align: left; color: var(--q-ink-900); font-size: var(--title-hub); line-height: var(--title-lh-hub); letter-spacing: var(--title-track-hub); font-weight: var(--title-weight); text-wrap: balance; }
 .hey-hero-page .hey-sub.hey-sub-page { margin: var(--q-space-4) 0 0; text-align: left; max-width: 62ch !important; color: var(--q-ink-500); font-size: 1.1875rem !important; line-height: 1.5; font-weight: 400 !important; text-wrap: pretty; }
 .hey-hero-page .hey-btn { margin-top: var(--q-space-5); }
 .hey-hero-page .hey-note { text-align: left; margin-top: var(--q-space-3); color: var(--q-ink-500); font-size: var(--q-text-small); }
@@ -81,6 +81,6 @@ a.idx-card:focus-visible { outline: none; border-color: var(--q-fuchsia-600) !im
 .site-content .story .story-actions { justify-content: flex-start; }
 
 @media (max-width: 640px) {
-  .idx-title, .hey-hero-page .hey-h1.hey-h1-page { font-size: clamp(28px, 7.4vw, 34px); hyphens: auto; overflow-wrap: break-word; }
+  .idx-title, .hey-hero-page .hey-h1.hey-h1-page { font-size: var(--title-hub-sm); hyphens: auto; overflow-wrap: break-word; }
   .idx-sub, .hey-hero-page .hey-sub.hey-sub-page { font-size: 1.0625rem !important; }
 }
