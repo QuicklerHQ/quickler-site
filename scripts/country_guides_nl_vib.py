@@ -104,7 +104,7 @@ GUIDE = dict(
     'Dit voorbeeld is verzonnen. Een installatiebedrijf voor cv, sanitair en afvoer heeft 9 monteurs. In de bussen liggen soldeer en flux, PUR-schuim uit een spuitbus, montagekit en een afvoerreiniger.'),
     ol(['<strong>Inventaris.</strong> De eigenaar noteert de vier producten en ook de soldeerdamp. Die heeft geen VIB, maar hoort wel in het register.',
       '<strong>VIB\'s.</strong> Drie zijn er. Het VIB van de montagekit ontbreekt, en het VIB van de afvoerreiniger is alleen in het Engels. De eigenaar vraagt bij beide leveranciers een Nederlands VIB op en noteert de datum.',
-      '<strong>Controle.</strong> Het VIB van het PUR-schuim gaat door de VIB-check. Rubriek 3 noemt diisocyanaten. Boven 0,1 procent moeten de gebruikers een opleiding hebben gehad, elke vijf jaar herhaald en vastgelegd (Arbeidsinspectie). De eigenaar controleert het percentage en plant de opleiding.',
+      '<strong>Controle.</strong> Het VIB van het PUR-schuim gaat door de VIB-check. Rubriek 3 noemt diisocyanaten. Bij 0,1 procent of meer moeten de gebruikers een opleiding hebben gehad, elke vijf jaar herhaald en vastgelegd (Arbeidsinspectie). De eigenaar controleert het percentage en plant de opleiding.',
       '<strong>Voorrang.</strong> Eerst het PUR-schuim (kan allergie aan de luchtwegen geven), dan de soldeerdamp, dan de bijtende afvoerreiniger, dan de kit.',
       '<strong>Beoordelen.</strong> De arbodienst beoordeelt de blootstelling met een rekenmodel, uitgaande van het echte werk: korte klussen binnen, vaak in kleine ruimtes.',
       '<strong>Maatregelen.</strong> Waar het kan een schuim zonder diisocyanaten, ventilatie bij solderen, en handschoenen als laatste stap. De afweging gaat in het plan van aanpak.',
