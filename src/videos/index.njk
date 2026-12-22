@@ -2,36 +2,26 @@
 {
   "layout": "layouts/believe.njk",
   "permalink": "/videos/index.html",
+  "headExtra": "<link rel=\"stylesheet\" href=\"/css/index.css\">",
   "seo": { "title": "Videos | Quickler", "description": "Every Quickler video, each with its full transcript.", "canonical": "https://quickler.co/videos/", "lang": "en" }
 }
 ---
-<style>
-.shell-wide.rec-shell:has(.sg){max-width:1180px}.site-record:has(.sg){max-width:none}
-.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
-@media(max-width:900px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.sg{grid-template-columns:minmax(0,1fr)}}
-.sg-c{display:block;border:1px solid var(--line,#e5e5e5);border-radius:12px;overflow:hidden;color:inherit;background:var(--card,transparent)}
-.sg-i{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:rgba(127,127,127,.14)}
-.sg-ph{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:16/9;background:rgba(127,127,127,.14);font-weight:600}
-.sg-b{padding:12px 14px}
-.sg-t a{color:inherit;text-decoration:none}.sg-t a:hover{text-decoration:underline}
-.sg-t{font-size:1.02rem;margin:0 0 4px;line-height:1.3}
-.sg-m{margin:0;font-size:.85rem;opacity:.75}
-</style>
-<div class="card">
-  <h1 class="site-home-h2" style="font-size:2rem">Videos.</h1>
-  <p class="site-words">Every Quickler video, each with its full transcript.</p>
-  <div class="sg">
+<div class="idx">
+  <header class="idx-head">
+    <h1 class="idx-title">Videos.</h1>
+    <p class="idx-sub">Every Quickler video, each with its full transcript.</p>
+  </header>
+  <div class="idx-grid sg">
   {%- set mons = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"] %}
   {%- for v in videos %}
     {%- set dp = v.uploadDate.split("-") %}
-    <div class="sg-c">
+    <div class="idx-card idx-card-media">
       {%- if v.video %}
-      <video class="sg-i" controls preload="none" playsinline poster="{{ v.poster }}" src="{{ v.video }}" width="640" height="360"></video>
+      <video class="idx-media" controls preload="none" playsinline poster="{{ v.poster }}" src="{{ v.video }}" width="640" height="360"></video>
       {%- else %}
-      <a href="{{ v.page or ('/videos/' + v.slug + '/') }}"><img class="sg-i" src="{{ v.poster }}" alt="" loading="lazy" width="640" height="360"></a>
+      <a href="{{ v.page or ('/videos/' + v.slug + '/') }}"><img class="idx-media" src="{{ v.poster }}" alt="" loading="lazy" width="640" height="360"></a>
       {%- endif %}
-      <div class="sg-b"><h2 class="sg-t"><a href="{{ v.page or ('/videos/' + v.slug + '/') }}">{{ v.title }}</a></h2><p class="sg-m">{{ dp[2] | int }} {{ mons[(dp[1] | int) - 1] }} {{ dp[0] }}{% if v.durationText %}, {{ v.durationText }}{% endif %}</p></div>
+      <div class="idx-card-body"><p class="idx-kicker"><span>{{ dp[2] | int }} {{ mons[(dp[1] | int) - 1] }} {{ dp[0] }}{% if v.durationText %}, {{ v.durationText }}{% endif %}</span></p><h2 class="idx-card-t"><a href="{{ v.page or ('/videos/' + v.slug + '/') }}">{{ v.title }}</a></h2></div>
     </div>
   {%- endfor %}
   </div>

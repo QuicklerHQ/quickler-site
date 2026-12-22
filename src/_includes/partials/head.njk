@@ -137,7 +137,7 @@ preload are identical on every page -> defined ONCE here. -#}
   <style>{{ headStyle | safe }}</style>
   {%- endif %}
   {%- if headExtra %}
-  {{ headExtra | safe }}
+  {{ headExtra | replace('/css/index.css"', '/css/index.css?v=' + site.version + '"') | safe }}
   {%- endif %}
   <script>try{if(localStorage.getItem('q_notrack')==='1'||/[?&]notrack=1/.test(location.search))window.__qNo=1}catch(e){}if(!window.__qNo&&/(^|\.)quickler\.co$/.test(location.hostname)){var b=document.createElement('script');b.defer=true;b.src='https://static.cloudflareinsights.com/beacon.min.js';b.setAttribute('data-cf-beacon','{"token": "38f30051320746aaa7e6a8a5d5a20757"}');document.head.appendChild(b);}</script>
 </head>
