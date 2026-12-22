@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def load_tokens():
     """Pull --name: value pairs from tokens.css and the styles.v2 :root shim."""
     raw = {}
-    for f in ["src/css/tokens.css", "css/styles.v2.css"]:
+    for f in ["src/css/q-tokens.css", "src/css/tokens.css", "css/styles.v2.css"]:
         text = (ROOT / f).read_text(encoding="utf-8")
         # only the first :root block of each file (the shim / canonical defs)
         m = re.search(r":root\s*\{(.*?)\}", text, re.S)

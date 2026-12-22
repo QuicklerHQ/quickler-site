@@ -1,0 +1,128 @@
+/* GENERATED, DO NOT EDIT. Source: design/tokens.json (sha256 762564322f3f555c).
+Change a value there and run: python3 design/build_tokens.py
+For quickler.co. Every name is --q-*; the site points its own names at these. */
+
+:root {
+  /* ---------- Brand ---------- */
+  --q-fuchsia-600: #D01678; /* logo, primary buttons, links. 5.2:1 on white */
+  --q-fuchsia-700: #AE1163; /* hover/pressed, fuchsia text on tints. 6.9:1 on white */
+  --q-fuchsia-100: #F9D0E4; /* focus halo, selected outline (decoration only) */
+  --q-fuchsia-50: #FCE8F2; /* selected nav tab. Row and menu hover use --q-hover-pink (half strength) by Philip's 21 Dec 21:11 word */
+
+  /* ---------- Neutrals (pure neutral greys, equal R, G and B: Philip 22 Dec 2026; text inks unchanged) ---------- */
+  --q-ink-900: #141018; /* headings, logo text. 18.8:1 */
+  --q-ink-700: #2A2530; /* body and table text. 14.9:1 */
+  --q-ink-500: #5C5664; /* labels, dates, helper text. 7.1:1 */
+  --q-ink-400: #8A8491; /* placeholders and disabled ONLY. 3.6:1, never for real text */
+  --q-icon:    #8A8491; /* edit, delete, drag icons at rest; Ink 700 on hover. Delete turns red only on hover */
+  --q-border:  #E4E4E4; /* card and input edges */
+  --q-border-strong: #D6D6D6; /* a firmer edge (inputs on the website) */
+  --q-divider: #EDEDED; /* table row lines, progress track */
+  --q-sunken:  #EFEFEF; /* table/section headers, wells */
+  --q-page:    #F7F7F7; /* page background */
+  --q-surface: #FFFFFF; /* cards, the report sheet */
+  --q-hover:   #F7F7F7; /* row hover and selected row on the website and in the kit */
+  --q-on-accent: #FFFFFF; /* text on a fuchsia or dark fill */
+
+  /* ---------- Status (only ever for status) ---------- */
+  --q-ok-fill: #16A34A; /* bright green: score bar, progress fill, dots, solid badges. Not for small text */
+  --q-ok:      #15803D; /* green text and pills: OK / Yes / Complete. 5.0:1 on white */
+  --q-ok-bg:   #DCFCE7;
+  --q-ok-edge: #BBF7D0; /* pill edge on the engine's web page and PDFs */
+  --q-action:  #8F5300; /* Action needed. 5.5:1 on tint */
+  --q-action-bg: #FFF1D6;
+  --q-action-edge: #DDCBB2; /* pill edge on the engine's web page and PDFs */
+  --q-fail-fill: #DC2626; /* bright red: fault counts, dots, solid badges, the to-do bar */
+  --q-fail:    #B91C1C; /* red text and pills: Fail / No / Fault. 6.5:1 on white */
+  --q-fail-bg: #FEE2E2;
+  --q-fail-edge: #FECACA; /* pill edge on the engine's web page and PDFs */
+  --q-na:      #5C5664; /* N/A text */
+  --q-na-bg:   #E6E6E6; /* N/A fill, pills and bars */
+
+  /* ---------- Type ---------- */
+  --q-font:    'Space Grotesk', system-ui, sans-serif;
+  --q-text-eyebrow: 12px; /* weight 500, uppercase, letter-spacing .12em */
+  --q-text-meta: 13px; /* labels, captions, pill text */
+  --q-text-small: 14px;
+  --q-text-body: 15px; /* body + table rows; line-height 1.45 */
+  --q-text-h3: 16px; /* section headings; weight 700 */
+  --q-text-h2: 22px; /* weight 700, letter-spacing -0.01em */
+  --q-text-stat: 32px; /* summary numbers; weight 700 */
+  --q-text-h1: 40px; /* report title; weight 700, letter-spacing -0.02em, line-height 1.1 */
+  --q-leading-body: 1.45;
+  --q-leading-tight: 1.1;
+  --q-weight-regular: 400;
+  --q-weight-medium: 500;
+  --q-weight-semibold: 600;
+  --q-weight-bold: 700;
+
+  /* ---------- Spacing: only these values ---------- */
+  --q-space-1: 4px;
+  --q-space-2: 8px; /* inside a group: label to value, title to meta */
+  --q-space-3: 12px; /* pills, compact rows */
+  --q-space-4: 16px; /* between cards, between buttons */
+  --q-space-5: 24px; /* card padding, between groups, row side padding */
+  --q-space-6: 32px; /* between major sections */
+  --q-space-7: 48px; /* page padding (desktop) */
+  --q-space-8: 64px; /* big page margins, hero spacing */
+
+  /* ---------- Corners: only these four (Philip 22 Dec 2026, BRAND.md 'Tokens and corners') ---------- */
+  --q-radius-box: 4px; /* holds content and is not clickable */
+  --q-radius-micro: 2px; /* very small shapes: chart bars, swatches, bar ends */
+  --q-radius-control: 999px; /* everything you can click or tap */
+  --q-radius-field: 10px; /* text inputs, selects, textareas */
+
+  /* ---------- DEPRECATED corners, today's values: remove in the corner sweep, do not use in new work ---------- */
+  --q-radius-sm: 6px; /* swatches, tiny chips */
+  --q-radius-md: 12px; /* buttons, inputs, toasts */
+  --q-radius-lg: 16px; /* cards, report sections */
+  --q-radius-xl: 20px; /* large panels */
+  --q-radius-pill: 999px;
+
+  /* ---------- Lines, shadow and focus ---------- */
+  --q-border-width: 1px;
+  --q-shadow-float: 0 8px 24px rgba(20,16,24,.12); /* only for things that float: menus, dialogs, toasts, tooltips */
+  --q-focus-width: 2px;
+  --q-focus-offset: 2px;
+  --q-focus-colour: var(--q-fuchsia-600);
+  --q-line:    1px solid var(--q-border); /* use as box-shadow: inset 0 0 0 1px var(--q-border) for cards */
+  --q-row-line: 1px solid var(--q-divider);
+  --q-focus:   0 0 0 3px var(--q-fuchsia-100), 0 0 0 1px var(--q-fuchsia-600); /* today's halo; the new ring is the three q-focus-* values above */
+
+  /* ---------- Layout ---------- */
+  --q-report-max: 960px; /* report reading width */
+  --q-app-max: 1200px;
+  --q-touch:   44px; /* minimum button/tap height */
+
+  /* ---------- IconButton, its download menu and toast (names as on branch icon-button-2026-12-22) ---------- */
+  --q-control-size: 40px; /* the visible circle, and a menu item's height */
+  --q-control-icon: 18px;
+  --q-control-stroke: 2px; /* on the icon's 24 grid */
+  --q-control-ring: 2px; /* focus ring, its offset, and the spinner's line */
+  --q-control-pad: 6px; /* inside the menu */
+  --q-control-hover: #E6E6E6;
+  --q-control-pressed: #E4E4E4;
+
+  /* ---------- Weather card (components, Philip 22 Dec 2026) ---------- */
+  --q-weather-bg: var(--q-page);
+  --q-weather-edge: var(--q-border);
+  --q-weather-radius: var(--q-radius-box);
+  --q-weather-width: 260px;
+  --q-weather-padding: 24px 22px;
+  --q-weather-icon: 40px;
+  --q-weather-icon-stroke: 1.6px;
+  --q-weather-icon-colour: var(--q-ink-700);
+  --q-weather-top-gap: 10px;
+  --q-weather-divider: var(--q-divider);
+  --q-weather-divider-above: 20px;
+  --q-weather-divider-below: var(--q-space-4);
+  --q-weather-row-gap: var(--q-space-3);
+  --q-weather-column-gap: 10px;
+  --q-weather-value-gap: 2px;
+  --q-weather-temp-size: var(--q-text-stat);
+  --q-weather-temp-tracking: -0.02em;
+  --q-weather-temp-leading: 1;
+  --q-weather-condition-size: 14.5px;
+  --q-weather-label-size: 12.5px;
+  --q-weather-value-size: var(--q-text-body);
+}

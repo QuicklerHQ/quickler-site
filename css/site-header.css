@@ -24,16 +24,16 @@ html body nav.nav-primary[aria-label] .nav-actions a.nav-login:hover:not(#nx) { 
 html body nav.nav-primary[aria-label] .nav-actions a.nav-cta-pill:not(#nx) {
   display: inline-flex !important; align-items: center; margin: 0 !important; white-space: nowrap !important;
   padding: var(--q-space-3) var(--q-space-5) !important; font-size: var(--fs-base) !important; font-weight: 700 !important; line-height: 1.2 !important;
-  text-transform: none !important; letter-spacing: 0 !important; border-radius: var(--q-radius-md) !important; color: var(--on-dark) !important;
+  text-transform: none !important; letter-spacing: 0 !important; border-radius: var(--radius-control) !important; color: var(--on-dark) !important;
   min-height: var(--q-touch); box-sizing: border-box; background: var(--q-fuchsia-600) !important;
   box-shadow: none !important; transform: none !important;
 }
 html body nav.nav-primary[aria-label] .nav-toggle:not(#nx) {
   display: inline-flex !important; flex-direction: column; align-items: center; justify-content: center; gap: var(--q-space-1);
   width: 44px !important; height: 44px !important; min-width: 44px !important; padding: 0 !important; margin: 0 0 0 -10px !important;
-  background: none !important; border: 0 !important; box-shadow: none !important; border-radius: var(--q-radius-md) !important; cursor: pointer; font-size: 0 !important;
+  background: none !important; border: 0 !important; box-shadow: none !important; border-radius: var(--radius-control) !important; cursor: pointer; font-size: 0 !important;
 }
-html body nav.nav-primary[aria-label] .nav-toggle .hamburger-line { display: block; width: 20px; height: 2px; border-radius: 2px; background: var(--q-ink-900) !important; transition: transform var(--motion-base) ease, opacity var(--motion-base) ease; }
+html body nav.nav-primary[aria-label] .nav-toggle .hamburger-line { display: block; width: 20px; height: 2px; border-radius: var(--radius-micro); corner-shape: var(--corner); background: var(--q-ink-900) !important; transition: transform var(--motion-base) ease, opacity var(--motion-base) ease; }
 html body nav.nav-primary[aria-label].nav-open .nav-toggle .hamburger-line:nth-child(1) { transform: translateY(6px) rotate(45deg); }
 html body nav.nav-primary[aria-label].nav-open .nav-toggle .hamburger-line:nth-child(2) { opacity: 0; }
 html body nav.nav-primary[aria-label].nav-open .nav-toggle .hamburger-line:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
@@ -53,7 +53,7 @@ html body nav.nav-primary[aria-label].nav-open .nav-menu:not(#nx) {
 }
 html body nav.nav-primary[aria-label] .nav-menu a:not(#nx) {
   display: block !important; width: auto !important; grid-column: auto !important; justify-self: auto !important; margin: 0 !important;
-  background: none !important; color: var(--q-ink-900) !important; border-radius: var(--q-radius-md) !important; text-align: center;
+  background: none !important; color: var(--q-ink-900) !important; border-radius: var(--radius-control) !important; text-align: center;
   font-size: var(--fs-h3) !important; font-weight: 500 !important; padding: var(--q-space-3) var(--q-space-4) !important; text-transform: none !important; letter-spacing: 0 !important;
 }
 html body nav.nav-primary[aria-label] .nav-menu a:hover:not(#nx), html body nav.nav-primary[aria-label] .nav-menu a:focus-visible:not(#nx) { background: var(--q-sunken) !important; color: var(--q-fuchsia-700) !important; }

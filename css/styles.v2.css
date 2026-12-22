@@ -138,8 +138,8 @@ a {
 }
 
 :focus-visible {
-    outline: 3px solid var(--blue);
-    outline-offset: 3px;
+    outline: var(--focus-width) solid var(--focus-color);
+    outline-offset: var(--focus-offset);
 }
 
 h1,
@@ -199,7 +199,6 @@ nav {
     gap: var(--q-space-4);
     background: var(--surface-card);
     border: var(--border-strong);
-    border-radius: var(--radius-pill);
     box-shadow: none;
     transition: padding var(--motion-base) ease, box-shadow var(--motion-base) ease, margin-top var(--motion-base) ease, width var(--motion-base) ease, border-radius var(--motion-base) ease, top var(--motion-base) ease;
 }
@@ -246,7 +245,7 @@ nav.nav-scrolled .nav-menu a.nav-cta-pill { padding-top: var(--q-space-2) !impor
     width: 46px;
     height: 46px;
     border: var(--border);
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-control);
     background: var(--surface-card);
     align-items: center;
     justify-content: center;
@@ -258,7 +257,7 @@ nav.nav-scrolled .nav-menu a.nav-cta-pill { padding-top: var(--q-space-2) !impor
 .hamburger-line {
     width: 18px;
     height: 2px;
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-micro); corner-shape: var(--corner);
     background: var(--accent);
     transition: transform var(--motion-base) ease, opacity var(--motion-base) ease;
 }
@@ -279,7 +278,7 @@ nav.nav-scrolled .nav-menu a.nav-cta-pill { padding-top: var(--q-space-2) !impor
     font-size: var(--fs-ui);
     font-weight: 600;
     padding: var(--q-space-3) var(--q-space-3);
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-control);
     white-space: nowrap;
     transition: background-color var(--motion-base) ease, color var(--motion-base) ease, transform var(--motion-base) ease;
 }
@@ -316,7 +315,7 @@ section#top {
 .card-link,
 .detail-shell {
     border: var(--border-strong);
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-box); corner-shape: var(--corner);
     background: var(--surface-card);
     box-shadow: none;
 }
@@ -327,7 +326,7 @@ section#top {
     align-items: center;
     gap: var(--space-2);
     padding: var(--space-2) var(--space-3);
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-box); corner-shape: var(--corner);
     background: var(--white-a72);
     border: var(--border);
     color: var(--accent);
@@ -456,7 +455,7 @@ section > .card-link-grid:first-child {
     gap: var(--space-2);
     min-height: 48px;
     padding: var(--space-3) var(--space-4);
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-control);
     border: var(--border);
     text-decoration: none;
     font-size: var(--fs-ui);
@@ -534,7 +533,7 @@ section > .card-link-grid:first-child {
     gap: var(--space-2);
     margin: 0;
 }
-.cookie-button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.cookie-button:focus-visible { outline: var(--focus-width) solid var(--focus-color); outline-offset: var(--focus-offset); }
 @media (max-width: 640px) {
     .cookie-banner {
         flex-direction: column;
@@ -676,7 +675,7 @@ footer a {
     padding: var(--space-3) var(--space-4);
     border-left: 3px solid var(--highlight);
     background: var(--q-fuchsia-a8);
-    border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+    border-radius: 0 var(--radius-box) var(--radius-box) 0; corner-shape: var(--corner);
 }
 
 .section-tight {
@@ -735,7 +734,7 @@ footer a {
     }
 
     .nav-menu a {
-        border-radius: var(--radius-pill);
+        border-radius: var(--radius-control);
         padding: clamp(8px, 1.6vh, 14px) 22px;
         color: var(--on-dark) !important;
         font-size: clamp(1.1rem, 4.5vw, 1.6rem);
@@ -784,7 +783,7 @@ footer a {
         text-align: center;
         padding: var(--q-space-4) var(--q-space-4) !important;
         font-size: var(--fs-ui) !important;
-        border-radius: var(--radius-lg) !important;
+        border-radius: var(--radius-control) !important;
         box-shadow: none !important;
     }
 
@@ -818,7 +817,7 @@ footer a {
     .page-shell,
     .card-link,
     .detail-shell {
-        border-radius: var(--radius-lg);
+        border-radius: var(--radius-box); corner-shape: var(--corner);
     }
 
     h1 {
@@ -899,7 +898,7 @@ footer a {
         right: var(--page-gutter);
         left: var(--page-gutter);
         width: auto;
-        border-radius: var(--radius-xl);
+        border-radius: var(--radius-box); corner-shape: var(--corner);
     }
 
     section {
@@ -913,7 +912,7 @@ footer a {
     .page-shell,
     .card-link,
     .detail-shell {
-        border-radius: var(--radius-lg);
+        border-radius: var(--radius-box); corner-shape: var(--corner);
     }
 
     .page-shell,
@@ -1533,7 +1532,7 @@ nav {
     display: block;
     width: 56px;
     height: 4px;
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-micro); corner-shape: var(--corner);
     margin: clamp(16px, 2vw, 22px) auto 0;
     background: var(--brand-gradient);
 }
@@ -1573,7 +1572,7 @@ nav {
    one screen (4 stacked cards would overflow). */
 .story-tag {
     padding: var(--space-2) var(--space-4);
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-box); corner-shape: var(--corner);
     border: var(--border-strong);
     background: var(--surface-card);
     color: var(--ink);
@@ -1614,7 +1613,7 @@ nav {
     display: block;
     background: var(--surface-card);
     border: var(--border);
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-box); corner-shape: var(--corner);
     padding: clamp(22px, 2.4vw, 30px);
     text-decoration: none;
     color: var(--ink);
@@ -1680,7 +1679,7 @@ nav {
 .video-lightbox-frame {
     position: relative;
     aspect-ratio: 16 / 9;
-    background: #000;
+    background: var(--pic-black);
 }
 .video-lightbox-frame iframe {
     position: absolute;
@@ -1696,7 +1695,7 @@ nav {
     z-index: 2;
     width: 40px;
     height: 40px;
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-control);
     border: none;
     background: var(--surface);
     color: var(--ink-strong);
@@ -1731,7 +1730,7 @@ nav {
 .card-link {
     background: var(--surface-card);
     border: var(--border);
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-box); corner-shape: var(--corner);
     padding: clamp(22px, 2.4vw, 30px);
     gap: var(--space-3);
     transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
@@ -1765,10 +1764,10 @@ nav {
     margin: clamp(20px, 3vw, 32px) auto 0;
     aspect-ratio: 16 / 9;
     min-height: 0;
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-box); corner-shape: var(--corner);
     overflow: hidden;
     box-shadow: var(--ring);
-    background: #000;
+    background: var(--pic-black);
 }
 /* Standalone video panel: the walkthrough gets its OWN reel screen (a
    composed "watch it work" moment) instead of being crammed under the 3
@@ -1835,8 +1834,8 @@ nav {
 }
 .yt-lite-play svg path:first-child { transition: fill var(--motion-base) ease; opacity: 0.92; }
 .yt-lite:hover .yt-lite-play { transform: scale(1.08); }
-.yt-lite:hover .yt-lite-play svg path:first-child { fill: #f00; opacity: 1; }
-.yt-lite:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.yt-lite:hover .yt-lite-play svg path:first-child { fill: var(--pic-ff0000); opacity: 1; }
+.yt-lite:focus-visible { outline: var(--focus-width) solid var(--focus-color); outline-offset: var(--focus-offset); }
 
 /* ============================================================
    BRAND NAV: the top bar is the Quickler logo gradient with the
@@ -1845,7 +1844,6 @@ nav {
 nav {
     background: var(--gradient) !important;
     border: none !important;
-    border-radius: var(--radius-pill) !important;
     /* NOTE: do NOT use overflow:hidden here -- it clips the mobile
        dropdown (.nav-menu is a child of nav) so the menu appears not to
        open on real phones. The gradient already respects border-radius;
@@ -1909,7 +1907,7 @@ nav {
     gap: var(--space-2);
     width: 42px;
     padding: var(--space-3) 0 var(--space-3);
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-box); corner-shape: var(--corner);
     pointer-events: none;
     color: var(--on-dark);
     /* Solid brand-gradient pill so the white arrow always reads against
@@ -2044,7 +2042,7 @@ nav {
     scroll-snap-align: none;
     /* Soft tinted band so the article reads as a designed section, not a raw
        tail dumped after the reel. */
-    background: linear-gradient(180deg, var(--grey-50, #F7F7F7) 0%, #ffffff 220px);
+    background: linear-gradient(180deg, var(--grey-50, var(--q-page)) 0%, var(--q-surface) 220px);
     color: var(--ink);
     padding: clamp(56px, 9vh, 110px) var(--gutter) clamp(48px, 8vh, 96px);
 }
@@ -2099,7 +2097,7 @@ nav {
     background: var(--surface);
     border: 1px solid var(--line, rgba(20,30,70,0.1));
     border-left: 4px solid var(--blue, var(--q-fuchsia-600));
-    border-radius: var(--radius-md, 12px);
+    border-radius: var(--radius-box); corner-shape: var(--corner);
     box-shadow: none;
 }
 .story-seo-inner h2 + ul li { margin: 0.55em 0; padding-left: 1.4em; position: relative; }
@@ -2108,7 +2106,7 @@ nav {
     position: absolute;
     left: 0; top: 0.62em;
     width: 7px; height: 7px;
-    border-radius: 2px;
+    border-radius: var(--radius-micro); corner-shape: var(--corner);
     background: var(--blue, var(--q-fuchsia-600));
 }
 
@@ -2145,7 +2143,7 @@ nav {
     width: 100%;
     padding: var(--space-3) var(--space-3);
     border: var(--border-strong);
-    border-radius: var(--radius-md);
+    border-radius: var(--radius-field); corner-shape: var(--corner);
     background: var(--surface-card);
     color: var(--ink);
     font: inherit;
@@ -2154,9 +2152,7 @@ nav {
 .contact-clean-form textarea { resize: vertical; min-height: 84px; }
 .contact-clean-form input:focus,
 .contact-clean-form textarea:focus {
-    outline: none;
     border-color: var(--blue);
-    box-shadow: 0 0 0 3px var(--q-fuchsia-a15);
 }
 .contact-clean-form .btn { width: 100%; margin-top: var(--space-1); }
 .contact-clean-alt { margin-top: var(--space-3); font-size: var(--fs-intro); color: var(--ink-soft); }
@@ -2209,7 +2205,7 @@ nav {
 .story-scroll::-webkit-scrollbar-track { background: transparent; }
 .story-scroll::-webkit-scrollbar-thumb {
     background: rgba(120, 130, 160, 0.5);
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-micro); corner-shape: var(--corner);
 }
 
 .story {
@@ -2260,7 +2256,7 @@ nav {
     align-items: center;
     justify-content: center;
     border: 0;
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-control);
     background: var(--surface);
     color: var(--blue-text);
     box-shadow: none;
@@ -2353,10 +2349,10 @@ nav {
 .contact-clean-form .ccf-label { font-size: var(--fs-intro); font-weight: 600; margin-bottom: -6px; }
 .contact-clean-form .ccf-opt { font-weight: var(--fw-regular); color: var(--ink-soft); }
 .contact-clean-form .ccf-col { display: flex; flex-direction: column; gap: var(--space-3); }
-.contact-clean-form select { width: 100%; padding: var(--space-3) var(--space-3); font: inherit; font-size: var(--fs-ui); border: var(--border-strong); border-radius: var(--radius-md); background: var(--surface-card); color: var(--ink); }
+.contact-clean-form select { width: 100%; padding: var(--space-3) var(--space-3); font: inherit; font-size: var(--fs-ui); border: var(--border-strong); border-radius: var(--radius-field); corner-shape: var(--corner); background: var(--surface-card); color: var(--ink); }
 
 /* Accessibility (5 Nov 2026): skip link (seen only on focus) and darker small grey text. */
-.skip-link { position: absolute; left: 8px; top: -60px; z-index: 10000; background: var(--surface); color: var(--q-ink-700); padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); font-weight: var(--fw-bold); text-decoration: none; box-shadow: var(--ring); }
-.skip-link:focus { top: 8px; outline: 3px solid var(--q-fuchsia-600); outline-offset: 2px; }
+.skip-link { position: absolute; left: 8px; top: -60px; z-index: 10000; background: var(--surface); color: var(--q-ink-700); padding: var(--space-2) var(--space-3); border-radius: var(--radius-control); font-weight: var(--fw-bold); text-decoration: none; box-shadow: var(--ring); }
+.skip-link:focus { top: 8px; outline: var(--focus-width) solid var(--focus-color); outline-offset: var(--focus-offset); }
 [tabindex="-1"]:focus { outline: none; }
 .site-version { opacity: 1; color: var(--q-ink-500); }

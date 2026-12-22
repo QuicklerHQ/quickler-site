@@ -8,7 +8,7 @@ main a:not([class]):hover, .site-words a:not([class]):hover, .sm-share a:not([cl
 /* Visible focus: one 2px kit-pink outline on every interactive element (Philip 22 Dec 2026, no shadows). */
 a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible,
 textarea:focus-visible, [tabindex]:focus-visible, [role="button"]:focus-visible {
-  outline: 2px solid var(--q-fuchsia-600) !important; outline-offset: 2px !important; /* a real outline, not a shadow: it follows each control's own radius and survives high-contrast mode */
+  outline: var(--focus-width) solid var(--focus-color) !important; outline-offset: var(--focus-offset) !important; /* a real outline, not a shadow: it follows each control's own radius and survives high-contrast mode */
 }
 
 /* Tap targets at least 44px: social icons, Play, burger, cookie buttons. */
@@ -57,8 +57,8 @@ footer .site-foot-social a { min-width: var(--q-touch); min-height: var(--q-touc
 .sm-answers-scroll > table.sm-answers > colgroup { display: none !important; }
 .sm-answers-scroll > table.sm-answers > tbody { display: flex !important; flex-direction: column; gap: var(--q-space-4); }
 details.sm-section-group {
-  background: var(--q-surface) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important; border: 0 !important;
-  border-radius: var(--q-radius-lg) !important; overflow: hidden; break-inside: avoid;
+  background: var(--q-surface) !important; box-shadow: none !important; border: var(--card-border) !important;
+  border-radius: var(--radius-box) !important; corner-shape: var(--corner); overflow: hidden; break-inside: avoid;
 }
 details.sm-section-group > summary {
   background: var(--q-sunken) !important; padding: var(--q-space-4) var(--q-space-5) !important; margin: 0 !important; border: 0 !important;
@@ -83,7 +83,7 @@ details.sm-section-group .sm-longval {
 details.sm-section-group .sm-longval + .sm-longval { margin-top: var(--q-space-2) !important; }
 details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol { padding-left: var(--q-space-5) !important; margin: var(--q-space-2) 0 !important; }
 .sm-submission .card, .site-record .card {
-  background: var(--card-bg); box-shadow: none !important; border: var(--card-border) !important; border-radius: var(--card-radius) !important;
+  background: var(--card-bg); box-shadow: none !important; border: var(--card-border) !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner);
 }
 /* Title block: h1 then the Ink 500 meta line, 8px apart. */
 .sm-submission .sm-rt-text { color: var(--q-ink-900) !important; }
@@ -91,7 +91,7 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
 
 /* To do list: not a status, so no status red and no warning sign. Neutral card, count in a grey pill, Divider rows. */
 .sm-score-card h2 { color: var(--q-ink-900) !important; font-size: var(--q-text-h3) !important; }
-.sm-score-card .sm-score-tile { border: 0 !important; background: var(--q-na-bg) !important; border-radius: var(--q-radius-pill) !important; height: 28px; box-sizing: border-box; padding: 0 var(--q-space-3) !important; }
+.sm-score-card .sm-score-tile { border: 0 !important; background: var(--q-na-bg) !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner); height: 28px; box-sizing: border-box; padding: 0 var(--q-space-3) !important; }
 .sm-score-card .sm-score-tile > div { color: var(--q-na) !important; font-size: var(--q-text-meta) !important; }
 .sm-score-card .sm-todo-body { border-top: var(--q-row-line) !important; margin-top: var(--q-space-4) !important; padding-top: 0 !important; }
 .sm-score-card .sm-issue-row { border-top: var(--q-row-line); }
@@ -103,7 +103,7 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
 /* Status pills: always words, the kit's four tints. */
 
 /* Cookie card: white card with a Border edge, kit buttons. */
-.cookie-banner { background: var(--q-surface) !important; box-shadow: inset 0 0 0 1px var(--q-border) !important; border: 0 !important; border-radius: var(--q-radius-lg) !important; color: var(--q-ink-700) !important; }
+.cookie-banner { background: var(--q-surface) !important; box-shadow: var(--ring) !important; border: 0 !important; /* a floating notice: its 1px edge stays drawn inside, so the banner does not change size or re-wrap */ border-radius: var(--radius-box) !important; corner-shape: var(--corner); color: var(--q-ink-700) !important; }
 
 /* ---- COMPONENTS (design system part 4, aye W-D-S-1) ------------------------------
    ONE BUTTON FAMILY, three looks, all read the --btn-* tokens in tokens.css:
@@ -113,7 +113,7 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
    The video player's round icon buttons (.qp-btn) are controls, not part of the family. */
 .btn, .btn-secondary, .btn-round-add, .hey-btn, .wf-action-btn, .hc-btn, .hc-pill, .cookie-button, .footer-cta-actions a, main .btn-round-add.btn-round-add-primary {
   display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
-  min-height: var(--btn-h); padding: 0 var(--btn-pad-x) !important; border: 0 !important; border-radius: var(--btn-radius) !important;
+  min-height: var(--btn-h); padding: 0 var(--btn-pad-x) !important; border: 0 !important; border-radius: var(--radius-control) !important;
   font-weight: var(--btn-weight) !important; font-size: var(--fs-ui); line-height: 1.2; text-transform: none !important;
   letter-spacing: 0 !important; text-decoration: none; filter: none !important;
   background: var(--btn-secondary-bg) !important; color: var(--btn-secondary-fg) !important; box-shadow: var(--btn-secondary-edge) !important;
@@ -134,19 +134,19 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
 }
 .cookie-button { min-height: var(--btn-h); }
 /* appui/base.css still gives .btn.btn-primary a pill and its own padding at higher specificity: bring it into the one family (register page). */
-.btn.btn-primary { border-radius: var(--btn-radius) !important; padding: 0 var(--btn-pad-x) !important; font-size: var(--fs-ui) !important; border: 0 !important; }
+.btn.btn-primary { border-radius: var(--radius-control) !important; padding: 0 var(--btn-pad-x) !important; font-size: var(--fs-ui) !important; border: 0 !important; }
 
 /* No big fuchsia fills: the film frame, the old coloured band, the mock tint. */
 .hey-band { background: var(--q-surface) !important; color: var(--q-ink-700) !important;  }
 .hey-band-h, .hey-band-sub { color: var(--q-ink-900) !important; }
 .hey-note-light { color: var(--q-ink-500) !important; }
 /* The "NEW!" tag in the menu is not a status and not a link: Sunken chip, Ink 900. */
-nav .nav-new { background: var(--q-sunken) !important; color: var(--q-ink-900) !important; border-radius: var(--q-radius-sm) !important; }
+nav .nav-new { background: var(--q-sunken) !important; color: var(--q-ink-900) !important; border-radius: var(--radius-control) !important; }
 /* App-window hint reads as the kit toast; scrollbar thumb is neutral. */
-.aw-hover-hint { background: var(--q-ink-900) !important; color: var(--on-dark) !important; border-radius: var(--q-radius-md) !important;  }
+.aw-hover-hint { background: var(--q-ink-900) !important; color: var(--on-dark) !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner);  }
 .aw-sb-thumb { background: var(--line-strong) !important;  }
 /* Cards: a 1px Border edge, no drop shadows. */
-.hey-shot { box-shadow: inset 0 0 0 1px var(--q-border) !important; }
+.hey-shot { box-shadow: none !important; border: var(--card-border) !important; }
 .hey-faq-row { border-bottom-color: var(--q-divider) !important; }
 /* The page cloud: white chips with a Border edge, Ink 900 words; the tick is Ink 500 (green means OK, and these are not statuses). */
 main .btn-round-add.btn-round-add-primary { background: var(--q-surface) !important; color: var(--q-ink-900) !important; border-color: var(--q-border) !important;  }
@@ -160,12 +160,16 @@ main .btn-round-add.btn-round-add-primary:hover { background: var(--q-sunken) !i
 }
 
 /* ---- No drop shadows: cards, windows, phones, quotes get a 1px Border edge. */
-.story-video-embed, .hey-shot-phone, .aw, .aw-ba2-col, .aw-ba2-arrow, .aw-dl-menu, .lc-chat, .lc-panel, .aw-lb-btn, .skip-link {
-  box-shadow: inset 0 0 0 1px var(--q-border) !important;
+.story-video-embed, .hey-shot-phone, .aw, .aw-ba2-col, .aw-dl-menu, .lc-panel {
+  box-shadow: none !important; border: var(--card-border) !important;
+}
+/* Controls keep their 1px edge drawn inside, so a round button does not change size. */
+.aw-ba2-arrow, .lc-chat, .aw-lb-btn, .skip-link {
+  box-shadow: var(--ring) !important;
 }
 /* Quote name chips are labels, not links: Ink 500 on white. The linked quote is a plain card, Sunken on hover. */
 /* "TAP" marks on the phone pictures: status red is only for status, so Ink 900. */
-.snap-tap-label { background: var(--q-ink-900) !important;  border-radius: var(--q-radius-pill) !important; }
+.snap-tap-label { background: var(--q-ink-900) !important;  border-radius: var(--radius-box) !important; corner-shape: var(--corner); }
 .snap-tap-ring { border-color: var(--q-ink-900) !important; box-shadow: 0 0 0 4px var(--white-a90) !important; }
 .skip-link { color: var(--q-ink-900) !important; background: var(--q-surface) !important; }
 .site-version { color: var(--q-ink-500) !important; }
@@ -192,7 +196,7 @@ kbd { box-shadow: none !important; }
 nav .nav-menu { box-shadow: var(--ring) !important; }
 .wf-action-btn:hover { box-shadow: none !important; }
 .wa-bubble { box-shadow: none !important; }
-img[data-gallery="1"]:hover, img.wa-photo:hover { box-shadow: 0 0 0 3px var(--q-fuchsia-600) !important; }
+img[data-gallery="1"]:hover, img.wa-photo:hover { outline: var(--focus-width) solid var(--q-fuchsia-600) !important; }
 .wa-day { box-shadow: none !important; }
 .wa-vdot { box-shadow: none !important; }
 
@@ -200,7 +204,7 @@ img[data-gallery="1"]:hover, img.wa-photo:hover { box-shadow: 0 0 0 3px var(--q-
    Two paddings (--card-pad, --card-pad-sm). Every card class on the site reads the --card-* tokens in tokens.css.
    Record-style pages keep their own card rules above (the same look, drawn as the app draws it). */
 .card, .wf-card, .rec-tile, .hc-fig, .hc-cta, .hey-shot, .hey-band, .hey-panel, .card-link {
-  background: var(--card-bg); border: var(--card-border) !important; border-radius: var(--card-radius) !important; box-shadow: none !important;
+  background: var(--card-bg); border: var(--card-border) !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner); box-shadow: none !important;
 }
 .wf-card:hover, .rec-tile:hover, .card-link:hover { border-color: var(--line-strong) !important; box-shadow: none !important; }
 .card, .wf-card, .hey-band { padding: var(--card-pad); }
@@ -223,7 +227,7 @@ body h1.site-home-h2, body .page-shell h1, body .help-body h1, body h1.clip-titl
 }
 
 /* ---- The "coming soon" slot on the feature pages (each page carried its own copy with old colours) ---- */
-.fx-slot { border: 1px dashed var(--line-strong) !important; border-radius: var(--radius-lg) !important; color: var(--text-muted) !important; }
+.fx-slot { border: 1px dashed var(--line-strong) !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner); color: var(--text-muted) !important; }
 
 /* ---- Older pages (legal, cookies, terms, help shell) sit in the same page frame as every other wide page ---- */
 body.page-inner .page-shell { width: min(100% - 2 * var(--frame-gutter), var(--frame-max)); max-width: none; margin-inline: auto; }
@@ -255,15 +259,15 @@ body.page-inner { background: var(--bg) !important; }
 body.page-app, body.page-inner { background: var(--bg) !important; }
 body.page-app main, body.page-app footer, body.page-inner main, body.page-inner footer { background: transparent; }
 /* The guide's key-points box and the contents box are cards like every other: white, one edge, one corner. */
-.art-facts { background: var(--card-bg); border: var(--card-border); border-radius: var(--card-radius); }
+.art-facts { background: var(--card-bg); border: var(--card-border); border-radius: var(--radius-box); corner-shape: var(--corner); }
 /* Legal pages: the intro card, the facts cards and the text card share one edge colour, one corner and one width. */
-.page-shell, .detail-shell { border: var(--card-border); border-radius: var(--card-radius); background: var(--card-bg); }
+.page-shell, .detail-shell { border: var(--card-border); border-radius: var(--radius-box); corner-shape: var(--corner); background: var(--card-bg); }
 body.page-inner .detail-shell { width: min(100% - 2 * var(--frame-gutter), var(--frame-max)); max-width: none; margin-inline: auto; }
 body.page-inner .detail-body { max-width: 46rem; }
 @media (max-width: 640px) { body.page-inner .detail-shell { width: auto; margin-inline: 0; } }
 
 /* One corner for every card class (the legal, guide and template cards drew 16px, the hub cards 18px). */
-.page-shell, .detail-shell, .card-link, .art-card, .art-facts, .art-toc details, .qs-part { border-radius: var(--card-radius); }
+.page-shell, .detail-shell, .card-link, .art-card, .art-facts, .art-toc details, .qs-part { border-radius: var(--radius-box); corner-shape: var(--corner); }
 .art .art-facts, .art-facts { background: var(--card-bg) !important; }
 .qs-part { background: var(--card-bg); }
 /* Form fields and old navy edges: the same neutral edge as every card (the old blue-grey 25% navy line is gone). */
@@ -273,8 +277,8 @@ input:not([type]), input[type=text], input[type=email], input[type=tel], input[t
 .detail-note { background: var(--q-sunken); }
 /* The app's own files (appui/base.css and dashboard.css, left as they are) load after our tokens and reset --line, --line-strong and --ink-soft to a navy-tinted grey.
    Outside the home page and the app windows, those names read the brand kit: the Border edge, a firmer neutral edge, Ink 500 words. */
-body:not(.app-home) { --ink-soft: var(--q-ink-500); --line: var(--q-border); --line-strong: #D6D6D6; }
-body:not(.app-home) .aw { --ink-soft: #5c6b90; --line: rgba(24, 52, 132, 0.25); --line-strong: rgba(24, 52, 132, 0.35); }
+body:not(.app-home) { --ink-soft: var(--q-ink-500); --line: var(--q-border); --line-strong: var(--q-border-strong); }
+body:not(.app-home) .aw { --ink-soft: var(--pic-5c6b90); --line: rgba(24, 52, 132, 0.25); --line-strong: rgba(24, 52, 132, 0.35); }
 /* The footer reads the same grey on every page, the home page too. */
 footer { --ink-soft: var(--q-ink-500); }
 /* The status parts fill the page frame like every other block on a hub page. */

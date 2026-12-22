@@ -20,7 +20,7 @@
   </div>
   <div class="wf-body"><ul class="site-words">{% for i in e.items %}<li>{{ i }}</li>{% endfor %}</ul>
     {%- if e.image %}
-    <figure style="margin:14px 0 0"><img src="{{ e.image }}" alt="{{ e.imageAlt }}" width="1280" height="800" loading="lazy" style="width:100%;height:auto;border-radius:10px;border:1px solid #D6D6D6">
+    <figure style="margin:14px 0 0"><img src="{{ e.image }}" alt="{{ e.imageAlt }}" width="1280" height="800" loading="lazy" style="width:100%;height:auto;border-radius: var(--radius-box);border:1px solid #D6D6D6">
       <figcaption class="site-words" style="font-size:.85rem;margin-top:6px">Rebuilt from that release's code, with demo data.</figcaption></figure>
     {%- endif %}
   </div>

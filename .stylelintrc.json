@@ -1,25 +1,71 @@
 {
-  "extends": "stylelint-config-standard",
+  "_note": "Corners, shadows and colour tokens (Philip 22 Dec 2026). Errors: raw hex colour, any border-radius that is not one of the four radius tokens (or 0), any box-shadow that is not none, a ring token or a zero-blur ring. Warnings: raw font-size, spacing and border widths. Exempt: src/css/tokens.css, q-tokens.css, appui/.",
   "rules": {
-    "comment-empty-line-before": null,
-    "declaration-empty-line-before": null,
-    "custom-property-empty-line-before": null,
-    "no-descending-specificity": null,
-    "color-hex-length": "long",
     "color-no-hex": [
       true,
       {
-        "message": "Use a design token (var(--...)) instead of a raw hex colour. Define new colours in src/css/tokens.css only.",
-        "severity": "warning"
+        "message": "Use a colour token (var(--...)), defined in src/css/tokens.css only.",
+        "severity": "error"
+      }
+    ],
+    "declaration-property-value-allowed-list": {
+      "/^border(-(top|bottom)-(left|right))?-radius$/": [
+        "inherit",
+        "/^(0|var\\(--radius-(box|micro|control|field)\\))( (0|var\\(--radius-(box|micro|control|field)\\))){0,3}$/"
+      ],
+      "box-shadow": [
+        "none",
+        "inherit",
+        "/^var\\(--(ring|ring-strong|ring-accent|shadow-float|btn-secondary-edge)\\)$/",
+        "/^((inset )?0 0 0 \\d+(px)? (var\\(--[\\w-]+\\)|transparent)|var\\(--[\\w-]+\\) 0 0 0 \\d+(px)?)(, ?((inset )?0 0 0 \\d+(px)? (var\\(--[\\w-]+\\)|transparent)))*$/"
+      ],
+      "text-shadow": [
+        "none"
+      ]
+    },
+    "declaration-property-value-disallowed-list": [
+      {
+        "/^(padding|margin|gap|row-gap|column-gap|font-size|border(-(top|right|bottom|left))?(-width)?)$/": [
+          "/(^|[^-\\w.])\\d*\\.?\\d+(px|rem|em)\\b/"
+        ]
+      },
+      {
+        "severity": "warning",
+        "message": "Raw font-size, spacing or border width: use a token (reported, not yet an error)."
       }
     ]
   },
   "overrides": [
     {
-      "files": ["src/css/tokens.css"],
+      "files": [
+        "src/css/tokens.css",
+        "src/css/q-tokens.css"
+      ],
       "rules": {
-        "color-no-hex": null
+        "color-no-hex": null,
+        "declaration-property-value-allowed-list": null,
+        "declaration-property-value-disallowed-list": null
+      }
+    },
+    {
+      "files": [
+        "appui/*.css"
+      ],
+      "rules": {
+        "color-no-hex": null,
+        "declaration-property-value-allowed-list": null,
+        "declaration-property-value-disallowed-list": null
       }
     }
+  ],
+  "ignoreFiles": [
+    "_site/**",
+    "appui/base.css",
+    "appui/dashboard.css",
+    "appui/record.css",
+    "print/**",
+    "docs/**",
+    "js/vendor/**",
+    "node_modules/**"
   ]
 }

@@ -21,7 +21,6 @@ body nav:is([aria-label="Primary"],.nav-primary) {
     padding: var(--q-space-3) var(--q-space-4) var(--q-space-3) var(--q-space-4);
     background: var(--surface) !important;
     border: 1px solid var(--app-line) !important;
-    border-radius: var(--radius-pill);
     
 }
 body nav:is([aria-label="Primary"],.nav-primary) .nav-name {
@@ -32,7 +31,7 @@ body nav:is([aria-label="Primary"],.nav-primary) .nav-name img { height: 38px; w
 body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a {
     color: var(--app-ink-soft) !important;
     font-size: var(--fs-ui); font-weight: 600;
-    padding: var(--q-space-3) var(--q-space-3); border-radius: var(--radius-pill);
+    padding: var(--q-space-3) var(--q-space-3); border-radius: var(--radius-control);
     background: none !important; text-shadow: none !important;
 }
 body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a:hover,
@@ -53,11 +52,11 @@ body nav:is([aria-label="Primary"],.nav-primary) .nav-toggle {
 }
 body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: var(--app-accent) !important; }
 @media (max-width: 900px) {
-    body nav:is([aria-label="Primary"],.nav-primary) { border-radius: var(--radius-xl); padding: var(--q-space-3) var(--q-space-3); }
+    body nav:is([aria-label="Primary"],.nav-primary) { padding: var(--q-space-3) var(--q-space-3); }
     body nav:is([aria-label="Primary"],.nav-primary) .nav-name img { height: 28px; }
     body nav:is([aria-label="Primary"],.nav-primary).nav-open .nav-menu {
         background: var(--surface) !important; border: 1px solid var(--app-line) !important;
-        border-radius: var(--radius-xl); box-shadow: none !important;
+        border-radius: var(--radius-box); corner-shape: var(--corner); box-shadow: none !important;
     }
 }
 
@@ -71,7 +70,7 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
     max-width: var(--app-col) !important; margin: 0 auto !important;
     background: var(--surface);
     border: 1px solid var(--app-line-strong);
-    border-radius: var(--radius-lg);
+    border-radius: var(--radius-box); corner-shape: var(--corner);
     
     padding: clamp(22px, 4vw, 40px) !important;
 }
@@ -103,7 +102,7 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
 .story .story-card {
     background: var(--surface) !important; color: var(--app-ink) !important;
     border: 1px solid var(--app-line-strong) !important;
-    border-radius: var(--radius-lg) !important; box-shadow: none !important;
+    border-radius: var(--radius-box) !important; corner-shape: var(--corner); box-shadow: none !important;
     transition: border-color var(--motion-base) ease, background var(--motion-base) ease;
 }
 .story a.story-card:hover { border-color: var(--q-fuchsia-a45) !important; background: var(--surface-alt) !important; transform: none !important; }
@@ -112,14 +111,14 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
 .story .story-card-kicker { color: var(--app-accent) !important; }
 .story .story-tag {
     background: var(--surface) !important; color: var(--app-ink-soft) !important;
-    border: 1px solid var(--app-line-strong) !important; border-radius: var(--radius-sm) !important;
+    border: 1px solid var(--app-line-strong) !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner);
 }
 .story .story-tag:hover { color: var(--app-accent) !important; border-color: var(--q-fuchsia-a35) !important; background: var(--q-fuchsia-a5) !important; }
 
 /* Buttons: the app's. Main action a blue pill; others an outline. */
 
 /* Tables inside article cards. */
-.story-article-body table { border: 1px solid var(--app-line-strong); border-radius: var(--radius-md); overflow: hidden; }
+.story-article-body table { border: 1px solid var(--app-line-strong); border-radius: var(--radius-box); corner-shape: var(--corner); overflow: hidden; }
 .story-article-body th { background: var(--surface-alt); color: var(--app-ink-strong); }
 .story-article-body td, .story-article-body th { border-color: var(--app-line) !important; }
 
@@ -153,13 +152,13 @@ body nav:is([aria-label="Primary"],.nav-primary) { position: sticky !important; 
    panel-label style. */
 .story-scroll {
     max-width: 960px !important; margin: var(--space-6) auto var(--space-6) !important;
-    border: 1px solid var(--app-line-strong); border-radius: var(--radius-lg);
+    border: 1px solid var(--app-line-strong); border-radius: var(--radius-box); corner-shape: var(--corner);
     background: var(--surface); box-shadow: none;
     padding: var(--space-4) var(--space-5) var(--space-3) !important;
 }
 .story-scroll > .story, .story-scroll .story { padding: 0 0 var(--space-3) !important; }
 .story .story-inner {
-    max-width: none !important; border-radius: var(--radius-lg) !important;
+    max-width: none !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner);
     border: 1px solid var(--app-line-strong) !important; 
     padding: var(--space-4) var(--space-4) !important; text-align: left !important;
 }
@@ -171,7 +170,7 @@ body nav:is([aria-label="Primary"],.nav-primary) { position: sticky !important; 
 .story .story-h2 { font-size: var(--fs-h3) !important; font-weight: var(--fw-bold) !important; margin: 0 0 var(--space-2) !important; }
 .story .story-h1 { font-size: var(--fs-title) !important; margin: 0 0 var(--space-3) !important; }
 .story .story-text, .story .story-article-body p, .story .story-article-body li { font-size: var(--fs-body) !important; line-height: var(--lh-body) !important; }
-.story .story-card { border-radius: var(--radius-md) !important; padding: var(--space-3) var(--space-3) !important; }
+.story .story-card { border-radius: var(--radius-box) !important; corner-shape: var(--corner); padding: var(--space-3) var(--space-3) !important; }
 @media (max-width: 640px) {
     .story-scroll { margin: var(--space-4) var(--space-2) var(--space-4) !important; padding: var(--space-3) var(--space-2) var(--space-1) !important; }
     .story .story-inner { padding: var(--space-3) var(--space-3) !important; }
@@ -192,7 +191,7 @@ body nav:is([aria-label="Primary"],.nav-primary) { position: sticky !important; 
 .story .story-tags { justify-content: flex-start !important; }
 .story .story-inner .story-inner, .story .story-inner [class*="pricing-"][class*="card"] { border: 0 !important; padding: 0 !important;  }
 .story-seo, .story-seo .story-seo-inner { background: var(--bg) !important; }
-.story-seo .story-seo-inner { border: var(--border); border-radius: var(--radius-lg); max-width: 904px !important; margin: 0 auto var(--space-3) !important; }
+.story-seo .story-seo-inner { border: var(--border); border-radius: var(--radius-box); corner-shape: var(--corner); max-width: 904px !important; margin: 0 auto var(--space-3) !important; }
 .story-article-body table { margin-left: 0 !important; }
 .story pre, .story-article-body pre { max-width: 100%; overflow-x: auto; white-space: pre; }
 .story code { overflow-wrap: anywhere; }
@@ -221,7 +220,7 @@ pre code, code { display: inline-block; box-sizing: border-box; }
 .app-settings > .story { padding: 0 !important; }
 .app-settings > .story-seo, .app-settings > .story-footer, .app-settings > .story:has(table), .app-settings > .story:has(.story-cards), .app-settings > .story:has(.story-steps), .app-settings > .story-cta { grid-column: 1 / -1; }
 .app-settings .story:not(.story-hero) .story-inner {
-    position: relative; border-radius: var(--radius-lg) !important; padding: var(--space-4) var(--space-4) !important; border-color: var(--app-line-row) !important;
+    position: relative; border-radius: var(--radius-box) !important; corner-shape: var(--corner); padding: var(--space-4) var(--space-4) !important; border-color: var(--app-line-row) !important;
 }
 .app-settings .story:not(.story-hero) .story-h2 {
     font-size: var(--fs-lead) !important; font-weight: var(--fw-bold) !important; padding-right: var(--space-5); margin-bottom: var(--space-3) !important;
@@ -258,7 +257,7 @@ footer .site-foot-small { margin-top: var(--space-4); font-size: var(--fs-label)
 
 /* Social logo row in the footer (Philip 25 Nov 2026): one row, footer text colour, 40px tap targets. */
 footer .site-foot-social { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-1) var(--space-3); margin: var(--space-4) auto 0; background: none; border: 0;  border-radius: 0; width: auto; max-width: none; padding: 0 var(--space-3); }
-footer .site-foot-social a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; min-height: 40px; border-radius: 50%; opacity: .8; transition: opacity var(--motion-base); }
+footer .site-foot-social a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; min-height: 40px; border-radius: var(--radius-control); opacity: .8; transition: opacity var(--motion-base); }
 footer .site-foot-social a:hover, footer .site-foot-social a:focus-visible { opacity: 1; }
 footer .site-foot-social svg { display: block; }
 
@@ -266,15 +265,15 @@ footer .site-foot-social svg { display: block; }
 footer .site-foot-lang { display: flex; justify-content: center; margin: var(--space-3) auto 0; padding: 0 var(--space-3); }
 footer .site-lang { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--app-ink-soft); }
 footer .site-lang-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-footer .site-lang select { font: inherit; font-size: var(--fs-intro); color: var(--app-ink-soft); background: var(--surface); border: 1px solid var(--app-line); border-radius: var(--radius-sm); min-height: 40px; padding: 0 var(--space-2); cursor: pointer; }
-footer .site-lang select:focus-visible { outline: 2px solid var(--app-accent); outline-offset: 2px; }
+footer .site-lang select { font: inherit; font-size: var(--fs-intro); color: var(--app-ink-soft); background: var(--surface); border: 1px solid var(--app-line); border-radius: var(--radius-field); corner-shape: var(--corner); min-height: 40px; padding: 0 var(--space-2); cursor: pointer; }
+footer .site-lang select:focus-visible { outline: var(--focus-width) solid var(--focus-color); outline-offset: var(--focus-offset); }
 
 /* ---- Header never overlaps in any language (Philip 5 Dec 2026): same fix as css/appsite.css, for the pages
    that use this stylesheet (cookie, terms and similar). Each language has the width below which the existing
    mobile menu takes over; the scrolled bar is full width with wider padding, so the widths are 80px higher
    than in appsite.css. Non-English links are set a little tighter above that. No control added or removed. */
 @media (min-width: 1041px) and (max-width: 1170px) {
-  :where(html:is(:lang(de),:lang(it),:lang(sv))) nav:is([aria-label="Primary"],.nav-primary) { flex-wrap: wrap !important; margin-top: var(--q-space-3) !important; padding: var(--q-space-3) var(--q-space-3) var(--q-space-3) var(--q-space-5) !important; border-radius: 26px !important; }
+  :where(html:is(:lang(de),:lang(it),:lang(sv))) nav:is([aria-label="Primary"],.nav-primary) { flex-wrap: wrap !important; margin-top: var(--q-space-3) !important; padding: var(--q-space-3) var(--q-space-3) var(--q-space-3) var(--q-space-5) !important; }
   :where(html:is(:lang(de),:lang(it),:lang(sv))) nav:is([aria-label="Primary"],.nav-primary) .nav-name img { height: 32px; }
   :where(html:is(:lang(de),:lang(it),:lang(sv))) nav:is([aria-label="Primary"],.nav-primary) .nav-toggle { display: inline-flex !important; width: auto !important; height: auto !important; border: 0 !important; background: none !important; 
     padding: var(--q-space-3) var(--q-space-3) !important; font: inherit; font-weight: 800; font-size: var(--fs-base); letter-spacing: 0.08em; text-transform: uppercase; color: var(--q-ink-900) !important; margin-left: auto; cursor: pointer; }
@@ -289,7 +288,7 @@ footer .site-lang select:focus-visible { outline: 2px solid var(--app-accent); o
   :where(html:is(:lang(de),:lang(it),:lang(sv))) nav:is([aria-label="Primary"],.nav-primary) .nav-menu > a[href="/"] { display: block !important; }
 }
 @media (min-width: 1041px) and (max-width: 1260px) {
-  :where(html:is(:lang(en),:lang(cs),:lang(da),:lang(fr),:lang(hr),:lang(lt),:lang(mt),:lang(sl))) nav:is([aria-label="Primary"],.nav-primary) { flex-wrap: wrap !important; margin-top: var(--q-space-3) !important; padding: var(--q-space-3) var(--q-space-3) var(--q-space-3) var(--q-space-5) !important; border-radius: 26px !important; }
+  :where(html:is(:lang(en),:lang(cs),:lang(da),:lang(fr),:lang(hr),:lang(lt),:lang(mt),:lang(sl))) nav:is([aria-label="Primary"],.nav-primary) { flex-wrap: wrap !important; margin-top: var(--q-space-3) !important; padding: var(--q-space-3) var(--q-space-3) var(--q-space-3) var(--q-space-5) !important; }
   :where(html:is(:lang(en),:lang(cs),:lang(da),:lang(fr),:lang(hr),:lang(lt),:lang(mt),:lang(sl))) nav:is([aria-label="Primary"],.nav-primary) .nav-name img { height: 32px; }
   :where(html:is(:lang(en),:lang(cs),:lang(da),:lang(fr),:lang(hr),:lang(lt),:lang(mt),:lang(sl))) nav:is([aria-label="Primary"],.nav-primary) .nav-toggle { display: inline-flex !important; width: auto !important; height: auto !important; border: 0 !important; background: none !important; 
     padding: var(--q-space-3) var(--q-space-3) !important; font: inherit; font-weight: 800; font-size: var(--fs-base); letter-spacing: 0.08em; text-transform: uppercase; color: var(--q-ink-900) !important; margin-left: auto; cursor: pointer; }
@@ -304,7 +303,7 @@ footer .site-lang select:focus-visible { outline: 2px solid var(--app-accent); o
   :where(html:is(:lang(en),:lang(cs),:lang(da),:lang(fr),:lang(hr),:lang(lt),:lang(mt),:lang(sl))) nav:is([aria-label="Primary"],.nav-primary) .nav-menu > a[href="/"] { display: block !important; }
 }
 @media (min-width: 1041px) and (max-width: 1340px) {
-  :where(html:is(:lang(bg),:lang(el),:lang(hu),:lang(lv),:lang(nl),:lang(pl),:lang(pt),:lang(ro),:lang(sk))) nav:is([aria-label="Primary"],.nav-primary) { flex-wrap: wrap !important; margin-top: var(--q-space-3) !important; padding: var(--q-space-3) var(--q-space-3) var(--q-space-3) var(--q-space-5) !important; border-radius: 26px !important; }
+  :where(html:is(:lang(bg),:lang(el),:lang(hu),:lang(lv),:lang(nl),:lang(pl),:lang(pt),:lang(ro),:lang(sk))) nav:is([aria-label="Primary"],.nav-primary) { flex-wrap: wrap !important; margin-top: var(--q-space-3) !important; padding: var(--q-space-3) var(--q-space-3) var(--q-space-3) var(--q-space-5) !important; }
   :where(html:is(:lang(bg),:lang(el),:lang(hu),:lang(lv),:lang(nl),:lang(pl),:lang(pt),:lang(ro),:lang(sk))) nav:is([aria-label="Primary"],.nav-primary) .nav-name img { height: 32px; }
   :where(html:is(:lang(bg),:lang(el),:lang(hu),:lang(lv),:lang(nl),:lang(pl),:lang(pt),:lang(ro),:lang(sk))) nav:is([aria-label="Primary"],.nav-primary) .nav-toggle { display: inline-flex !important; width: auto !important; height: auto !important; border: 0 !important; background: none !important; 
     padding: var(--q-space-3) var(--q-space-3) !important; font: inherit; font-weight: 800; font-size: var(--fs-base); letter-spacing: 0.08em; text-transform: uppercase; color: var(--q-ink-900) !important; margin-left: auto; cursor: pointer; }
@@ -319,7 +318,7 @@ footer .site-lang select:focus-visible { outline: 2px solid var(--app-accent); o
   :where(html:is(:lang(bg),:lang(el),:lang(hu),:lang(lv),:lang(nl),:lang(pl),:lang(pt),:lang(ro),:lang(sk))) nav:is([aria-label="Primary"],.nav-primary) .nav-menu > a[href="/"] { display: block !important; }
 }
 @media (min-width: 1041px) and (max-width: 1380px) {
-  :where(html:is(:lang(es),:lang(et))) nav:is([aria-label="Primary"],.nav-primary) { flex-wrap: wrap !important; margin-top: var(--q-space-3) !important; padding: var(--q-space-3) var(--q-space-3) var(--q-space-3) var(--q-space-5) !important; border-radius: 26px !important; }
+  :where(html:is(:lang(es),:lang(et))) nav:is([aria-label="Primary"],.nav-primary) { flex-wrap: wrap !important; margin-top: var(--q-space-3) !important; padding: var(--q-space-3) var(--q-space-3) var(--q-space-3) var(--q-space-5) !important; }
   :where(html:is(:lang(es),:lang(et))) nav:is([aria-label="Primary"],.nav-primary) .nav-name img { height: 32px; }
   :where(html:is(:lang(es),:lang(et))) nav:is([aria-label="Primary"],.nav-primary) .nav-toggle { display: inline-flex !important; width: auto !important; height: auto !important; border: 0 !important; background: none !important; 
     padding: var(--q-space-3) var(--q-space-3) !important; font: inherit; font-weight: 800; font-size: var(--fs-base); letter-spacing: 0.08em; text-transform: uppercase; color: var(--q-ink-900) !important; margin-left: auto; cursor: pointer; }
@@ -334,7 +333,7 @@ footer .site-lang select:focus-visible { outline: 2px solid var(--app-accent); o
   :where(html:is(:lang(es),:lang(et))) nav:is([aria-label="Primary"],.nav-primary) .nav-menu > a[href="/"] { display: block !important; }
 }
 @media (min-width: 1041px) and (max-width: 1420px) {
-  :where(html:is(:lang(ga),:lang(fi))) nav:is([aria-label="Primary"],.nav-primary) { flex-wrap: wrap !important; margin-top: var(--q-space-3) !important; padding: var(--q-space-3) var(--q-space-3) var(--q-space-3) var(--q-space-5) !important; border-radius: 26px !important; }
+  :where(html:is(:lang(ga),:lang(fi))) nav:is([aria-label="Primary"],.nav-primary) { flex-wrap: wrap !important; margin-top: var(--q-space-3) !important; padding: var(--q-space-3) var(--q-space-3) var(--q-space-3) var(--q-space-5) !important; }
   :where(html:is(:lang(ga),:lang(fi))) nav:is([aria-label="Primary"],.nav-primary) .nav-name img { height: 32px; }
   :where(html:is(:lang(ga),:lang(fi))) nav:is([aria-label="Primary"],.nav-primary) .nav-toggle { display: inline-flex !important; width: auto !important; height: auto !important; border: 0 !important; background: none !important; 
     padding: var(--q-space-3) var(--q-space-3) !important; font: inherit; font-weight: 800; font-size: var(--fs-base); letter-spacing: 0.08em; text-transform: uppercase; color: var(--q-ink-900) !important; margin-left: auto; cursor: pointer; }

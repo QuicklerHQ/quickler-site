@@ -1,7 +1,7 @@
 /* The home page film intro (Philip 21 Dec 2026, 16:30, aye W-H-W-1). Behaviour: /js/home-film.js.
    Full width right under the header. The film carries its opening words in its own pictures, so nothing
    covers it; the heading is a small corner line from 8 s. White, calm, no new controls: the player's own bar shows on hover or tap. */
-.hey .fi, .fi { --fi-ink: var(--ink-strong, #141018); --fi-bg: var(--bg, #f7f7f7); font-family: var(--font, 'Space Grotesk', system-ui, sans-serif); font-style: normal; position: relative; box-sizing: border-box; width: calc(100vw / var(--fi-z, 1)) !important; max-width: none !important; margin: 0 0 clamp(36px, 6vw, 72px) calc(50% - 50vw / var(--fi-z, 1)) !important; padding: 0 !important; background: var(--fi-bg); color: var(--fi-ink); }
+.hey .fi, .fi { --fi-ink: var(--ink-strong, var(--q-ink-900)); --fi-bg: var(--bg, var(--q-page)); font-family: var(--font, 'Space Grotesk', system-ui, sans-serif); font-style: normal; position: relative; box-sizing: border-box; width: calc(100vw / var(--fi-z, 1)) !important; max-width: none !important; margin: 0 0 clamp(36px, 6vw, 72px) calc(50% - 50vw / var(--fi-z, 1)) !important; padding: 0 !important; background: var(--fi-bg); color: var(--fi-ink); }
 body.app-home { margin: 0 !important; }  /* the browser's 8px body margin would clip the full-width film */
 body.app-home main { margin-top: 0 !important; padding-top: 0 !important; }  /* the film sits straight under the sticky bar */
 body.app-home .app-section { padding-top: 0 !important; overflow: visible !important; }  /* the film is full width, so the section must not clip it */
@@ -10,22 +10,22 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-band { box-sizing: border-box; text-align: center; padding: 12px clamp(14px, 4vw, 48px) 12px; overflow: hidden; max-height: 14rem; opacity: 1;
   transition: max-height .9s ease, padding .9s ease, opacity .6s ease; }
 .fi-h1 { margin: 0 auto; max-width: 1100px; font-size: clamp(1.05rem, 2.3vw, 1.55rem); line-height: 1.25; font-weight: 700; letter-spacing: -.015em; color: var(--fi-ink); text-wrap: balance; }
-.fi-p { margin: var(--q-space-2) auto 0; max-width: 760px; font-size: clamp(.95rem, 1.8vw, 1.15rem); line-height: 1.4; color: var(--ink, #2A2530); text-wrap: balance; }
+.fi-p { margin: var(--q-space-2) auto 0; max-width: 760px; font-size: clamp(.95rem, 1.8vw, 1.15rem); line-height: 1.4; color: var(--ink, var(--q-ink-700)); text-wrap: balance; }
 
 /* The film: as wide as the screen at every width (Philip 21 Dec 2026). */
-.fi-stage.qp-wrap { width: 100%; max-width: none; margin: 0; border-radius: 0; background: #000; aspect-ratio: auto; height: var(--fi-h, calc(100svh - 64px)); }
+.fi-stage.qp-wrap { width: 100%; max-width: none; margin: 0; border-radius: 0; background: var(--pic-black); aspect-ratio: auto; height: var(--fi-h, calc(100svh - 64px)); }
 .fi-stage video { object-fit: cover !important; object-position: center; }
 @media (max-aspect-ratio: 1/1) { .fi-stage.qp-wrap { height: auto; aspect-ratio: 16 / 9; } .fi-stage video { object-fit: contain !important; } }
 .fi-stage video { border-radius: 0 !important; }
 .fi-stage .qp-bar { border-radius: 0; z-index: 7; }
 /* Own captions: low in the film (about 5% up, never across his face), the word being said in fuchsia; the player's native line is off here. */
 .fi-stage .qp-cap { display: none !important; }
-.fi-cap { display: none; position: absolute; left: 0; right: 0; bottom: 3.5%; z-index: 3; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(1.05rem, 1.9vw, 2.5rem); line-height: 1.35; color: #fff; }  /* bigger, scales with the screen (Philip 21 Dec 2026 21:12) */
+.fi-cap { display: none; position: absolute; left: 0; right: 0; bottom: 3.5%; z-index: 3; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(1.05rem, 1.9vw, 2.5rem); line-height: 1.35; color: var(--q-on-accent); }  /* bigger, scales with the screen (Philip 21 Dec 2026 21:12) */
 .fi-cap-t { font-weight: 600; }
 .fi-cap { padding: 0 12%; }
 @media (max-width: 700px) { .fi-cap { padding: 0 4%; } }
-.fi-cap-t { background: rgba(0,0,0,.8); padding: 3px var(--q-space-3); border-radius: var(--radius-sm); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
-.fi-cap-on { color: #D01678; font-weight: 700; }
+.fi-cap-t { background: rgba(0,0,0,.8); padding: 3px var(--q-space-3); border-radius: var(--radius-box); corner-shape: var(--corner); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.fi-cap-on { color: var(--q-fuchsia-600); font-weight: 700; }
 
 /* Animated intro (JS adds .fi-anim; without it, or with reduced motion, both lines stay as plain text). */
 .fi-anim .fi-p { display: none; }
@@ -33,9 +33,9 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-anim .fi-band { position: absolute; z-index: 3; inset: auto; left: var(--pic-x, 0px); top: var(--pic-y, 0px); width: var(--pic-w, 100%); height: var(--pic-h, 100%); box-sizing: border-box; max-height: none; overflow: visible; padding: 0; pointer-events: none; opacity: 1; transition: none; }
 /* The heading sits in the dark space on the right of the frame (the pink light strip is on the left, he is in the middle), over his head and shoulders
    level, only while he is on camera (JS adds .fi-show from 8 s to 15.37 s). Under 600px wide it would meet his face, so it is hidden. */
-.fi-anim .fi-band .fi-h1 { position: absolute; left: 70%; width: 26%; max-width: none; top: 42%; transform: translateY(-50%); margin: 0; text-align: left; font-size: clamp(1.1rem, 2.5vw, 3.2rem); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; color: var(--on-dark, #fff); text-wrap: balance; }
+.fi-anim .fi-band .fi-h1 { position: absolute; left: 70%; width: 26%; max-width: none; top: 42%; transform: translateY(-50%); margin: 0; text-align: left; font-size: clamp(1.1rem, 2.5vw, 3.2rem); line-height: 1.12; font-weight: 700; letter-spacing: -.01em; color: var(--on-dark, var(--q-on-accent)); text-wrap: balance; }
 /* Flat scrim behind the words (no shadow): brand ink at 70% over the film. Worst case (pure white frame) gives white words 7.0:1. */
-.fi-anim .fi-band .fi-h1::before { content: ""; position: absolute; inset: -.45em -.6em; z-index: -1; background: var(--q-ink-a70); border-radius: var(--radius-md); }
+.fi-anim .fi-band .fi-h1::before { content: ""; position: absolute; inset: -.45em -.6em; z-index: -1; background: var(--q-ink-a70); border-radius: var(--radius-micro); corner-shape: var(--corner); }
 .fi-h1-pink { color: var(--q-fuchsia-100); }
 @media (max-width: 600px) { .fi-anim .fi-band .fi-h1 { display: none; } }
 .fi-stage .qp-btn { display: none !important; }   /* only the thin line along the bottom stays */
@@ -54,12 +54,12 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 html.fi-film-on .lc-chat { opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }
 
 /* Sound button (Philip 21 Dec 2026, 20:17). Muted: big speaker-with-a-cross in the middle on hover or keyboard focus; on touch screens a 44px one in the corner. Unmuted: a small plain speaker top right on hover. */
-.fi-snd { position: absolute; z-index: 6; top: calc(var(--pic-y, 0px) + 12px); left: calc(var(--pic-x, 0px) + var(--pic-w, 100%) - 40px - 12px); right: auto; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 50%; display: flex; align-items: center; justify-content: center;
-  background: rgba(20,16,24,.5); color: #fff; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity var(--motion-base) ease, background var(--motion-base) ease; }
+.fi-snd { position: absolute; z-index: 6; top: calc(var(--pic-y, 0px) + 12px); left: calc(var(--pic-x, 0px) + var(--pic-w, 100%) - 40px - 12px); right: auto; width: 40px; height: 40px; padding: 0; border: 0; border-radius: var(--radius-control); display: flex; align-items: center; justify-content: center;
+  background: rgba(20,16,24,.5); color: var(--q-on-accent); cursor: pointer; opacity: 0; pointer-events: none; transition: opacity var(--motion-base) ease, background var(--motion-base) ease; }
 .fi-snd svg { width: 52%; height: 52%; display: block; }
 .fi-stage:hover .fi-snd { opacity: .75; pointer-events: auto; }
 .fi-stage .fi-snd:hover, .fi-stage .fi-snd:focus-visible { opacity: 1; pointer-events: auto; }
-.fi-stage .fi-snd:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+.fi-stage .fi-snd:focus-visible { outline: var(--focus-width) solid var(--on-dark); outline-offset: var(--focus-offset); /* white, not fuchsia: on dark video */ }
 /* Off his face and the words (Philip 21 Dec 2026 21:05): big, top right corner. */
 .fi-stage.fi-muted .fi-snd { top: calc(var(--pic-y, 0px) + clamp(14px, var(--pic-h, 100%) * .04, 40px)); right: auto; left: calc(var(--pic-x, 0px) + var(--pic-w, 100%) - 80px - clamp(14px, var(--pic-w, 100%) * .025, 40px)); width: 80px; height: 80px; transform: none; }
 .fi-stage.fi-muted:hover .fi-snd, .fi-stage.fi-muted .fi-snd:focus-visible { opacity: 1; }

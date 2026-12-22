@@ -7,9 +7,13 @@
     "build": "eleventy",
     "serve": "eleventy --serve",
     "format": "prettier --write \"src/**/*.{njk,css,js}\"",
-    "lint:css": "stylelint \"src/css/**/*.css\"",
+    "lint:css": "stylelint \"css/**/*.css\" \"src/css/**/*.css\"",
     "test:seo": "node tools/seo-diff.js",
-    "test:a11y": "pa11y-ci"
+    "test:a11y": "pa11y-ci",
+    "check:tokens": "bash tools/check-q-tokens.sh",
+    "check:inline": "python3 tools/check-inline-styles.py",
+    "test": "npm run check:tokens && npm run lint:css && npm run check:inline",
+    "prebuild": "npm test"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",

@@ -6,14 +6,14 @@
 .aw-snap.snap-v2 { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: center; gap: clamp(14px, 2.2vw, 32px); max-width: 1100px; margin: 0 auto; padding: var(--space-2) 0; }
 .snap-v2 .snap-col { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); flex: none; }
 .snap-v2 .snap-ph { margin: 0; flex: none; display: flex; flex-direction: column; align-items: center; }
-.snap-v2 .snap-ph img { --snap-b: 8px; display: block; width: calc(100% - 2 * var(--snap-b)); height: auto; box-sizing: content-box; border: var(--snap-b) solid var(--text-strong); border-radius: var(--radius-lg); box-shadow: var(--ring); background: #000; }
+.snap-v2 .snap-ph img { --snap-b: 8px; display: block; width: calc(100% - 2 * var(--snap-b)); height: auto; box-sizing: content-box; border: var(--snap-b) solid var(--text-strong); border-radius: var(--radius-box); corner-shape: var(--corner); box-shadow: var(--ring); background: var(--pic-black); }
 /* Reserve the picture's height before the lazy image loads, so the page below never shifts (21 Dec 2026: End key / jump to the bottom was thrown back up when this section grew by 400px). */
 .snap-v2 .snap-portrait img { aspect-ratio: 606 / 1280; }
 .snap-v2 .snap-landscape img { aspect-ratio: 1280 / 606; }
 .snap-v2 .snap-portrait { width: clamp(200px, 19vw, 270px); }
 .snap-v2 .snap-landscape { width: clamp(330px, 32vw, 470px); }
 .snap-v2 .snap-ph figcaption { margin-top: var(--space-2); white-space: nowrap; font-size: var(--fs-intro); font-weight: 600; color: var(--text-strong); text-align: center; }
-.snap-v2 .snap-arrow { flex: none; box-sizing: border-box; width: 48px; height: 48px; padding: 0; border-radius: 50%; background: var(--surface); box-shadow: none; display: flex; align-items: center; justify-content: center; }
+.snap-v2 .snap-arrow { flex: none; box-sizing: border-box; width: 48px; height: 48px; padding: 0; border-radius: var(--radius-control); background: var(--surface); box-shadow: none; display: flex; align-items: center; justify-content: center; }
 .snap-v2 .snap-arrow svg { display: block; width: 22px; height: 22px; }
 .snap-v2 .snap-arrow-d svg { transform: rotate(90deg); }
 @media (max-width: 760px) {
@@ -21,7 +21,7 @@
   .snap-v2 .snap-arrow-r svg { transform: rotate(90deg); }
   .snap-v2 .snap-portrait { width: min(240px, 64vw); }
   .snap-v2 .snap-landscape { width: min(460px, calc(100vw - 48px)); }
-  .snap-v2 .snap-ph img { --snap-b: 6px; border-radius: var(--radius-lg); }
+  .snap-v2 .snap-ph img { --snap-b: 6px; border-radius: var(--radius-box); corner-shape: var(--corner); }
 }
 /* Desktop: the first arrow points at phone 2, level with its middle (Philip 5 Nov 2026 16:39). */
 @media (min-width: 761px) {
@@ -31,8 +31,9 @@
 /* The button to press on each screen, impossible to miss (Philip 5 Nov 2026 16:39). */
 .snap-shot { position: relative; display: block; width: 100%; }
 .snap-tap { position: absolute; width: 0; height: 0; pointer-events: none; z-index: 2; }
-.snap-tap-ring { max-width: none !important; min-width: 0; flex: none; position: absolute; left: -26px; top: -26px; width: 52px; height: 52px; border-radius: 50%; border: 4px solid #e53935; box-shadow: 0 0 0 4px rgba(255,255,255,.85); animation: snapPulse 1.4s ease-out infinite; }
-.snap-tap-label { max-width: none !important; width: max-content; min-width: 0; flex: none; position: absolute; right: 30px; top: -50px; background: #d32f2f; color: #fff; font-weight: var(--fw-bold); font-size: var(--fs-label); letter-spacing: .04em; text-transform: uppercase; padding: var(--space-1) var(--space-2); border-radius: var(--radius-pill); box-shadow: none; white-space: nowrap; }
+/* stylelint-disable-next-line declaration-property-value-allowed-list -- a round tap ring drawn on the phone picture */
+.snap-tap-ring { max-width: none !important; min-width: 0; flex: none; position: absolute; left: -26px; top: -26px; width: 52px; height: 52px; border-radius: 50%; border: 4px solid var(--pic-e53935); box-shadow: 0 0 0 4px var(--white-a90); animation: snapPulse 1.4s ease-out infinite; }
+.snap-tap-label { max-width: none !important; width: max-content; min-width: 0; flex: none; position: absolute; right: 30px; top: -50px; background: var(--pic-d32f2f); color: var(--q-on-accent); font-weight: var(--fw-bold); font-size: var(--fs-label); letter-spacing: .04em; text-transform: uppercase; padding: var(--space-1) var(--space-2); border-radius: var(--radius-box); corner-shape: var(--corner); box-shadow: none; white-space: nowrap; }
 @keyframes snapPulse { 0% { transform: scale(.85); opacity: 1; } 70% { transform: scale(1.35); opacity: .35; } 100% { transform: scale(.85); opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .snap-tap-ring { animation: none; } }
 @media (max-width: 760px) { .snap-tap-ring { left: -20px; top: -20px; width: 40px; height: 40px; border-width: 3px; } }
