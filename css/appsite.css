@@ -64,7 +64,7 @@ details.sm-section-group { border: var(--border); border-radius: var(--radius-sm
 }
 
 /* The marketing nav's links and button in the app's top bar. */
-nav:is([aria-label="Primary"],.nav-primary) .nav-cta-pill { display: inline-flex; align-items: center; gap: var(--q-space-2); background: var(--accent) !important; color: #fff !important; border-radius: var(--radius-pill); }
+nav:is([aria-label="Primary"],.nav-primary) .nav-cta-pill { gap: var(--q-space-2); }
 nav:is([aria-label="Primary"],.nav-primary) .nav-cta-pill svg { width: 15px; height: 15px; }
 
 /* Footer: the app's small centred footer, with the site's links. */
@@ -75,7 +75,7 @@ footer a:hover { color: var(--accent); }
 .footer-social-link { color: var(--ink-soft); }
 
 /* Carried from the old site: the video player. */
-/* Cookie banner: a floating rounded card, equal Yes and No pills (UK PECR: refusing as easy as accepting). */
+/* Cookie banner (colours, edge, corner and the phone size: css/brand-rules.css): a floating rounded card, equal Yes and No pills (UK PECR: refusing as easy as accepting). */
 .cookie-banner {
     position: fixed;
     left: 50%;
@@ -89,12 +89,8 @@ footer a:hover { color: var(--accent); }
     justify-content: space-between;
     gap: var(--space-3) var(--space-5);
     padding: var(--space-3) var(--space-4);
-    border: var(--border);
-    border-radius: var(--radius-lg);
-    background: var(--bg);
     -webkit-backdrop-filter: blur(14px) saturate(1.2);
     backdrop-filter: blur(14px) saturate(1.2);
-    box-shadow: none;
     font-family: var(--font);
     z-index: 200;
 }
@@ -131,16 +127,9 @@ footer a:hover { color: var(--accent); }
     .cookie-banner {
         flex-direction: column;
         align-items: stretch;
-        width: calc(100vw - 32px);
-        bottom: 16px;
-        padding: var(--space-3) var(--space-3);
-        gap: var(--space-2);
-        border-radius: var(--radius-lg);
     }
-    .cookie-banner-title { font-size: var(--fs-intro); margin-bottom: 1px; line-height: 1.25; }
-    .cookie-banner-copy { font-size: var(--fs-card); line-height: 1.35; }
     .cookie-banner-actions { flex-direction: row; gap: var(--space-2); }
-    .cookie-button { flex: 1 1 0; min-width: 0; width: auto; min-height: 40px; padding: var(--space-2) var(--space-3); font-size: var(--fs-intro); }
+    .cookie-button { flex: 1 1 0; min-width: 0; width: auto; }
 }
 
 
@@ -464,7 +453,6 @@ nav:is([aria-label="Primary"],.nav-primary) { box-shadow: none !important; borde
 nav:is([aria-label="Primary"],.nav-primary) .nav-menu a { color: var(--q-ink-900) !important; font-weight: 500 !important; font-size: var(--fs-ui) !important; text-transform: none !important; letter-spacing: 0 !important; position: relative; }
 nav:is([aria-label="Primary"],.nav-primary) .nav-menu a:hover { background: transparent !important; color: var(--q-fuchsia-600) !important; }
 nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-login { background: none !important; border: 0 !important; box-shadow: none !important; text-transform: none !important; letter-spacing: 0 !important; font-weight: 500 !important; padding: var(--q-space-3) var(--q-space-3) !important; margin-left: var(--q-space-2); }
-nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-cta-pill { background: var(--q-fuchsia-600) !important; text-transform: none !important; letter-spacing: 0 !important; font-weight: 600 !important; font-size: var(--fs-ui) !important; padding: var(--q-space-2) var(--q-space-4) !important; color: #fff !important; }
 nav:is([aria-label="Primary"],.nav-primary) .nav-new { position: absolute; top: -10px; left: 50%; transform: translateX(-50%) rotate(-6deg); background: #ff6f61; color: #fff; font-size: var(--fs-label); font-weight: 800; letter-spacing: 0.06em; padding: 2px var(--q-space-2); border-radius: var(--radius-pill); line-height: 1.3; }
 /* The app's Checks panel under every HEY hero (Philip 5 Nov 2026 12:17). */
 .hey-panel { max-width: 900px; margin: 0 auto var(--space-6) !important; padding: var(--space-4) var(--space-5) var(--space-4) !important; background: var(--surface) !important; }
@@ -478,12 +466,11 @@ nav:is([aria-label="Primary"],.nav-primary) .nav-new { position: absolute; top: 
 .hey-quotes { display: flex; justify-content: center; flex-wrap: wrap; gap: var(--space-5); margin: 0 0 var(--space-3); }
 .hey-quote { font-style: normal; font-weight: var(--fw-bold); font-size: var(--fs-body); color: var(--text-strong); }
 /* HEY's floating "Try" button, shown once the page scrolls. */
-.hey-float { position: fixed; right: 22px; bottom: 22px; z-index: 90; padding: var(--space-3) var(--space-4); border-radius: var(--radius-pill); font-weight: var(--fw-bold); letter-spacing: 0.03em; text-transform: uppercase; font-size: var(--fs-ui);
-  color: #fff !important; text-decoration: none; background: var(--q-fuchsia-600); box-shadow: none;
+.hey-float { position: fixed; right: 22px; bottom: 22px; z-index: 90;
   opacity: 0; transform: translateY(16px); pointer-events: none; transition: opacity var(--motion-base) ease, transform var(--motion-base) ease; }
 .hey-float.hey-float-on { opacity: 1; transform: none; pointer-events: auto; }
 /* Phones: the Try button floats centred at the bottom, as HEY does (Philip 5 Nov 2026 18:18). */
-@media (max-width: 600px) { .hey-float { right: auto; left: 50%; bottom: 16px; padding: var(--space-3) var(--space-4); font-size: var(--fs-intro); white-space: nowrap; transform: translate(-50%, 16px); } .hey-float.hey-float-on { transform: translateX(-50%); } }
+@media (max-width: 600px) { .hey-float { right: auto; left: 50%; bottom: 16px; white-space: nowrap; transform: translate(-50%, 16px); } .hey-float.hey-float-on { transform: translateX(-50%); } }
 
 /* Wider, like HEY (Philip 5 Nov 2026 12:32): the hero card and page run to the
    top bar's width instead of a narrow column; reading text keeps its measure. */

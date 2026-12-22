@@ -1592,7 +1592,7 @@ section#top {
     border-bottom-color: var(--accent);
 }
 
-/* Cookie banner: a floating rounded card, equal Yes and No pills (UK PECR: refusing as easy as accepting). */
+/* Cookie banner: a floating rounded card, equal Yes and No pills (UK PECR: refusing as easy as accepting). Colours, edge, corner and the phone size are in css/brand-rules.css. */
 .cookie-banner {
     position: fixed;
     left: 50%;
@@ -1606,12 +1606,8 @@ section#top {
     justify-content: space-between;
     gap: var(--space-3) var(--space-5);
     padding: var(--space-3) var(--space-4);
-    border: 1px solid rgba(17, 19, 24, 0.08);
-    border-radius: var(--radius-lg);
-    background: rgba(244, 245, 247, 0.92);
     -webkit-backdrop-filter: blur(14px) saturate(1.2);
     backdrop-filter: blur(14px) saturate(1.2);
-    box-shadow: none;
     font-family: var(--font);
     z-index: 200;
 }
@@ -1648,16 +1644,9 @@ section#top {
     .cookie-banner {
         flex-direction: column;
         align-items: stretch;
-        width: calc(100vw - 32px);
-        bottom: 16px;
-        padding: var(--space-3) var(--space-3);
-        gap: var(--space-2);
-        border-radius: var(--radius-lg);
     }
-    .cookie-banner-title { font-size: var(--fs-intro); margin-bottom: 1px; line-height: 1.25; }
-    .cookie-banner-copy { font-size: var(--fs-card); line-height: 1.35; }
     .cookie-banner-actions { flex-direction: row; gap: var(--space-2); }
-    .cookie-button { flex: 1 1 0; min-width: 0; width: auto; min-height: 40px; padding: var(--space-2) var(--space-3); font-size: var(--fs-intro); }
+    .cookie-button { flex: 1 1 0; min-width: 0; width: auto; }
 }
 
 
@@ -3756,25 +3745,8 @@ nav {
 }
 
 .nav-cta-pill {
-    margin-left: var(--q-space-2);
-    padding: var(--q-space-2) var(--q-space-4) !important;
-    background: var(--blue) !important;
-    color: var(--on-dark) !important;
-    border-radius: var(--radius-pill) !important;
-    font-weight: 700 !important;
-    font-size: var(--fs-intro) !important;
-    letter-spacing: 0.01em;
-    white-space: nowrap;
-    box-shadow: none;
+    /* Size, colour and corner: css/site-header.css (top bar) and css/brand-rules.css (button family). */
     transition: transform var(--motion-base) ease, box-shadow var(--motion-base) ease, background var(--motion-base) ease !important;
-}
-
-.nav-cta-pill:hover,
-.nav-cta-pill:focus-visible {
-    background: var(--blue-strong) !important;
-    transform: translateY(-1px) !important;
-    box-shadow: none !important;
-    color: var(--on-dark) !important;
 }
 
 /* ---------------------------------------------------------------------------
@@ -5256,29 +5228,11 @@ nav {
     background: var(--white-a14) !important;
     color: var(--on-dark) !important;
 }
-/* CTA pill on the gradient: solid white so it stands out.
-   Selector is .nav-menu a.nav-cta-pill so it beats the generic
-   ".nav-menu a { color: white }" rule above (which was bleaching
-   the pill text to white-on-white -- the "empty pill" bug). */
-.nav-menu a.nav-cta-pill {
-    background: var(--surface) !important;
-    color: var(--blue-text) !important;
-    box-shadow: none !important;
-    display: inline-flex !important;
-    align-items: center;
-    gap: var(--q-space-2);
-}
 .nav-cta-wa {
     flex: 0 0 auto;
     width: 16px;
     height: 16px;
     color: var(--wa-green); /* WhatsApp green, on the white pill */
-}
-.nav-menu a.nav-cta-pill:hover,
-.nav-menu a.nav-cta-pill:focus-visible {
-    background: var(--surface) !important;
-    color: var(--blue-strong) !important;
-    transform: translateY(-1px) !important;
 }
 .nav-login { color: var(--white-a90) !important; }
 /* Hamburger (mobile) on the gradient */
@@ -5862,4 +5816,5 @@ nav {
 .skip-link:focus { top: 8px; outline: 3px solid #3f50b8; outline-offset: 2px; }
 [tabindex="-1"]:focus { outline: none; }
 .site-version { opacity: 1; color: var(--q-ink-500); }
-.hey-float { display: none; } /* floating button is styled only on the app-style pages */
+/* The floating Try button belongs to the app-style pages (css/appsite.css); on these older pages it stays hidden. brand-rules.css would otherwise show it in the page flow. */
+body .hey-float { display: none !important; }

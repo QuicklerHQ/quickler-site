@@ -72,10 +72,6 @@ html body nav.nav-primary[aria-label] .nav-actions a.nav-cta-pill:not(#nx), html
 /* The page body keeps the browser's 8px margin above 600px, which stopped the bar short of the screen edges. */
 html body:not(#nx) { margin: 0 !important; }
 
-html body nav.nav-primary[aria-label] .nav-actions a.nav-cta-pill:hover:not(#nx) { text-decoration: none !important; }
-/* The page body keeps the browser's 8px margin above 600px, which stopped the bar short of the screen edges. */
-html body:not(#nx) { margin: 0 !important; }
-
 /* Live demo line inside the bar: plain text, no box (Philip 21 Dec 2026 17:17). */
 html body nav.nav-primary[aria-label] a.nav-demo:not(#nx) {
   flex: 1 1 auto; text-align: center; color: var(--q-ink-500) !important; font-family: var(--font); font-size: var(--fs-base); font-weight: 400 !important; text-decoration: none; padding: 0 var(--q-space-4);
@@ -101,7 +97,6 @@ html body nav.nav-primary[aria-label] .nav-menu a.nav-login-menu:not(#nx):not(#n
 /* Wordmark in the middle at a comfortable size; the one pink button stays whole in every language. */
 html body nav.nav-primary[aria-label] .nav-name img { height: 28px !important; width: 118px !important; }
 html body nav.nav-primary[aria-label] .nav-name:not(#nx) { width: 118px !important; max-width: none !important; }
-html body nav.nav-primary[aria-label] .nav-actions a.nav-cta-pill:not(#nx) { white-space: nowrap !important; }
 @media (max-width: 640px) {
   html body nav.nav-primary[aria-label]:not(#nx) { grid-template-columns: 44px minmax(0, 1fr) auto !important; gap: var(--q-space-2) !important; padding-left: var(--q-space-3) !important; padding-right: var(--q-space-3) !important; }
   html body nav.nav-primary[aria-label] .nav-left { grid-column: 1; }

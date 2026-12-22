@@ -132,6 +132,8 @@ details.sm-section-group .sm-longval ul, details.sm-section-group .sm-longval ol
   background: var(--btn-primary-bg-hover) !important; color: var(--btn-primary-fg) !important;
 }
 .cookie-button { min-height: var(--btn-h); }
+/* appui/base.css still gives .btn.btn-primary a pill and its own padding at higher specificity: bring it into the one family (register page). */
+.btn.btn-primary { border-radius: var(--btn-radius) !important; padding: 0 var(--btn-pad-x) !important; font-size: var(--fs-ui) !important; border: 0 !important; }
 
 /* No big fuchsia fills: the film frame, the old coloured band, the mock tint. */
 .hey-frame { background: var(--q-sunken) !important; }
