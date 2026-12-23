@@ -115,7 +115,9 @@
       });
     }
     function on(type, fn) { D.addEventListener(type, function (ev) { var v = ev.target; if (v && v.tagName === "VIDEO") fn(v, vget(v)); }, true); }
-    on("play", function (v, s) { s.ls = performance.now(); once(s, "play"); });
+    // "playing", not "play": a clip the browser refuses or cannot decode fires "play" and never shows a frame.
+    on("playing", function (v, s) { s.ls = performance.now(); once(s, "play"); });
+    on("waiting", function (v, s) { acc(v, s); s.ls = null; });
     on("pause", acc);
     on("timeupdate", function (v, s) {
       acc(v, s);
@@ -133,7 +135,7 @@
         if (S.has(v)) return;
         var s = vget(v);
         if (io) io.observe(v);
-        if (!v.paused) { s.ls = performance.now(); once(s, "play"); }  // already playing before this script ran
+        if (!v.paused && v.readyState > 2) { s.ls = performance.now(); once(s, "play"); }  // already playing before this script ran
       });
     }
     scan();
