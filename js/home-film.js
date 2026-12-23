@@ -83,7 +83,7 @@
         if (w.length > 3) { h1.textContent = w.slice(0, -2).join(" ") + " "; var sp = document.createElement("span"); sp.className = "fi-h1-pink"; sp.textContent = w.slice(-2).join(" "); h1.appendChild(sp); }
     })();
     fi.classList.add("fi-anim");
-    v.muted = true; v.preload = "auto"; v.loop = true; v.setAttribute("loop", "");   // the home film loops
+    v.muted = true; v.loop = true; v.setAttribute("loop", "");   // the home film loops
 
     var played = false, failed = false;
     function clock() { return played || v.currentTime > 0 ? v.currentTime : 0; }
@@ -136,12 +136,26 @@
     stage.classList.add("qp-idle");
     var firstPlay = true;
     v.addEventListener("playing", function () { if (firstPlay && !stage.matches(":hover")) stage.classList.add("qp-idle"); firstPlay = false; });
-    var p;
-    try { p = v.play(); } catch (e) {}
     function refused() { failed = true; stage.classList.remove("qp-idle"); apply(); }
-    if (p && p.catch) p.catch(refused);
-    // A slow connection or a refused autoplay: the poster (the opening words) stays and the player bar shows.
-    setTimeout(function () { if (!played && v.paused) refused(); }, 12000);
+    // The film is fetched only once the rest of the page has loaded, so it does not slow the poster and words on a phone (23 Dec 2026).
+    function start() {
+        if (played || !v.paused) return;   // the visitor already started it
+        v.preload = "auto";
+        var p;
+        try { p = v.play(); } catch (e) {}
+        if (p && p.catch) p.catch(refused);
+        // A slow connection or a refused autoplay: the poster (the opening words) stays and the player bar shows.
+        setTimeout(function () { if (!played && v.paused) refused(); }, 12000);
+    }
+    // Start when the film is on screen: a visitor who scrolled past while the page loaded gets it on the way back.
+    function whenSeen() {
+        if (!("IntersectionObserver" in window)) return start();
+        var io = new IntersectionObserver(function (es) {
+            if (es.some(function (en) { return en.isIntersecting; })) { io.disconnect(); start(); }
+        });
+        io.observe(stage);
+    }
+    if (document.readyState === "complete") whenSeen(); else window.addEventListener("load", whenSeen, { once: true });
     apply(); kick();
     // The floating "Chat with us" button stays off the film while the film is on screen (Philip 21 Dec 2026, 17:41); it is only hidden, never removed.
     try {

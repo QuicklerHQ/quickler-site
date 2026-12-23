@@ -58,7 +58,7 @@
     };
     // A tap or click on the clip itself starts it if autoplay was blocked.
     vids.forEach(function (v) {
-        v.addEventListener("click", function () { if (v.paused && v.getAttribute("src")) start(v); });
+        v.addEventListener("click", function () { if (!v.paused) return; if (!v.getAttribute("src")) v.setAttribute("src", v.getAttribute("data-src")); v.muted = true; start(v); });
     });
     // Pause everything when the page is hidden; clips still on screen start again when it is shown.
     document.addEventListener("visibilitychange", function () {
@@ -81,5 +81,7 @@
             }
         });
     }, { rootMargin: "200px 0px", threshold: 0.15 });
-    vids.forEach(function (v) { io.observe(v); });
+    // Clip files are fetched only once the rest of the page has loaded (their posters show until then), even for a clip already on screen (23 Dec 2026).
+    var watch = function () { vids.forEach(function (v) { io.observe(v); }); };
+    if (document.readyState === "complete") watch(); else window.addEventListener("load", watch, { once: true });
 })();
