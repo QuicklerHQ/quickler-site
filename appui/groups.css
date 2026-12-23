@@ -8,7 +8,7 @@
    over when open, the body opening inside the same card. The values are
    the home tile's (style.css .wf-card, .wf-name, .wf-expand-chevron). */
 .wfo-group {
-  border:var(--border); border-radius:var(--radius-xl); padding:var(--q-space-5) var(--q-space-5);
+  border:var(--border); border-radius:var(--radius-box); corner-shape: var(--corner); padding:var(--q-space-5) var(--q-space-5);
   background:var(--surface-card,#fff);
   box-shadow:none;
   transition:box-shadow var(--motion-base);
@@ -21,7 +21,7 @@
 }
 .wfo-group-head:focus { outline:none; }
 .wfo-group-head--fixed { cursor:default; }
-.wfo-group-head:focus-visible { outline:2px solid var(--accent); outline-offset:2px; border-radius:var(--radius-sm); }
+.wfo-group-head:focus-visible { outline:2px solid var(--accent); outline-offset:2px; border-radius:var(--radius-control); }
 .wfo-group-title { font-weight:700; font-size:var(--fs-lead); color:var(--heading,#111); flex:1; }
 /* The chevron is the group's state: it turns with aria-expanded, which
    wfoToggleGroup writes, so the two can never disagree. */

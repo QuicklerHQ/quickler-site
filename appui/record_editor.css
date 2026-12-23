@@ -19,7 +19,7 @@ body.em-on #sm-secnav { top: 52px !important; max-height: calc(100vh - 60px) !im
 body.em-on::before { content: ''; position: fixed; inset: 0; background: var(--surface); z-index: 997; }
 /* The "Editing mode" pop-up: in the middle, never in the way. */
 .em-pop { position: fixed; left: 50%; top: 42%; transform: translate(-50%, -50%); z-index: 1001; pointer-events: none;
-  display: flex; flex-direction: column; align-items: center; gap: var(--q-space-1); padding: var(--q-space-4) var(--q-space-5); border-radius: var(--radius-lg);
+  display: flex; flex-direction: column; align-items: center; gap: var(--q-space-1); padding: var(--q-space-4) var(--q-space-5); border-radius: var(--radius-box); corner-shape: var(--corner);
   background: rgba(13, 26, 58, 0.88); color: #fff; box-shadow: var(--ring); text-align: center;
   animation: em-pop-in .14s ease-out; }
 .em-pop b { font-size: var(--fs-body); font-weight: 700; }
@@ -33,6 +33,6 @@ body.em-on::before { content: ''; position: fixed; inset: 0; background: var(--s
   background: #fff7fb; border-bottom: 1px solid rgba(208, 22, 120, 0.35); font-size: var(--fs-intro); color: var(--ink, var(--text-strong)); }
 .em-bar-text { flex: 1 1 auto; font-weight: 700; color: #be185d; }
 .em-bar-saved { font-size: var(--fs-label); color: var(--ink-soft, #4b5a7a); }
-.em-done { padding: var(--q-space-1) var(--q-space-4); border-radius: var(--radius-pill); border: 0; background: var(--accent); color: #fff;
+.em-done { padding: var(--q-space-1) var(--q-space-4); border-radius: var(--radius-control); border: 0; background: var(--accent); color: #fff;
   font: inherit; font-weight: 700; cursor: pointer; }
 @media (max-width: 600px) { .em-bar { padding: var(--q-space-2) var(--q-space-3); } }
