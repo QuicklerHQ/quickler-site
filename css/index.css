@@ -31,6 +31,12 @@ a.idx-card:focus-visible { outline: none; border-color: var(--q-fuchsia-600) !im
 .idx-extra .idx-h2 { margin-top: var(--q-space-5); }
 .idx-extra p { margin: 0 0 var(--q-space-3); color: var(--q-ink-700); }
 .idx-extra a { color: var(--q-fuchsia-700); text-decoration: underline; text-underline-offset: 3px; }
+/* Videos page: the short rows that lead to each video's watch page */
+.idx-watch { margin-top: var(--q-space-7); }
+.idx-group { margin: var(--q-space-5) 0 var(--q-space-3); color: var(--q-ink-900); font-size: 1.125rem; line-height: 1.3; font-weight: 700; }
+.idx .idx-row { flex-direction: row; align-items: center; gap: var(--q-space-3); padding: var(--q-space-3) !important; }
+.idx-row img { flex: none; width: 112px; height: 63px; object-fit: cover; background: var(--q-sunken); }
+.idx .idx-row .idx-card-b { min-width: 0; color: var(--q-ink-900); }
 @media (max-width: 1000px) { .idx-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .idx-grid { grid-template-columns: minmax(0, 1fr); gap: var(--q-space-3); } .idx-card { padding: var(--card-pad-sm) var(--q-space-4); } .idx-head { margin-bottom: var(--q-space-6); } .idx-card-media .idx-card-body { padding: var(--q-space-3) var(--q-space-4) var(--q-space-4); } }
 @media (min-width: 1700px) { .shell-wide:has(.idx), .shell-wide.rec-shell:has(.idx) { max-width: 1280px; } }

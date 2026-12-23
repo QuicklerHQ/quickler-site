@@ -27,6 +27,18 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addGlobalData("captionLangNames", () => ({ bg: "Български", cs: "Čeština", da: "Dansk", de: "Deutsch", el: "Ελληνικά", es: "Español", et: "Eesti", fi: "Suomi", fr: "Français", ga: "Gaeilge", hr: "Hrvatski", hu: "Magyar", it: "Italiano", lt: "Lietuvių", lv: "Latviešu", mt: "Malti", nl: "Nederlands", pl: "Polski", pt: "Português", ro: "Română", sk: "Slovenčina", sl: "Slovenščina", sv: "Svenska" }));
   // Every distinct video gets its own watch page at /videos/<slug>/ (9 Dec 2026, Search Console "Video isn't on a watch page").
   eleventyConfig.addGlobalData("watchVideos", () => _videos());
+  // The Videos page lists the watch page of every video that also has a feature
+  // page (its card goes there), under the video's "group" (23 Dec 2026, aye W-T-22).
+  eleventyConfig.addGlobalData("videoGroups", () => {
+    const groups = new Map();
+    for (const v of _videos().filter((v) => v.page)) {
+      const name = v.group || "More videos";
+      if (!groups.has(name)) groups.set(name, []);
+      groups.get(name).push(v);
+    }
+    return [...groups].map(([name, items]) => ({ name, items }))
+      .sort((a, b) => (a.name === "More videos") - (b.name === "More videos"));
+  });
   // First n sentences of a text, for a 2 to 3 sentence watch page description.
   // A text as its list of sentences (the home page call to action blocks reuse a language's own end-card sentences).
   eleventyConfig.addFilter("sentenceList", (t) => (String(t).match(/[^.!?]+[.!?]+(\s|$)/g) || [String(t)]).map((x) => x.trim()));
