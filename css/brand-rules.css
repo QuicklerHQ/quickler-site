@@ -237,6 +237,8 @@ img[data-gallery="1"]:hover, img.wa-photo:hover { outline: var(--focus-width) so
 @media (pointer: coarse), (max-width: 1024px) {
   .hc-pill::after { content: ""; position: absolute; inset: -4px 0; }  /* the 36px pill on a home film takes a 44px tap */
   .wf-title-row { min-height: var(--q-touch); box-sizing: border-box; }
+  a.btn-round-add { position: relative; }
+  a.btn-round-add::after { content: ""; position: absolute; inset: -4px 0; }  /* the 36px button takes a 44px tap */
 }
 
 /* ---- PAGE TITLES (22 Dec 2026, aye W-D-S-1): every single-page title reads --title-page (the same size, weight and tracking as an article),
