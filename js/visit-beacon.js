@@ -7,7 +7,7 @@
 // (q_staff cookie), and any browser that opened https://quickler.co/?notrack=1 (q_notrack in localStorage).
 (function () {
   try {
-    if (!navigator.sendBeacon || !/(^|\.)quickler\.co$/.test(location.hostname)) return;
+    if (!navigator.sendBeacon || !/^(www\.)?quickler\.co$/.test(location.hostname)) return;
     if (navigator.webdriver || /bot|crawl|spider|headless|lighthouse|pagespeed|gtmetrix|preview|monitor|curl|python|node-fetch/i.test(navigator.userAgent)) return;
     if (/(?:^|;\s*)q_staff=1(?:;|$)/.test(document.cookie || "")) return;
     try { if (localStorage.getItem("q_notrack") === "1") return; } catch (e) {}

@@ -130,6 +130,7 @@
       "and puts each thing you said on the right question in your report."
     ],
     "page": "/features/voice-notes/",
+    "group": "Recording on a visit",
     "feature": {
       "name": "Voice notes",
       "heading": "Send a voice note, not a typed message.",
@@ -174,6 +175,7 @@
       "That change is logged and used to improve Quickler for you next time."
     ],
     "page": "/features/photos-on-the-right-question/",
+    "group": "Recording on a visit",
     "feature": {
       "name": "Photos",
       "heading": "Take the photo. Quickler finds its place.",
@@ -218,6 +220,7 @@
       "That way, you always know what's left."
     ],
     "page": "/features/whats-left/",
+    "group": "Recording on a visit",
     "feature": {
       "name": "What's left",
       "heading": "Always know what is left to cover.",
@@ -260,6 +263,7 @@
       "Then Quickler sorts all your photos and all the words into the right places, ready for you to improve."
     ],
     "page": "/features/say-done/",
+    "group": "Recording on a visit",
     "feature": {
       "name": "Say done",
       "heading": "When you are finished, say done.",
@@ -302,6 +306,7 @@
       "And when the person receiving the report gets it, they can copy and paste wherever it's needed."
     ],
     "page": "/features/to-do-list/",
+    "group": "The report",
     "feature": {
       "name": "To do list",
       "heading": "Every Fault on one To do list.",
@@ -316,6 +321,7 @@
   {
     "slug": "edit-any-word",
     "page": "/features/edit-any-word/",
+    "group": "The report",
     "title": "Quickler: edit any word on the report",
     "summary": "Quickler writes the report and you stay in control: click any answer to edit it, and every edit saves as you go.",
     "description": "Once Quickler has written the report, you can click any answer to edit it. Every edit saves as you go, whether it is a word, a sentence or a paragraph, and Quickler learns your habits from the changes you make.",
@@ -367,6 +373,7 @@
   {
     "slug": "share-link",
     "page": "/features/share-link/",
+    "group": "The report",
     "title": "Quickler: a shareable link for every report",
     "summary": "Every report has its own view-only link that anyone can open on any device, with no login or app, and it always shows the Record as it is now.",
     "description": "Every report has its own shareable link. Copy it and send it to a client, your boss or a site manager. They open it on any device with no login or app. It is view only, and it always shows the Record as it is now, so any change you make reaches their copy straight away.",
@@ -423,6 +430,7 @@
   {
     "slug": "download-formats",
     "page": "/features/download-formats/",
+    "group": "The report",
     "title": "Quickler: download a report as PDF, Word, Excel, CSV or a web page",
     "watchTitle": "Quickler: download a report as PDF, Word, Excel or CSV",
     "summary": "Anyone receiving a report can download it as a PDF, Word document, spreadsheet, CSV or web page, and you can download all your own Records at any time.",
@@ -470,6 +478,7 @@
   {
     "slug": "start-from-your-form",
     "page": "/features/start-from-your-form/",
+    "group": "Setting up and your account",
     "title": "Quickler: start from the form you already use",
     "summary": "Upload the form you already use (Word, PDF, spreadsheet or photo) or paste the questions in. You check them, and your team starts on WhatsApp.",
     "description": "Start from the form you already use. Upload a Word document, a PDF, a spreadsheet or a photo, paste the questions in, or upload a previously completed record from another app. Quickler extracts the questions, you check them over, make any edits and press continue, and your team can use it on WhatsApp straight away.",
@@ -526,6 +535,7 @@
   {
     "slug": "answer-in-any-order",
     "page": "/features/answer-in-any-order/",
+    "group": "Recording on a visit",
     "title": "Quickler: answer in any order",
     "summary": "Answer in the order that suits you, by text, voice note, photo, document or location, and Quickler puts each one on the right question.",
     "description": "On a visit, things rarely happen in the order of a form. With Quickler you answer in the order that suits you, by text message, voice note, photo, document or even your location, and Quickler puts each one in the right place.",
@@ -573,6 +583,7 @@
   {
     "slug": "use-whatsapp",
     "page": "/features/use-whatsapp/",
+    "group": "Recording on a visit",
     "title": "Quickler: use the WhatsApp you already have",
     "summary": "Quickler works on WhatsApp, which 90% of people in the UK already have: nothing to download and no login for your team.",
     "description": "Nobody loves another app on their phone. Quickler works on WhatsApp, the same app that 90% of people in the UK already have. There is nothing to download and no login for your team: if they can send a message, they can use Quickler.",
@@ -620,6 +631,7 @@
   {
     "slug": "your-own-layout",
     "page": "/features/your-own-layout/",
+    "group": "The report",
     "title": "Quickler: your report, in your own layout",
     "summary": "Send a finished report as Word, PDF or a photo, and every new record comes back in that layout, with your headings, tables, logos and footers.",
     "description": "You have probably spent years getting your reports to look just right. With Quickler you do not have to change them: send a finished report as a Word document, a PDF or even a photo, and every new record comes back in that layout, with your headings, tables, logos and footers.",
@@ -657,7 +669,7 @@
       "heading": "Your report, in your own layout.",
       "short": "Send a finished report and every new record comes back in that layout.",
       "intro": [
-        "I built this so you keep your own report layout and still skip the write-up. Graeme Clark, an H&amp;S consultant at Ethos Safety, went from 1 to 2 hours of write-up to 14 minutes on average. You have probably spent years getting your reports to look just right. With Quickler, you do not have to change them.",
+        "I built this so you keep your own report layout and still skip the write-up. Graeme Clark, an H&amp;S consultant at Ethos Safety, went from 1 to 2 hours of write-up to 14 minutes on average, and some in about 6. You have probably spent years getting your reports to look just right. With Quickler, you do not have to change them.",
         "Send a finished report as a Word document, a PDF or even a photo, and every new record comes back in that layout, with your headings, tables, logos and footers.",
         "Your headings, tables, logos and footers are kept in every new Record. Anyone who receives a report can also download it as a spreadsheet, a CSV or a web page."
       ],
@@ -667,6 +679,7 @@
   {
     "slug": "every-change-kept",
     "page": "/features/every-change-kept/",
+    "group": "The report",
     "title": "Quickler: every change is kept",
     "summary": "Every word on a Record can be edited, before it goes out and after, and every edit is kept in the Record's history with who made it and when.",
     "description": "Every word on a Record can be changed, before it goes out and after. Nothing is changed without trace: every edit is kept in the Record's history, with who made it and when, so you can always see exactly what was changed.",
@@ -714,6 +727,7 @@
   {
     "slug": "schedules-and-reminders",
     "page": "/features/schedules-and-reminders/",
+    "group": "Setting up and your account",
     "title": "Quickler: schedules and reminders",
     "summary": "Pick the days and times and Quickler sends the Check to your team. Anyone who has not done it gets a reminder and their manager is told.",
     "description": "Schedule a Check on the days and times you choose, or every few days, weeks or months. Quickler sends it to your team, reminds anyone who has not done it and tells their manager. Need something done today? Send it now.",
@@ -765,6 +779,7 @@
   {
     "slug": "works-with-no-signal",
     "page": "/features/works-with-no-signal/",
+    "group": "Recording on a visit",
     "title": "Quickler: lose signal and keep going",
     "summary": "No signal in a car park, tunnel or remote site? Keep sending messages and photos; WhatsApp sends them when you are back online.",
     "description": "You will visit places with no internet connection, like a multi-storey car park, a tunnel or a remote project. Just carry on sending your messages and photos, and WhatsApp sends them as soon as you are back online. If you forget to say done, Quickler reminds you after 15 minutes and files the record after 12 hours.",
@@ -816,6 +831,7 @@
   {
     "slug": "forgot-something",
     "page": "/features/forgot-something/",
+    "group": "Recording on a visit",
     "title": "Quickler: forgot something? Add it after done",
     "summary": "Said done, then spotted a fault on the way out? Tell Quickler straight away and the record is amended.",
     "description": "You have said done and your record is filing, then you notice a fault on the way back to the car. Just tell Quickler straight away and the record is amended, so nothing gets left out.",
@@ -863,6 +879,7 @@
   {
     "slug": "simple-pricing",
     "page": "/features/simple-pricing/",
+    "group": "Setting up and your account",
     "title": "Quickler pricing: 75 pounds a month per phone number",
     "summary": "Quickler costs 75 pounds a month for each phone number, no contract, or 750 pounds a year up front for two months free. Try it free for 14 days, no card.",
     "description": "Quickler costs 75 pounds a month for each phone number. There is no contract and you can cancel any time. Or pay 750 pounds a year up front and get two months free. Try it free for 14 days, with no card needed.",
@@ -910,6 +927,7 @@
   {
     "slug": "combine-records",
     "page": "/features/combine-records/",
+    "group": "The report",
     "title": "Quickler: combine Records",
     "summary": "Tick Records on a Check's Records page and press Combine records to make one combined Record that lists exactly what it was made from.",
     "description": "Tick Records on a Check's Records page, by subject or by person, and press Combine records. Quickler makes one combined Record. At one place the latest answer counts. At different places the worst answer is flagged and the Fault names the place. Each photo appears once, and the combined Record lists the Records it was made from.",
@@ -971,6 +989,7 @@
   {
     "slug": "coshh-assessments",
     "page": "/features/coshh-assessments/",
+    "group": "Kinds of work",
     "title": "Quickler: three COSHH assessments in under three minutes",
     "summary": "Three COSHH assessments done on WhatsApp in under three minutes: say new COSHH, send the safety data sheet, add a short voice note, then say done.",
     "description": "Three COSHH assessments done on WhatsApp in under three minutes. Say new COSHH, send the safety data sheet as a file, add a short voice note on how it is used, then say done. Quickler reads each sheet and fills in the ingredients, hazards, controls and safety gear. The reports arrive a few minutes later and download in several formats, including a Word document in your own report layout.",
@@ -1019,7 +1038,7 @@
       "heading": "Three COSHH assessments in under three minutes.",
       "short": "Say new COSHH, send the safety data sheet and a short voice note, then say done. Quickler fills in the rest.",
       "intro": [
-        "I built this to take the evening at the desk out of COSHH assessments. Graeme Clark, an H&amp;S consultant at Ethos Safety, went from 1 to 2 hours of write-up to 14 minutes on average. Three COSHH assessments were done on WhatsApp in under three minutes. For each one: say new COSHH, send the safety data sheet as a file, add a short voice note on how it is used, then say done.",
+        "I built this to take the evening at the desk out of COSHH assessments. Graeme Clark, an H&amp;S consultant at Ethos Safety, went from 1 to 2 hours of write-up to 14 minutes on average, and some in about 6. Three COSHH assessments were done on WhatsApp in under three minutes. For each one: say new COSHH, send the safety data sheet as a file, add a short voice note on how it is used, then say done.",
         "Quickler reads each sheet and fills in the ingredients, hazards, controls and safety gear. The reports arrive a few minutes later and download in several formats, including a Word document in your own report layout."
       ],
       "faq": []
@@ -1028,6 +1047,7 @@
   {
     "slug": "what-you-dont-mention",
     "page": "/features/what-you-dont-mention/",
+    "group": "Recording on a visit",
     "title": "Quickler: what you don't mention",
     "summary": "What you do not mention is filed as OK. Quickler reads each question to see whether a place might simply not have it, and files that as N/A.",
     "description": "On a visit you usually only mention what is wrong. Quickler files anything you do not mention as OK. It also reads each question to see whether a place might simply not have it, such as solar panels, and files that as N/A. Any answer can be changed on the Record afterwards.",
@@ -1079,6 +1099,7 @@
   {
     "slug": "your-sentences",
     "page": "/features/your-sentences/",
+    "group": "The report",
     "title": "Quickler: the sentences you always write",
     "summary": "Type your standard paragraphs once. Quickler reads them into sentences and shows them in the Record under the matching answer.",
     "description": "Many reports have standard paragraphs you write again and again. Type them into Quickler once and it reads them into sentences, each tied to a Fault. They appear in the Record under the matching answer, and you can pick or edit them on the Record. Your standard wording is always there, but never where it does not belong.",
@@ -1111,7 +1132,7 @@
       "heading": "The sentences you always write.",
       "short": "Type your standard paragraphs once and they appear in the Record under the matching answer.",
       "intro": [
-        "I built this so you stop retyping the same paragraphs on every report, which saves write-up time. Type your standard paragraphs into Quickler once. Graeme Clark, an H&amp;S consultant at Ethos Safety, went from 1 to 2 hours of write-up to 14 minutes on average. Quickler reads them into sentences, each tied to a Fault, and they appear in the Record under the matching answer.",
+        "I built this so you stop retyping the same paragraphs on every report, which saves write-up time. Type your standard paragraphs into Quickler once. Graeme Clark, an H&amp;S consultant at Ethos Safety, went from 1 to 2 hours of write-up to 14 minutes on average, and some in about 6. Quickler reads them into sentences, each tied to a Fault, and they appear in the Record under the matching answer.",
         "You can pick or edit them on the Record. Your standard wording is always there, but never where it does not belong.",
         "Each sentence is tied to a Fault, so it shows under the matching answer in the Record and nowhere else. You can pick or edit any of them on the Record, and every edit is kept in the history."
       ],
@@ -1121,6 +1142,7 @@
   {
     "slug": "usual-answers",
     "page": "/features/usual-answers/",
+    "group": "Recording on a visit",
     "title": "Quickler: usual answers",
     "summary": "Set the usual answer to a question once. If you do not mention it on the day, Quickler inserts it. If something is different, your real words are used instead.",
     "description": "Some things are the same on every visit. Set the usual answer to a question once in Quickler. If you do not mention it on the day, Quickler inserts your usual answer for you. If something is different, just say so and your real words are used instead.",
@@ -1163,7 +1185,7 @@
       "heading": "Usual answers.",
       "short": "Set the usual answer to a question once. If you do not mention it, Quickler inserts it; if something is different, your real words are used.",
       "intro": [
-        "I built this so you stop typing the answers that never change, which saves write-up time. Graeme Clark, an H&amp;S consultant at Ethos Safety, went from 1 to 2 hours of write-up to 14 minutes on average. Some things are the same on every visit. Set the usual answer to a question once, and if you do not mention it on the day, Quickler inserts it for you.",
+        "I built this so you stop typing the answers that never change, which saves write-up time. Graeme Clark, an H&amp;S consultant at Ethos Safety, went from 1 to 2 hours of write-up to 14 minutes on average, and some in about 6. Some things are the same on every visit. Set the usual answer to a question once, and if you do not mention it on the day, Quickler inserts it for you.",
         "If something is different, just say so and your real words are used instead."
       ],
       "faq": []
@@ -1172,6 +1194,7 @@
   {
     "slug": "whole-chat-kept",
     "page": "/features/whole-chat-kept/",
+    "group": "The report",
     "title": "Quickler: the whole chat, kept",
     "summary": "Every Record keeps the whole chat it came from, attached at the bottom of the Record, so you can show where the data came from.",
     "description": "Every Record in Quickler keeps the whole chat it came from, attached at the bottom of the Record. That is every message, photo, voice note and any documents, with the time they were sent. So if anyone ever asks where the data came from, you can show them.",
@@ -1214,6 +1237,7 @@
   {
     "slug": "download-all-your-data",
     "page": "/features/download-all-your-data/",
+    "group": "Setting up and your account",
     "title": "Quickler: download all your data",
     "summary": "All the data you generate on Quickler is yours. Download everything in one file from Settings, with every Record, photo and message.",
     "description": "Quickler is the data processor and you are the data controller, so all the data you generate on Quickler is yours. In Settings, scroll to the bottom, click Download data and press Prepare download. Quickler puts everything together in one file, with all the Records in every format, including all the photos and messages, and emails you a download link when it is ready.",
@@ -1266,6 +1290,7 @@
   {
     "slug": "send-your-location",
     "page": "/features/send-your-location/",
+    "group": "Recording on a visit",
     "title": "Quickler: send your location",
     "summary": "Send your location in WhatsApp or Telegram and Quickler finds the address and the current weather for the Record, with no address to type.",
     "description": "Sending your location tells Quickler exactly where your visit was without having to type an address. On an iPhone using WhatsApp, tap the plus, then Location, then your current location. On Android, tap the paperclip, then Location. Telegram works the same way. Quickler uses your location to find the address and the current weather and adds them to the Record automatically.",
@@ -1317,6 +1342,7 @@
   {
     "slug": "your-logo",
     "page": "/features/your-logo/",
+    "group": "The report",
     "title": "Quickler: your logo on every report",
     "summary": "Upload your logo once and it goes on every Record and all the downloads. You can use a different logo on a single Check.",
     "description": "Quickler allows you to brand your reports. Upload your logo once and it goes on every Record and all the downloads. You can even use a different logo on a single Check if you need to.",
@@ -1359,6 +1385,7 @@
   {
     "slug": "build-your-own-check",
     "page": "/features/build-your-own-check/",
+    "group": "Setting up and your account",
     "title": "Quickler: build your own Check",
     "summary": "Build your own Check: its name, your questions in your order, sections, answer types and usual answers. The person on site sees its sections in WhatsApp.",
     "description": "Every company does things a little differently. With Quickler you build your own Check: give it a name, put your questions in your own order, group them into sections, choose the type of answer and set the usual answers. Then your team can use it on WhatsApp straight away.",
@@ -1406,6 +1433,7 @@
   {
     "slug": "add-your-team",
     "page": "/features/add-your-team/",
+    "group": "Setting up and your account",
     "title": "Quickler: add your team",
     "summary": "Add a person in Contacts with a name and phone number. No app to download and no password. When a Check is due, they ask Quickler for it on WhatsApp.",
     "description": "Adding someone to Quickler takes seconds. In Contacts, all you need is their name and their phone number. There is no app for them to download and no password to remember. When it is time for a Check, they just ask Quickler for it on WhatsApp.",
@@ -1453,6 +1481,7 @@
   {
     "slug": "getting-started",
     "page": "/features/getting-started/",
+    "group": "Setting up and your account",
     "title": "Quickler: getting started",
     "summary": "Set up a Check from a form you use or pasted questions, add your team by name and phone number, and they answer on WhatsApp. Free 14 days, no card.",
     "description": "Getting started with Quickler is simple. Set up a Check by uploading a form you already use or pasting in some questions, check over the questions and press Continue, then add your team with a name and phone number for each person. They answer on WhatsApp, say done, and the report is ready for you to check and share. Free for 14 days, no card needed.",
@@ -1520,6 +1549,7 @@
   {
     "slug": "site-safety",
     "page": "/features/site-safety/",
+    "group": "Kinds of work",
     "title": "Quickler: site safety inspections",
     "summary": "Walk the site and send photos and voice notes on WhatsApp. Send your location for the address and weather. Every fault lands on the To do list.",
     "description": "For a site safety inspection, walk the site and send photos and voice notes on WhatsApp as you go round. Send your location and Quickler adds the address and the weather. The faults you pick up go on the To do list, the site manager can copy the actions straight into their own system, and every inspection is kept with the whole chat and every photo.",
@@ -1571,6 +1601,7 @@
   {
     "slug": "fire-risk-assessments",
     "page": "/features/fire-risk-assessments/",
+    "group": "Kinds of work",
     "title": "Quickler: fire risk assessments",
     "summary": "Walk the building and talk, sending photos as you go. Each photo lands on the right question, every fault goes on the To do list, in your own layout.",
     "description": "A fire risk assessment usually means a lot of notes, a lot of photos and a long write-up. With Quickler you walk the building and talk, sending photos as you go. Each photo lands on the right question and every fault goes on the To do list. Download the report as Word or a written report (PDF), and Quickler can use your own report layout with your own standard wording where it belongs.",
@@ -1617,6 +1648,7 @@
   {
     "slug": "care-homes",
     "page": "/features/care-homes/",
+    "group": "Kinds of work",
     "title": "Quickler: checks for care homes",
     "summary": "Staff do the regular checks in WhatsApp with voice notes and photos. Quickler writes the Record, lists every fault and tells you if a check is missed.",
     "description": "Care homes need lots of regular checks of rooms, fire doors, kitchens and equipment. With Quickler your staff do them in WhatsApp with a voice note or photos as they go around. Quickler writes the Record and puts every fault on the To do list. Schedule the checks for the days you need, and if one is missed, you will be notified. When an inspector asks, every Record is there with photos, dates and who did it.",
@@ -1668,6 +1700,7 @@
   {
     "slug": "your-data-looked-after",
     "page": "/features/your-data-looked-after/",
+    "group": "Setting up and your account",
     "title": "Quickler: your data, looked after",
     "summary": "Your reports are kept on secure servers in the EU, backed up and encrypted to a second location. Your Records and messages are kept for as long as your account exists, and deleted when you delete them or ask us to.",
     "description": "Where is your data kept? Your reports are kept on secure servers in the European Union. They are backed up and encrypted to a second location. Your Records and messages are kept for as long as your account exists, and deleted when you delete them or ask us to.",
@@ -1710,6 +1743,7 @@
   {
     "slug": "send-location-whatsapp-android",
     "page": "/features/send-location-whatsapp-android/",
+    "group": "Recording on a visit",
     "title": "Quickler: send your location on WhatsApp (Android)",
     "summary": "On Android, tap the paperclip, choose Location and send your current location, or move the red pin on the full map. Quickler adds the weather and address.",
     "description": "How to send your location on WhatsApp on an Android phone. Tap the paperclip at the bottom of the screen and choose Location. If you are on site, press Send your current location. If you are not, open the map to full screen, move the red pin to where you need and press Send this location. Quickler uses that pin to get the weather and the address.",
@@ -1777,6 +1811,7 @@
   {
     "slug": "send-location-telegram",
     "page": "/features/send-location-telegram/",
+    "group": "Recording on a visit",
     "seoTitle": "How to Send Location on Telegram in 3 Taps (Video)",
     "seoDescription": "To send location on Telegram: tap the paperclip, choose Location, then send where you are or pick a place. Satellite gives an exact spot. 47-second video.",
     "title": "Quickler: send your location on Telegram",
@@ -1839,6 +1874,7 @@
   {
     "slug": "send-signature-whatsapp",
     "page": "/features/send-signature-whatsapp/",
+    "group": "Recording on a visit",
     "title": "Quickler: send your signature on WhatsApp",
     "summary": "Take a photo of something plain, select the pen, pick a colour, write your signature and send it. Quickler reads it as a signature and you carry on.",
     "description": "How to send your signature on WhatsApp on an Android phone. In the Quickler chat, tap the camera and take a photo of something plain. Select the pen, pick a colour, write your signature and send it. The rotation does not matter. Quickler reads it as a signature and you carry on, or say done.",
@@ -1918,6 +1954,7 @@
   {
     "slug": "graded-answers",
     "page": "/features/graded-answers/",
+    "group": "The report",
     "title": "Quickler: graded answers",
     "summary": "Set a question to Graded and put the words in order, best to worst. On site people answer in their own words and Quickler picks the matching grade.",
     "description": "How graded answers work in Quickler. Set a question's answer type to Graded and choose the words people will use, from a list you already use or by pressing Add word. Put the best answer first and the worst last, and click a word to write what it means; that sentence goes on the Record. You can grade with numbers instead. On site nobody sees the list, they answer in their own words and Quickler picks the matching grade. The key sits at the bottom of the Record and prints on the PDF.",
@@ -1998,6 +2035,7 @@
   {
     "slug": "records-page",
     "page": "/features/records-page/",
+    "group": "The report",
     "title": "Quickler: the Records page",
     "summary": "Every Check has a Records page: filter by date, switch By title and By user, download every Record at once, add photos, see every change, undo a delete.",
     "description": "A tour of the Records page in Quickler. Every Check has one, holding everything it has ever collected. Filter by date, switch between By title and By user, open a title to see its history, and press Download all to get every Record in a zip, each in its own folder. Open a Record to add, turn, caption, copy or archive photos, see documents sent during the walk, check the changes and time taken, and delete with about 10 seconds to undo. Deleted Records are kept for 30 days.",
@@ -2098,6 +2136,7 @@
   {
     "slug": "your-account",
     "page": "/features/your-account/",
+    "group": "Setting up and your account",
     "title": "Quickler: your account",
     "summary": "Everything for your account is on the Settings page: your plan and next bill, past invoices, cancelling in two clicks, signing in, and adding contacts.",
     "description": "How your Quickler account works. Everything lives on the Settings page. Press Billing to see your plan, the phone numbers this month and your next bill, download any past invoice as a PDF, and cancel in two clicks. Sign in with email and password, a sign-in link that lasts a day or a six-digit code that works for 15 minutes. Add contacts with an email, a phone number or both. Everyone who joins by email joins as an admin, and Quickler asks you to confirm the cost before a new number takes you above your plan.",
@@ -2177,6 +2216,7 @@
   {
     "slug": "setting-up-a-check",
     "page": "/features/setting-up-a-check/",
+    "group": "Setting up and your account",
     "title": "Quickler: setting up a Check",
     "summary": "Open a Check and press Edit to reach its Overview page: duplicate it, set its questions, sentences and written report, choose who and when, and add sums.",
     "description": "A tour of setting up a Check in Quickler. Open any Check and press Edit to land on its Overview page. Duplicate it, set up its questions and question sources, your sentences and the written report, which can follow your own layout. Under Who and when set the phone access times and who the Check is for, turn on Tell managers, use Send now, tidy Checks into folders on the home page, and add sums to number questions in words.",
@@ -2266,6 +2306,7 @@
   {
     "slug": "why-ai-gets-things-wrong",
     "page": "/features/why-ai-gets-things-wrong/",
+    "group": "About AI",
     "title": "Why AI gets things wrong",
     "summary": "Why does AI get things wrong? It works more like rolling a dice than a light switch. This video shows what that means and three habits that load the dice.",
     "description": "A 6 minute 26 second explainer on why AI gets things wrong, and how to guide it. Old-fashioned code is like a light switch, the same action gives the same result. AI is more like rolling a dice: it works out probabilities and picks one of the most likely answers, so now and then it lands on the wrong side. A desert island and two inspectors show how to paint your dice with sixes, and three habits make Quickler work better: precise questions, section headings as signposts, and saying what you see on site.",

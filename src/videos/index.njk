@@ -25,5 +25,16 @@
     </div>
   {%- endfor %}
   </div>
+  <section class="idx-watch">
+    <h2 class="idx-h2">Watch with chapters and transcript</h2>
+    {%- for g in videoGroups %}
+    <h3 class="idx-group">{{ g.name }}</h3>
+    <div class="idx-grid">
+    {%- for v in g.items %}
+      <a class="idx-card idx-row" href="/videos/{{ v.slug }}/"><img src="{{ v.poster }}" alt="" loading="lazy" decoding="async" width="112" height="63"><span class="idx-card-b">{{ v.label }}</span></a>
+    {%- endfor %}
+    </div>
+    {%- endfor %}
+  </section>
 </div>
 <script>document.addEventListener("play",function(e){document.querySelectorAll(".sg video").forEach(function(v){if(v!==e.target)v.pause()})},true)</script>

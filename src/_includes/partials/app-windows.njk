@@ -140,13 +140,15 @@
 
 {#- FEATURE CLIPS (Philip 21 Dec 2026 19:26): five of the windows are now short silent recordings of the
     real demo page, /assets/clips/. Dimensions are the 2x file size halved, so nothing shifts as it loads.
-    Behaviour: /js/feature-clips.js (plays on screen only). Styles: css/appsite.css ("fc-"). All seven home windows are clips (snap added 21 Dec 2026, built from the real phone screenshots); the older
+    Behaviour: /js/feature-clips.js (plays on screen only, and sets each still picture from data-poster: rows on
+    screen at once, the rest after the page has loaded, so they do not slow the first screen; without JavaScript the <noscript> picture shows instead). Styles: css/appsite.css ("fc-"). All seven home windows are clips (snap added 21 Dec 2026, built from the real phone screenshots); the older
     window markup below stays only as the fallback for other uses. -#}
 {%- set _clips = {'chat': [480, 680, 'chat-2'], 'place': [480, 680, 'place-2'], 'snap': [600, 480, 'snap-2'], 'done': [480, 680, 'done-2'], 'photos': [600, 640], 'edit': [600, 640], 'todo': [600, 480]} %}
 
 {%- macro appWin(kind, label) -%}
 {%- if _clips[kind] %}
-<div class="fc fc-{{ kind }}" style="max-width:{{ _clips[kind][0] }}px"><video class="fc-video" muted autoplay loop playsinline preload="none" width="{{ _clips[kind][0] }}" height="{{ _clips[kind][1] }}" poster="/assets/clips/{{ _clips[kind][2] or kind }}.jpg?v={{ site.version }}" data-src="/assets/clips/{{ _clips[kind][2] or kind }}.mp4?v={{ site.version }}" aria-label="{{ label }}" style="aspect-ratio:{{ _clips[kind][0] }}/{{ _clips[kind][1] }}"></video></div>
+<div class="fc fc-{{ kind }}" style="max-width:{{ _clips[kind][0] }}px"><video class="fc-video" muted autoplay loop playsinline preload="none" width="{{ _clips[kind][0] }}" height="{{ _clips[kind][1] }}" data-poster="/assets/clips/{{ _clips[kind][2] or kind }}.jpg?v={{ site.version }}" data-src="/assets/clips/{{ _clips[kind][2] or kind }}.mp4?v={{ site.version }}" aria-label="{{ label }}" style="aspect-ratio:{{ _clips[kind][0] }}/{{ _clips[kind][1] }}"></video>
+<noscript><style>video.fc-video{display:none}</style><img class="fc-video" src="/assets/clips/{{ _clips[kind][2] or kind }}.jpg?v={{ site.version }}" alt="{{ label }}" width="{{ _clips[kind][0] }}" height="{{ _clips[kind][1] }}" loading="lazy" style="aspect-ratio:{{ _clips[kind][0] }}/{{ _clips[kind][1] }}"></noscript></div>
 {%- else %}
 <div class="aw aw-{{ kind }}" data-aw="{{ kind }}">
   {{ winBar() }}

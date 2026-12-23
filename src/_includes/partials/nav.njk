@@ -21,7 +21,10 @@
     {%- for ix in templateLib.indexes %}{% if ix.lang == _lg %}
     <a href="{{ ix.url }}">{{ "Templates" | tr(_lg) | safe }}</a>
     {%- endif %}{% endfor %}
-    <a class="nav-demo" href="/live-demo/" data-nosnippet><span class="nav-demo-long">Live demo Thursdays <span data-demo-time>12:30</span>. Next: <span data-demo-short>{{ liveDemo.short }}</span></span><span class="nav-demo-phone">{% if _lg == 'en' %}Live demo Thu <span data-demo-time>12:30</span> · Next {% else %}{{ "Live demo" | tr(_lg) | safe }} <span data-demo-time>12:30</span> · {% endif %}<span data-demo-day>{{ liveDemo.day }}</span></span></a>
+    {#- The demo is held in English and has no page in other languages, so its line shows on English pages only (a link with no page in that language is left out, Philip 21 Dec 2026 23:14). #}
+    {%- if _lg | string | truncate(2, true, '') == 'en' %}
+    <a class="nav-demo" href="/live-demo/" data-nosnippet><span class="nav-demo-long">Live demo Thursdays <span data-demo-time>12:30</span>. Next: <span data-demo-short>{{ liveDemo.short }}</span></span><span class="nav-demo-phone">Live demo Thu <span data-demo-time>12:30</span> · Next <span data-demo-day>{{ liveDemo.day }}</span></span></a>
+    {%- endif %}
     <a href="{{ nav.login.href }}" class="nav-login-menu">{{ nav.login.label | tr(_lg) | safe }}</a>
     <a href="{{ nav.phone.href }}" class="nav-phone">{{ nav.phone.label }}</a>
   </div>
