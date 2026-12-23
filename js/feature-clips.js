@@ -56,6 +56,23 @@
             window.addEventListener("touchstart", again, { once: true, passive: true });
         });
     };
+    // Still pictures: a row on screen as the page opens gets them at once, every other row once the page has loaded (23 Dec 2026: six of them up front slowed a
+    // phone's first screen). The whole row is watched, not each clip: on a phone the row is swiped sideways, and a clip off to the side needs its picture too.
+    var picture = function (v) { if (v.getAttribute("data-poster") && !v.getAttribute("poster")) v.setAttribute("poster", v.getAttribute("data-poster")); };
+    var row = function (v) { return v.closest(".hc-group") || v; };
+    var pictures = function () { vids.forEach(picture); };
+    if (!hasIO) pictures();
+    else {
+        var near = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) {
+                if (!e.isIntersecting) return;
+                near.unobserve(e.target);
+                vids.forEach(function (v) { if (row(v) === e.target) picture(v); });
+            });
+        }, { rootMargin: "100px 0px" });
+        vids.forEach(function (v) { near.observe(row(v)); });
+        if (document.readyState === "complete") pictures(); else window.addEventListener("load", pictures, { once: true });
+    }
     // A tap or click on the clip itself starts it if autoplay was blocked.
     vids.forEach(function (v) {
         v.addEventListener("click", function () { if (v.paused && v.getAttribute("src")) start(v); });
@@ -73,6 +90,7 @@
         entries.forEach(function (e) {
             var v = e.target;
             if (e.isIntersecting) {
+                picture(v);
                 if (!v.getAttribute("src")) v.setAttribute("src", v.getAttribute("data-src"));
                 v.muted = true; v.defaultMuted = true;
                 start(v);
