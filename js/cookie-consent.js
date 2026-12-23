@@ -324,6 +324,10 @@
     // upgrade from denied -> granted.
     initConsentMode();
 
+    // iPhone and iPad: on a page with no touch listener Safari's engine drops the first tap, so the menu
+    // button needed two. An empty listener is enough (device run 23 Dec 2026).
+    document.addEventListener("touchstart", function () {}, { passive: true });
+
     document.addEventListener("DOMContentLoaded", function () {
         initNavigation();
 
