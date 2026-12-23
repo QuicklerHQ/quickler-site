@@ -1,0 +1,12 @@
+{
+ "9449bce0": "Co jest zapisywane na Twoim urządzeniu",
+ "82ed71f1": "Oto elementy, które ta witryna sama może przechowywać w Twojej przeglądarce.",
+ "e4c8aa7d": "<strong>quickler_cookie_consent_v1</strong> (plik cookie i pamięć przeglądarki): Twoje Tak lub Nie w oknie cookies. Zapisywane, gdy dokonujesz wyboru. Plik cookie trwa rok; wpis w pamięci pozostaje, dopóki go nie usuniesz.",
+ "2b310056": "<strong>qk_lang</strong> (plik cookie i pamięć przeglądarki): wybrany język. Zapisywane, gdy z listy języków wybierzesz język inny niż angielski, niezależnie od zgody. Plik cookie trwa rok; wpis w pamięci pozostaje, dopóki go nie usuniesz lub nie wybierzesz angielskiego.",
+ "974f69fe": "<strong>qp-captions</strong> (pamięć przeglądarki): czy napisy w filmach są włączone, czy wyłączone. Zapisywane po naciśnięciu CC na filmie, niezależnie od zgody. Pozostaje, dopóki go nie usuniesz.",
+ "73d5152f": "<strong>qreg</strong> (pamięć przeglądarki): to, co wpisujesz w formularzu zainteresowania, aby było tam po powrocie. Zapisywane w trakcie pisania, niezależnie od zgody. Usuwane po wysłaniu formularza; w przeciwnym razie pozostaje, dopóki go nie usuniesz.",
+ "9cc57807": "<strong>q_v</strong> (pamięć sesji): odnotowuje, że ta karta została już policzona jako wizyta. Zapisywane po dziesięciu sekundach na stronie z przewinięciem, kliknięciem, dotknięciem lub naciśnięciem klawisza, niezależnie od zgody. Trwa do zamknięcia karty.",
+ "e75507c0": "<strong>qx-wave</strong> (pamięć sesji): kształt i długość notatki głosowej pokazanej na stronie, aby nie liczyć ich dwa razy. Zapisywane na stronach z notatkami głosowymi, niezależnie od zgody. Trwa do zamknięcia karty.",
+ "6af1cd82": "<strong>q_notrack</strong> (pamięć przeglądarki): wyłącza tę przeglądarkę z naszych statystyk. Zapisywane tylko po otwarciu strony z ?notrack=1, niezależnie od zgody. Pozostaje, dopóki go nie usuniesz lub nie otworzysz strony z ?notrack=0.",
+ "0cbafb3f": "<strong>q_t</strong> i <strong>q_depth</strong> (pamięć sesji): losowy kod łączący strony jednej wizyty oraz liczba obejrzanych stron. Tylko po wybraniu Tak. Oba trwają do zamknięcia karty."
+}

@@ -1,0 +1,12 @@
+{
+ "9449bce0": "O que é guardado no seu dispositivo",
+ "82ed71f1": "Estes são os elementos que este site pode guardar no seu navegador.",
+ "e4c8aa7d": "<strong>quickler_cookie_consent_v1</strong> (cookie e armazenamento do navegador): o seu Sim ou Não na caixa de cookies. Guardado quando escolhe. O cookie dura um ano; a entrada no armazenamento fica até a apagar.",
+ "2b310056": "<strong>qk_lang</strong> (cookie e armazenamento do navegador): o idioma escolhido. Guardado quando escolhe na lista de idiomas um idioma que não seja o inglês, com ou sem um Sim. O cookie dura um ano; a entrada no armazenamento fica até a apagar ou escolher inglês.",
+ "974f69fe": "<strong>qp-captions</strong> (armazenamento do navegador): se as legendas dos vídeos estão ligadas ou desligadas. Guardado quando carrega em CC num vídeo, com ou sem um Sim. Fica até o apagar.",
+ "73d5152f": "<strong>qreg</strong> (armazenamento do navegador): o que escreve no formulário de interesse, para continuar lá se voltar. Guardado enquanto escreve, com ou sem um Sim. Removido quando envia o formulário; caso contrário fica até o apagar.",
+ "9cc57807": "<strong>q_v</strong> (armazenamento de sessão): regista que este separador já foi contado como visita. Guardado após dez segundos numa página com um deslocamento, clique, toque ou tecla, com ou sem um Sim. Dura até fechar o separador.",
+ "e75507c0": "<strong>qx-wave</strong> (armazenamento de sessão): a forma e a duração de uma nota de voz mostrada numa página, para não serem calculadas duas vezes. Guardado em páginas com notas de voz, com ou sem um Sim. Dura até fechar o separador.",
+ "6af1cd82": "<strong>q_notrack</strong> (armazenamento do navegador): exclui este navegador das nossas estatísticas. Guardado apenas se abrir uma página com ?notrack=1, com ou sem um Sim. Fica até o apagar ou abrir uma página com ?notrack=0.",
+ "0cbafb3f": "<strong>q_t</strong> e <strong>q_depth</strong> (armazenamento de sessão): um código aleatório que liga as páginas de uma visita e o número de páginas vistas. Apenas depois de um Sim. Ambos duram até fechar o separador."
+}

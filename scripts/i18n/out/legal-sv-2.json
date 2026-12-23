@@ -7,8 +7,6 @@
  "4ece52aa": "Verktyget för cookiesamtycke lagrar din inställning så att webbplatsen kan komma ihåg ditt val. Det används enbart för att driva själva samtyckesmekanismen.",
  "b8bb66ea": "Analyscookies",
  "655369f1": "Om du godkänner analys använder quickler Google Analytics för att mäta allmän webbplatsanvändning, såsom sidvisningar, hänvisningskällor, enhets- och webbläsaruppgifter och grova platsmönster. Det hjälper oss att förbättra webbplatsen och förstå vilka sidor som är användbara. Om du godkänner sparar vår egen registrering av hur webbplatsen används också en slumpmässig kod i webbläsarflikens sessionslagring tills du stänger fliken.",
- "a761434c": "Google Fonts",
- "1b00c369": "Webbplatsen läser in sitt typsnitt (Space Grotesk) från Google Fonts vid varje sidvisning. Google Fonts placerar inga cookies, men din webbläsare ansluter direkt till Googles servrar för att hämta typsnittsfilerna, vilket innebär att Google kan få din IP-adress och grundläggande förfrågningsrubriker. Detta sker innan frågan om samtycke till analys har besvarats, eftersom typsnittet behövs för att visa sidan. Om du vill undvika den anslutningen kan de flesta webbläsare ställas in på att blockera typsnittsförfrågningar från tredje part.",
  "871d2b6d": "Tjänster från tredje part",
  "282e5e7a": "Analys- och samtyckesfunktioner kan förlita sig på tjänster från tredje part, såsom Google Analytics och det verktyg för cookiesamtycke som används på webbplatsen. Dessa leverantörer kan placera eller läsa sina egna cookies i enlighet med hur deras tjänst är utformad.",
  "d55bbd99": "Hantera ditt val",

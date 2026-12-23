@@ -27,8 +27,6 @@
  "4ece52aa": "Nástroj na súhlas s cookies ukladá vašu voľbu, aby si ju web mohol zapamätať. Používa sa iba na prevádzku samotného mechanizmu súhlasu.",
  "b8bb66ea": "Analytické cookies",
  "655369f1": "Ak analytiku prijmete, quickler používa Google Analytics na meranie všeobecného využitia webu, ako sú zobrazenia stránok, zdroje odkazov, informácie o zariadení a prehliadači a približné vzorce polohy. To pomáha zlepšovať web a chápať, ktoré stránky sú užitočné. Ak ich prijmete, náš vlastný záznam o používaní webu tiež uchováva náhodný kód v úložisku relácie danej karty prehliadača, kým kartu nezavriete.",
- "a761434c": "Google Fonts",
- "1b00c369": "Web načítava svoje písmo (Space Grotesk) z Google Fonts pri každom zobrazení stránky. Google Fonts nenastavuje cookies, ale váš prehliadač sa pripája priamo k serverom Google, aby načítal súbory písma, čo znamená, že Google môže získať vašu IP adresu a základné hlavičky požiadavky. K tomu dochádza skôr, než odpoviete na výzvu na súhlas s analytikou, pretože písmo je potrebné na vykreslenie stránky. Ak sa chcete tomuto pripojeniu vyhnúť, väčšinu prehliadačov možno nastaviť tak, aby požiadavky na písma tretích strán blokovali.",
  "871d2b6d": "Služby tretích strán",
  "282e5e7a": "Analytické funkcie a funkcie súhlasu môžu využívať služby tretích strán, ako je Google Analytics a nástroj na súhlas s cookies použitý na webe. Títo poskytovatelia môžu nastavovať alebo čítať vlastné cookies v súlade s návrhom svojej služby.",
  "d55bbd99": "Správa vašej voľby",

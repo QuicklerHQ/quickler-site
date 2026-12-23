@@ -1,0 +1,12 @@
+{
+ "9449bce0": "Što se pohranjuje na vašem uređaju",
+ "82ed71f1": "Ovo su stavke koje ovo web-mjesto samo može čuvati u vašem pregledniku.",
+ "e4c8aa7d": "<strong>quickler_cookie_consent_v1</strong> (kolačić i pohrana preglednika): vaš Da ili Ne u okviru za kolačiće. Postavlja se kad odaberete. Kolačić traje godinu dana; unos u pohrani ostaje dok ga ne izbrišete.",
+ "2b310056": "<strong>qk_lang</strong> (kolačić i pohrana preglednika): odabrani jezik. Postavlja se kad na popisu jezika odaberete jezik koji nije engleski, s pristankom ili bez njega. Kolačić traje godinu dana; unos u pohrani ostaje dok ga ne izbrišete ili ne odaberete engleski.",
+ "974f69fe": "<strong>qp-captions</strong> (pohrana preglednika): jesu li titlovi videa uključeni ili isključeni. Postavlja se kad pritisnete CC na videu, s pristankom ili bez njega. Ostaje dok ga ne izbrišete.",
+ "73d5152f": "<strong>qreg</strong> (pohrana preglednika): ono što upisujete u obrazac za iskaz interesa, da bude ondje ako se vratite. Sprema se dok tipkate, s pristankom ili bez njega. Uklanja se kad pošaljete obrazac; inače ostaje dok ga ne izbrišete.",
+ "9cc57807": "<strong>q_v</strong> (pohrana sesije): bilježi da je ova kartica već ubrojena kao posjet. Postavlja se nakon deset sekundi na stranici uz pomicanje, klik, dodir ili pritisak tipke, s pristankom ili bez njega. Traje dok ne zatvorite karticu.",
+ "e75507c0": "<strong>qx-wave</strong> (pohrana sesije): oblik i duljina glasovne poruke prikazane na stranici, da se ne računaju dvaput. Postavlja se na stranicama s glasovnim porukama, s pristankom ili bez njega. Traje dok ne zatvorite karticu.",
+ "6af1cd82": "<strong>q_notrack</strong> (pohrana preglednika): izuzima ovaj preglednik iz naše statistike. Postavlja se samo ako otvorite stranicu s ?notrack=1, s pristankom ili bez njega. Ostaje dok ga ne izbrišete ili ne otvorite stranicu s ?notrack=0.",
+ "0cbafb3f": "<strong>q_t</strong> i <strong>q_depth</strong> (pohrana sesije): nasumični kôd koji povezuje stranice jednog posjeta i broj pregledanih stranica. Samo nakon odgovora Da. Oboje traju dok ne zatvorite karticu."
+}

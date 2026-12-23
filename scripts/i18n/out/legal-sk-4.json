@@ -1,0 +1,12 @@
+{
+ "9449bce0": "Čo sa ukladá vo vašom zariadení",
+ "82ed71f1": "Toto sú položky, ktoré si táto webová lokalita sama môže uložiť vo vašom prehliadači.",
+ "e4c8aa7d": "<strong>quickler_cookie_consent_v1</strong> (cookie a úložisko prehliadača): vaše Áno alebo Nie v okne cookies. Nastaví sa, keď si vyberiete. Cookie trvá jeden rok; položka v úložisku zostáva, kým ju nevymažete.",
+ "2b310056": "<strong>qk_lang</strong> (cookie a úložisko prehliadača): zvolený jazyk. Nastaví sa, keď v zozname jazykov zvolíte iný jazyk ako angličtinu, so súhlasom aj bez neho. Cookie trvá jeden rok; položka v úložisku zostáva, kým ju nevymažete alebo nezvolíte angličtinu.",
+ "974f69fe": "<strong>qp-captions</strong> (úložisko prehliadača): či sú titulky videí zapnuté alebo vypnuté. Nastaví sa po stlačení CC pri videu, so súhlasom aj bez neho. Zostáva, kým ju nevymažete.",
+ "73d5152f": "<strong>qreg</strong> (úložisko prehliadača): čo píšete do formulára záujmu, aby to tam bolo, keď sa vrátite. Ukladá sa počas písania, so súhlasom aj bez neho. Odstráni sa po odoslaní formulára; inak zostáva, kým ju nevymažete.",
+ "9cc57807": "<strong>q_v</strong> (úložisko relácie): poznačí, že táto karta už bola započítaná ako návšteva. Nastaví sa po desiatich sekundách na stránke s posunutím, kliknutím, ťuknutím alebo stlačením klávesu, so súhlasom aj bez neho. Trvá do zatvorenia karty.",
+ "e75507c0": "<strong>qx-wave</strong> (úložisko relácie): tvar a dĺžka hlasovej správy zobrazenej na stránke, aby sa nepočítali dvakrát. Nastaví sa na stránkach s hlasovými správami, so súhlasom aj bez neho. Trvá do zatvorenia karty.",
+ "6af1cd82": "<strong>q_notrack</strong> (úložisko prehliadača): vyradí tento prehliadač z našich štatistík. Nastaví sa len po otvorení stránky s ?notrack=1, so súhlasom aj bez neho. Zostáva, kým ju nevymažete alebo neotvoríte stránku s ?notrack=0.",
+ "0cbafb3f": "<strong>q_t</strong> a <strong>q_depth</strong> (úložisko relácie): náhodný kód, ktorý spája stránky jednej návštevy, a počet zobrazených stránok. Len po voľbe Áno. Obe trvajú do zatvorenia karty."
+}

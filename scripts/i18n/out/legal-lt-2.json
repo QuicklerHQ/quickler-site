@@ -7,8 +7,6 @@
  "4ece52aa": "Sutikimo dėl slapukų įrankis išsaugo Jūsų pasirinkimą, kad svetainė jį prisimintų. Tai naudojama tik pačiam sutikimo mechanizmui veikti.",
  "b8bb66ea": "Analitikos slapukai",
  "655369f1": "Jei sutinkate su analitika, quickler naudoja Google Analytics, kad matuotų bendrą svetainės naudojimą, pavyzdžiui, puslapių peržiūras, nukreipimo šaltinius, įrenginio ir naršyklės informaciją bei apytikslius vietos modelius. Tai padeda tobulinti svetainę ir suprasti, kurie puslapiai naudingi. Jei sutinkate, mūsų pačių įrašai apie svetainės naudojimą taip pat laiko atsitiktinį kodą naršyklės kortelės seanso saugykloje, kol uždarote kortelę.",
- "a761434c": "Google Fonts",
- "1b00c369": "Svetainė kiekvieną kartą atidarant puslapį įkelia savo šriftą (Space Grotesk) iš Google Fonts. Google Fonts slapukų nenustato, bet Jūsų naršyklė tiesiogiai jungiasi prie Google serverių šrifto failams gauti, todėl Google gali gauti Jūsų IP adresą ir pagrindines užklausos antraštes. Tai įvyksta dar prieš atsakant į sutikimo dėl analitikos užklausą, nes šriftas reikalingas puslapiui atvaizduoti. Jei norite išvengti šio ryšio, daugumą naršyklių galima sukonfigūruoti taip, kad jos blokuotų trečiųjų šalių šriftų užklausas.",
  "871d2b6d": "Trečiųjų šalių paslaugos",
  "282e5e7a": "Analitika ir sutikimo funkcijos gali remtis trečiųjų šalių paslaugomis, pavyzdžiui, Google Analytics ir svetainėje naudojamu sutikimo dėl slapukų įrankiu. Tie teikėjai gali nustatyti ar skaityti savo slapukus pagal savo paslaugos veikimo principus.",
  "d55bbd99": "Pasirinkimo valdymas",

@@ -27,8 +27,6 @@
  "4ece52aa": "La herramienta de consentimiento de cookies almacena su preferencia para que el sitio pueda recordar su elección. Se utiliza únicamente para hacer funcionar el propio mecanismo de consentimiento.",
  "b8bb66ea": "Cookies de analítica",
  "655369f1": "Si acepta la analítica, Quickler utiliza Google Analytics para medir el uso general del sitio web, como las páginas vistas, las fuentes de procedencia, la información del dispositivo y del navegador y patrones aproximados de ubicación. Esto ayuda a mejorar el sitio y a comprender qué páginas son útiles. Si acepta, nuestro propio registro de cómo se usa el sitio guarda además un código aleatorio en el almacenamiento de sesión de la pestaña hasta que la cierre.",
- "a761434c": "Google Fonts",
- "1b00c369": "El sitio carga su tipo de letra (Space Grotesk) desde Google Fonts en cada visualización de página. Google Fonts no instala cookies, pero su navegador se conecta directamente a los servidores de Google para obtener los archivos de la fuente, lo que significa que Google puede recibir su dirección IP y las cabeceras básicas de la solicitud. Esto ocurre antes de que se responda al aviso de consentimiento de analítica, porque la fuente es necesaria para mostrar la página. Si prefiere evitar esta conexión, la mayoría de los navegadores pueden configurarse para bloquear las solicitudes de fuentes de terceros.",
  "871d2b6d": "Servicios de terceros",
  "282e5e7a": "Las funciones de analítica y de consentimiento pueden depender de servicios de terceros como Google Analytics y la herramienta de consentimiento de cookies utilizada en el sitio. Esos proveedores pueden instalar o leer sus propias cookies conforme al diseño de su servicio.",
  "d55bbd99": "Gestionar su elección",

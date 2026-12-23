@@ -29,8 +29,6 @@
 "4ece52aa": "Narzędzie zgody na pliki cookie zapisuje Twoje ustawienie, aby strona mogła zapamiętać Twój wybór. Jest ono używane wyłącznie do działania samego mechanizmu zgody.",
 "b8bb66ea": "Analityczne pliki cookie",
 "655369f1": "Jeśli zaakceptujesz analitykę, quickler używa Google Analytics do mierzenia ogólnego korzystania ze strony, takiego jak odsłony stron, źródła odesłań, informacje o urządzeniu i przeglądarce oraz przybliżone wzorce lokalizacji. Pomaga to ulepszać stronę i zrozumieć, które strony są przydatne. Jeśli zaakceptujesz, nasz własny zapis korzystania ze strony przechowuje także losowy kod w pamięci sesji karty przeglądarki do czasu jej zamknięcia.",
-"a761434c": "Google Fonts",
-"1b00c369": "Strona ładuje swój krój pisma (Space Grotesk) z Google Fonts przy każdym wyświetleniu strony. Google Fonts nie zapisuje plików cookie, ale Twoja przeglądarka łączy się bezpośrednio z serwerami Google, aby pobrać pliki czcionek, co oznacza, że Google może otrzymać Twój adres IP i podstawowe nagłówki żądania. Dzieje się to, zanim odpowiesz na monit o zgodę na analitykę, ponieważ czcionka jest potrzebna do wyświetlenia strony. Jeśli wolisz uniknąć tego połączenia, większość przeglądarek można skonfigurować tak, aby blokowały żądania czcionek od podmiotów trzecich.",
 "871d2b6d": "Usługi podmiotów trzecich",
 "282e5e7a": "Funkcje analityczne i funkcje zgody mogą opierać się na usługach podmiotów trzecich, takich jak Google Analytics i narzędzie zgody na pliki cookie używane na stronie. Dostawcy ci mogą zapisywać lub odczytywać własne pliki cookie zgodnie z założeniami swojej usługi.",
 "d55bbd99": "Zarządzanie Twoim wyborem",
