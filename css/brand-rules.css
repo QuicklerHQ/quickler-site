@@ -31,7 +31,7 @@ footer .site-foot-social a { min-width: var(--q-touch); min-height: var(--q-touc
   html, body { background: var(--surface) !important; color: var(--q-ink-700) !important; }
   nav.nav-primary, .lc-chat, .cookie-banner, .skip-link, .site-foot-social, .site-foot-lang,
   .site-foot-cols, .qp-wrap, video, .yt-lite, .site-actions, .nav-menu { display: none !important; }
-  nav.nav-primary { display: flex !important; position: static !important; background: var(--surface) !important; padding: 0 0 16px !important; }
+  nav.nav-primary { display: flex !important; position: static !important; background: var(--surface) !important; padding: 0 0 var(--q-space-4) !important; }
   nav.nav-primary > :not(.nav-name) { display: none !important; }
   .card, section, .site-record > *, .sm-submission > *, details, figure, tr { break-inside: avoid; }
   h1, h2, h3 { break-after: avoid; }
@@ -176,7 +176,7 @@ main .btn-round-add.btn-round-add-primary:hover { background: var(--q-sunken) !i
 .lc-chat { background: var(--q-surface) !important; color: var(--q-ink-900) !important; }
 html body nav.nav-primary[aria-label] .nav-toggle { color: var(--q-ink-900) !important; }
 @media print {
-  html body nav.nav-primary[aria-label]:not(#nx) { position: static !important; background: var(--surface) !important; padding: 0 0 16px !important; }
+  html body nav.nav-primary[aria-label]:not(#nx) { position: static !important; background: var(--surface) !important; padding: 0 0 var(--q-space-4) !important; }
   html body nav.nav-primary[aria-label] > :not(.nav-name):not(#nx) { display: none !important; }
 }
 .hey-hero { box-shadow: none !important; }
@@ -184,9 +184,9 @@ html body nav.nav-primary[aria-label] .nav-toggle { color: var(--q-ink-900) !imp
 /* Home closing card (Philip 21 Dec 2026, "messy"): calm centred card, solid fuchsia primary button,
    short balanced text blocks, heading size as the other section headings. */
 .hey-band { box-sizing: border-box; width: calc(100% - 32px); max-width: 880px; margin: 0 auto var(--q-space-7, 56px) !important;
-  padding: clamp(32px, 5vw, 56px) clamp(20px, 4vw, 48px) !important; }
-.hey-band-h { margin: 0 0 12px; font-size: var(--fs-h2); line-height: var(--lh-tight); text-wrap: balance; }
-.hey-band-sub { margin: 0 auto 24px; max-width: 36rem; font-size: 1.1rem; line-height: 1.5; text-wrap: balance; }
+  padding: clamp(var(--q-space-6), 5vw, 56px) clamp(20px, 4vw, var(--q-space-7)) !important; }
+.hey-band-h { margin: 0 0 var(--q-space-3); font-size: var(--fs-h2); line-height: var(--lh-tight); text-wrap: balance; }
+.hey-band-sub { margin: 0 auto var(--q-space-5); max-width: 36rem; font-size: 1.1rem; line-height: 1.5; text-wrap: balance; }
 .hey-band .hey-btn { max-width: 100%; text-align: center; }
 .hey-band .hey-note { margin: 20px auto 0; max-width: 40rem; font-size: 0.95rem; line-height: 1.5; text-wrap: balance; }
 
@@ -227,7 +227,7 @@ body h1.site-home-h2, body .page-shell h1, body .help-body h1, body h1.clip-titl
 }
 
 /* ---- The "coming soon" slot on the feature pages (each page carried its own copy with old colours) ---- */
-.fx-slot { border: 1px dashed var(--line-strong) !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner); color: var(--text-muted) !important; }
+.fx-slot { border: var(--q-border-width) dashed var(--line-strong) !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner); color: var(--text-muted) !important; }
 
 /* ---- Older pages (legal, cookies, terms, help shell) sit in the same page frame as every other wide page ---- */
 body.page-inner .page-shell { width: min(100% - 2 * var(--frame-gutter), var(--frame-max)); max-width: none; margin-inline: auto; }

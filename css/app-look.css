@@ -20,7 +20,7 @@ body nav:is([aria-label="Primary"],.nav-primary) {
     margin: var(--q-space-4) auto 0;
     padding: var(--q-space-3) var(--q-space-4) var(--q-space-3) var(--q-space-4);
     background: var(--surface) !important;
-    border: 1px solid var(--app-line) !important;
+    border: var(--q-border-width) solid var(--app-line) !important;
     
 }
 body nav:is([aria-label="Primary"],.nav-primary) .nav-name {
@@ -43,19 +43,19 @@ body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a[aria-current="page"
 }
 body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-cta-pill {
     background: var(--app-accent) !important; color: var(--on-dark) !important;
-    border: 1px solid var(--app-accent) !important; padding: var(--q-space-2) var(--q-space-4);
+    border: var(--q-border-width) solid var(--app-accent) !important; padding: var(--q-space-2) var(--q-space-4);
     box-shadow: none !important;
 }
 body nav:is([aria-label="Primary"],.nav-primary) .nav-menu a.nav-cta-pill:hover { background: var(--app-accent-hover) !important; }
 body nav:is([aria-label="Primary"],.nav-primary) .nav-toggle {
-    background: var(--surface) !important; border: 1px solid var(--app-line-strong) !important;
+    background: var(--surface) !important; border: var(--q-border-width) solid var(--app-line-strong) !important;
 }
 body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: var(--app-accent) !important; }
 @media (max-width: 900px) {
     body nav:is([aria-label="Primary"],.nav-primary) { padding: var(--q-space-3) var(--q-space-3); }
     body nav:is([aria-label="Primary"],.nav-primary) .nav-name img { height: 28px; }
     body nav:is([aria-label="Primary"],.nav-primary).nav-open .nav-menu {
-        background: var(--surface) !important; border: 1px solid var(--app-line) !important;
+        background: var(--surface) !important; border: var(--q-border-width) solid var(--app-line) !important;
         border-radius: var(--radius-box); corner-shape: var(--corner); box-shadow: none !important;
     }
 }
@@ -69,7 +69,7 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
 .story .story-inner {
     max-width: var(--app-col) !important; margin: 0 auto !important;
     background: var(--surface);
-    border: 1px solid var(--app-line-strong);
+    border: var(--q-border-width) solid var(--app-line-strong);
     border-radius: var(--radius-box); corner-shape: var(--corner);
     
     padding: clamp(22px, 4vw, 40px) !important;
@@ -101,7 +101,7 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
 /* Cards, steps and tags: the rows of the app's Checks list. */
 .story .story-card {
     background: var(--surface) !important; color: var(--app-ink) !important;
-    border: 1px solid var(--app-line-strong) !important;
+    border: var(--q-border-width) solid var(--app-line-strong) !important;
     border-radius: var(--radius-box) !important; corner-shape: var(--corner); box-shadow: none !important;
     transition: border-color var(--motion-base) ease, background var(--motion-base) ease;
 }
@@ -111,18 +111,18 @@ body nav:is([aria-label="Primary"],.nav-primary) .hamburger-line { background: v
 .story .story-card-kicker { color: var(--app-accent) !important; }
 .story .story-tag {
     background: var(--surface) !important; color: var(--app-ink-soft) !important;
-    border: 1px solid var(--app-line-strong) !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner);
+    border: var(--q-border-width) solid var(--app-line-strong) !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner);
 }
 .story .story-tag:hover { color: var(--app-accent) !important; border-color: var(--q-fuchsia-a35) !important; background: var(--q-fuchsia-a5) !important; }
 
 /* Buttons: the app's. Main action a blue pill; others an outline. */
 
 /* Tables inside article cards. */
-.story-article-body table { border: 1px solid var(--app-line-strong); border-radius: var(--radius-box); corner-shape: var(--corner); overflow: hidden; }
+.story-article-body table { border: var(--q-border-width) solid var(--app-line-strong); border-radius: var(--radius-box); corner-shape: var(--corner); overflow: hidden; }
 .story-article-body th { background: var(--surface-alt); color: var(--app-ink-strong); }
 .story-article-body td, .story-article-body th { border-color: var(--app-line) !important; }
 
-footer { background: var(--bg) !important; color: var(--app-ink-soft) !important; border-top: 1px solid var(--app-line); }
+footer { background: var(--bg) !important; color: var(--app-ink-soft) !important; border-top: var(--q-border-width) solid var(--app-line); }
 footer a { color: var(--app-ink-soft) !important; }
 footer a:hover { color: var(--app-accent) !important; }
 
@@ -152,14 +152,14 @@ body nav:is([aria-label="Primary"],.nav-primary) { position: sticky !important; 
    panel-label style. */
 .story-scroll {
     max-width: 960px !important; margin: var(--space-6) auto var(--space-6) !important;
-    border: 1px solid var(--app-line-strong); border-radius: var(--radius-box); corner-shape: var(--corner);
+    border: var(--q-border-width) solid var(--app-line-strong); border-radius: var(--radius-box); corner-shape: var(--corner);
     background: var(--surface); box-shadow: none;
     padding: var(--space-4) var(--space-5) var(--space-3) !important;
 }
 .story-scroll > .story, .story-scroll .story { padding: 0 0 var(--space-3) !important; }
 .story .story-inner {
     max-width: none !important; border-radius: var(--radius-box) !important; corner-shape: var(--corner);
-    border: 1px solid var(--app-line-strong) !important; 
+    border: var(--q-border-width) solid var(--app-line-strong) !important; 
     padding: var(--space-4) var(--space-4) !important; text-align: left !important;
 }
 .story .story-text-centre, .story .story-inner, .story .story-actions, .story .story-h1, .story .story-h2, .story .story-eyebrow { text-align: left !important; justify-content: flex-start !important; margin-left: 0 !important; margin-right: 0 !important; }
@@ -244,9 +244,9 @@ pre code, code { display: inline-block; box-sizing: border-box; }
 /* Footer: the link columns on pages that use this older stylesheet (legal, regions,
    positioning pages). Without this the links ran together in one line. Phones first (10 Nov 2026 review),
    then desktop so it matches the newer pages: four columns (Philip 10 Nov 2026). */
-footer .site-foot-cols { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-4) var(--space-3); max-width: 960px; margin: 0 auto; padding: var(--space-4) 0 var(--space-4); border-top: 1px solid var(--app-line); text-align: left; }
+footer .site-foot-cols { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-4) var(--space-3); max-width: 960px; margin: 0 auto; padding: var(--space-4) 0 var(--space-4); border-top: var(--q-border-width) solid var(--app-line); text-align: left; }
 footer .site-foot-col { display: flex; flex-direction: column; gap: var(--q-space-2); min-width: 0; }
-footer .site-foot-head { font-weight: var(--fw-bold); font-size: var(--fs-label); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-1); padding-bottom: var(--space-1); border-bottom: 1px solid var(--app-line); color: var(--app-heading, var(--text-strong)); }
+footer .site-foot-head { font-weight: var(--fw-bold); font-size: var(--fs-label); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-1); padding-bottom: var(--space-1); border-bottom: var(--q-border-width) solid var(--app-line); color: var(--app-heading, var(--text-strong)); }
 footer .site-foot-col a { display: flex; align-items: center; min-height: 24px; font-size: var(--fs-card); line-height: 1.3; text-decoration: none; overflow-wrap: break-word; hyphens: auto; }
 footer .site-foot-small { margin-top: var(--space-4); font-size: var(--fs-label); text-align: center; padding: 0 var(--space-3); }
 @media (max-width: 760px) {
@@ -265,7 +265,7 @@ footer .site-foot-social svg { display: block; }
 footer .site-foot-lang { display: flex; justify-content: center; margin: var(--space-3) auto 0; padding: 0 var(--space-3); }
 footer .site-lang { display: inline-flex; align-items: center; gap: var(--space-2); color: var(--app-ink-soft); }
 footer .site-lang-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-footer .site-lang select { font: inherit; font-size: var(--fs-intro); color: var(--app-ink-soft); background: var(--surface); border: 1px solid var(--app-line); border-radius: var(--radius-field); corner-shape: var(--corner); min-height: 40px; padding: 0 var(--space-2); cursor: pointer; }
+footer .site-lang select { font: inherit; font-size: var(--fs-intro); color: var(--app-ink-soft); background: var(--surface); border: var(--q-border-width) solid var(--app-line); border-radius: var(--radius-field); corner-shape: var(--corner); min-height: 40px; padding: 0 var(--space-2); cursor: pointer; }
 footer .site-lang select:focus-visible { outline: var(--focus-width) solid var(--focus-color); outline-offset: var(--focus-offset); }
 
 /* ---- Header never overlaps in any language (Philip 5 Dec 2026): same fix as css/appsite.css, for the pages

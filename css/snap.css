@@ -3,7 +3,7 @@
    between. Nothing behind the section. Markup: app-windows.njk, kind 'snap'. */
 .aw:has(.snap-v2), .aw:has(.snap-v2) > * { background: transparent !important; box-shadow: none !important; border: 0 !important; overflow: visible !important; }
 .aw:has(.snap-v2) { max-width: none !important; width: auto !important; }
-.aw-snap.snap-v2 { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: center; gap: clamp(14px, 2.2vw, 32px); max-width: 1100px; margin: 0 auto; padding: var(--space-2) 0; }
+.aw-snap.snap-v2 { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: center; gap: clamp(14px, 2.2vw, var(--q-space-6)); max-width: 1100px; margin: 0 auto; padding: var(--space-2) 0; }
 .snap-v2 .snap-col { display: flex; flex-direction: column; align-items: center; gap: var(--space-3); flex: none; }
 .snap-v2 .snap-ph { margin: 0; flex: none; display: flex; flex-direction: column; align-items: center; }
 .snap-v2 .snap-ph img { --snap-b: 8px; display: block; width: calc(100% - 2 * var(--snap-b)); height: auto; box-sizing: content-box; border: var(--snap-b) solid var(--text-strong); border-radius: var(--radius-box); corner-shape: var(--corner); box-shadow: var(--ring); background: var(--pic-black); }

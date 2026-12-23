@@ -7,7 +7,7 @@ body.app-home main { margin-top: 0 !important; padding-top: 0 !important; }  /* 
 body.app-home .app-section { padding-top: 0 !important; overflow: visible !important; }  /* the film is full width, so the section must not clip it */
 body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { padding-top: 0; }
 
-.fi-band { box-sizing: border-box; text-align: center; padding: 12px clamp(14px, 4vw, 48px) 12px; overflow: hidden; max-height: 14rem; opacity: 1;
+.fi-band { box-sizing: border-box; text-align: center; padding: var(--q-space-3) clamp(14px, 4vw, var(--q-space-7)) var(--q-space-3); overflow: hidden; max-height: 14rem; opacity: 1;
   transition: max-height .9s ease, padding .9s ease, opacity .6s ease; }
 .fi-h1 { margin: 0 auto; max-width: 1100px; font-size: clamp(1.05rem, 2.3vw, 1.55rem); line-height: 1.25; font-weight: 700; letter-spacing: -.015em; color: var(--fi-ink); text-wrap: balance; }
 .fi-p { margin: var(--q-space-2) auto 0; max-width: 760px; font-size: clamp(.95rem, 1.8vw, 1.15rem); line-height: 1.4; color: var(--ink, var(--q-ink-700)); text-wrap: balance; }
@@ -20,7 +20,7 @@ body.app-home .app-section > .shell-wide, body.app-home .app-section > .shell { 
 .fi-stage .qp-bar { border-radius: 0; z-index: 7; }
 /* Own captions: low in the film (about 5% up, never across his face), the word being said in fuchsia; the player's native line is off here. */
 .fi-stage .qp-cap { display: none !important; }
-.fi-cap { display: none; position: absolute; left: 0; right: 0; bottom: 3.5%; z-index: 3; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(1.05rem, 1.9vw, 2.5rem); line-height: 1.35; color: var(--q-on-accent); }  /* bigger, scales with the screen (Philip 21 Dec 2026 21:12) */
+.fi-cap { display: none; position: absolute; left: 0; right: 0; bottom: 3.5%; z-index: 3; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(1.05rem, 1.9vw, var(--fs-xl)); line-height: 1.35; color: var(--q-on-accent); }  /* bigger, scales with the screen (Philip 21 Dec 2026 21:12) */
 .fi-cap-t { font-weight: 600; }
 .fi-cap { padding: 0 12%; }
 @media (max-width: 700px) { .fi-cap { padding: 0 4%; } }

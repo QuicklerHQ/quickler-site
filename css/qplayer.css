@@ -48,7 +48,7 @@
 .qp-wrap .qp-cap { display: none; position: absolute; left: 0; right: 0; bottom: 5%; z-index: 2; box-sizing: border-box; padding: 0 5%; text-align: center; pointer-events: none; font-size: clamp(.95rem, 2vw, 1.35rem); line-height: 1.35; color: var(--on-dark); white-space: pre-line; }
 .qp-wrap .qp-cap-text { background: rgba(0,0,0,.72); padding: 2px var(--q-space-2); border-radius: var(--radius-box); corner-shape: var(--corner); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 
-.qp-wrap:fullscreen .qp-cap { font-size: clamp(1rem, 2.4vw, 1.6rem); }
+.qp-wrap:fullscreen .qp-cap { font-size: clamp(var(--fs-base), 2.4vw, 1.6rem); }
 .qp-wrap.qp-cc-on .qp-cap { display: block; }
 @media (max-width: 520px) { .qp-wrap .qp-cap { font-size: var(--fs-intro); } }
 /* The home video sits in a gradient frame: captions there are white. */

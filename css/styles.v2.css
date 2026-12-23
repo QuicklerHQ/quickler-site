@@ -192,7 +192,7 @@ nav {
     margin-inline: auto;
     z-index: 100;
     width: min(calc(100% - (var(--page-gutter) * 2)), var(--content-width));
-    padding: clamp(10px, 1.6vw, 12px) clamp(12px, 1.8vw, 14px) clamp(10px, 1.6vw, 12px) clamp(14px, 2vw, 18px);
+    padding: clamp(10px, 1.6vw, var(--q-space-3)) clamp(var(--q-space-3), 1.8vw, 14px) clamp(10px, 1.6vw, var(--q-space-3)) clamp(14px, 2vw, 18px);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -435,7 +435,7 @@ section > .card-link-grid:first-child {
 .detail-body a {
     color: var(--q-fuchsia-700);
     text-decoration: none;
-    border-bottom: 1px solid var(--q-fuchsia-a35);
+    border-bottom: var(--q-border-width) solid var(--q-fuchsia-a35);
     transition: border-color var(--motion-base) ease, color var(--motion-base) ease;
 }
 
@@ -523,7 +523,7 @@ section > .card-link-grid:first-child {
 .cookie-banner-copy a {
     color: var(--ink-strong, var(--text-strong));
     text-decoration: none;
-    border-bottom: 1px solid currentColor;
+    border-bottom: var(--q-border-width) solid currentColor;
 }
 .cookie-banner-copy a:hover,
 .cookie-banner-copy a:focus-visible { color: var(--accent); }
@@ -702,7 +702,7 @@ footer a {
         width: 100vw;
         height: 100vh;
         height: 100svh;
-        padding: max(72px, env(safe-area-inset-top, 0px)) 24px max(28px, env(safe-area-inset-bottom, 0px));
+        padding: max(72px, env(safe-area-inset-top, 0px)) var(--q-space-5) max(28px, env(safe-area-inset-bottom, 0px));
         border: 0;
         border-radius: 0;
         background: var(--brand-gradient);
@@ -735,7 +735,7 @@ footer a {
 
     .nav-menu a {
         border-radius: var(--radius-control);
-        padding: clamp(8px, 1.6vh, 14px) 22px;
+        padding: clamp(var(--q-space-2), 1.6vh, 14px) 22px;
         color: var(--on-dark) !important;
         font-size: clamp(1.1rem, 4.5vw, 1.6rem);
         font-weight: 700;
@@ -821,7 +821,7 @@ footer a {
     }
 
     h1 {
-        font-size: clamp(1.75rem, 8vw, 2.5rem);
+        font-size: clamp(var(--fs-title), 8vw, var(--fs-xl));
         line-height: 1.12;
     }
 
@@ -1057,7 +1057,7 @@ footer a {
 /* A. Section labels / eyebrows + card kickers - gradient border on all pill badges */
 .eyebrow,
 .card-link-kicker {
-    border: 1px solid transparent;
+    border: var(--q-border-width) solid transparent;
     background-clip: padding-box;
     position: relative;
 }
@@ -1275,7 +1275,7 @@ nav {
 }
 
 .footer-cta-heading {
-    font-size: clamp(1.5rem, 3.5vw, 2.1rem);
+    font-size: clamp(var(--fs-sub), 3.5vw, 2.1rem);
     font-weight: var(--fw-bold);
     color: var(--ink-strong);
     letter-spacing: var(--tracking-title);
@@ -1484,7 +1484,7 @@ nav {
     /* Sized to fit the safe zone: vh-relative so on a short screen the heading
        shrinks and never fills the band. min() against a vh value guarantees a
        big multi-line heading still leaves empty space top and bottom. */
-    font-size: min(clamp(2.2rem, 5vw, 4rem), 8.5vh);
+    font-size: min(clamp(2.2rem, 5vw, var(--fs-3xl)), 8.5vh);
     line-height: 1.06;
     font-weight: var(--fw-bold);
     letter-spacing: var(--tracking-title);
@@ -1514,7 +1514,7 @@ nav {
     margin: 0 0 var(--space-3);
 }
 .story-h2 {
-    font-size: clamp(1.9rem, 3.8vw, 3rem);
+    font-size: clamp(1.9rem, 3.8vw, var(--fs-2xl));
     line-height: 1.08;
     font-weight: var(--fw-bold);
     letter-spacing: var(--tracking-title);
@@ -1533,11 +1533,11 @@ nav {
     width: 56px;
     height: 4px;
     border-radius: var(--radius-micro); corner-shape: var(--corner);
-    margin: clamp(16px, 2vw, 22px) auto 0;
+    margin: clamp(var(--q-space-4), 2vw, 22px) auto 0;
     background: var(--brand-gradient);
 }
 .story-text {
-    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    font-size: clamp(var(--fs-base), 1.5vw, 1.2rem);
     line-height: 1.6;
     color: var(--ink);
     margin: var(--space-4) 0 0;
@@ -1644,7 +1644,7 @@ nav {
    footer panel fits one screen. Not a showcase screen -- quiet fine-print. */
 .story-seo {
     background: var(--surface);
-    padding: 0 var(--gutter) clamp(16px, 2.5vw, 28px);
+    padding: 0 var(--gutter) clamp(var(--q-space-4), 2.5vw, 28px);
 }
 .story-seo .story-inner { text-align: left; align-items: flex-start; max-width: var(--width-prose); }
 .story-seo p {
@@ -1761,7 +1761,7 @@ nav {
    duplicate 'Watch the video' button). Clean 16:9 frame. */
 .story-video-embed {
     width: min(100%, 720px);
-    margin: clamp(20px, 3vw, 32px) auto 0;
+    margin: var(--section-space) auto 0;
     aspect-ratio: 16 / 9;
     min-height: 0;
     border-radius: var(--radius-box); corner-shape: var(--corner);
@@ -1961,7 +1961,7 @@ nav {
    so a denser section stays readable and centred. */
 .story-article-body {
     line-height: 1.65;
-    font-size: clamp(1rem, 1.1vw, 1.08rem);
+    font-size: clamp(var(--fs-base), 1.1vw, 1.08rem);
     text-align: center;
 }
 .story-article-body p { margin: 0 0 0.9em; }
@@ -1997,7 +1997,7 @@ nav {
 }
 .story-article-body th,
 .story-article-body td {
-    padding: 0.5em 0.7em; border-bottom: 1px solid rgba(0,0,0,0.12);
+    padding: 0.5em 0.7em; border-bottom: var(--q-border-width) solid rgba(0,0,0,0.12);
     vertical-align: top;
 }
 .story-article-body th { font-weight: var(--fw-bold); border-bottom-width: 2px; }
@@ -2044,13 +2044,13 @@ nav {
        tail dumped after the reel. */
     background: linear-gradient(180deg, var(--grey-50, var(--q-page)) 0%, var(--q-surface) 220px);
     color: var(--ink);
-    padding: clamp(56px, 9vh, 110px) var(--gutter) clamp(48px, 8vh, 96px);
+    padding: clamp(56px, 9vh, 110px) var(--gutter) clamp(var(--q-space-7), 8vh, 96px);
 }
 .story-seo-inner {
     max-width: 760px;
     margin: 0 auto;
     line-height: 1.75;
-    font-size: clamp(1rem, 1.15vw, 1.075rem);
+    font-size: clamp(var(--fs-base), 1.15vw, 1.075rem);
 }
 /* Headings: H2 gets a short brand rule above it so each section reads as a
    distinct block; H3 is a quieter sub-step. */
@@ -2061,7 +2061,7 @@ nav {
     margin: 2.2em 0 0.7em;
     padding-top: 1.1em;
     line-height: 1.18;
-    border-top: 1px solid var(--line, rgba(20,30,70,0.1));
+    border-top: var(--q-border-width) solid var(--line, rgba(20,30,70,0.1));
 }
 .story-seo-inner h2:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
 .story-seo-inner h3 {
@@ -2082,7 +2082,7 @@ nav {
 .story-seo-inner a:hover { color: var(--blue-strong, var(--blue)); }
 /* The intro paragraph (first p, before the first H2) reads as a lede. */
 .story-seo-inner > p:first-child {
-    font-size: clamp(1.1rem, 1.5vw, 1.25rem);
+    font-size: clamp(1.1rem, 1.5vw, var(--fs-lead));
     color: var(--ink-soft, var(--text));
     line-height: 1.6;
     margin-bottom: 1.6em;
@@ -2092,10 +2092,10 @@ nav {
    ul after the first h2 as a tinted card -- the takeaways box on guide pages. */
 .story-seo-inner h2 + ul {
     list-style: none;
-    padding: clamp(18px, 2.5vw, 28px) clamp(20px, 3vw, 32px);
+    padding: clamp(18px, 2.5vw, 28px) var(--section-space);
     margin: 0.4em 0 1.6em;
     background: var(--surface);
-    border: 1px solid var(--line, rgba(20,30,70,0.1));
+    border: var(--q-border-width) solid var(--line, rgba(20,30,70,0.1));
     border-left: 4px solid var(--blue, var(--q-fuchsia-600));
     border-radius: var(--radius-box); corner-shape: var(--corner);
     box-shadow: none;
@@ -2323,7 +2323,7 @@ nav {
     /* Symmetric, but a touch tighter than desktop so dense panels (3 step
        cards) fit one phone screen. Top clears the floating nav. */
     .story { padding: clamp(74px, 13vw, 92px) var(--gutter); }
-    .story-h1 { font-size: clamp(2.1rem, 9vw, 3rem); }
+    .story-h1 { font-size: clamp(2.1rem, 9vw, var(--fs-2xl)); }
     .story-video-embed { width: 100%; }
     nav { width: calc(100% - 24px); }
     /* Steps: 3 cards in one phone screen (video is its own panel). Tight
@@ -2338,7 +2338,7 @@ nav {
     .story {
         height: auto;
         min-height: 100svh;
-        padding: clamp(64px, 16vh, 84px) var(--gutter) clamp(28px, 8vh, 48px);
+        padding: clamp(var(--q-space-8), 16vh, 84px) var(--gutter) clamp(28px, 8vh, var(--q-space-7));
         scroll-snap-align: none;
     }
     .story-scroll { scroll-snap-type: none; }
