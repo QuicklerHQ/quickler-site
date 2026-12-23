@@ -1,9 +1,9 @@
 // Real-visit counter (Philip 9 Dec 2026: "a real visit is someone who spends time on the site and scrolls or
-// interacts with something"). Cookie-free: nothing is stored on the device except a per-tab session flag, and no
+// interacts with something"). Cookie-free: nothing is stored on the device (session flag removed 23 Dec 2026), and no
 // IP is kept. When a page has been VISIBLE for 10 seconds AND the person has scrolled, clicked, tapped or typed
 // (a real, trusted event), one tiny message goes to the existing click log at t.quickler.co (term "visit",
-// content "<language folder>.<1 or n>", path). ".1" = first real page in this tab, which is what counts as a
-// visit; ".n" = further real pages in the same tab. Skipped: bots (webdriver, headless, crawler names), staff
+// content "<language folder>.<1 or n>", path). ".1" = a real page reached from outside this site, which is what
+// counts as a visit; ".n" = a real page reached from another page of this site. Skipped: bots (webdriver, headless, crawler names), staff
 // (q_staff cookie), and any browser that opened https://quickler.co/?notrack=1 (q_notrack in localStorage).
 (function () {
   try {
@@ -26,10 +26,8 @@
       tick();
       if (!touched || visibleMs < 10000) return;
       sent = true;
-      var first = "1";
-      try {
-        if (sessionStorage.getItem("q_v")) first = "n"; else sessionStorage.setItem("q_v", "1");
-      } catch (e) {}
+      // Came from another page of this site = a further page, not a new visit. Read from the browser, nothing stored.
+      var first = /^https:\/\/(www\.)?quickler\.co\//.test(document.referrer) ? "n" : "1";
       navigator.sendBeacon("https://t.quickler.co/c", new Blob([JSON.stringify({
         t: "visit", c: lang + "." + first, p: location.pathname
       })], { type: "text/plain" }));
