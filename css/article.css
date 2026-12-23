@@ -62,6 +62,22 @@
 .art-body table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: var(--q-text-small); line-height: 1.45; -webkit-overflow-scrolling: touch; }
 .art-body th, .art-body td { padding: 10px 14px 10px 0; text-align: left; vertical-align: top; border-bottom: var(--q-row-line); min-width: 8ch; }
 .art-body th { font-size: var(--q-text-meta); font-weight: 700; color: var(--q-ink-900); border-bottom: 1px solid var(--q-border); white-space: nowrap; }
+/* Phones: the four-column "Side by side" tables on comparison pages were cut off at the Price column (23 Dec 2026).
+   Comparison pages only (their address has -alternative-); other tables keep scrolling inside the column.
+   Two tools: turned on its side, the headings down the left and one column for each tool.
+   Three or more: each row in two pairs, in the same places as the headings above. */
+@media (max-width: 600px) {
+  html:has(link[rel="canonical"][href*="-alternative-"]) .art-body table:has(tr > :nth-child(4):last-child):has(tbody > tr:nth-child(2):last-child) { display: grid; grid-template-columns: minmax(0, .7fr) minmax(0, 1fr) minmax(0, 1fr); grid-template-rows: repeat(4, auto); grid-auto-flow: column; column-gap: var(--q-space-2); }
+  html:has(link[rel="canonical"][href*="-alternative-"]) .art-body table:has(tr > :nth-child(4):last-child):has(tbody > tr:nth-child(2):last-child) :is(thead, tbody, tr) { display: contents; }
+  html:has(link[rel="canonical"][href*="-alternative-"]) .art-body table:has(tr > :nth-child(4):last-child):not(:has(tbody > tr:nth-child(2):last-child)) :is(thead, tbody) { display: block; }
+  html:has(link[rel="canonical"][href*="-alternative-"]) .art-body table:has(tr > :nth-child(4):last-child):not(:has(tbody > tr:nth-child(2):last-child)) tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--q-space-3); padding: var(--q-space-2) 0; border-bottom: var(--q-row-line); }
+  html:has(link[rel="canonical"][href*="-alternative-"]) .art-body table:has(tr > :nth-child(4):last-child):not(:has(tbody > tr:nth-child(2):last-child)) :is(th, td) { padding: 2px 0; border-bottom: 0; }
+  html:has(link[rel="canonical"][href*="-alternative-"]) .art-body table:has(tr > :nth-child(4):last-child) :is(th, td) { min-width: 0; padding-right: 0; white-space: normal; hyphens: auto; }
+}
+/* The narrowest phones: smaller words, so a tool name is not broken in two. */
+@media (max-width: 360px) {
+  html:has(link[rel="canonical"][href*="-alternative-"]) .art-body table:has(tr > :nth-child(4):last-child):has(tbody > tr:nth-child(2):last-child) :is(th, td) { font-size: var(--q-text-meta); }
+}
 .art-body pre, .art-body code { font-family: var(--font-mono, ui-monospace, monospace); font-size: .92em; }
 .art-body pre { overflow-x: auto; padding: var(--q-space-3) var(--q-space-4); background: var(--q-sunken); border-radius: var(--radius-box); corner-shape: var(--corner); }
 .art .yt-lite, .art .story-video-embed { max-width: var(--art-col); border-radius: var(--radius-box); corner-shape: var(--corner); overflow: hidden; }
