@@ -219,6 +219,26 @@ img[data-gallery="1"]:hover, img.wa-photo:hover { outline: var(--focus-width) so
 }
 
 
+/* A phone on its side (23 Dec 2026, W-T-W-2): the box is a low strip, words on the left and the two buttons beside them,
+   so it does not take a third of the screen. Same words, same two buttons, same 44px tap height. */
+@media (max-height: 500px) and (min-width: 480px) {
+  .cookie-banner { flex-direction: row; align-items: center; width: min(880px, calc(100vw - 16px)); bottom: 8px; padding: var(--q-space-2) var(--q-space-3); gap: var(--q-space-3); }
+  .cookie-banner-title { display: inline; margin: 0 var(--q-space-1) 0 0; font-size: var(--fs-card); line-height: 1.3; }
+  .cookie-banner-copy { display: inline; font-size: var(--fs-label); line-height: 1.3; }
+  .cookie-banner-actions { flex: 0 0 auto; flex-direction: row; }
+  .cookie-banner .cookie-button { flex: 0 0 auto; width: auto; min-width: 64px; }
+}
+/* The contents list at the side of an article stops above the cookie box while it is open, and scrolls inside itself. */
+@media (min-width: 1100px) {
+  html .art .art-toc { max-height: calc(100vh - 32px - var(--cookie-room, 0px)); }
+}
+
+/* Touch areas that are bigger than the look (23 Dec 2026, W-T-W-2): an invisible edge round the control takes the finger. */
+@media (pointer: coarse), (max-width: 1024px) {
+  .hc-pill::after { content: ""; position: absolute; inset: -4px 0; }  /* the 36px pill on a home film takes a 44px tap */
+  .wf-title-row { min-height: var(--q-touch); box-sizing: border-box; }
+}
+
 /* ---- PAGE TITLES (22 Dec 2026, aye W-D-S-1): every single-page title reads --title-page (the same size, weight and tracking as an article),
    every hub or list title reads --title-hub (css/index.css). Change the token and every page follows. ---- */
 body h1.site-home-h2, body .page-shell h1, body .help-body h1, body h1.clip-title, body h1.sm-rt-text {

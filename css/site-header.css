@@ -117,3 +117,9 @@ html body nav.nav-primary[aria-label] .nav-name:not(#nx) { width: 118px !importa
 
 /* The page clips sideways overflow without becoming a scroll box (the synced app base.css says hidden, which made the body its own scroller and the sticky header scrolled away with the page). */
 html body { overflow-x: clip; }
+
+/* Landscape phones and upright tablets (23 Dec 2026, W-T-W-2): where Sign in and the pink button need more than half
+   the bar, the wordmark moves a little left instead of sitting under Sign in. Where they fit, it stays in the middle. */
+@media (min-width: 641px) {
+  html body nav.nav-primary[aria-label]:not(#nx) { grid-template-columns: minmax(44px, 1fr) auto minmax(max-content, 1fr) !important; }
+}

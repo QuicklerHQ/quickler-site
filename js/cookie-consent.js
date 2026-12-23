@@ -204,7 +204,31 @@
         })(window, document, "clarity", "script", CLARITY_ID);
     }
 
+    // While the box is open, the same height is added under the page, so the last links and buttons can be
+    // scrolled clear of it (23 Dec 2026, W-T-W-2). --cookie-room also tells a sticky side list to stop above it.
+    let roomWatch = null;
+    function holdRoom(banner) {
+        const root = document.documentElement;
+        const set = function () {
+            const room = banner ? Math.max(0, Math.ceil(window.innerHeight - banner.getBoundingClientRect().top)) : 0;
+            root.style.paddingBottom = room ? room + "px" : "";
+            if (room) root.style.setProperty("--cookie-room", room + "px");
+            else root.style.removeProperty("--cookie-room");
+        };
+        if (roomWatch) { roomWatch(); roomWatch = null; }
+        set();
+        if (!banner) return;
+        const sizes = window.ResizeObserver ? new ResizeObserver(set) : null;
+        if (sizes) sizes.observe(banner);
+        window.addEventListener("resize", set);
+        roomWatch = function () {
+            if (sizes) sizes.disconnect();
+            window.removeEventListener("resize", set);
+        };
+    }
+
     function removeBanner() {
+        holdRoom(null);
         const existing = document.getElementById(BANNER_ID);
         if (existing) existing.remove();
     }
@@ -258,6 +282,7 @@
         `;
 
         document.body.appendChild(banner);
+        holdRoom(banner);
 
         banner.addEventListener("click", function (event) {
             const button = event.target.closest("[data-cookie-action]");
