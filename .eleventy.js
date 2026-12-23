@@ -34,7 +34,9 @@ module.exports = function (eleventyConfig) {
     for (const v of _videos().filter((v) => v.page)) {
       const name = v.group || "More videos";
       if (!groups.has(name)) groups.set(name, []);
-      groups.get(name).push(v);
+      // The row drops the "Quickler: " every title starts with (it repeated 41 times down the page).
+      const t = v.title.replace(/^Quickler: /, "");
+      groups.get(name).push({ slug: v.slug, poster: v.poster, label: t[0].toUpperCase() + t.slice(1) });
     }
     return [...groups].map(([name, items]) => ({ name, items }))
       .sort((a, b) => (a.name === "More videos") - (b.name === "More videos"));
