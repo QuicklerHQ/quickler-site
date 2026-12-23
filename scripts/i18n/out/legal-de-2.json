@@ -7,8 +7,6 @@
  "4ece52aa": "Das Cookie-Einwilligungswerkzeug speichert Ihre Einstellung, damit sich die Website Ihre Wahl merken kann. Dies dient ausschließlich dem Betrieb des Einwilligungsmechanismus selbst.",
  "b8bb66ea": "Analyse-Cookies",
  "655369f1": "Wenn Sie der Analyse zustimmen, verwendet quickler Google Analytics, um die allgemeine Website-Nutzung zu messen, etwa Seitenaufrufe, Verweisquellen, Geräte- und Browserinformationen und grobe Standortmuster. Das hilft, die Website zu verbessern und zu verstehen, welche Seiten nützlich sind. Wenn Sie zustimmen, legt auch unsere eigene Aufzeichnung der Website-Nutzung einen Zufallscode im Sitzungsspeicher Ihres Browser-Tabs ab, bis Sie den Tab schließen.",
- "a761434c": "Google Fonts",
- "1b00c369": "Die Website lädt ihre Schriftart (Space Grotesk) bei jedem Seitenaufruf von Google Fonts. Google Fonts setzt keine Cookies, aber Ihr Browser verbindet sich direkt mit den Servern von Google, um die Schriftdateien abzurufen, sodass Google Ihre IP-Adresse und grundlegende Anfrage-Header erhalten kann. Dies geschieht, bevor die Abfrage zur Analyse-Einwilligung beantwortet wird, weil die Schriftart zur Darstellung der Seite benötigt wird. Wenn Sie diese Verbindung vermeiden möchten, lassen sich die meisten Browser so konfigurieren, dass sie Schriftanfragen von Drittanbietern blockieren.",
  "871d2b6d": "Dienste Dritter",
  "282e5e7a": "Analyse- und Einwilligungsfunktionen können auf Dienste Dritter wie Google Analytics und das auf der Website verwendete Cookie-Einwilligungswerkzeug zurückgreifen. Diese Anbieter können entsprechend der Gestaltung ihres Dienstes eigene Cookies setzen oder lesen.",
  "d55bbd99": "Ihre Auswahl verwalten",

@@ -1,0 +1,12 @@
+{
+ "9449bce0": "Ce se stochează pe dispozitivul dumneavoastră",
+ "82ed71f1": "Acestea sunt elementele pe care acest site le poate păstra în browserul dumneavoastră.",
+ "e4c8aa7d": "<strong>quickler_cookie_consent_v1</strong> (cookie și stocare în browser): răspunsul Da sau Nu din caseta de cookie-uri. Se setează când alegeți. Cookie-ul durează un an; intrarea din stocare rămâne până o ștergeți.",
+ "2b310056": "<strong>qk_lang</strong> (cookie și stocare în browser): limba aleasă. Se setează când alegeți din lista de limbi o altă limbă decât engleza, cu sau fără un Da. Cookie-ul durează un an; intrarea din stocare rămâne până o ștergeți sau alegeți engleza.",
+ "974f69fe": "<strong>qp-captions</strong> (stocare în browser): dacă subtitrările video sunt pornite sau oprite. Se setează când apăsați CC pe un videoclip, cu sau fără un Da. Rămâne până o ștergeți.",
+ "73d5152f": "<strong>qreg</strong> (stocare în browser): ce scrieți în formularul de interes, ca să fie acolo dacă reveniți. Se salvează pe măsură ce scrieți, cu sau fără un Da. Se elimină când trimiteți formularul; altfel rămâne până o ștergeți.",
+ "9cc57807": "<strong>q_v</strong> (stocare de sesiune): notează că această filă a fost deja numărată ca vizită. Se setează după zece secunde pe o pagină cu o derulare, un clic, o atingere sau o apăsare de tastă, cu sau fără un Da. Durează până închideți fila.",
+ "e75507c0": "<strong>qx-wave</strong> (stocare de sesiune): forma și durata unui mesaj vocal afișat pe o pagină, ca să nu fie calculate de două ori. Se setează pe paginile cu mesaje vocale, cu sau fără un Da. Durează până închideți fila.",
+ "6af1cd82": "<strong>q_notrack</strong> (stocare în browser): exclude acest browser din statisticile noastre. Se setează numai dacă deschideți o pagină cu ?notrack=1, cu sau fără un Da. Rămâne până o ștergeți sau deschideți o pagină cu ?notrack=0.",
+ "0cbafb3f": "<strong>q_t</strong> și <strong>q_depth</strong> (stocare de sesiune): un cod aleatoriu care leagă paginile unei vizite și numărul de pagini văzute. Numai după un Da. Ambele durează până închideți fila."
+}

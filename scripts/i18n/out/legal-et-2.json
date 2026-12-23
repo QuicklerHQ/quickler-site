@@ -7,8 +7,6 @@
  "4ece52aa": "Küpsisenõusoleku tööriist salvestab teie eelistuse, et sait mäletaks teie valikut. Seda kasutatakse ainult nõusolekumehhanismi enda toimimiseks.",
  "b8bb66ea": "Analüütikaküpsised",
  "655369f1": "Kui nõustute analüütikaga, kasutab quickler Google Analyticsit veebisaidi üldise kasutuse mõõtmiseks, näiteks lehevaatamised, suunavad allikad, seadme- ja brauseriteave ning ligikaudsed asukohamustrid. See aitab saiti parandada ja mõista, millised lehed on kasulikud. Kui nõustute, hoiab ka meie enda kirje saidi kasutamise kohta juhuslikku koodi brauseri vahekaardi seansimälus, kuni te vahekaardi sulgete.",
- "a761434c": "Google Fonts",
- "1b00c369": "Sait laadib oma kirjatüübi (Space Grotesk) Google Fontsist igal lehevaatamisel. Google Fonts küpsiseid ei määra, kuid teie brauser loob otseühenduse Google'i serveritega, et tuua kirjatüübifailid, mis tähendab, et Google võib saada teie IP-aadressi ja põhilised päringu päised. See juhtub enne, kui analüütikanõusoleku viibale on vastatud, sest kirjatüüpi on vaja lehe kuvamiseks. Kui eelistate seda ühendust vältida, saab enamiku brauseritest seadistada blokeerima kolmandate osapoolte kirjatüübipäringuid.",
  "871d2b6d": "Kolmandate osapoolte teenused",
  "282e5e7a": "Analüütika- ja nõusolekufunktsioonid võivad tugineda kolmandate osapoolte teenustele, näiteks Google Analyticsile ja saidil kasutatavale küpsisenõusoleku tööriistale. Need pakkujad võivad määrata või lugeda oma küpsiseid vastavalt oma teenuse ülesehitusele.",
  "d55bbd99": "Oma valiku haldamine",

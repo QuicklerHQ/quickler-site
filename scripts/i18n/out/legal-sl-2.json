@@ -7,8 +7,6 @@
  "4ece52aa": "Orodje za soglasje za piškotke shrani vašo nastavitev, da si spletno mesto zapomni vašo izbiro. To se uporablja samo za delovanje samega mehanizma soglasja.",
  "b8bb66ea": "Analitični piškotki",
  "655369f1": "Če sprejmete analitiko, Quickler uporablja Google Analytics za merjenje splošne uporabe spletnega mesta, na primer ogledov strani, virov napotitve, podatkov o napravi in brskalniku ter grobih vzorcev lokacije. To pomaga izboljšati spletno mesto in razumeti, katere strani so uporabne. Če sprejmete, tudi naša lastna evidenca o uporabi spletnega mesta hrani naključno kodo v shrambi seje zavihka brskalnika, dokler zavihka ne zaprete.",
- "a761434c": "Google Fonts",
- "1b00c369": "Spletno mesto ob vsakem ogledu strani naloži svojo pisavo (Space Grotesk) iz Google Fonts. Google Fonts ne nastavlja piškotkov, vendar se vaš brskalnik neposredno poveže s strežniki Google, da prenese datoteke pisave, kar pomeni, da lahko Google prejme vaš naslov IP in osnovne glave zahteve. To se zgodi, preden odgovorite na poziv za soglasje za analitiko, ker je pisava potrebna za prikaz strani. Če se želite tej povezavi izogniti, je večino brskalnikov mogoče nastaviti tako, da blokirajo zahteve za pisave tretjih oseb.",
  "871d2b6d": "Storitve tretjih oseb",
  "282e5e7a": "Funkcije analitike in soglasja se lahko opirajo na storitve tretjih oseb, kot sta Google Analytics in orodje za soglasje za piškotke, uporabljeno na spletnem mestu. Ti ponudniki lahko nastavijo ali berejo svoje piškotke v skladu z zasnovo svoje storitve.",
  "d55bbd99": "Upravljanje vaše izbire",
