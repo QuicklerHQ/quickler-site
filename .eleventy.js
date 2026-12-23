@@ -541,7 +541,8 @@ module.exports = function (eleventyConfig) {
       const before = css.length;
       css = css
         .replace(/\/\*[\s\S]*?\*\//g, "")      // comments
-        .replace(/\s*([{}:;,>])\s*/g, "$1")    // space around separators
+        .replace(/\s*([{};,>])\s*/g, "$1")     // space around separators
+        .replace(/:\s+/g, ":")                  // after a colon only: "table :is(td)" needs the space before it
         .replace(/;}/g, "}")                    // trailing semicolons
         .replace(/\s+/g, " ")                   // collapse whitespace
         .trim();
