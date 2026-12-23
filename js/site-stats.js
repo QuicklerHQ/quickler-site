@@ -1,6 +1,8 @@
-// Site statistics (aye W-V-A-1, Philip 22 Dec 2026). Cookie-free. Nothing is kept on the device except a random
-// tab id in sessionStorage (the browser clears it when the tab closes; it only joins one visit's events). No IP,
-// no user agent, no form contents, no email addresses or phone numbers. Sends batched events to t.quickler.co/s.
+// Site statistics (aye W-V-A-1, Philip 22 Dec 2026). No cookies. No IP, no user agent, no form contents, no email
+// addresses or phone numbers. Sends batched events to t.quickler.co/s.
+// Without "Yes" on the cookie box (No, or not answered) nothing is stored on the device: the random visit id lives in
+// memory for this page only, and no email link code or email version is sent. With Yes the id is kept in
+// sessionStorage (q_t) so the pages of one visit join up, and the link code is sent. A change to No clears it.
 // The privacy pages (24 languages) list exactly what is recorded: change them BEFORE recording anything more.
 // Only quickler.co and www.quickler.co count (not lab, not localhost). Skipped: ?notrack=1 or q_notrack
 // (window.__qNo), staff (q_staff cookie), bots.
@@ -13,9 +15,31 @@
     try { if (localStorage.getItem("q_notrack") === "1") return; } catch (e) {}
     if (/[?&]notrack=1(?:&|$)/.test(location.search)) return;
 
-    var Q = [], T0 = performance.now(), W = window, D = document, tab = "";
-    try { tab = sessionStorage.getItem("q_t") || ""; if (!tab) { tab = Math.random().toString(36).slice(2, 10); sessionStorage.setItem("q_t", tab); } } catch (e) {}
-    if (!tab) tab = Math.random().toString(36).slice(2, 10);
+    var Q = [], W = window, D = document;
+    // The cookie box answer, read the same way js/cookie-consent.js reads it, and read again every time.
+    var KEY = "quickler_cookie_consent_v1";
+    function yes() {
+      try { var s = localStorage.getItem(KEY); if (s) return s === "granted"; } catch (e) {}
+      try { var m = D.cookie.match(new RegExp("(?:^|; )" + KEY + "=([^;]*)")); return !!m && decodeURIComponent(m[1]) === "granted"; } catch (e) { return false; }
+    }
+    function newId() { return Math.random().toString(36).slice(2, 10); }
+    var tab = newId(), had = false;
+    function sync() {
+      var y = yes();
+      // Yes taken back: the id that was stored is not used again.
+      if (had && !y) tab = newId();
+      try {
+        if (!y) sessionStorage.removeItem("q_t");
+        else {
+          var kept = had ? "" : sessionStorage.getItem("q_t");
+          if (kept) tab = kept; else sessionStorage.setItem("q_t", tab);
+        }
+      } catch (e) {}
+      had = y;
+    }
+    sync();
+    // The cookie box answers on a click; look once the click has been handled.
+    D.addEventListener("click", function () { setTimeout(sync, 0); }, true);
     var seg = location.pathname.split("/")[1] || "", lang = /^[a-z]{2}$/.test(seg) ? seg : "en";
     // Anything that looks like an email address or a phone number is dropped, never cut down.
     function clean(s) { return /@|%40|\+?\d(?:[\s().\/-]*\d){6,}/.test(s || "") ? "" : s || ""; }
@@ -25,7 +49,10 @@
       if (Q.length >= 20) flush();
     }
     function flush() {
+      sync();
       if (!Q.length) return;
+      // The link code is filled in only as the event leaves, and only with Yes at that moment.
+      Q.forEach(function (ev) { if (ev === view && had) { ev[2] = linkCode; ev[3] = linkVersion; } });
       var body = { t: tab, p: cleanPath(location.pathname).slice(0, 120), l: lang, d: W.innerWidth < 768 ? "m" : "d", v: Q.splice(0, 40) };
       try { navigator.sendBeacon("https://t.quickler.co/s", new Blob([JSON.stringify(body)], { type: "text/plain" })); } catch (e) {}
     }
@@ -34,8 +61,10 @@
     var q = new URLSearchParams(location.search), ref = "";
     try { ref = new URL(D.referrer).hostname.replace(/^www\./, ""); } catch (e) {}
     if (ref === "quickler.co") ref = "";
-    var src = code(q.get("utm_term") || q.get("s") || q.get("ref") || q.get("utm_source"));
-    add("pv", ref.slice(0, 60), src, code(q.get("utm_content")));
+    var linkCode = code(q.get("utm_term") || q.get("s") || q.get("ref") || q.get("utm_source"));
+    var linkVersion = code(q.get("utm_content"));
+    var view = ["pv", ref.slice(0, 60), code(q.get("utm_source")), "", 0];
+    Q.push(view);
 
     // "shown" is the state BEFORE the change: at visibilitychange the page already reads as hidden.
     var vis = 0, last = performance.now(), maxS = 0, shown = D.visibilityState === "visible", hiddenStart = !shown;
