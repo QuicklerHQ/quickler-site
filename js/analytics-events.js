@@ -204,7 +204,8 @@
     // ---- Internal navigation depth (how many pages this visit) ----
     // Counts page views within the session via sessionStorage, so you can see
     // bounce (1 page) vs genuine exploration (many pages).
-    try {
+    // Only with Yes on the cookie box: without it nothing is stored on the device (23 Dec 2026, W-V-A-1).
+    if (window.quicklerCookiesAllowed && window.quicklerCookiesAllowed()) try {
         var depth = parseInt(sessionStorage.getItem('q_depth') || '0', 10) + 1;
         sessionStorage.setItem('q_depth', String(depth));
         track('page_in_session', { depth: depth, page_path: window.location.pathname });

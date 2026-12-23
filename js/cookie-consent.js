@@ -87,6 +87,20 @@
         // cookies while consent is denied.
         window.gtag("set", "url_passthrough", true);
         window.gtag("set", "ads_data_redaction", true);
+        // Without Yes the code that identifies one of our emails (utm_term) and the email version (utm_content)
+        // are left out of the address Google gets (23 Dec 2026, W-V-A-1). Every other part is kept.
+        // The page before is cleaned the same way, or the next page would still hand the code over.
+        if (prior !== "granted") {
+            [["page_location", location.href], ["page_referrer", document.referrer]].forEach(function (pair) {
+                if (!/[?&]utm_(?:term|content)=/.test(pair[1])) return;
+                try {
+                    const seen = new URL(pair[1]);
+                    seen.searchParams.delete("utm_term");
+                    seen.searchParams.delete("utm_content");
+                    window.gtag("set", pair[0], seen.href);
+                } catch (error) {}
+            });
+        }
         window.gtag("config", GA_ID, IS_STAFF ? { anonymize_ip: true, traffic_type: "internal" } : { anonymize_ip: true });
         // Ads runs in the same cookieless state until consent: ad_storage and
         // ad_personalization are denied in the default block above, and
@@ -133,6 +147,9 @@
             return null;
         }
     }
+
+    // js/analytics-events.js asks this before it stores anything.
+    window.quicklerCookiesAllowed = function () { return getConsent() === "granted"; };
 
     function setConsent(value) {
         try {
@@ -253,6 +270,12 @@
                 removeBanner();
             } else if (action === "decline") {
                 setConsent("denied");
+                // A Yes taken back: tell Google and Clarity at once, not on the next page.
+                window.gtag("consent", "update", {
+                    analytics_storage: "denied", ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied"
+                });
+                if (window.clarity) window.clarity("consent", false);
+                try { sessionStorage.removeItem("q_depth"); } catch (error) {}
                 removeBanner();
             }
         });
