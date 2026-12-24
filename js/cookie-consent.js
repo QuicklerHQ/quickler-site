@@ -174,15 +174,10 @@
     // Called when the visitor clicks "Yes". GA is already running (cookieless);
     // this upgrades it to full cookie-based tracking and loads Clarity.
     function grantAnalytics() {
+        // Ad permission stays denied because the box only asks about analytics (24 Dec 2026).
+        // Before Google ads run again, name advertising in the box and grant it here.
         window.gtag("consent", "update", {
-            analytics_storage: "granted",
-            // Ads consent is granted by the same click. The banner asks about
-            // analytics cookies in general; if that wording ever needs to name
-            // advertising separately, split this into a second signal rather
-            // than granting it silently here.
-            ad_storage: "granted",
-            ad_user_data: "granted",
-            ad_personalization: "granted"
+            analytics_storage: "granted"
         });
         loadClarity();
     }
