@@ -550,10 +550,10 @@ html.aw-lb-on { overflow: hidden; }
   /* Story buttons (e.g. "UK guides and templates" / "Workflows"): stack in a wrapping row, no overlap. */
   .story-actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
   .story-actions .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: var(--space-2) var(--space-4); white-space: normal; overflow: visible; text-overflow: clip; }
-  /* Contact form: space between each label and the field above it. */
-  .contact-clean label { display: block; margin: var(--space-3) 0 var(--space-2); }
-  .contact-clean button[type=submit], .contact-clean .btn-primary { margin-top: var(--space-3); }
 }
+/* Contact form, every width: space between each label and the field above it. */
+.contact-clean label { display: block; margin: var(--space-3) 0 var(--space-2); }
+.contact-clean button[type=submit], .contact-clean .btn-primary { margin-top: var(--space-3); }
 
 /* ONE SPLIT LAYOUT, used everywhere a page puts two columns side by side
    (Philip 21 Dec 2026: "unify the 60 40 everywhere"). Main 60%, side 40% on a
