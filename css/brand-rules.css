@@ -297,12 +297,12 @@ input, textarea, select { border-color: var(--line-strong); }
 input:not([type]), input[type=text], input[type=email], input[type=tel], input[type=search], input[type=url], textarea, select { background-color: var(--card-bg); border-color: var(--line-strong); }
 .yes-q { border-color: var(--q-border) !important; }
 .detail-note { background: var(--q-sunken); }
-/* The app's own files (appui/base.css and dashboard.css, left as they are) load after our tokens and reset --line, --line-strong and --ink-soft to a navy-tinted grey.
-   Outside the home page and the app windows, those names read the brand kit: the Border edge, a firmer neutral edge, Ink 500 words. */
-body:not(.app-home) { --ink-soft: var(--q-ink-500); --line: var(--q-border); --line-strong: var(--q-border-strong); }
-body:not(.app-home) .aw { --ink-soft: var(--pic-5c6b90); --line: rgba(24, 52, 132, 0.25); --line-strong: rgba(24, 52, 132, 0.35); }
-/* The footer reads the same grey on every page, the home page too. */
-footer { --ink-soft: var(--q-ink-500); }
+/* The app's own files (appui/base.css and dashboard.css, left as they are) load after our tokens and reset --line, --line-strong and the ink names to navy.
+   Outside the home page and the app windows, those names read the brand kit: the Border edge, a firmer neutral edge, Ink 900 headings, Ink 700 words, Ink 500 labels. */
+body:not(.app-home) { --heading: var(--q-ink-900); --ink-strong: var(--q-ink-900); --ink: var(--q-ink-700); --ink-soft: var(--q-ink-500); --line: var(--q-border); --line-strong: var(--q-border-strong); }
+body:not(.app-home) .aw { --heading: var(--pic-0c1734); --ink-strong: var(--pic-0c1734); --ink: var(--pic-213055); --ink-soft: var(--pic-5c6b90); --line: rgba(24, 52, 132, 0.25); --line-strong: rgba(24, 52, 132, 0.35); }
+/* The footer and the cookie box read the same inks on every page, the home page too. */
+footer, .cookie-banner { --heading: var(--q-ink-900); --ink-strong: var(--q-ink-900); --ink: var(--q-ink-700); --ink-soft: var(--q-ink-500); }
 /* The status parts fill the page frame like every other block on a hub page. */
 .hey-panel .qs { max-width: none; }
 
