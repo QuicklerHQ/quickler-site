@@ -366,7 +366,9 @@
     {%- endfor %}
     {#- The questions written in the page's long text become tiles too. -#}
     {%- set _srows = (seoBody | qaRows) if (seoBody and '<h3' in seoBody) else [] %}
-    {%- for r in _srows %}{% if r.q %}
+    {#- A question the blocks above already drew is not drawn again (24 Dec 2026). -#}
+    {%- set _drawn = (blocks or []) | dump %}
+    {%- for r in _srows %}{% if r.q and ('<h3>' + r.q + '</h3>') not in _drawn %}
       {%- set _plain = r.a | striptags | trim %}
       {%- set _short = r.short or ('Yes' if _plain.startsWith('Yes') else ('No' if _plain.startsWith('No.') or _plain.startsWith('No,') else '')) %}
       <details class="wf-card site-drop" id="{{ r.q | striptags | slugify }}">
