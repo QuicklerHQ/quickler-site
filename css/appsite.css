@@ -51,6 +51,11 @@
 .site-sec-head { padding: var(--space-2) var(--space-2); display: flex; align-items: center; gap: var(--space-2); list-style: none; cursor: default; }
 .site-sec-head::-webkit-details-marker { display: none; }
 .site-sec-head .sm-group-label { flex: 1 1 0; min-width: 0; font-size: calc(0.92rem + 1pt); color: var(--ink, var(--text-strong)); font-weight: var(--fw-medium); }
+/* "Related Checks" stood one letter to a line on phones (24 Dec 2026): the app's sheets give the label no width of its
+   own, so the small label beside it took the whole row. It now drops underneath when both do not fit. */
+.site-sec-head { flex-wrap: wrap; }
+.site-sec-head .sm-group-label { flex-basis: auto !important; overflow-wrap: break-word; }
+.site-sec-head .site-group-label { white-space: normal; }
 .site-sec-body { padding: var(--space-1) var(--space-2) var(--space-3); }
 details.sm-section-group { border: var(--border); border-radius: var(--radius-box); corner-shape: var(--corner); margin: 0 0 var(--space-3); }
 .site-answer p { margin: 0 0 var(--space-2); }
@@ -246,6 +251,7 @@ footer { text-align: left; max-width: 960px; margin: 0 auto; padding: var(--spac
 .site-foot-col { display: flex; flex-direction: column; gap: var(--q-space-2); min-width: 0; }
 .site-foot-head { font-weight: var(--fw-bold); color: var(--heading); font-size: var(--fs-label); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-1); padding-bottom: var(--space-1); border-bottom: var(--border); }
 .site-foot-col a { color: var(--ink-soft); font-size: var(--fs-card); line-height: 1.3; text-decoration: none; overflow-wrap: break-word; hyphens: auto; }
+html[lang^="en"] footer .site-foot-col a { hyphens: manual; }
 .site-foot-small { margin-top: var(--space-4) !important; font-size: var(--fs-label); color: var(--ink-soft); text-align: center; }
 .site-foot-small a { color: var(--ink-soft); }
 .site-version { opacity: 1; color: var(--pic-5a5f78); }

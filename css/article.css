@@ -126,6 +126,8 @@
 .art .art-toc a { color: var(--q-ink-500); }
 .art .art-toc a:hover { color: var(--q-ink-900); }
 .art-title, .art-h2, .art-h3 { hyphens: auto; }
+/* English headings keep words whole (24 Dec 2026: "ins-pection" on phones); long-word languages still hyphenate. */
+html[lang^="en"] .art-title, html[lang^="en"] .art-h2, html[lang^="en"] .art-h3 { hyphens: manual; }
 
 /* index cards inside an article page (the template library index): kicker above, bold title, one line, equal cards (22 Dec 2026) */
 .art-body .site-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--q-space-4); max-width: none; margin: 0; text-align: left; }
