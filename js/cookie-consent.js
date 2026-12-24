@@ -197,6 +197,8 @@
             y = l.getElementsByTagName(r)[0];
             y.parentNode.insertBefore(t, y);
         })(window, document, "clarity", "script", CLARITY_ID);
+        // Without this Clarity follows the denied ad signal and sets no cookies, so one visit is not joined up.
+        window.clarity("consentv2", { ad_Storage: "denied", analytics_Storage: "granted" });
     }
 
     // While the box is open, the same height is added under the page, so the last links and buttons can be
