@@ -1,6 +1,5 @@
 {
  "9449bce0": "Što se pohranjuje na vašem uređaju",
- "82ed71f1": "Ovo su stavke koje ovo web-mjesto samo može čuvati u vašem pregledniku.",
  "e4c8aa7d": "<strong>quickler_cookie_consent_v1</strong> (kolačić i pohrana preglednika): vaš Da ili Ne u okviru za kolačiće. Postavlja se kad odaberete. Kolačić traje godinu dana; unos u pohrani ostaje dok ga ne izbrišete.",
  "2b310056": "<strong>qk_lang</strong> (kolačić i pohrana preglednika): odabrani jezik. Postavlja se kad na popisu jezika odaberete jezik koji nije engleski, s pristankom ili bez njega. Kolačić traje godinu dana; unos u pohrani ostaje dok ga ne izbrišete ili ne odaberete engleski.",
  "974f69fe": "<strong>qp-captions</strong> (pohrana preglednika): jesu li titlovi videa uključeni ili isključeni. Postavlja se kad pritisnete CC na videu, s pristankom ili bez njega. Ostaje dok ga ne izbrišete.",
