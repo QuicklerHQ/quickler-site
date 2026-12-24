@@ -78,6 +78,15 @@
 @media (max-width: 360px) {
   html:has(link[rel="canonical"][href*="-alternative-"]) .art-body table:has(tr > :nth-child(4):last-child):has(tbody > tr:nth-child(2):last-child) :is(th, td) { font-size: var(--q-text-meta); }
 }
+/* Phones: other guide tables of three or more columns ran off the side (24 Dec 2026). Whole words, tighter columns;
+   a table that still does not fit scrolls inside the column. Other languages keep their column width. */
+@media (max-width: 600px) {
+  .art-body table[style*="min-width"] { min-width: 0 !important; }
+  html[lang^="en"]:not(:has(link[rel="canonical"][href*="-alternative-"])) .art-body table:has(tr > :nth-child(3)) :is(th, td) { min-width: 0; padding-right: 10px; white-space: normal; overflow-wrap: break-word; word-break: normal; hyphens: auto; hyphenate-limit-chars: 9 4 4; }
+  html[lang^="en"]:not(:has(link[rel="canonical"][href*="-alternative-"])) .art-body table:has(tr > :nth-child(4)) :is(th, td) { font-size: var(--q-text-meta); }
+  html[lang]:not([lang^="en"]) .art-body table:has(tr > :nth-child(4)) :is(th, td) { padding-right: 10px; white-space: normal; hyphens: auto; }
+  .art-body table tr > :last-child { padding-right: 0; }
+}
 .art-body pre, .art-body code { font-family: var(--font-mono, ui-monospace, monospace); font-size: .92em; }
 .art-body pre { overflow-x: auto; padding: var(--q-space-3) var(--q-space-4); background: var(--q-sunken); border-radius: var(--radius-box); corner-shape: var(--corner); }
 .art .yt-lite, .art .story-video-embed { max-width: var(--art-col); border-radius: var(--radius-box); corner-shape: var(--corner); overflow: hidden; }
