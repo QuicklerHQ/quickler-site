@@ -1,6 +1,5 @@
 {
  "9449bce0": "Mida teie seadmes salvestatakse",
- "82ed71f1": "Need on kirjed, mida veebileht ise võib teie brauseris hoida.",
  "e4c8aa7d": "<strong>quickler_cookie_consent_v1</strong> (küpsis ja brauseri salvestusruum): teie Jah või Ei küpsiste aknas. Seatakse valiku tegemisel. Küpsis kehtib ühe aasta; salvestusruumi kirje püsib, kuni selle kustutate.",
  "2b310056": "<strong>qk_lang</strong> (küpsis ja brauseri salvestusruum): valitud keel. Seatakse, kui valite keelte loendist muu keele kui inglise, olenemata Jah-vastusest. Küpsis kehtib ühe aasta; salvestusruumi kirje püsib, kuni selle kustutate või valite inglise keele.",
  "974f69fe": "<strong>qp-captions</strong> (brauseri salvestusruum): kas videote subtiitrid on sees või väljas. Seatakse, kui vajutate videol CC, olenemata Jah-vastusest. Püsib, kuni selle kustutate.",

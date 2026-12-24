@@ -27,7 +27,7 @@
             <p class="legal-translation-note" style="margin:0 0 1rem;font-size:.95rem">See leht on tõlge, mis on esitatud mugavuse huvides. Kui see erineb mingil moel <a href="https://quickler.co/pages/cookies.html">ingliskeelsest versioonist</a>, kehtib ingliskeelne versioon.</p>
             <span class="eyebrow">Õiguslik teave</span>
             <h1>Küpsisepoliitika</h1>
-            <p class="page-lede">See leht selgitab, kuidas quickler.co kasutab küpsiseid ja kohalikku brauserisalvestust. Sait on seadistatud nii, et analüütikaküpsiseid kasutatakse ainult siis, kui te need aktiivselt lubate.</p>
+            <p class="page-lede">See leht selgitab, kuidas quickler.co kasutab küpsiseid ja kohalikku brauserisalvestust. Sait on seadistatud nii, et analüütika ja reklaamimõõtmise küpsiseid kasutatakse ainult siis, kui te need aktiivselt lubate.</p>
         </div>
     </section>
 
@@ -35,16 +35,43 @@
         <div class="detail-shell">
             <div class="detail-body">
                 <h2>Mida quickler praegu kasutab</h2>
-                <p>Quickler kasutab praegu väikest brauserisse salvestatud eelistust, et meeles pidada, kas olete analüütikaküpsised vastu võtnud või tagasi lükanud. Kui keeldute, analüütikaküpsiseid ei seata ja Microsoft Clarityt ei laadita.</p>
+                <p>Quickler kasutab praegu väikest brauserisse salvestatud eelistust, et meeles pidada, kas olete analüütikaküpsised vastu võtnud või tagasi lükanud. Kui keeldute, analüütika- ega reklaamiküpsiseid ei seata ja Microsoft Clarityt ei laadita. Enne kui vastate, ja kui keeldute, saavad Google Analytics ja Google Ads siiski mõõtmissõnumeid, mis küpsiseid ei kasuta.</p>
 
                 <h2>Rangelt vajalik salvestus</h2>
                 <p>Küpsisenõusoleku tööriist salvestab teie eelistuse, et sait mäletaks teie valikut. Seda kasutatakse ainult nõusolekumehhanismi enda toimimiseks.</p>
 
                 <h2>Analüütikaküpsised</h2>
-                <p>Kui nõustute analüütikaga, kasutab quickler Google Analyticsit veebisaidi üldise kasutuse mõõtmiseks, näiteks lehevaatamised, suunavad allikad, seadme- ja brauseriteave ning ligikaudsed asukohamustrid. See aitab saiti parandada ja mõista, millised lehed on kasulikud. Kui nõustute, hoiab ka meie enda kirje saidi kasutamise kohta juhuslikku koodi brauseri vahekaardi seansimälus, kuni te vahekaardi sulgete.</p>
+                <p>Kui vajutate Jah, kasutab quickler Google Analyticsit veebisaidi üldise kasutuse mõõtmiseks, näiteks lehevaatamised, suunavad allikad, seadme- ja brauseriteave ning ligikaudsed asukohamustrid; Google Adsi mõõtmist, et näha, kas mõni meie reklaam viis külastuse või vormini; ja Microsoft Clarityt, mis salvestab soojuskaarte ja seansside taasesitusi selle kohta, kuidas lehti kasutatakse. See aitab saiti parandada ja mõista, millised lehed ja reklaamid on kasulikud. Kui nõustute, hoiab ka meie enda kirje saidi kasutamise kohta juhuslikku koodi brauseri vahekaardi seansimälus, kuni te vahekaardi sulgete.</p>
+
+                <p>Need küpsised ja brauseri salvestusruumi kirjed määravad Google ja Microsoft ainult pärast Jah-vastust.</p>
+
+                <h3>Google Analytics</h3>
+                <ul>
+                    <li><strong>_ga</strong> (küpsis saidil quickler.co): selle määrab Google Analytics, et eristada üht külastajat teisest. Kehtib umbes 13 kuud (400 päeva).</li>
+                    <li><strong>_ga_L0G13C0E52</strong> (küpsis saidil quickler.co): selle määrab Google Analytics analüütika jaoks. Kehtib umbes 13 kuud (400 päeva).</li>
+                </ul>
+
+                <h3>Google Ads</h3>
+                <ul>
+                    <li><strong>_gcl_au</strong> (küpsis saidil quickler.co): selle määrab Google, et aidata välja selgitada, kui sageli reklaamil klõpsanud inimesed seejärel saidil midagi teevad. Kehtib 90 päeva.</li>
+                    <li><strong>_gcl_ls</strong> (brauseri salvestusruum): selle määrab Google'i silt. Püsib, kuni selle kustutate.</li>
+                    <li><strong>IDE</strong> (küpsis saidil doubleclick.net): selle määrab Google, et näidata Google'i reklaame teistel saitidel ja, kui teil on isikupärastatud reklaamid sisse lülitatud, neid isikupärastada. Kehtib umbes 13 kuud (390 päeva).</li>
+                </ul>
+
+                <h3>Microsoft Clarity ja Bing</h3>
+                <ul>
+                    <li><strong>_clck</strong> (küpsis saidil quickler.co): selle määrab Clarity, et hoida sellel saidil oma tunnust ja teie eelistusi. Kehtib ühe aasta.</li>
+                    <li><strong>_clsk</strong> (küpsis saidil quickler.co): selle määrab Clarity, et siduda mitu lehevaatamist üheks seansisalvestuseks. Kehtib ühe päeva.</li>
+                    <li><strong>_cltk</strong> (seansi salvestusruum): selle määrab Clarity. Püsib vahelehe sulgemiseni.</li>
+                    <li><strong>MUID</strong> (küpsis saitidel bing.com ja clarity.ms): selle määrab Microsoft, et tuvastada Microsofti saite külastavaid brausereid. Microsoft kasutab seda reklaamiks, saitide analüütikaks ja muudel toimimise eesmärkidel. Kehtib umbes 13 kuud (390 päeva).</li>
+                    <li><strong>SRM_B</strong> (küpsis saidil c.bing.com): selle määrab Microsoft. Kehtib umbes 13 kuud (390 päeva).</li>
+                    <li><strong>MR</strong> (küpsis saitidel c.bing.com ja c.clarity.ms): selle määrab Microsoft; see näitab, kas MUID-i värskendada. Kehtib 7 päeva.</li>
+                    <li><strong>SM</strong> (küpsis saidil c.clarity.ms): selle määrab Microsoft, et hoida MUID Microsofti domeenide vahel ühtne. Püsib brauseri sulgemiseni.</li>
+                    <li><strong>ANONCHK</strong> (küpsis saidil c.clarity.ms): selle määrab Microsoft; see näitab, kas MUID edastatakse reklaamiküpsisele ANID. Microsofti sõnul Clarity ANID-i ei kasuta. Kehtib mõne minuti.</li>
+                </ul>
 
                 <h2>Mida teie seadmes salvestatakse</h2>
-                <p>Need on kirjed, mida veebileht ise võib teie brauseris hoida.</p>
+                <p>Need on kirjed, mida quickleri enda kood võib teie brauseris hoida. Google'i ja Microsofti kirjed on loetletud eespool.</p>
                 <ul>
                     <li><strong>quickler_cookie_consent_v1</strong> (küpsis ja brauseri salvestusruum): teie Jah või Ei küpsiste aknas. Seatakse valiku tegemisel. Küpsis kehtib ühe aasta; salvestusruumi kirje püsib, kuni selle kustutate.</li>
                     <li><strong>qk_lang</strong> (küpsis ja brauseri salvestusruum): valitud keel. Seatakse, kui valite keelte loendist muu keele kui inglise, olenemata Jah-vastusest. Küpsis kehtib ühe aasta; salvestusruumi kirje püsib, kuni selle kustutate või valite inglise keele.</li>
@@ -56,10 +83,11 @@
                 </ul>
 
                 <h2>Kolmandate osapoolte teenused</h2>
-                <p>Analüütika- ja nõusolekufunktsioonid võivad tugineda kolmandate osapoolte teenustele, näiteks Google Analyticsile ja saidil kasutatavale küpsisenõusoleku tööriistale. Need pakkujad võivad määrata või lugeda oma küpsiseid vastavalt oma teenuse ülesehitusele.</p>
+                <p>Neid tööriistu pakuvad Google (Analytics ja Ads) ja Microsoft (Clarity ja Bing). Mõned nende küpsised määratakse nende enda domeenidel, näiteks doubleclick.net, bing.com ja clarity.ms, ning nad võivad neid lugeda oma põhimõtete kohaselt.</p>
 
                 <h2>Oma valiku haldamine</h2>
                 <p>Saate oma analüütikavalikut igal ajal muuta, kasutades jaluses olevat küpsiseseadete linki. Küpsiseid saate juhtida ka oma brauseri seadete kaudu.</p>
+                <p>Kui muudate Jah-vastuse Ei-vastuseks, antakse sellest Google'ile ja Microsoftile kohe teada, Clarity küpsised saidil quickler.co (_clck ja _clsk) eemaldatakse ja Clarityt enam ei laadita. Google'i küpsised, saitide bing.com, clarity.ms ja doubleclick.net küpsised ning brauseri salvestusruumi kirjed püsivad, kuni need aeguvad või te need kustutate.</p>
 
                 <h2>Muudatused</h2>
                 <p>Seda poliitikat võidakse uuendada, kui saidi analüütika-, nõusoleku- või jälgimisseadistus muutub.</p>
