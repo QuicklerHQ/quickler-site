@@ -16,7 +16,8 @@ from home_i18n_texts import T as HOME
 PAGES = {'privacy': ('src/pages/privacy.njk', '/pages/privacy.html'), 'cookies': ('src/pages/cookies.njk', '/pages/cookies.html'),
          'terms': ('src/pages/terms.njk', '/pages/terms.html'), 'customer-terms': ('src/pages/customer-terms.njk', '/pages/customer-terms.html')}
 NOTE_EN = 'This page is a translation, provided for convenience. If it differs in any way from the <a href="{EN}">English version</a>, the English version prevails.'
-SEG = re.compile(r'<(h[1-6]|p|li|span)(\s[^>]*)?>(.*?)</\1>', re.S)
+# the 'detail-note' box is a div holding plain text, so it is named here; without it a rebuild puts English on every translated page
+SEG = re.compile(r'<(h[1-6]|p|li|span|div(?=\s+class="detail-note"))(\s[^>]*)?>(.*?)</\1>', re.S)
 BLOCK = re.compile(r'<(p|li|h[1-6]|div|section|article|ul|table|span)\b')
 WORK = 'scripts/i18n/work/legal-segments.json'
 
