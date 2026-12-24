@@ -228,7 +228,12 @@ module.exports = function (eleventyConfig) {
   // Heading ids (slugify) keep the digits they always had, so anchors and links do not move:
   // the price tokens are read as pounds before slugging.
   const _slugBase = eleventyConfig.getFilter("slugify");
-  eleventyConfig.addFilter("slugify", (s, ...r) => _slugBase(_price.resolve(String(s == null ? "" : s), "en"), ...r));
+  // Headings reworded on 24 Dec 2026 keep their old ids: new words -> old words.
+  const _kept = require("./tools/anchors-kept.json");
+  eleventyConfig.addFilter("slugify", (s, ...r) => {
+    const t = String(s == null ? "" : s);
+    return _slugBase(_price.resolve(_kept[t.trim()] || t, "en"), ...r);
+  });
   eleventyConfig.addTransform("prices", function (content) {
     return _price.resolve(content, _price.langFromUrl((this.page && this.page.url) || ""));
   });
