@@ -59,7 +59,7 @@ preload are identical on every page -> defined ONCE here. -#}
   {#- Brand kit 21 Dec 2026: the cards made before it (retyped or old-slash wordmark) are swapped here for their redrawn twins, so no page file needs touching. -#}
   {%- set _ogRetired = { "/assets/og/default-v2.png": "/assets/og/default-v3-2026-12-21-v2.png", "/assets/ad-images/logo-gradient-1x1.png": "/assets/og/og-square-2026-12-21-v2.png" } %}
   {%- if _ogRetired[ogImg] %}{% set ogImg = _ogRetired[ogImg] %}{% endif %}
-  {%- if ogImg.startsWith("/assets/og/og-") and ogImg.endsWith(".jpg") %}{% set ogImg = ogImg.replace(".jpg", "-2026-12-21-v2.jpg") %}{% endif %}
+  {%- if ogImg.startsWith("/assets/og/og-") and ogImg.endsWith(".jpg") %}{% set ogImg = ogImg.replace(".jpg", "-2026-12-24.jpg") %}{% endif %}
   {%- if ogImg and (ogImg | first) == "/" %}{% set ogImg = site.domain + ogImg %}{% endif %}
   {#- Cache-buster: WhatsApp/LinkedIn/X cache OG images hard by URL. Appending
       the site version forces a refetch whenever the card art changes, without
