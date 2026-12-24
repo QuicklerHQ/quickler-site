@@ -1,6 +1,5 @@
 {
  "9449bce0": "Hvad der gemmes på din enhed",
- "82ed71f1": "Dette er de elementer, som webstedet selv kan gemme i din browser.",
  "e4c8aa7d": "<strong>quickler_cookie_consent_v1</strong> (cookie og browserlager): dit Ja eller Nej i cookieboksen. Sættes, når du vælger. Cookien varer et år; posten i lageret bliver, til du sletter den.",
  "2b310056": "<strong>qk_lang</strong> (cookie og browserlager): det valgte sprog. Sættes, når du vælger et andet sprog end engelsk på sproglisten, med eller uden et Ja. Cookien varer et år; posten i lageret bliver, til du sletter den eller vælger engelsk.",
  "974f69fe": "<strong>qp-captions</strong> (browserlager): om videoundertekster er slået til eller fra. Sættes, når du trykker på CC på en video, med eller uden et Ja. Bliver, til du sletter den.",

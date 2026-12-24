@@ -1,6 +1,5 @@
 {
  "9449bce0": "Mitä laitteellesi tallennetaan",
- "82ed71f1": "Nämä ovat tiedot, joita tämä sivusto voi itse säilyttää selaimessasi.",
  "e4c8aa7d": "<strong>quickler_cookie_consent_v1</strong> (eväste ja selaimen tallennustila): vastauksesi Kyllä tai Ei evästeikkunaan. Asetetaan, kun teet valinnan. Eväste säilyy vuoden; tallennustilan merkintä säilyy, kunnes tyhjennät sen.",
  "2b310056": "<strong>qk_lang</strong> (eväste ja selaimen tallennustila): valitsemasi kieli. Asetetaan, kun valitset kieliluettelosta muun kielen kuin englannin, riippumatta Kyllä-vastauksesta. Eväste säilyy vuoden; tallennustilan merkintä säilyy, kunnes tyhjennät sen tai valitset englannin.",
  "974f69fe": "<strong>qp-captions</strong> (selaimen tallennustila): ovatko videoiden tekstitykset päällä vai pois. Asetetaan, kun painat videon CC-painiketta, riippumatta Kyllä-vastauksesta. Säilyy, kunnes tyhjennät sen.",
