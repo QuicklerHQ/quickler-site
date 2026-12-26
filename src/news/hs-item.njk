@@ -9,8 +9,8 @@ eleventyExcludeFromCollections: false
 eleventyComputed:
   headExtra: '<link rel="stylesheet" href="/css/article.css?v={{ site.version }}">'
   seo:
-    title: "{{ item.title }} | Quickler"
-    description: "{{ item.summary }}"
+    title: "{{ item.title | safe }} | Quickler"
+    description: "{{ item.summary | safe }}"
     canonical: "https://quickler.co/news/health-and-safety/{{ item.id }}/"
     ogType: "article"
     lang: "en"

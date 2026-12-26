@@ -8,8 +8,8 @@ permalink: "/{{ item.lang }}/news/health-and-safety/{{ item.id }}/index.html"
 eleventyComputed:
   headExtra: '<link rel="stylesheet" href="/css/article.css?v={{ site.version }}">'
   seo:
-    title: "{{ item.title }} | Quickler"
-    description: "{{ item.summary }}"
+    title: "{{ item.title | safe }} | Quickler"
+    description: "{{ item.summary | safe }}"
     canonical: "https://quickler.co{{ item.url }}"
     ogType: "article"
     lang: "{{ item.lang }}"
