@@ -28,6 +28,15 @@ eleventyExcludeFromCollections: true
     <priority>0.8</priority>
   </url>
 {%- endfor %}
+{#- Per-language guide hubs (src/guides-i18n.njk) are kept out of collections, so list them from the same data. -#}
+{%- for g in guideIndex %}
+  <url>
+    <loc>https://quickler.co/{{ g.lang }}/{{ g.slug }}/</loc>
+    <lastmod>{{ (['src/guides-i18n.njk', 'src/_data/guideHubExtras.json'].concat(g.files)) | lastmodOf }}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+{%- endfor %}
 {#- Template library pages are pagination-generated too (src/_data/templateLib.js). -#}
 {%- for u in templateLib.sitemap %}
   <url>

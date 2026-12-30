@@ -13,16 +13,17 @@ function localGuides() {
   const out = [];
   for (const l of Object.keys(GUIDES_SLUG)) {
     const dir = path.join(__dirname, "..", "src", l); if (!fs.existsSync(dir)) continue;
-    const items = [];
+    const items = [], files = [];
     for (const f of fs.readdirSync(dir).filter((n) => n.endsWith(".njk")).sort()) {
       let fm; try { const raw = fs.readFileSync(path.join(dir, f), "utf8"); fm = JSON.parse(raw.split("\n---\n")[0].replace(/^---json\n/, "")); } catch (e) { continue; }
       if (!fm.articlePanels || fm.indexHidden || !fm.permalink) continue;
       const url = fm.permalink.replace(/index\.html$/, "");
       if (coreUrls.has(url) || url === "/" + l + "/" + GUIDES_SLUG[l] + "/") continue;
       const seo = fm.seo || {};
+      files.push("src/" + l + "/" + f);
       items.push({ href: url, title: String(seo.title || (fm.hero && fm.hero.heading) || f).split(" | ")[0], text: seo.description || "" });
     }
-    if (items.length) out.push({ lang: l, slug: GUIDES_SLUG[l], items });
+    if (items.length) out.push({ lang: l, slug: GUIDES_SLUG[l], items, files });
   }
   return out;
 }
