@@ -122,7 +122,7 @@ const minimumShort = "[[price:month]] per month per phone number & unlimited fre
 const overflowLine = "Big team? Talk to us.";
 
 // Billing line.
-const billing = "Billed monthly in arrears by UK Direct Debit, or by purchase order if you need one (email purchaseorder@quickler.co).";
+const billing = "The first month is paid when you subscribe, then monthly by UK Direct Debit, or by purchase order if you need one (email purchaseorder@quickler.co).";
 
 // ---- Generated, reusable wording (so prose never hardcodes numbers) ----
 // The trial line, for any template that reads it.
